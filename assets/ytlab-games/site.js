@@ -1,9 +1,11 @@
 const languageSwitch = document.querySelector("#language-switch");
 const gameList = document.querySelector(".game-list");
 const sortControls = document.querySelector(".catalog-sort");
-const sortButtons = Array.from(sortControls.querySelectorAll("[data-sort]"));
-const recommendedGames = Array.from(gameList.children);
+const sortButtons = Array.from(sortControls?.querySelectorAll("[data-sort]") ?? []);
+const recommendedGames = Array.from(gameList?.children ?? []);
 let gameOrder = "recommended";
+const titleKo = document.title;
+const titleEn = document.documentElement.dataset.titleEn ?? "YTLab Games | Mobile indie game studio";
 const localizedLinks = Array.from(document.querySelectorAll("[data-href-en]"), link => ({
   link,
   ko: link.getAttribute("href"),
@@ -13,6 +15,12 @@ const localizedLabels = Array.from(document.querySelectorAll("[data-label-en]"),
   element,
   ko: element.getAttribute("aria-label"),
   en: element.dataset.labelEn,
+}));
+
+const localizedTexts = Array.from(document.querySelectorAll("[data-text-en]"), element => ({
+  element,
+  ko: element.textContent,
+  en: element.dataset.textEn,
 }));
 
 function sortGames() {
@@ -32,14 +40,13 @@ function sortGames() {
 
 function setLanguage(language) {
   document.documentElement.lang = language;
-  document.title = language === "ko"
-    ? "YTLab Games | 모바일 인디게임 스튜디오"
-    : "YTLab Games | Mobile indie game studio";
+  document.title = language === "ko" ? titleKo : titleEn;
   languageSwitch.textContent = language === "ko" ? "EN" : "한국어";
   languageSwitch.ariaLabel = language === "ko" ? "Switch to English" : "한국어로 보기";
 
   localizedLinks.forEach(entry => entry.link.setAttribute("href", entry[language]));
   localizedLabels.forEach(entry => entry.element.setAttribute("aria-label", entry[language]));
+  localizedTexts.forEach(entry => { entry.element.textContent = entry[language]; });
   if (gameOrder === "name") sortGames();
 }
 
@@ -63,7 +70,7 @@ languageSwitch.addEventListener("click", () => {
   }
 });
 
-sortControls.hidden = false;
+if (sortControls) sortControls.hidden = false;
 sortButtons.forEach(button => {
   button.addEventListener("click", () => {
     gameOrder = button.dataset.sort;

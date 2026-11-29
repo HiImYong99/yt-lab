@@ -494,6 +494,7 @@ html[lang="en"] [data-lang="ko"] { display: none; }
   .brand { gap: 7px; font-size: 1.06rem; }
   .brand img { width: 28px; height: 28px; }
   .site-nav { gap: 10px; font-size: .84rem; }
+  .site-nav a[href="#studio"] { display: none; }
   #language-switch { min-width: 43px; padding-inline: 6px; }
 
   .section-heading { margin-bottom: 15px; }
@@ -521,4 +522,10 @@ html[lang="en"] [data-lang="ko"] { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
+}
+
+.store-links .game-detail-link {
+  border-color: #cad7e6;
+  background: var(--tint);
+  color: #244767;
 }

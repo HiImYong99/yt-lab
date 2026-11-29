@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko" data-title-en="Game support | YTLab Games">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>게임 문의 | YTLab Games</title>
+  <meta name="description" content="YTLab Games 게임과 스튜디오에 문의하세요. 웹에서 내용을 작성하고 답변받을 이메일을 남길 수 있습니다.">
+  <meta name="theme-color" content="#fbfcfe">
+  <link rel="canonical" href="https://ytlab.site/support/">
+  <link rel="icon" href="/assets/ytlab-games/mark.png?v=96b4ed7423" type="image/png" sizes="192x192">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="/assets/ytlab-games/site.css?v=88e870720d">
+  <link rel="stylesheet" href="/assets/ytlab-games/pages.css">
+  <script src="/assets/ytlab-games/site.js?v=056e0ba046" defer></script>
+  <script src="/assets/ytlab-games/support.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main"><span data-lang="ko">본문으로 건너뛰기</span><span data-lang="en">Skip to content</span></a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/"><img src="/assets/ytlab-games/mark.png?v=96b4ed7423" width="34" height="34" alt=""><span>YTLab Games</span></a>
+      <nav class="site-nav" aria-label="주 메뉴" data-label-en="Main navigation">
+        <a href="/#games"><span data-lang="ko">게임</span><span data-lang="en">Games</span></a>
+        <a href="/support/" aria-current="page"><span data-lang="ko">문의</span><span data-lang="en">Support</span></a>
+        <button type="button" id="language-switch" aria-label="Switch to English" hidden>EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell content-page" id="main" tabindex="-1">
+    <div class="support-layout">
+      <div class="support-intro">
+        <a class="back-link" href="/"><span data-lang="ko">YTLab Games 홈</span><span data-lang="en">YTLab Games home</span></a>
+        <h1><span data-lang="ko">게임 문의</span><span data-lang="en">Game support</span></h1>
+        <p class="page-lead">
+          <span data-lang="ko">게임과 스튜디오에 궁금한 점을 남겨주세요. 답변은 입력하신 이메일로 보내드립니다.</span>
+          <span data-lang="en">Ask us about a game or the studio. We’ll reply to the email address you enter.</span>
+        </p>
+      </div>
+
+      <form class="support-form" id="support-form" method="post" action="https://formsubmit.co/contact@ytlab.site" data-endpoint="https://formsubmit.co/ajax/contact@ytlab.site">
+        <div class="support-fields">
+          <div class="support-field">
+            <label for="inquiry-game"><span data-lang="ko">게임</span><span data-lang="en">Game</span></label>
+            <select id="inquiry-game" name="game" required>
+              <option value="" disabled selected data-text-en="Choose a game">게임을 선택하세요</option>
+              <option value="football" data-text-en="Football Career Sim">축구선수 키우기</option>
+              <option value="five-tool" data-text-en="Five Tool">야구선수 키우기</option>
+              <option value="rimrise" data-text-en="Rimrise">농구선수 키우기</option>
+              <option value="sack-race" data-text-en="Sack Race">축구감독 키우기</option>
+              <option value="squeeze-play" data-text-en="Squeeze Play">야구감독 키우기</option>
+              <option value="ban-pick" data-text-en="Ban Pick">밴픽 매니저</option>
+              <option value="studio" data-text-en="Studio or other">스튜디오·기타</option>
+            </select>
+          </div>
+          <div class="support-field">
+            <label for="inquiry-type"><span data-lang="ko">문의 유형</span><span data-lang="en">Topic</span></label>
+            <select id="inquiry-type" name="type" required>
+              <option value="" disabled selected data-text-en="Choose a topic">유형을 선택하세요</option>
+              <option value="bug" data-text-en="Bug or error">버그·오류</option>
+              <option value="progress" data-text-en="Game progress or save">게임 진행·저장</option>
+              <option value="purchase" data-text-en="Purchase or payment">구매·결제</option>
+              <option value="feedback" data-text-en="Suggestion">게임 제안</option>
+              <option value="other" data-text-en="Other or collaboration">기타·협업</option>
+            </select>
+          </div>
+        </div>
+        <div class="support-field">
+          <label for="inquiry-email"><span data-lang="ko">답변받을 이메일</span><span data-lang="en">Your email</span></label>
+          <input type="email" id="inquiry-email" name="email" autocomplete="email" required maxlength="254">
+        </div>
+        <div class="support-field">
+          <label for="inquiry-message"><span data-lang="ko">문의 내용</span><span data-lang="en">Message</span></label>
+          <textarea id="inquiry-message" name="message" rows="6" minlength="3" maxlength="3000" required aria-describedby="inquiry-hint"></textarea>
+          <p id="inquiry-hint" class="support-hint">
+            <span data-lang="ko">오류 문의라면 게임 버전과 문제가 생긴 상황을 적어주세요.</span>
+            <span data-lang="en">For bugs, include the game version and what happened.</span>
+          </p>
+        </div>
+
+        <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_subject" value="YTLab Games 문의">
+        <input type="hidden" name="_template" value="table">
+
+        <button class="button button-primary support-submit" type="submit">
+          <span data-send-label><span data-lang="ko">문의 보내기</span><span data-lang="en">Send message</span></span>
+          <span data-send-wait hidden><span data-lang="ko">보내는 중…</span><span data-lang="en">Sending…</span></span>
+        </button>
+        <p id="support-success" class="support-status success" role="status" hidden>
+          <span data-lang="ko">문의가 접수됐습니다. 입력하신 이메일로 답변드리겠습니다.</span>
+          <span data-lang="en">Your message was received. We’ll reply by email.</span>
+        </p>
+        <p id="support-error" class="support-status error" role="alert" hidden>
+          <span data-lang="ko">전송이 완료됐는지 확인하지 못했습니다. 입력한 내용은 남아 있습니다. 잠시 뒤 다시 시도해 주세요.</span>
+          <span data-lang="en">We couldn’t confirm delivery. Your message is still here. Try again in a moment.</span>
+        </p>
+        <p class="support-hint">
+          <span data-lang="ko">이메일과 문의 내용은 FormSubmit을 통해 와이티랩에 전달되며 문의 처리에 사용됩니다.</span>
+          <span data-lang="en">FormSubmit delivers your email and message to YTLab for us to respond.</span>
+        </p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>© YTLab Games</p>
+      <p><span data-lang="ko">상호 와이티랩 · 충청북도 청주시</span><span data-lang="en">Operated by 와이티랩 · Cheongju, South Korea</span></p>
+      <p>contact@ytlab.site</p>
+    </div>
+  </footer>
+</body>
+</html>
