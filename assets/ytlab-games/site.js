@@ -1,4 +1,9 @@
 const languageSwitch = document.querySelector("#language-switch");
+const gameList = document.querySelector(".game-list");
+const sortControls = document.querySelector(".catalog-sort");
+const sortButtons = Array.from(sortControls.querySelectorAll("[data-sort]"));
+const recommendedGames = Array.from(gameList.children);
+let gameOrder = "recommended";
 const localizedLinks = Array.from(document.querySelectorAll("[data-href-en]"), link => ({
   link,
   ko: link.getAttribute("href"),
@@ -10,6 +15,21 @@ const localizedLabels = Array.from(document.querySelectorAll("[data-label-en]"),
   en: element.dataset.labelEn,
 }));
 
+function sortGames() {
+  const language = document.documentElement.lang;
+  let games = recommendedGames;
+  if (gameOrder === "name") {
+    const nameOf = game => game.querySelector('.game-name [data-lang="' + language + '"]').textContent.trim();
+    const collator = new Intl.Collator(language);
+    games = [...recommendedGames].sort((first, second) => collator.compare(nameOf(first), nameOf(second)));
+  }
+
+  gameList.append(...games);
+  sortButtons.forEach(button => {
+    button.setAttribute("aria-pressed", String(button.dataset.sort === gameOrder));
+  });
+}
+
 function setLanguage(language) {
   document.documentElement.lang = language;
   document.title = language === "ko"
@@ -20,6 +40,7 @@ function setLanguage(language) {
 
   localizedLinks.forEach(entry => entry.link.setAttribute("href", entry[language]));
   localizedLabels.forEach(entry => entry.element.setAttribute("aria-label", entry[language]));
+  if (gameOrder === "name") sortGames();
 }
 
 let savedLanguage;
@@ -40,4 +61,12 @@ languageSwitch.addEventListener("click", () => {
   } catch {
     // The current page can still switch languages.
   }
+});
+
+sortControls.hidden = false;
+sortButtons.forEach(button => {
+  button.addEventListener("click", () => {
+    gameOrder = button.dataset.sort;
+    sortGames();
+  });
 });
