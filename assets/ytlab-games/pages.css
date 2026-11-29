@@ -115,15 +115,6 @@
   height: auto;
 }
 
-.game-shot figcaption {
-  margin-top: 7px;
-  color: #43546a;
-  font-size: .87rem;
-  font-weight: 720;
-  line-height: 1.4;
-  word-break: keep-all;
-}
-
 .game-flow {
   padding-left: clamp(18px, 2.4vw, 30px);
   border-left: 1px solid var(--line);
