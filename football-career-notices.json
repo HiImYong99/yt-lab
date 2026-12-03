@@ -1,5 +1,96 @@
 [
   {
+    "id": "2026-12-03-daily-no-rest",
+    "date": "2026-12-03",
+    "title": "데일리 챌린지 1위 휴식 규칙을 없앴습니다",
+    "body": "데일리 챌린지에서 1위를 하면 다음 이틀 동안 순위에서 빠지던 '디펜딩 챔피언' 규칙을 12월 3일부터 없앴습니다.\n- 어제 1위를 했어도 오늘 바로 랭크 도전을 할 수 있고, 순위와 1위 보상도 그대로 받습니다.\n- 앱 업데이트 없이 바로 적용됩니다. 지금 앱의 규칙 안내에는 '우승하면 이틀간 디펜딩 챔피언(순위 제외)' 문구가 남아 있지만 더는 적용되지 않으며, 다음 업데이트에서 문구도 고치겠습니다.\n- 우승 누적 보상(3·7·15회)은 그대로입니다.\n기념으로 모든 분께 리롤권 3장을 선물함으로 보내 드렸습니다.",
+    "important": true,
+    "popup": {
+      "until": "2026-12-06"
+    },
+    "category": "notice",
+    "summary": "데일리 챌린지 1위가 이틀 동안 순위에서 빠지던 규칙을 없앴습니다. 어제 1위도 오늘 바로 도전하고 순위와 보상을 받을 수 있습니다. 기념으로 모든 분께 리롤권 3장을 드렸습니다.",
+    "translations": {
+      "ko": {
+        "title": "데일리 챌린지 1위 휴식 규칙을 없앴습니다",
+        "body": "데일리 챌린지에서 1위를 하면 다음 이틀 동안 순위에서 빠지던 '디펜딩 챔피언' 규칙을 12월 3일부터 없앴습니다.\n- 어제 1위를 했어도 오늘 바로 랭크 도전을 할 수 있고, 순위와 1위 보상도 그대로 받습니다.\n- 앱 업데이트 없이 바로 적용됩니다. 지금 앱의 규칙 안내에는 '우승하면 이틀간 디펜딩 챔피언(순위 제외)' 문구가 남아 있지만 더는 적용되지 않으며, 다음 업데이트에서 문구도 고치겠습니다.\n- 우승 누적 보상(3·7·15회)은 그대로입니다.\n기념으로 모든 분께 리롤권 3장을 선물함으로 보내 드렸습니다.",
+        "summary": "데일리 챌린지 1위가 이틀 동안 순위에서 빠지던 규칙을 없앴습니다. 어제 1위도 오늘 바로 도전하고 순위와 보상을 받을 수 있습니다. 기념으로 모든 분께 리롤권 3장을 드렸습니다."
+      },
+      "en": {
+        "title": "Daily Challenge: the #1 rest days are gone",
+        "body": "From December 3, finishing #1 in the Daily Challenge no longer takes you off the board for the next two days as defending champion.\n- Even if you won yesterday, you can make ranked attempts today and keep your rank and the #1 reward.\n- It applies right away, no app update needed. The rules in the current app still say winners are unranked for 2 days; that no longer applies, and the next update fixes the text.\n- Win milestone rewards (3, 7 and 15 wins) stay the same.\nTo mark it, we've sent 3 rerolls to everyone's gift box.",
+        "summary": "Finishing #1 in the Daily Challenge no longer takes you off the board for two days. Yesterday's winner can play and rank again today. Everyone gets 3 rerolls to celebrate."
+      },
+      "ja": {
+        "title": "デイリーチャレンジ1位の休み期間をなくしました",
+        "body": "12月3日から、デイリーチャレンジで1位になると次の2日間ランキングから外れていた「ディフェンディング王者」ルールをなくしました。\n- 前日に1位になっても、今日すぐにランク挑戦ができ、順位も1位報酬もそのまま受け取れます。\n- アプリのアップデートなしですぐに適用されます。今のアプリのルール説明には「優勝すると2日間ランキング対象外」と残っていますが、もう適用されません。次のアップデートで表記も直します。\n- 優勝累計報酬（3・7・15回）は変わりません。\n記念として、全員のプレゼントボックスにリロール3枚をお送りしました。",
+        "summary": "デイリーチャレンジ1位が2日間ランキングから外れるルールをなくしました。前日の1位も今日すぐ挑戦して順位と報酬を受け取れます。記念に全員へリロール3枚をお送りしました。"
+      },
+      "zh": {
+        "title": "每日挑战取消第1名休息规则",
+        "body": "从12月3日起，取消每日挑战第1名在之后两天退出排名的「卫冕冠军」规则。\n- 即使昨天拿了第1名，今天也可以直接进行排位挑战，排名和第1名奖励照常获得。\n- 无需更新应用，立即生效。当前应用的规则说明里仍写着「夺冠后两天不参与排名」，但已不再适用，下次更新会修正文字。\n- 夺冠累计奖励（3·7·15次）保持不变。\n为此，我们已向所有人的礼物箱发送3张重掷券。",
+        "summary": "取消了每日挑战第1名两天退出排名的规则。昨天的第1名今天也能直接挑战并获得排名和奖励。为此向所有人发送了3张重掷券。"
+      },
+      "es": {
+        "title": "Desafío diario: el n.º 1 ya no descansa",
+        "body": "Desde el 3 de diciembre, quedar n.º 1 en el Desafío diario ya no te saca del ranking los dos días siguientes como campeón defensor.\n- Aunque ganaras ayer, hoy puedes hacer intentos clasificatorios y conservar tu puesto y la recompensa del n.º 1.\n- Se aplica ya, sin actualizar la app. Las reglas de la versión actual aún dicen que el ganador queda fuera del ranking 2 días; eso ya no se aplica y la próxima actualización corregirá el texto.\n- Las recompensas por victorias acumuladas (3, 7 y 15) no cambian.\nPara celebrarlo, hemos enviado 3 tiradas al buzón de regalos de todos.",
+        "summary": "Quedar n.º 1 en el Desafío diario ya no te saca del ranking dos días. El ganador de ayer puede jugar y clasificar hoy. Todos reciben 3 tiradas para celebrarlo."
+      },
+      "pt": {
+        "title": "Desafio diário: o 1º lugar não descansa mais",
+        "body": "Desde 3 de dezembro, ficar em 1º no Desafio diário não tira mais você do ranking nos dois dias seguintes como campeão defensor.\n- Mesmo que tenha vencido ontem, você pode fazer tentativas ranqueadas hoje e manter sua posição e a recompensa do 1º lugar.\n- Vale agora, sem atualizar o app. As regras da versão atual ainda dizem que o vencedor fica 2 dias fora do ranking; isso não vale mais, e a próxima atualização corrige o texto.\n- As recompensas por vitórias acumuladas (3, 7 e 15) continuam iguais.\nPara comemorar, enviamos 3 rolagens para a caixa de presentes de todos.",
+        "summary": "Ficar em 1º no Desafio diário não tira mais você do ranking por dois dias. O vencedor de ontem pode jogar e ranquear hoje. Todos ganham 3 rolagens para comemorar."
+      },
+      "fr": {
+        "title": "Défi du jour : fini le repos du n° 1",
+        "body": "Depuis le 3 décembre, finir n° 1 au Défi du jour ne vous retire plus du classement les deux jours suivants en tant que champion en titre.\n- Même si vous avez gagné hier, vous pouvez faire des tentatives classées aujourd'hui et garder votre place et la récompense du n° 1.\n- C'est actif tout de suite, sans mise à jour de l'app. Les règles de la version actuelle indiquent encore que le vainqueur est hors classement 2 jours ; ce n'est plus le cas, et la prochaine mise à jour corrigera le texte.\n- Les récompenses de victoires cumulées (3, 7 et 15) ne changent pas.\nPour fêter ça, nous avons envoyé 3 tirages dans la boîte à cadeaux de chacun.",
+        "summary": "Finir n° 1 au Défi du jour ne vous retire plus du classement pendant deux jours. Le vainqueur d'hier peut rejouer et être classé aujourd'hui. Tout le monde reçoit 3 tirages pour fêter ça."
+      },
+      "de": {
+        "title": "Tageschallenge: keine Pause mehr für Platz 1",
+        "body": "Seit dem 3. Dezember fliegst du als Platz 1 der Tageschallenge nicht mehr für die nächsten zwei Tage als Titelverteidiger aus der Rangliste.\n- Auch wenn du gestern gewonnen hast, kannst du heute Ranglistenversuche spielen und behältst Platz und Belohnung für Platz 1.\n- Das gilt sofort, ohne App-Update. In den Regeln der aktuellen Version steht noch, dass Sieger 2 Tage nicht gewertet werden; das gilt nicht mehr, und das nächste Update korrigiert den Text.\n- Die Belohnungen für gesammelte Siege (3, 7 und 15) bleiben gleich.\nZur Feier haben wir allen 3 Neuwürfe in die Geschenkbox geschickt.",
+        "summary": "Platz 1 der Tageschallenge fliegt nicht mehr zwei Tage aus der Rangliste. Der Sieger von gestern kann heute wieder spielen und gewertet werden. Alle bekommen 3 Neuwürfe zur Feier."
+      },
+      "it": {
+        "title": "Sfida del giorno: niente più riposo per il n. 1",
+        "body": "Dal 3 dicembre, chiudere al n. 1 della Sfida del giorno non ti toglie più dalla classifica per i due giorni seguenti come campione in carica.\n- Anche se hai vinto ieri, oggi puoi fare tentativi classificati e mantenere posizione e premio del n. 1.\n- Vale da subito, senza aggiornare l'app. Le regole della versione attuale dicono ancora che il vincitore resta fuori classifica 2 giorni; non vale più e il prossimo aggiornamento correggerà il testo.\n- I premi per vittorie accumulate (3, 7 e 15) restano uguali.\nPer festeggiare, abbiamo inviato 3 rilanci nella scatola dei regali di tutti.",
+        "summary": "Chiudere al n. 1 della Sfida del giorno non ti toglie più dalla classifica per due giorni. Il vincitore di ieri può giocare e classificarsi oggi. Tutti ricevono 3 rilanci per festeggiare."
+      },
+      "id": {
+        "title": "Tantangan harian: juara 1 tak perlu libur lagi",
+        "body": "Mulai 3 Desember, juara 1 Tantangan harian tidak lagi keluar dari peringkat selama dua hari berikutnya sebagai juara bertahan.\n- Meski kemarin menang, hari ini kamu bisa langsung main percobaan peringkat dan tetap mendapat peringkat serta hadiah juara 1.\n- Berlaku sekarang tanpa pembaruan aplikasi. Aturan di versi aplikasi saat ini masih menyebut juara libur dari peringkat 2 hari; itu tidak berlaku lagi, dan pembaruan berikutnya akan memperbaiki teksnya.\n- Hadiah akumulasi kemenangan (3, 7, dan 15) tetap sama.\nUntuk merayakannya, kami mengirim 3 undian ke kotak hadiah semua pemain.",
+        "summary": "Juara 1 Tantangan harian tidak lagi keluar dari peringkat selama dua hari. Juara kemarin bisa main dan masuk peringkat hari ini. Semua pemain mendapat 3 undian untuk merayakannya."
+      },
+      "tr": {
+        "title": "Günlük meydan okuma: 1.'lere artık mola yok",
+        "body": "3 Aralık'tan itibaren günlük meydan okumada 1. olmak, son şampiyon olarak sonraki iki gün seni sıralamadan çıkarmıyor.\n- Dün kazanmış olsan bile bugün hemen sıralamalı deneme yapabilir, sıranı ve 1.lik ödülünü alabilirsin.\n- Uygulama güncellemesi gerekmeden hemen geçerli. Mevcut sürümün kurallarında kazananın 2 gün sıralamaya girmediği hâlâ yazıyor; artık geçerli değil, bir sonraki güncellemede metni de düzelteceğiz.\n- Toplam galibiyet ödülleri (3, 7 ve 15) aynı kalıyor.\nBunu kutlamak için herkesin hediye kutusuna 3 zar gönderdik.",
+        "summary": "Günlük meydan okumada 1. olmak artık seni iki gün sıralamadan çıkarmıyor. Dünün kazananı bugün de oynayıp sıralamaya girebilir. Kutlama olarak herkese 3 zar verdik."
+      },
+      "ar": {
+        "title": "التحدي اليومي: لا راحة بعد الآن لصاحب المركز الأول",
+        "body": "منذ 3 ديسمبر، لم يعد الفوز بالمركز الأول في التحدي اليومي يخرجك من الترتيب لمدة اليومين التاليين بصفتك حامل اللقب.\n- حتى لو فزت أمس، يمكنك اليوم خوض المحاولات المصنفة والاحتفاظ بترتيبك وبجائزة المركز الأول.\n- يسري التغيير فورًا دون تحديث التطبيق. ما زالت قواعد الإصدار الحالي تذكر أن الفائز يغيب عن الترتيب يومين، لكن ذلك لم يعد ساريًا، وسيصحح التحديث القادم النص.\n- مكافآت مجموع الانتصارات (3 و7 و15) تبقى كما هي.\nاحتفالًا بذلك، أرسلنا 3 إعادات سحب إلى صندوق هدايا الجميع.",
+        "summary": "لم يعد المركز الأول في التحدي اليومي يخرجك من الترتيب لمدة يومين. يمكن لفائز الأمس اللعب والدخول في الترتيب اليوم. يحصل الجميع على 3 إعادات سحب احتفالًا بذلك."
+      }
+    },
+    "cta": {
+      "route": "gifts",
+      "label": {
+        "ko": "선물함 열기",
+        "en": "Open gift box",
+        "ja": "プレゼントボックスを開く",
+        "zh": "打开礼物箱",
+        "es": "Abrir buzón de regalos",
+        "pt": "Abrir caixa de presentes",
+        "fr": "Ouvrir la boîte à cadeaux",
+        "de": "Geschenkbox öffnen",
+        "it": "Apri la scatola dei regali",
+        "id": "Buka kotak hadiah",
+        "tr": "Hediye kutusunu aç",
+        "ar": "افتح صندوق الهدايا"
+      }
+    }
+  },
+  {
     "id": "2026-11-26-roll-odds-youth",
     "date": "2026-11-26",
     "title": "능력치 뽑기 확률표 표시 오류 안내",
