@@ -1,5 +1,183 @@
 [
   {
+    "id": "2026-12-04-content-poll",
+    "date": "2026-12-04",
+    "title": "콘텐츠 개선 투표",
+    "body": "다음 업데이트에서 가장 먼저 손보면 좋을 콘텐츠 하나를 골라 주세요. 지금 있는 콘텐츠보다 새로운 모드가 더 기다려진다면 '새로운 모드를 원해요'를 골라 주세요. 투표에 참여한 계정에는 1시간 안에 홈 선물함으로 100골드를 보내 드려요. 투표는 12월 6일(일) 밤 11시 59분(한국 시간)까지예요. 마감 전에는 선택을 바꿀 수 있어요.",
+    "important": true,
+    "popup": {
+      "until": "2026-12-06"
+    },
+    "category": "event",
+    "period": {
+      "start": "2026-12-04T00:00:00+09:00",
+      "end": "2026-12-06T23:59:59.999+09:00"
+    },
+    "summary": "다음 업데이트에서 어떤 콘텐츠를 먼저 개선하면 좋을까요? 12월 6일(일) 밤 11시 59분(한국 시간)까지 투표하면 홈 선물함에서 100골드를 받을 수 있어요.",
+    "content": "다음 업데이트에서 가장 먼저 손보면 좋을 콘텐츠 하나를 골라 주세요. 지금 있는 콘텐츠보다 새로운 모드가 더 기다려진다면 '새로운 모드를 원해요'를 골라 주세요. 투표에 참여한 계정에는 1시간 안에 홈 선물함으로 100골드를 보내 드려요. 투표는 12월 6일(일) 밤 11시 59분(한국 시간)까지예요. 마감 전에는 선택을 바꿀 수 있어요.",
+    "poll": {
+      "question": {
+        "ko": "다음 업데이트에서 어떤 콘텐츠를 가장 먼저 개선하면 좋을까요?",
+        "en": "What should we improve first in the next update?",
+        "ja": "次のアップデートで、どのコンテンツを最初に改善してほしいですか？",
+        "zh": "下次更新，你最希望先改进哪项内容？",
+        "es": "¿Qué deberíamos mejorar primero en la próxima actualización?",
+        "pt": "O que devemos melhorar primeiro na próxima atualização?",
+        "fr": "Qu’est-ce qu’on devrait améliorer en priorité dans la prochaine mise à jour ?",
+        "de": "Was sollen wir im nächsten Update zuerst verbessern?",
+        "it": "Cosa dovremmo migliorare per primo nel prossimo aggiornamento?",
+        "id": "Apa yang sebaiknya kami perbaiki dulu di pembaruan berikutnya?",
+        "tr": "Bir sonraki güncellemede ilk olarak neyi iyileştirelim?",
+        "ar": "ما الذي تود أن نحسّنه أولًا في التحديث القادم؟"
+      },
+      "options": [
+        {
+          "id": "career",
+          "label": {
+            "ko": "커리어 모드 (선수 키우기)",
+            "en": "Career mode (raising your player)",
+            "ja": "キャリアモード（選手育成）",
+            "zh": "生涯模式（培养球员）",
+            "es": "Modo carrera (desarrollar a tu jugador)",
+            "pt": "Modo carreira (evoluir seu jogador)",
+            "fr": "Mode carrière (faire progresser ton joueur)",
+            "de": "Karrieremodus (Spieler entwickeln)",
+            "it": "Modalità carriera (far crescere il giocatore)",
+            "id": "Mode karier (membesarkan pemain)",
+            "tr": "Kariyer modu (oyuncunu geliştirme)",
+            "ar": "وضع المسيرة (تطوير لاعبك)"
+          }
+        },
+        {
+          "id": "league",
+          "label": {
+            "ko": "주간 리그",
+            "en": "Weekly League",
+            "ja": "週間リーグ",
+            "zh": "每周联赛",
+            "es": "Liga semanal",
+            "pt": "Liga semanal",
+            "fr": "Ligue hebdo",
+            "de": "Wochenliga",
+            "it": "Lega settimanale",
+            "id": "Liga Mingguan",
+            "tr": "Haftalık Lig",
+            "ar": "الدوري الأسبوعي"
+          }
+        },
+        {
+          "id": "daily",
+          "label": {
+            "ko": "데일리 챌린지",
+            "en": "Daily Challenge",
+            "ja": "デイリーチャレンジ",
+            "zh": "每日挑战",
+            "es": "Desafío diario",
+            "pt": "Desafio diário",
+            "fr": "Défi du jour",
+            "de": "Tageschallenge",
+            "it": "Sfida del giorno",
+            "id": "Tantangan harian",
+            "tr": "Günlük meydan okuma",
+            "ar": "التحدي اليومي"
+          }
+        },
+        {
+          "id": "new_mode",
+          "label": {
+            "ko": "새로운 모드를 원해요",
+            "en": "I want a new mode",
+            "ja": "新しいモードがほしい",
+            "zh": "我想要新模式",
+            "es": "Quiero un modo nuevo",
+            "pt": "Quero um modo novo",
+            "fr": "Je veux un nouveau mode",
+            "de": "Ich will einen neuen Modus",
+            "it": "Voglio una nuova modalità",
+            "id": "Aku ingin mode baru",
+            "tr": "Yeni bir mod istiyorum",
+            "ar": "أريد وضعًا جديدًا"
+          }
+        }
+      ],
+      "until": "2026-12-07T00:00:00+09:00"
+    },
+    "translations": {
+      "ko": {
+        "title": "콘텐츠 개선 투표",
+        "summary": "다음 업데이트에서 어떤 콘텐츠를 먼저 개선하면 좋을까요? 12월 6일(일) 밤 11시 59분(한국 시간)까지 투표하면 홈 선물함에서 100골드를 받을 수 있어요.",
+        "body": "다음 업데이트에서 가장 먼저 손보면 좋을 콘텐츠 하나를 골라 주세요. 지금 있는 콘텐츠보다 새로운 모드가 더 기다려진다면 '새로운 모드를 원해요'를 골라 주세요. 투표에 참여한 계정에는 1시간 안에 홈 선물함으로 100골드를 보내 드려요. 투표는 12월 6일(일) 밤 11시 59분(한국 시간)까지예요. 마감 전에는 선택을 바꿀 수 있어요.",
+        "content": "다음 업데이트에서 가장 먼저 손보면 좋을 콘텐츠 하나를 골라 주세요. 지금 있는 콘텐츠보다 새로운 모드가 더 기다려진다면 '새로운 모드를 원해요'를 골라 주세요. 투표에 참여한 계정에는 1시간 안에 홈 선물함으로 100골드를 보내 드려요. 투표는 12월 6일(일) 밤 11시 59분(한국 시간)까지예요. 마감 전에는 선택을 바꿀 수 있어요."
+      },
+      "en": {
+        "title": "Content Improvement Poll",
+        "summary": "Which part of the game should we improve first in the next update? Vote by Sunday, December 6 at 11:59 p.m. KST to get 100 gold in your Home gift box.",
+        "body": "Pick the one part you most want us to improve in the next update. If you’d rather have a brand-new mode, pick “I want a new mode.” Each account that votes gets 100 gold in the Home gift box within an hour. Voting closes on Sunday, December 6 at 11:59 p.m. KST. You can change your vote until then.",
+        "content": "Pick the one part you most want us to improve in the next update. If you’d rather have a brand-new mode, pick “I want a new mode.” Each account that votes gets 100 gold in the Home gift box within an hour. Voting closes on Sunday, December 6 at 11:59 p.m. KST. You can change your vote until then."
+      },
+      "ja": {
+        "title": "コンテンツ改善アンケート",
+        "summary": "次のアップデートで、どのコンテンツを最初に改善してほしいですか？12月6日（日）23:59（韓国時間）までに投票すると、ホームのギフトボックスで100ゴールドを受け取れます。",
+        "body": "次のアップデートで最初に手を入れてほしいコンテンツを1つ選んでください。今のコンテンツより新しいモードが待ち遠しいなら「新しいモードがほしい」を選んでください。投票したアカウントには、1時間以内にホームのギフトボックスへ100ゴールドをお届けします。締め切りは12月6日（日）23:59（韓国時間）です。締め切りまでは回答を変更できます。",
+        "content": "次のアップデートで最初に手を入れてほしいコンテンツを1つ選んでください。今のコンテンツより新しいモードが待ち遠しいなら「新しいモードがほしい」を選んでください。投票したアカウントには、1時間以内にホームのギフトボックスへ100ゴールドをお届けします。締め切りは12月6日（日）23:59（韓国時間）です。締め切りまでは回答を変更できます。"
+      },
+      "zh": {
+        "title": "内容改进投票",
+        "summary": "下次更新，你最希望先改进哪项内容？在12月6日（周日）23:59（韩国时间）前投票，即可在主页礼物箱领取100金币。",
+        "body": "请选出你最希望在下次更新中先改进的一项内容。如果比起现有内容，你更期待全新的模式，请选择“我想要新模式”。我们会在1小时内向每个投票账号的主页礼物箱发放100金币。投票于12月6日（周日）23:59（韩国时间）截止，截止前可以更改选择。",
+        "content": "请选出你最希望在下次更新中先改进的一项内容。如果比起现有内容，你更期待全新的模式，请选择“我想要新模式”。我们会在1小时内向每个投票账号的主页礼物箱发放100金币。投票于12月6日（周日）23:59（韩国时间）截止，截止前可以更改选择。"
+      },
+      "es": {
+        "title": "Votación para mejorar el contenido",
+        "summary": "¿Qué parte del juego deberíamos mejorar primero en la próxima actualización? Vota hasta el domingo 6 de diciembre a las 23:59 (hora de Corea) y recibe 100 de oro en el buzón de regalos de Inicio.",
+        "body": "Elige la parte que más te gustaría que mejoráramos en la próxima actualización. Si prefieres un modo totalmente nuevo, elige «Quiero un modo nuevo». Cada cuenta que vote recibirá 100 de oro en el buzón de regalos de Inicio en menos de una hora. La votación cierra el domingo 6 de diciembre a las 23:59 (hora de Corea). Puedes cambiar tu voto hasta entonces.",
+        "content": "Elige la parte que más te gustaría que mejoráramos en la próxima actualización. Si prefieres un modo totalmente nuevo, elige «Quiero un modo nuevo». Cada cuenta que vote recibirá 100 de oro en el buzón de regalos de Inicio en menos de una hora. La votación cierra el domingo 6 de diciembre a las 23:59 (hora de Corea). Puedes cambiar tu voto hasta entonces."
+      },
+      "pt": {
+        "title": "Votação para melhorar o conteúdo",
+        "summary": "Que parte do jogo devemos melhorar primeiro na próxima atualização? Vote até domingo, 6 de dezembro, às 23h59 (horário da Coreia) e receba 100 de ouro na caixa de presentes da tela inicial.",
+        "body": "Escolha a parte que você mais quer que a gente melhore na próxima atualização. Se você prefere um modo totalmente novo, escolha “Quero um modo novo”. Cada conta que votar receberá 100 de ouro na caixa de presentes da tela inicial em até uma hora. A votação termina no domingo, 6 de dezembro, às 23h59 (horário da Coreia). Você pode mudar seu voto até lá.",
+        "content": "Escolha a parte que você mais quer que a gente melhore na próxima atualização. Se você prefere um modo totalmente novo, escolha “Quero um modo novo”. Cada conta que votar receberá 100 de ouro na caixa de presentes da tela inicial em até uma hora. A votação termina no domingo, 6 de dezembro, às 23h59 (horário da Coreia). Você pode mudar seu voto até lá."
+      },
+      "fr": {
+        "title": "Vote pour améliorer le contenu",
+        "summary": "Quelle partie du jeu faut-il améliorer en priorité dans la prochaine mise à jour ? Votez avant le dimanche 6 décembre à 23 h 59 (heure coréenne) pour recevoir 100 pièces d’or dans la boîte de cadeaux de l’accueil.",
+        "body": "Choisissez la partie du jeu que vous aimeriez le plus voir améliorer dans la prochaine mise à jour. Si vous préférez un tout nouveau mode, choisissez « Je veux un nouveau mode ». Chaque compte qui vote recevra 100 pièces d’or dans la boîte de cadeaux de l’accueil en moins d’une heure. Le vote se termine le dimanche 6 décembre à 23 h 59 (heure coréenne). Vous pouvez modifier votre choix jusqu’à la clôture.",
+        "content": "Choisissez la partie du jeu que vous aimeriez le plus voir améliorer dans la prochaine mise à jour. Si vous préférez un tout nouveau mode, choisissez « Je veux un nouveau mode ». Chaque compte qui vote recevra 100 pièces d’or dans la boîte de cadeaux de l’accueil en moins d’une heure. Le vote se termine le dimanche 6 décembre à 23 h 59 (heure coréenne). Vous pouvez modifier votre choix jusqu’à la clôture."
+      },
+      "de": {
+        "title": "Abstimmung: Was verbessern wir?",
+        "summary": "Welchen Teil des Spiels sollen wir im nächsten Update zuerst verbessern? Stimme bis Sonntag, 6. Dezember, um 23:59 Uhr (koreanische Zeit) ab und erhalte 100 Gold im Geschenkfach auf der Startseite.",
+        "body": "Wähle den Bereich, den wir im nächsten Update am dringendsten verbessern sollen. Wenn du dir lieber einen ganz neuen Modus wünschst, wähle „Ich will einen neuen Modus“. Jedes Konto, das abstimmt, erhält innerhalb einer Stunde 100 Gold im Geschenkfach auf der Startseite. Die Abstimmung endet am Sonntag, 6. Dezember, um 23:59 Uhr (koreanische Zeit). Bis dahin kannst du deine Stimme ändern.",
+        "content": "Wähle den Bereich, den wir im nächsten Update am dringendsten verbessern sollen. Wenn du dir lieber einen ganz neuen Modus wünschst, wähle „Ich will einen neuen Modus“. Jedes Konto, das abstimmt, erhält innerhalb einer Stunde 100 Gold im Geschenkfach auf der Startseite. Die Abstimmung endet am Sonntag, 6. Dezember, um 23:59 Uhr (koreanische Zeit). Bis dahin kannst du deine Stimme ändern."
+      },
+      "it": {
+        "title": "Sondaggio per migliorare i contenuti",
+        "summary": "Quale parte del gioco dovremmo migliorare per prima nel prossimo aggiornamento? Vota entro domenica 6 dicembre alle 23:59 (ora coreana) e ricevi 100 monete d’oro nella casella regali della schermata Home.",
+        "body": "Scegli la parte del gioco che vorresti migliorare di più nel prossimo aggiornamento. Se preferisci una modalità tutta nuova, scegli «Voglio una nuova modalità». Ogni account che vota riceverà 100 monete d’oro nella casella regali della schermata Home entro un’ora. Il sondaggio chiude domenica 6 dicembre alle 23:59 (ora coreana). Fino ad allora puoi cambiare il tuo voto.",
+        "content": "Scegli la parte del gioco che vorresti migliorare di più nel prossimo aggiornamento. Se preferisci una modalità tutta nuova, scegli «Voglio una nuova modalità». Ogni account che vota riceverà 100 monete d’oro nella casella regali della schermata Home entro un’ora. Il sondaggio chiude domenica 6 dicembre alle 23:59 (ora coreana). Fino ad allora puoi cambiare il tuo voto."
+      },
+      "id": {
+        "title": "Jajak pendapat perbaikan konten",
+        "summary": "Bagian mana yang sebaiknya kami perbaiki dulu di pembaruan berikutnya? Pilih hingga Minggu, 6 Desember pukul 23.59 (waktu Korea) untuk mendapat 100 emas di kotak hadiah pada layar utama.",
+        "body": "Pilih satu bagian yang paling ingin kamu perbaiki di pembaruan berikutnya. Kalau kamu lebih menantikan mode yang benar-benar baru, pilih “Aku ingin mode baru”. Setiap akun yang memilih akan mendapat 100 emas di kotak hadiah pada layar utama dalam satu jam. Jajak pendapat ditutup pada Minggu, 6 Desember pukul 23.59 (waktu Korea). Kamu bisa mengubah pilihan sebelum ditutup.",
+        "content": "Pilih satu bagian yang paling ingin kamu perbaiki di pembaruan berikutnya. Kalau kamu lebih menantikan mode yang benar-benar baru, pilih “Aku ingin mode baru”. Setiap akun yang memilih akan mendapat 100 emas di kotak hadiah pada layar utama dalam satu jam. Jajak pendapat ditutup pada Minggu, 6 Desember pukul 23.59 (waktu Korea). Kamu bisa mengubah pilihan sebelum ditutup."
+      },
+      "tr": {
+        "title": "İçerik geliştirme anketi",
+        "summary": "Bir sonraki güncellemede oyunun hangi kısmını önce iyileştirelim? 6 Aralık Pazar 23.59’a (Kore saati) kadar oy ver, ana ekrandaki hediye kutundan 100 altın al.",
+        "body": "Bir sonraki güncellemede en çok iyileştirilmesini istediğin kısmı seç. Tamamen yeni bir mod istiyorsan “Yeni bir mod istiyorum”u seç. Oy veren her hesaba bir saat içinde ana ekrandaki hediye kutusundan 100 altın göndereceğiz. Oylama 6 Aralık Pazar 23.59’da (Kore saati) sona erer. O zamana kadar seçimini değiştirebilirsin.",
+        "content": "Bir sonraki güncellemede en çok iyileştirilmesini istediğin kısmı seç. Tamamen yeni bir mod istiyorsan “Yeni bir mod istiyorum”u seç. Oy veren her hesaba bir saat içinde ana ekrandaki hediye kutusundan 100 altın göndereceğiz. Oylama 6 Aralık Pazar 23.59’da (Kore saati) sona erer. O zamana kadar seçimini değiştirebilirsin."
+      },
+      "ar": {
+        "title": "تصويت لتحسين المحتوى",
+        "summary": "أي جزء من اللعبة تود أن نحسّنه أولًا في التحديث القادم؟ صوّت حتى الأحد 6 ديسمبر الساعة 23:59 بتوقيت كوريا لتحصل على 100 ذهب في صندوق الهدايا على الشاشة الرئيسية.",
+        "body": "اختر الجزء الذي ترغب في تحسينه أكثر في التحديث القادم. إذا كنت تفضّل وضعًا جديدًا كليًا، فاختر «أريد وضعًا جديدًا». سنرسل خلال ساعة 100 ذهب إلى صندوق الهدايا على الشاشة الرئيسية لكل حساب يصوّت. ينتهي التصويت يوم الأحد 6 ديسمبر الساعة 23:59 بتوقيت كوريا. يمكنك تغيير اختيارك حتى موعد الإغلاق.",
+        "content": "اختر الجزء الذي ترغب في تحسينه أكثر في التحديث القادم. إذا كنت تفضّل وضعًا جديدًا كليًا، فاختر «أريد وضعًا جديدًا». سنرسل خلال ساعة 100 ذهب إلى صندوق الهدايا على الشاشة الرئيسية لكل حساب يصوّت. ينتهي التصويت يوم الأحد 6 ديسمبر الساعة 23:59 بتوقيت كوريا. يمكنك تغيير اختيارك حتى موعد الإغلاق."
+      }
+    }
+  },
+  {
     "id": "2026-12-03-daily-no-rest",
     "date": "2026-12-03",
     "title": "데일리 챌린지 1위 휴식 규칙을 없앴습니다",
