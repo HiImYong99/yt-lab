@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "id": "2026-12-08-attendance-season2",
+    "date": "2026-12-08",
+    "title": "출석판 시즌 2 — 전지훈련 캐릭터 받기",
+    "body": "- 출석판 시즌 2가 시작됐어요. 시즌 1 진행과 상관없이 모두 1칸부터 다시 채워요. 시즌 1에서 받은 보상은 그대로 남아요.\n- 기간: 12월 8일(화) ~ 1월 11일(월), 한국 시간\n- 7일차 전지훈련 루키 + 100골드 · 14일차 전지훈련 에디션 카드 · 21일차 '우수 개근' 칭호 + 300골드 · 28일차 전지훈련 주장\n- 하루 빠져도 다음 칸부터 이어서 채워져요. 기간 안에 28번 출석하면 전부 받을 수 있어요.\n- 전지훈련 캐릭터 2종과 전지훈련 에디션 카드는 시즌 2에서만, 2.9.0 이상 버전에서 받을 수 있어요. 이전 버전에서는 같은 칸에 다른 보상이 나와요.",
+    "important": true,
+    "popup": {
+      "until": "2026-12-14",
+      "art": [
+        "/notice-art/attendance-s2/basketball-career/rookie.png",
+        "/notice-art/attendance-s2/basketball-career/card.jpg",
+        "/notice-art/attendance-s2/basketball-career/legend.png"
+      ]
+    },
+    "category": "event",
+    "period": {
+      "start": "2026-12-08T00:00:00+09:00",
+      "end": "2027-01-11T23:59:59+09:00"
+    },
+    "banner": "/notice-art/attendance-s2/basketball-career/card.jpg",
+    "summary": "1월 11일까지 28번 출석하면 전지훈련 캐릭터 2종, 전지훈련 에디션 카드, '우수 개근' 칭호를 받아요.",
+    "translations": {
+      "ko": {
+        "title": "출석판 시즌 2 — 전지훈련 캐릭터 받기",
+        "body": "- 출석판 시즌 2가 시작됐어요. 시즌 1 진행과 상관없이 모두 1칸부터 다시 채워요. 시즌 1에서 받은 보상은 그대로 남아요.\n- 기간: 12월 8일(화) ~ 1월 11일(월), 한국 시간\n- 7일차 전지훈련 루키 + 100골드 · 14일차 전지훈련 에디션 카드 · 21일차 '우수 개근' 칭호 + 300골드 · 28일차 전지훈련 주장\n- 하루 빠져도 다음 칸부터 이어서 채워져요. 기간 안에 28번 출석하면 전부 받을 수 있어요.\n- 전지훈련 캐릭터 2종과 전지훈련 에디션 카드는 시즌 2에서만, 2.9.0 이상 버전에서 받을 수 있어요. 이전 버전에서는 같은 칸에 다른 보상이 나와요.",
+        "summary": "1월 11일까지 28번 출석하면 전지훈련 캐릭터 2종, 전지훈련 에디션 카드, '우수 개근' 칭호를 받아요."
+      },
+      "en": {
+        "title": "Attendance Season 2: Winter Camp characters",
+        "body": "- Attendance Season 2 has started. Everyone fills the board again from cell 1, whatever their Season 1 progress. Rewards from Season 1 stay yours.\n- Period: Dec 8 (Tue) – Jan 11 (Mon), KST\n- Day 7 Winter Camp Rookie + 100 gold · Day 14 Winter Camp Edition card · Day 21 Outstanding Attendance title + 300 gold · Day 28 Winter Camp Captain\n- Missed a day? Your next check-in simply fills the next cell. Check in 28 times within the period to get everything.\n- The two Winter Camp characters and the Winter Camp Edition card are Season 2 only and need version 2.9.0 or later. Older versions give other rewards in those cells.",
+        "summary": "Check in 28 times by Jan 11 for two Winter Camp characters, the Winter Camp Edition card and the Outstanding Attendance title."
+      },
+      "ja": {
+        "title": "出席ボード シーズン2 — 冬合宿キャラクターをもらおう",
+        "body": "- 出席ボード シーズン2が始まりました。シーズン1の進み具合に関係なく、全員1マス目から埋め直します。シーズン1で受け取った報酬はそのまま残ります。\n- 期間:12月8日(火)〜1月11日(月)、韓国時間\n- 7日目 冬合宿ルーキー+100ゴールド・14日目 冬合宿エディションカード・21日目「優秀皆勤」称号+300ゴールド・28日目 冬合宿キャプテン\n- 1日休んでも、次の出席で次のマスから続きます。期間内に28回出席すればすべて受け取れます。\n- 冬合宿キャラクター2種と冬合宿エディションカードはシーズン2限定で、バージョン2.9.0以降で受け取れます。それより前のバージョンでは同じマスで別の報酬になります。",
+        "summary": "1月11日までに28回出席すると、冬合宿キャラクター2種、冬合宿エディションカード、「優秀皆勤」称号がもらえます。"
+      },
+      "zh": {
+        "title": "出席板第 2 季:领取冬训角色",
+        "body": "- 出席板第 2 季开始了。无论第 1 季进度如何,大家都从第 1 格重新开始。第 1 季获得的奖励会保留。\n- 活动时间:12月8日(周二)~1月11日(周一),韩国时间\n- 第 7 天 冬训新秀 + 100 金币 · 第 14 天 冬训版卡面 · 第 21 天「优秀全勤」称号 + 300 金币 · 第 28 天 冬训队长\n- 漏签一天也没关系,下次签到会接着填下一格。活动期间签到 28 次即可领取全部奖励。\n- 2 个冬训角色和冬训版卡面仅限第 2 季,需 2.9.0 及以上版本领取。更早的版本在这些格子会获得其他奖励。",
+        "summary": "1月11日前签到 28 次,可获得 2 个冬训角色、冬训版卡面和「优秀全勤」称号。"
+      },
+      "es": {
+        "title": "Asistencia, temporada 2: personajes de invierno",
+        "body": "- Empieza la temporada 2 del tablero de asistencia. Todos vuelven a llenar desde la casilla 1, sin importar su progreso en la temporada 1. Las recompensas de la temporada 1 se quedan contigo.\n- Periodo: del 8 de diciembre (mar) al 11 de enero (lun), hora de Corea\n- Día 7 Novato de invierno + 100 de oro · Día 14 tarjeta Edición de invierno · Día 21 título Asistencia destacada + 300 de oro · Día 28 Capitán de invierno\n- ¿Te saltaste un día? Tu siguiente asistencia llena la siguiente casilla. Con 28 asistencias dentro del periodo lo consigues todo.\n- Los dos personajes de invierno y la tarjeta Edición de invierno son exclusivos de la temporada 2 y requieren la versión 2.9.0 o posterior. Las versiones anteriores dan otras recompensas en esas casillas.",
+        "summary": "Registra 28 asistencias antes del 11 de enero y consigue dos personajes de invierno, la tarjeta Edición de invierno y el título Asistencia destacada."
+      },
+      "pt": {
+        "title": "Presença, temporada 2: personagens de inverno",
+        "body": "- A temporada 2 do quadro de presença começou. Todos voltam a preencher a partir da casa 1, independentemente do progresso na temporada 1. As recompensas da temporada 1 continuam suas.\n- Período: 8 de dezembro (ter) a 11 de janeiro (seg), horário da Coreia\n- Dia 7 Novato de inverno + 100 de ouro · Dia 14 cartão Edição de inverno · Dia 21 título Presença exemplar + 300 de ouro · Dia 28 Capitão de inverno\n- Perdeu um dia? A próxima presença preenche a casa seguinte. Com 28 presenças dentro do período você ganha tudo.\n- Os dois personagens de inverno e o cartão Edição de inverno são exclusivos da temporada 2 e exigem a versão 2.9.0 ou superior. Versões anteriores dão outras recompensas nessas casas.",
+        "summary": "Marque 28 presenças até 11 de janeiro e ganhe dois personagens de inverno, o cartão Edição de inverno e o título Presença exemplar."
+      },
+      "fr": {
+        "title": "Présences, saison 2 : les personnages d’hiver",
+        "body": "- La saison 2 du tableau des présences commence. Tout le monde repart de la case 1, quelle que soit sa progression en saison 1. Les récompenses de la saison 1 restent acquises.\n- Période : du 8 décembre (mar.) au 11 janvier (lun.), heure de Corée\n- Jour 7 Débutant d’hiver + 100 d’or · Jour 14 carte Édition d’hiver · Jour 21 titre Assiduité remarquable + 300 d’or · Jour 28 Capitaine d’hiver\n- Un jour manqué ? Ta prochaine présence remplit simplement la case suivante. 28 présences pendant la période suffisent pour tout obtenir.\n- Les deux personnages d’hiver et la carte Édition d’hiver sont réservés à la saison 2 et demandent la version 2.9.0 ou plus récente. Les versions plus anciennes donnent d’autres récompenses sur ces cases.",
+        "summary": "28 présences d’ici le 11 janvier : deux personnages d’hiver, la carte Édition d’hiver et le titre Assiduité remarquable."
+      },
+      "de": {
+        "title": "Anwesenheit, Saison 2: Hol dir die Wintercamp-Figuren",
+        "body": "- Saison 2 der Anwesenheitstafel hat begonnen. Alle füllen wieder ab Feld 1, egal wie weit sie in Saison 1 waren. Belohnungen aus Saison 1 bleiben dir.\n- Zeitraum: 8. Dezember (Di) bis 11. Januar (Mo), koreanische Zeit\n- Tag 7 Wintercamp-Rookie + 100 Gold · Tag 14 Wintercamp-Edition-Karte · Tag 21 Titel „Hervorragende Anwesenheit“ + 300 Gold · Tag 28 Wintercamp-Kapitän\n- Einen Tag verpasst? Die nächste Anmeldung füllt einfach das nächste Feld. Mit 28 Anmeldungen im Zeitraum bekommst du alles.\n- Die beiden Wintercamp-Figuren und die Wintercamp-Edition-Karte gibt es nur in Saison 2 und ab Version 2.9.0. Ältere Versionen geben auf diesen Feldern andere Belohnungen.",
+        "summary": "Melde dich bis zum 11. Januar 28-mal an: zwei Wintercamp-Figuren, die Wintercamp-Edition-Karte und der Titel „Hervorragende Anwesenheit“."
+      },
+      "it": {
+        "title": "Presenze, stagione 2: i personaggi d’inverno",
+        "body": "- È iniziata la stagione 2 del tabellone presenze. Tutti ripartono dalla casella 1, qualunque sia il progresso nella stagione 1. Le ricompense della stagione 1 restano tue.\n- Periodo: dall’8 dicembre (mar) all’11 gennaio (lun), ora coreana\n- Giorno 7 Esordiente d’inverno + 100 oro · Giorno 14 carta Edizione inverno · Giorno 21 titolo Presenza eccellente + 300 oro · Giorno 28 Capitano d’inverno\n- Hai saltato un giorno? La presenza successiva riempie semplicemente la casella dopo. Con 28 presenze nel periodo ottieni tutto.\n- I due personaggi d’inverno e la carta Edizione inverno sono solo della stagione 2 e richiedono la versione 2.9.0 o successiva. Le versioni precedenti danno altre ricompense in quelle caselle.",
+        "summary": "28 presenze entro l’11 gennaio: due personaggi d’inverno, la carta Edizione inverno e il titolo Presenza eccellente."
+      },
+      "tr": {
+        "title": "Katılım 2. sezon: Kış Kampı karakterlerini kazan",
+        "body": "- Katılım tablosunun 2. sezonu başladı. 1. sezondaki ilerlemen ne olursa olsun herkes 1. kutudan yeniden dolduruyor. 1. sezonda aldığın ödüller sende kalır.\n- Süre: 8 Aralık (Sal) – 11 Ocak (Pzt), Kore saati\n- 7. gün Kış Kampı Çaylağı + 100 altın · 14. gün Kış Kampı sürümü kartı · 21. gün Üstün Katılım unvanı + 300 altın · 28. gün Kış Kampı Kaptanı\n- Bir gün mü kaçırdın? Sonraki girişin bir sonraki kutuyu doldurur. Süre içinde 28 kez giriş yaparsan hepsini alırsın.\n- İki Kış Kampı karakteri ve Kış Kampı sürümü kartı yalnızca 2. sezona özel ve 2.9.0 veya üstü sürüm gerektirir. Daha eski sürümlerde bu kutulardan başka ödüller çıkar.",
+        "summary": "11 Ocak'a kadar 28 kez giriş yap: iki Kış Kampı karakteri, Kış Kampı sürümü kartı ve Üstün Katılım unvanı."
+      },
+      "id": {
+        "title": "Kehadiran musim 2: dapatkan karakter Musim Dingin",
+        "body": "- Musim 2 papan kehadiran sudah dimulai. Semua mengisi lagi dari kotak 1, berapa pun progres musim 1. Hadiah dari musim 1 tetap milikmu.\n- Periode: 8 Desember (Sel) – 11 Januari (Sen), waktu Korea\n- Hari 7 Rookie Musim Dingin + 100 emas · Hari 14 kartu Edisi musim dingin · Hari 21 gelar Kehadiran Unggul + 300 emas · Hari 28 Kapten Musim Dingin\n- Terlewat sehari? Kehadiran berikutnya tinggal mengisi kotak selanjutnya. Hadir 28 kali dalam periode ini untuk mendapatkan semuanya.\n- Dua karakter Musim Dingin dan kartu Edisi musim dingin hanya ada di musim 2 dan butuh versi 2.9.0 atau lebih baru. Versi lama memberi hadiah lain di kotak-kotak itu.",
+        "summary": "Hadir 28 kali sampai 11 Januari untuk dua karakter Musim Dingin, kartu Edisi musim dingin, dan gelar Kehadiran Unggul."
+      },
+      "ar": {
+        "title": "الحضور، الموسم 2: احصل على شخصيات المعسكر الشتوي",
+        "body": "- بدأ الموسم 2 من لوحة الحضور. يبدأ الجميع من الخانة 1 من جديد مهما كان تقدّمهم في الموسم 1. تبقى مكافآت الموسم 1 لك.\n- المدة: من 8 ديسمبر (الثلاثاء) إلى 11 يناير (الاثنين)، بتوقيت كوريا\n- اليوم 7 مبتدئ المعسكر الشتوي + 100 ذهب · اليوم 14 بطاقة إصدار المعسكر الشتوي · اليوم 21 لقب «حضور متميز» + 300 ذهب · اليوم 28 قائد المعسكر الشتوي\n- فاتك يوم؟ حضورك التالي يملأ الخانة التالية ببساطة. سجّل حضورك 28 مرة خلال المدة لتحصل على كل شيء.\n- شخصيتا المعسكر الشتوي وبطاقة إصدار المعسكر الشتوي متاحة في الموسم 2 فقط وتتطلب الإصدار 2.9.0 أو أحدث. الإصدارات الأقدم تمنح مكافآت أخرى في هذه الخانات.",
+        "summary": "سجّل حضورك 28 مرة حتى 11 يناير لتحصل على شخصيتي المعسكر الشتوي وبطاقة إصدار المعسكر الشتوي ولقب «حضور متميز»."
+      }
+    }
+  }
+]
