@@ -1,6 +1,6 @@
 #!/bin/sh
 # yt-lab pre-push: a push to main that touches a notices feed must leave every
-# football notice with a basketball/baseball decision (follow.py check).
+# football notice with a decision for every sibling app (follow.py check).
 # Installed as .git/hooks/pre-push by install-hook.sh.
 zero=0000000000000000000000000000000000000000
 top=$(git rev-parse --show-toplevel)

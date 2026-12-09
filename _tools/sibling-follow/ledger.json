@@ -3,11 +3,13 @@
   "decisions": {
     "2026-12-09-race-tiebreak": {
       "basketball-career": "skip: tiebreak rule is football server only (sibling compete.ts has none); port on owner request",
-      "baseball-career": "skip: tiebreak rule is football server only (sibling compete.ts has none); port on owner request"
+      "baseball-career": "skip: tiebreak rule is football server only (sibling compete.ts has none); port on owner request",
+      "sack-race": "skip: 축구감독 has no record race"
     },
     "2026-12-08-attendance-season2": {
       "basketball-career": "mirrored",
-      "baseball-career": "mirrored"
+      "baseball-career": "mirrored",
+      "sack-race": "mirrored"
     }
   }
 }

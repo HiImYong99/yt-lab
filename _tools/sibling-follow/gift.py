@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Send one gift-box gift to every account of the football, basketball and
-baseball career apps in one go (each app has its own D1).
+"""Send one gift-box gift to every account of the football career, basketball
+career, baseball career and football manager (sack-race) apps in one go
+(each app has its own D1).
 
   gift.py <slug> --messages m.json [--tickets N] [--gold N] [--funds N]
           [--items '[...]'] [--message "short line"]

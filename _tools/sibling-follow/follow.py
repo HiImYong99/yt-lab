@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Football notices follow to the basketball and baseball career feeds.
+"""Football notices follow to the basketball career, baseball career and
+football manager (sack-race) feeds.
 
 Every football notice dated on or after the ledger cutoff needs a decision per
 sibling app in ledger.json:
@@ -145,7 +146,7 @@ def row_problems(app, row, source_row):
     routes = allowed_routes(app)
     if route and routes is not None and route not in routes:
         problems.append(f'cta route "{route}" is not handled by {app} ({", ".join(routes)})')
-    words = football_words(row)
+    words = [] if CONFIG['apps'][app].get('footballWordsOk') else football_words(row)
     if words:
         problems.append('football words left: ' + ', '.join(words))
     if source_row is not None:

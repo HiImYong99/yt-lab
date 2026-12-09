@@ -15,6 +15,12 @@
       "name": "야구선수 키우기",
       "repo": "~/Desktop/baseball-career",
       "db": "baseball-career-ranks"
+    },
+    "sack-race": {
+      "name": "축구감독 키우기",
+      "repo": "~/Desktop/sack-race",
+      "db": "sack-race-ranks-v2",
+      "footballWordsOk": true
     }
   },
   "footballWords": {
