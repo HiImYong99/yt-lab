@@ -1,5 +1,96 @@
 [
   {
+    "id": "2026-12-09-race-tiebreak",
+    "date": "2026-12-09",
+    "title": "기록 레이스 동점 순위 규칙을 적용했습니다",
+    "body": "지금까지 기록 레이스에서는 같은 기록이면 모두 공동 순위였는데, 공동 1위가 여러 명씩 나오는 주가 많아져 오늘(12월 9일)부터 순위를 가리기로 했습니다.\n- 같은 기록이면 더 적은 경기에서 세운 기록이 앞서요(GK 무실점률은 더 많은 경기). 경기 수도 같으면 더 어린 나이, 그다음 먼저 등록한 기록 순이에요.\n- 이번 주 레이스부터 적용되어 부문마다 1·2·3위가 한 명씩 정해지고, 보상도 그 순위대로 지급됩니다.\n- 앱 업데이트 없이 바로 적용됩니다. 최신 버전에서는 순위표에서 각 기록의 경기 수와 나이를 볼 수 있습니다.\n기념으로 모든 분께 리롤권 2장을 선물함으로 보내 드렸습니다.",
+    "important": true,
+    "popup": {
+      "until": "2026-12-13"
+    },
+    "category": "notice",
+    "summary": "기록 레이스에서 같은 기록이면 더 적은 경기, 더 어린 나이, 먼저 등록한 기록 순으로 순위를 정합니다. 이번 주부터 적용되고, 모든 분께 리롤권 2장을 드렸습니다.",
+    "translations": {
+      "ko": {
+        "title": "기록 레이스 동점 순위 규칙을 적용했습니다",
+        "body": "지금까지 기록 레이스에서는 같은 기록이면 모두 공동 순위였는데, 공동 1위가 여러 명씩 나오는 주가 많아져 오늘(12월 9일)부터 순위를 가리기로 했습니다.\n- 같은 기록이면 더 적은 경기에서 세운 기록이 앞서요(GK 무실점률은 더 많은 경기). 경기 수도 같으면 더 어린 나이, 그다음 먼저 등록한 기록 순이에요.\n- 이번 주 레이스부터 적용되어 부문마다 1·2·3위가 한 명씩 정해지고, 보상도 그 순위대로 지급됩니다.\n- 앱 업데이트 없이 바로 적용됩니다. 최신 버전에서는 순위표에서 각 기록의 경기 수와 나이를 볼 수 있습니다.\n기념으로 모든 분께 리롤권 2장을 선물함으로 보내 드렸습니다.",
+        "summary": "기록 레이스에서 같은 기록이면 더 적은 경기, 더 어린 나이, 먼저 등록한 기록 순으로 순위를 정합니다. 이번 주부터 적용되고, 모든 분께 리롤권 2장을 드렸습니다."
+      },
+      "en": {
+        "title": "Record Race: tied records now have a ranking rule",
+        "body": "Until now, equal records in the Record Race shared a place. Too many weeks ended with several players sharing first, so from today (December 9) ties are broken.\n- Tied records rank by fewer games (more for GK clean sheet rate), then by younger age and earlier entry.\n- It applies from this week's race: each category now has one 1st, one 2nd and one 3rd, and rewards follow those places.\n- It applies right away, no app update needed. The latest version shows each record's games and age on the board.\nTo mark it, we've sent 2 rerolls to everyone's gift box.",
+        "summary": "Tied Record Race records now rank by fewer games, then younger age, then earlier entry. It applies from this week, and everyone gets 2 rerolls."
+      },
+      "ja": {
+        "title": "記録レースに同記録の順位ルールを導入しました",
+        "body": "これまで記録レースでは同じ記録の人がすべて同順位でしたが、1位が何人も並ぶ週が増えたため、今日（12月9日）から順位をつけるようにしました。\n- 同記録は出場試合数が少ない方が上位です（GK無失点率は多い方）。試合数も同じなら年齢が若い方、次に先に登録した方が上位です。\n- 今週のレースから適用され、部門ごとに1位・2位・3位が1人ずつ決まり、報酬もその順位どおりに受け取れます。\n- アプリのアップデートなしですぐに適用されます。最新バージョンではランキングで各記録の試合数と年齢を確認できます。\n記念として、全員のプレゼントボックスにリロール2枚をお送りしました。",
+        "summary": "記録レースで同じ記録なら、試合数が少ない方、年齢が若い方、先に登録した方の順で順位を決めます。今週から適用され、全員にリロール2枚をお送りしました。"
+      },
+      "zh": {
+        "title": "纪录竞赛新增同纪录排名规则",
+        "body": "此前纪录竞赛中纪录相同的玩家都并列同一名次。由于多人并列第1的情况越来越多，从今天（12月9日）起改为分出名次。\n- 纪录相同时，出场更少者优先（门将零封率则是出场更多者优先）。出场次数相同则年龄更小者优先，再按提交先后排名。\n- 从本周的竞赛开始适用，每个项目的第1、2、3名各只有一人，奖励也按该名次发放。\n- 无需更新应用，立即生效。最新版本可以在排行榜上看到每条纪录的出场次数和年龄。\n为此，我们已向所有人的礼物箱发送了2张重掷券。",
+        "summary": "纪录竞赛中纪录相同时，按出场更少、年龄更小、提交更早的顺序排名。本周起生效，所有人获赠2张重掷券。"
+      },
+      "es": {
+        "title": "Carrera de récords: ahora se desempatan los récords iguales",
+        "body": "Hasta ahora, en la Carrera de récords los récords iguales compartían puesto. Como cada vez más semanas terminaban con varios jugadores empatados en el primer puesto, desde hoy (9 de diciembre) se desempata.\n- En empate, va delante quien jugó menos partidos (en el porcentaje de porteros, más partidos). Después, la menor edad y luego la primera inscripción.\n- Se aplica desde la carrera de esta semana: cada categoría tiene un solo 1.º, 2.º y 3.º, y las recompensas siguen esos puestos.\n- Se aplica ya, sin actualizar la app. La última versión muestra los partidos y la edad de cada récord en la tabla.\nPara celebrarlo, hemos enviado 2 tiradas al buzón de regalos de todos.",
+        "summary": "En la Carrera de récords, los empates se deciden por menos partidos, luego menor edad y luego la primera inscripción. Se aplica desde esta semana y todos reciben 2 tiradas."
+      },
+      "pt": {
+        "title": "Disputa de recordes: recordes iguais agora são desempatados",
+        "body": "Até agora, na Disputa de recordes, recordes iguais dividiam a posição. Como cada vez mais semanas terminavam com vários jogadores empatados em 1º, a partir de hoje (9 de dezembro) há desempate.\n- Em empate, fica à frente quem jogou menos partidas (na taxa de goleiros, mais partidas). Depois, a menor idade e então o primeiro registro.\n- Vale a partir da disputa desta semana: cada categoria tem um só 1º, 2º e 3º, e as recompensas seguem essas posições.\n- Vale na hora, sem atualizar o app. A versão mais recente mostra as partidas e a idade de cada recorde na tabela.\nPara comemorar, enviamos 2 rolagens para a caixa de presentes de todos.",
+        "summary": "Na Disputa de recordes, empates agora se decidem por menos partidas, depois menor idade e depois o primeiro registro. Vale a partir desta semana, e todos ganham 2 rolagens."
+      },
+      "fr": {
+        "title": "Course aux records : les égalités sont désormais départagées",
+        "body": "Jusqu’ici, dans la Course aux records, les records égaux partageaient la même place. Comme de plus en plus de semaines finissaient avec plusieurs joueurs premiers ex æquo, les égalités sont départagées depuis aujourd’hui (9 décembre).\n- À égalité, le moins de matchs passe devant (pour le taux des gardiens, le plus de matchs). Puis l’âge le plus jeune, puis le premier inscrit.\n- Cela s’applique dès la course de cette semaine : chaque catégorie a un seul 1er, 2e et 3e, et les récompenses suivent ces places.\n- C’est immédiat, sans mise à jour de l’app. La dernière version affiche les matchs et l’âge de chaque record dans le classement.\nPour fêter ça, nous avons envoyé 2 tirages dans la boîte à cadeaux de chacun.",
+        "summary": "Dans la Course aux records, les égalités se départagent par le moins de matchs, puis l’âge le plus jeune, puis le premier inscrit. C’est valable dès cette semaine, et chacun reçoit 2 tirages."
+      },
+      "de": {
+        "title": "Rekordrennen: Gleichstände werden jetzt aufgelöst",
+        "body": "Bisher teilten sich gleiche Rekorde im Rekordrennen einen Platz. Weil immer öfter mehrere Spieler gemeinsam auf Platz 1 standen, werden Gleichstände ab heute (9. Dezember) aufgelöst.\n- Bei Gleichstand liegt vorn, wer weniger Spiele hatte (bei der Torhüter-Quote: mehr Spiele). Danach entscheidet das jüngere Alter, dann der frühere Eintrag.\n- Das gilt ab dem Rennen dieser Woche: Jede Kategorie hat nur noch einen 1., 2. und 3. Platz, und die Belohnungen richten sich danach.\n- Es gilt sofort, ohne App-Update. Die neueste Version zeigt Spiele und Alter jedes Rekords in der Tabelle.\nZur Feier haben wir allen 2 Neuwürfe in die Geschenkbox geschickt.",
+        "summary": "Gleiche Rekorde im Rekordrennen werden jetzt nach weniger Spielen, dann jüngerem Alter, dann früherem Eintrag gereiht. Gilt ab dieser Woche, und alle bekommen 2 Neuwürfe."
+      },
+      "it": {
+        "title": "Corsa ai record: ora le parità si sciolgono",
+        "body": "Finora nella Corsa ai record i record uguali condividevano la posizione. Visto che sempre più settimane finivano con diversi giocatori primi a pari merito, da oggi (9 dicembre) le parità si sciolgono.\n- A parità passa avanti chi ha giocato meno partite (per la percentuale dei portieri, più partite). Poi l’età più giovane, poi il primo iscritto.\n- Vale dalla corsa di questa settimana: ogni categoria ha un solo 1°, 2° e 3°, e i premi seguono quelle posizioni.\n- Vale subito, senza aggiornare l’app. L’ultima versione mostra in classifica le partite e l’età di ogni record.\nPer festeggiare, abbiamo inviato 2 rilanci nella scatola dei regali di tutti.",
+        "summary": "Nella Corsa ai record le parità ora si decidono con meno partite, poi l’età più giovane, poi il primo iscritto. Vale da questa settimana e tutti ricevono 2 rilanci."
+      },
+      "id": {
+        "title": "Kejar Rekor: rekor yang sama kini punya aturan peringkat",
+        "body": "Selama ini di Kejar Rekor, rekor yang sama berbagi peringkat. Karena makin sering beberapa pemain sama-sama di peringkat 1, mulai hari ini (9 Desember) hasil seri dipisahkan.\n- Jika seri, yang bermain lebih sedikit laga unggul (untuk rasio kiper, lebih banyak laga). Lalu usia lebih muda, lalu pendaftar terawal.\n- Berlaku mulai lomba minggu ini: tiap kategori hanya punya satu peringkat 1, 2, dan 3, dan hadiah mengikuti peringkat itu.\n- Berlaku langsung tanpa pembaruan aplikasi. Versi terbaru menampilkan jumlah laga dan usia tiap rekor di papan peringkat.\nUntuk merayakannya, kami sudah mengirim 2 undian ke kotak hadiah semua pemain.",
+        "summary": "Di Kejar Rekor, rekor seri kini diurutkan dari laga lebih sedikit, lalu usia lebih muda, lalu pendaftar terawal. Berlaku mulai minggu ini, dan semua dapat 2 undian."
+      },
+      "tr": {
+        "title": "Rekor Yarışı: eşit rekorlar artık sıralanıyor",
+        "body": "Şimdiye kadar Rekor Yarışı'nda eşit rekorlar aynı sırayı paylaşıyordu. Giderek daha çok hafta birden fazla oyuncunun ortak 1. olmasıyla bittiği için bugünden (9 Aralık) itibaren eşitlik bozuluyor.\n- Eşitlikte rekoru daha az maçta yapan öne geçer (kaleci oranında daha çok maç). Sonra genç yaş, ardından erken kayıt.\n- Bu haftanın yarışından itibaren geçerli: her kategoride tek bir 1., 2. ve 3. var ve ödüller bu sıralamaya göre veriliyor.\n- Uygulama güncellemesi gerekmeden hemen geçerli. En yeni sürüm sıralamada her rekorun maç sayısını ve yaşını gösteriyor.\nKutlamak için herkesin hediye kutusuna 2 zar gönderdik.",
+        "summary": "Rekor Yarışı'nda eşit rekorlar artık daha az maç, sonra genç yaş, sonra erken kayda göre sıralanıyor. Bu haftadan itibaren geçerli ve herkese 2 zar hediye."
+      },
+      "ar": {
+        "title": "سباق الأرقام: أصبح للأرقام المتساوية ترتيب",
+        "body": "حتى الآن كانت الأرقام المتساوية في سباق الأرقام تتقاسم المركز نفسه. ولأن أسابيع كثيرة صارت تنتهي بعدة لاعبين في المركز الأول معًا، أصبحنا من اليوم (9 ديسمبر) نفصل بين المتساوين.\n- عند التساوي يتقدم من لعب مباريات أقل (وفي نسبة الحراس من لعب أكثر). ثم الأصغر سنًا، ثم الأسبق تسجيلاً.\n- يُطبّق بدءًا من سباق هذا الأسبوع: لكل فئة مركز أول وثانٍ وثالث للاعب واحد فقط، وتُمنح المكافآت حسب هذه المراكز.\n- يُطبّق فورًا دون تحديث التطبيق. يعرض أحدث إصدار عدد المباريات والعمر لكل رقم في الترتيب.\nاحتفالًا بذلك، أرسلنا إعادتي سحب إلى صندوق هدايا الجميع.",
+        "summary": "في سباق الأرقام تُرتّب الأرقام المتساوية الآن حسب المباريات الأقل، ثم الأصغر سنًا، ثم الأسبق تسجيلاً. يُطبّق من هذا الأسبوع، ويحصل الجميع على إعادتي سحب."
+      }
+    },
+    "cta": {
+      "route": "gifts",
+      "label": {
+        "ko": "선물함 열기",
+        "en": "Open gift box",
+        "ja": "プレゼントボックスを開く",
+        "zh": "打开礼物箱",
+        "es": "Abrir buzón de regalos",
+        "pt": "Abrir caixa de presentes",
+        "fr": "Ouvrir la boîte à cadeaux",
+        "de": "Geschenkbox öffnen",
+        "it": "Apri la scatola dei regali",
+        "id": "Buka kotak hadiah",
+        "tr": "Hediye kutusunu aç",
+        "ar": "افتح صندوق الهدايا"
+      }
+    }
+  },
+  {
     "id": "2026-12-08-attendance-season2",
     "date": "2026-12-08",
     "title": "출석판 시즌 2 — 전지훈련 캐릭터 받기",
