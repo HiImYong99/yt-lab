@@ -1,0 +1,45 @@
+{
+  "source": "football-career",
+  "apps": {
+    "football-career": {
+      "name": "축구선수 키우기",
+      "repo": "~/Desktop/soccer-career",
+      "db": "soccer-career-ranks"
+    },
+    "basketball-career": {
+      "name": "농구선수 키우기",
+      "repo": "~/Desktop/basketball-career",
+      "db": "basketball-career-ranks"
+    },
+    "baseball-career": {
+      "name": "야구선수 키우기",
+      "repo": "~/Desktop/baseball-career",
+      "db": "baseball-career-ranks"
+    }
+  },
+  "footballWords": {
+    "ko": [
+      "축구",
+      "GK",
+      "골키퍼",
+      "공격수",
+      "미드필더",
+      "수비수",
+      "풀백",
+      "윙어",
+      "K리그",
+      "프리미어리그",
+      "축구감독"
+    ],
+    "en": [
+      "football",
+      "soccer",
+      "goalkeeper",
+      "striker",
+      "midfielder",
+      "defender",
+      "winger",
+      "Premier League"
+    ]
+  }
+}
