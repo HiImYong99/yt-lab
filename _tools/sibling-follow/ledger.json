@@ -10,6 +10,11 @@
       "basketball-career": "mirrored",
       "baseball-career": "mirrored",
       "sack-race": "mirrored"
+    },
+    "2026-12-14-christmas-open": {
+      "basketball-career": "skip: football-only opening on 12-14 with an operator push; the basketball Christmas chapter opens 12-21 on its own schedule, so its opening notice goes with that launch",
+      "baseball-career": "skip: football-only opening on 12-14 with an operator push; the baseball Christmas chapter opens 12-21 on its own schedule, so its opening notice goes with that launch",
+      "sack-race": "skip: 축구감독 has no Christmas event"
     }
   }
 }
