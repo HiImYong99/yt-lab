@@ -6,7 +6,7 @@
 
 
   <title>YT Lab — 앱·게임을 만들고 운영하는 제품 스튜디오</title>
-  <meta name="description" content="축구선수 키우기·야구선수 키우기·밴픽 매니저 같은 모바일 게임과 앱인토스 미니앱까지 24개 서비스를 직접 만들고 운영하는 제품 스튜디오. App Store 첫 다운로드 5만 1천+, Google Play 설치 3만+." />
+  <meta name="description" content="축구선수 키우기·야구선수 키우기·농구선수 키우기를 만든 제품 스튜디오 YT Lab. App Store·Google Play에서 게임 6종을 직접 운영합니다. 축구선수 키우기 평점 4.7, App Store 첫 다운로드 3만 6천+." />
 
   <meta name="theme-color" content="#0a0a0a" />
   <link rel="canonical" href="https://ytlab.site/" />
@@ -14,18 +14,18 @@
   <meta property="og:site_name" content="YT Lab" />
   <meta property="og:url" content="https://ytlab.site/" />
   <meta property="og:title" content="YT Lab — 제품 스튜디오" />
-  <meta property="og:description" content="축구선수 키우기·야구선수 키우기·밴픽 매니저 같은 모바일 게임과 앱인토스 미니앱까지 24개 서비스를 직접 만들고 운영하는 제품 스튜디오. App Store 첫 다운로드 5만 1천+, Google Play 설치 3만+." />
+  <meta property="og:description" content="축구선수 키우기·야구선수 키우기·농구선수 키우기를 만든 제품 스튜디오 YT Lab. App Store·Google Play에서 게임 6종을 직접 운영합니다. 축구선수 키우기 평점 4.7, App Store 첫 다운로드 3만 6천+." />
   <meta property="og:locale" content="ko_KR" />
-  <meta property="og:image" content="https://ytlab.site/og.png?v=20261210" />
-  <meta property="og:image:secure_url" content="https://ytlab.site/og.png?v=20261210" />
+  <meta property="og:image" content="https://ytlab.site/og.png?v=20261211" />
+  <meta property="og:image:secure_url" content="https://ytlab.site/og.png?v=20261211" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="YT Lab — 운영 서비스 24개, App Store 첫 다운로드 51,740, Google Play 설치 31,065" />
+  <meta property="og:image:alt" content="YT Lab — 축구선수 키우기 평점 4.7, App Store 첫 다운로드 51,740, Google Play 설치 31,065" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="YT Lab — 제품 스튜디오" />
-  <meta name="twitter:description" content="축구선수 키우기·야구선수 키우기·밴픽 매니저 같은 모바일 게임과 앱인토스 미니앱까지 24개 서비스를 직접 만들고 운영하는 제품 스튜디오. App Store 첫 다운로드 5만 1천+, Google Play 설치 3만+." />
-  <meta name="twitter:image" content="https://ytlab.site/og.png?v=20261210" />
+  <meta name="twitter:description" content="축구선수 키우기·야구선수 키우기·농구선수 키우기를 만든 제품 스튜디오 YT Lab. App Store·Google Play에서 게임 6종을 직접 운영합니다. 축구선수 키우기 평점 4.7, App Store 첫 다운로드 3만 6천+." />
+  <meta name="twitter:image" content="https://ytlab.site/og.png?v=20261211" />
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -563,7 +563,7 @@
     html[lang="en"] [data-lang="en"] { display: revert; }
     /* ============================================================
        Motion layer. A sticky bar, a hero split between the copy and
-       a tilted wall of the live products, then sections whose parts
+       a phone playing the career games, then sections whose parts
        rise in as they are reached. All of it stands still under
        prefers-reduced-motion (block at the end).
        ============================================================ */
@@ -631,54 +631,100 @@
     }
     .js .hero.ready .hi { opacity: 1; transform: none; }
 
-    /* the wall: six columns of product icons drifting on a tilted plane */
-    .wall {
-      position: relative; height: clamp(360px, 56vh, 580px);
-      perspective: 1100px; perspective-origin: 50% 42%;
-      /* soft on all four sides; the right side runs off the page */
-      margin-right: calc(-1 * var(--gut));
-      -webkit-mask-image: linear-gradient(90deg, transparent 1%, rgba(0, 0, 0, .14) 9%, #000 27%, #000 80%, rgba(0, 0, 0, .2) 94%, transparent), linear-gradient(transparent 2%, rgba(0, 0, 0, .14) 11%, #000 32%, #000 75%, rgba(0, 0, 0, .14) 91%, transparent 99%);
-      -webkit-mask-composite: source-in;
-      mask-image: linear-gradient(90deg, transparent 1%, rgba(0, 0, 0, .14) 9%, #000 27%, #000 80%, rgba(0, 0, 0, .2) 94%, transparent), linear-gradient(transparent 2%, rgba(0, 0, 0, .14) 11%, #000 32%, #000 75%, rgba(0, 0, 0, .14) 91%, transparent 99%);
-      mask-composite: intersect;
+    /* the stage: a phone playing the three career games, one after another */
+    .stage { position: relative; height: clamp(440px, 62vh, 600px); }
+    .stage::before {
+      content: ""; position: absolute; left: 8%; right: 4%; top: 10%; bottom: 10%; pointer-events: none;
+      background: radial-gradient(closest-side, rgba(216, 255, 54, .1), transparent);
     }
-    .wall-tilt {
-      --g: clamp(11px, 1.5vw, 18px);
-      position: absolute; inset: -26% -10% -26% -6%;
-      display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); column-gap: var(--g); align-items: start;
-      transform: rotateX(calc(20deg + var(--rx, 0deg))) rotateY(calc(-20deg + var(--ry, 0deg))) rotateZ(6deg) translate3d(0, var(--sy, 0px), 0);
-      transition: transform .7s var(--e-out);
-      will-change: transform;
+    .js .stage { opacity: 0; transform: translateY(24px); transition: opacity 1s ease .25s, transform 1.2s var(--e-out) .25s; }
+    .js .stage.ready { opacity: 1; transform: none; }
+    .stage button { font: inherit; color: inherit; }
+    .stage .tx-sub { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    html[lang="ko"] .stage .tx-sub[data-lang="ko"], html[lang="en"] .stage .tx-sub[data-lang="en"] { display: block; }
+    @media (max-width: 999px) { .stage { height: 460px; margin-inline: calc(-1 * var(--gut)); } }
+
+    /* phone: one handset playing each career game's screens, a playlist beside it */
+    .stage.show { display: grid; grid-template-columns: auto minmax(0, 250px); justify-content: center; align-items: center; gap: clamp(20px, 3vw, 44px); }
+    .show .glow { position: absolute; left: 6%; top: 50%; width: 46%; aspect-ratio: 1; transform: translateY(-50%); opacity: .4; filter: blur(70px) saturate(1.5); pointer-events: none; }
+    .show .glow img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+    .phone {
+      position: relative; width: clamp(196px, 18vw, 250px); aspect-ratio: 9 / 19.5; padding: 9px; border-radius: 40px;
+      background: #0c0c0c; border: 1px solid #2c2c2c; box-shadow: inset 0 0 0 2px #191919, 0 40px 80px rgba(0, 0, 0, .65); cursor: pointer;
     }
-    /* a little of the accent behind the icons, so the wall sits in the page's light */
-    .wall::before {
-      content: ""; position: absolute; left: 18%; right: 6%; top: 14%; bottom: 14%;
-      background: radial-gradient(closest-side, rgba(216, 255, 54, .11), transparent);
+    .phone::before { content: ""; position: absolute; z-index: 2; top: 17px; left: 50%; width: 30%; height: 19px; transform: translateX(-50%); border-radius: 12px; background: #000; }
+    .screen { width: 100%; height: 100%; overflow: hidden; border-radius: 32px; background: #111; }
+    .reel { display: flex; height: 100%; transition: transform .9s var(--e-out), opacity .25s; }
+    .reel.swap { opacity: 0; }
+    .reel img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+    .dock { list-style: none; display: grid; gap: 4px; }
+    .dock button {
+      position: relative; display: grid; grid-template-columns: 42px minmax(0, 1fr); align-items: center; gap: 12px;
+      width: 100%; min-height: 54px; padding: 6px 10px; border: 0; border-radius: 14px; background: none; text-align: left; cursor: pointer; color: var(--muted);
+      transition: background .3s, color .3s;
     }
-    .wall-col { animation: wall-y var(--dur, 56s) linear infinite; will-change: transform; }
-    .wall-col:nth-child(even) { animation-direction: reverse; }
-    @keyframes wall-y { to { transform: translate3d(0, -50%, 0); } }
-    .wall .wi { display: block; margin-bottom: var(--g); }
-    .js .wall .wi { opacity: 0; transform: translate3d(0, 70px, 0) scale(.72); }
-    .js .wall.ready .wi { animation: wall-in 1.1s var(--e-out) both; animation-delay: calc(var(--i) * 26ms + 150ms); }
-    @keyframes wall-in { to { opacity: 1; transform: none; } }
-    .wall img {
-      display: block; width: 100%; aspect-ratio: 1; border-radius: 23%; background: #151515;
-      box-shadow: 0 16px 34px rgba(0, 0, 0, .55); cursor: pointer;
-      transition: transform .4s var(--e-out), filter .3s;
-    }
-    .wall img:hover { transform: scale(1.12); filter: brightness(1.12); }
-    .walltip {
-      position: fixed; z-index: 15; left: 0; top: 0; pointer-events: none; white-space: nowrap;
-      font-size: 12px; font-weight: 600; color: var(--bg); background: var(--fg);
-      padding: 5px 9px; border-radius: 7px; opacity: 0; transition: opacity .15s;
-    }
-    .walltip.on { opacity: 1; }
+    .dock img { width: 42px; height: 42px; border-radius: 10px; filter: grayscale(.7) brightness(.65); transition: filter .4s, transform .4s var(--e-out); }
+    .dock b { display: block; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .dock button:hover { color: var(--fg); }
+    .dock button.on { color: var(--fg); background: rgba(255, 255, 255, .045); }
+    .dock button.on img { filter: none; transform: scale(1.06); }
+    .dk-bar { position: absolute; left: 64px; right: 12px; bottom: 5px; height: 2px; border-radius: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; }
+    .dock button.on .dk-bar { animation: dk-fill var(--dur, 7.2s) linear forwards; }
+    .stage.hold .dk-bar { animation-play-state: paused; }
+    @keyframes dk-fill { to { transform: scaleX(1); } }
     @media (max-width: 999px) {
-      .wall { height: 250px; margin-inline: calc(-1 * var(--gut)); }
-      .wall { -webkit-mask-image: linear-gradient(transparent 2%, rgba(0, 0, 0, .14) 11%, #000 32%, #000 75%, rgba(0, 0, 0, .14) 91%, transparent 99%); mask-image: linear-gradient(transparent 2%, rgba(0, 0, 0, .14) 11%, #000 32%, #000 75%, rgba(0, 0, 0, .14) 91%, transparent 99%); -webkit-mask-composite: source-over; mask-composite: add; }
-      .wall-tilt { inset: -34% -8%; }
+      .stage.show { grid-template-columns: minmax(0, 1fr); justify-items: center; align-content: center; gap: 18px; height: 560px; }
+      .phone { width: 196px; }
+      .dock { grid-auto-flow: column; gap: 2px; }
+      .dock button { grid-template-columns: 42px; min-height: 0; padding: 6px 6px 10px; }
+      .dock .dk-tx { display: none; }
+      .dk-bar { left: 8px; right: 8px; bottom: 3px; }
     }
+
+
+    /* ---------- flagship ---------- */
+    .hit-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: clamp(24px, 5vw, 64px); align-items: center; }
+    .hit-id { display: flex; align-items: center; gap: 18px; }
+    .hit-ic { width: 76px; height: 76px; flex: none; border-radius: 18px; box-shadow: 0 14px 30px rgba(0, 0, 0, .5); }
+    .work.hit h2 { margin-top: 0; font-size: clamp(28px, 4.6vw, 44px); letter-spacing: -.03em; }
+    .hit-meta { color: var(--muted); font-size: 13px; margin-top: 6px; }
+    .hit .lead2 { font-size: clamp(15px, 2vw, 17px); color: #cfcfcf; max-width: 50ch; margin-top: 24px; }
+    .hit-feats { list-style: none; margin-top: 18px; display: grid; gap: 9px; }
+    .hit-feats li { position: relative; padding-left: 18px; font-size: 15px; }
+    .hit-feats li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+    .hit .cta { margin: 28px 0 0; }
+    .hit-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 18px; font-size: 13px; }
+    .hit-links a { color: var(--fg); text-decoration: none; border-bottom: 1px solid #333; padding-bottom: 1px; transition: border-color .15s; }
+    .hit-links a:hover { border-color: var(--fg); }
+    .hit-shots { position: relative; height: clamp(400px, 44vw, 540px); }
+    .hit-shots img {
+      position: absolute; top: 50%; left: 50%; width: 44%; aspect-ratio: 1290 / 2796; object-fit: cover;
+      border-radius: 9% / 4.2%; background: #151515; box-shadow: 0 30px 60px rgba(0, 0, 0, .6);
+      transform: translate(-50%, -50%) translateX(var(--x, 0%)) rotate(var(--r, 0deg)) scale(var(--s, 1));
+      transition: transform 1.2s var(--e-out), filter .6s;
+    }
+    .hit-shots img:nth-child(1) { --x: -62%; --r: -9deg; --s: .9; filter: brightness(.62); }
+    .hit-shots img:nth-child(2) { z-index: 1; }
+    .hit-shots img:nth-child(3) { --x: 62%; --r: 9deg; --s: .9; filter: brightness(.62); }
+    .js .hit-shots.reveal { opacity: 1; transform: none; }
+    .js .hit-shots.reveal:not(.in) img { --x: 0%; --r: 0deg; }
+    .hit-shots:hover img:nth-child(1) { --x: -70%; --r: -12deg; }
+    .hit-shots:hover img:nth-child(3) { --x: 70%; --r: 12deg; }
+    .hit .stats { margin-top: clamp(32px, 5vw, 48px); }
+    @media (max-width: 860px) {
+      .hit-grid { grid-template-columns: minmax(0, 1fr); }
+      .hit-shots { height: clamp(320px, 92vw, 440px); }
+    }
+    @media (prefers-reduced-motion: reduce) { .hit-shots img { transition: none; } }
+
+    /* ---------- Toss mini-apps: one compact list ---------- */
+    .toss-note { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .apps.mini { grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); }
+    .apps.mini li { flex-direction: row; align-items: center; gap: 12px; padding: 12px 14px; }
+    .apps.mini .ic { width: 34px; height: 34px; border-radius: 9px; margin: 0; flex: none; }
+    .apps.mini .nm { font-size: 14px; font-weight: 500; line-height: 1.3; }
+    .apps.mini .tag, .apps.mini .more { display: none; }
+
 
     /* ---------- reveals ---------- */
     .js .reveal {
@@ -731,6 +777,7 @@
     }
     /* odometer: each digit is a strip that rolls to its value */
     .od { display: inline-block; height: 1em; overflow: hidden; vertical-align: top; }
+    .stat .num > [aria-hidden] { -webkit-user-select: none; user-select: none; }   /* copying a figure gives the figure, not the digit strips */
     .od > span { display: block; transition: transform var(--t, 1.6s) var(--e-out) var(--w, 0s); }
     .od i { display: block; height: 1em; font-style: normal; }
 
@@ -907,13 +954,13 @@
     .js .wordmark.in .dot { animation: led 1.3s steps(1, end) 1s both; }
 
     @media (prefers-reduced-motion: reduce) {
-      .js .reveal, .js .hi, .js .split .wi, .js h1 .dot, .js .apps li, .js .wall .wi, .js .wordmark span {
+      .js .reveal, .js .hi, .js .split .wi, .js h1 .dot, .js .apps li, .js .stage, .js .wordmark span {
         opacity: 1; transform: none; transition: none; animation: none;
       }
-      .js .mark .dot, .wall-col, .principle.in .pg-run g, .js .wordmark.in .dot, .modal-backdrop.show .appmodal-shots img { animation: none; }
+      .js .mark .dot, .dk-bar, .principle.in .pg-run g, .js .wordmark.in .dot, .modal-backdrop.show .appmodal-shots img { animation: none; }
       .js .pg path { stroke-dashoffset: 0; transition: none; }
       .principle::before { transform: none; transition: none; }
-      .wall-tilt, .od > span, .pipeline::after, .btn-primary { transition: none; }
+      .od > span, .pipeline::after, .btn-primary, .reel { transition: none; }
     }
   </style>
 </head>
@@ -922,9 +969,9 @@
     <div class="mark">YT<span class="dot">·</span>Lab</div>
     <nav class="nav">
       <div class="navlinks">
-        <a href="#approach"><span data-lang="ko">방식</span><span data-lang="en" data-nosnippet>Approach</span></a>
+        <a href="#hit"><span data-lang="ko">대표작</span><span data-lang="en" data-nosnippet>Flagship</span></a>
+        <a href="#stores"><span data-lang="ko">게임</span><span data-lang="en" data-nosnippet>Games</span></a>
         <a href="#traction"><span data-lang="ko">성과</span><span data-lang="en" data-nosnippet>Traction</span></a>
-        <a href="#work"><span data-lang="ko">제품</span><span data-lang="en" data-nosnippet>Products</span></a>
         <a href="#youtube"><span data-lang="ko">콘텐츠</span><span data-lang="en" data-nosnippet>YouTube</span></a>
         <a href="#collab"><span data-lang="ko">협업</span><span data-lang="en" data-nosnippet>Hire us</span></a>
       </div>
@@ -947,14 +994,14 @@
       </h1>
 
       <p class="lead hi" style="--d:380ms">
-        <span data-lang="ko">YT Lab은 AI 에이전트와 앱·게임을 기획하고 검증해 출시하는 제품 스튜디오입니다. App Store·Google Play·앱인토스에서 직접 운영하고, 유튜브 콘텐츠 제작과 발행을 자동화합니다.</span>
-        <span data-lang="en" data-nosnippet>YT Lab is a product studio planning, testing, shipping, and running apps and games with AI agents across the App Store, Google Play, and Apps in Toss. We also automate YouTube production and publishing.</span>
+        <span data-lang="ko">YT Lab은 AI 에이전트와 앱·게임을 기획하고 검증해 출시하는 제품 스튜디오입니다. 대표작 축구선수 키우기를 비롯해 App Store·Google Play에서 게임 6종을 직접 운영하고, 유튜브 콘텐츠 제작과 발행을 자동화합니다.</span>
+        <span data-lang="en" data-nosnippet>YT Lab is a product studio planning, testing, and shipping apps and games with AI agents. We run six games on the App Store and Google Play, led by Football Career Sim, and automate YouTube production and publishing.</span>
       </p>
 
       <div class="cta hi" style="--d:470ms">
-        <a class="btn btn-primary" href="#work">
-          <span data-lang="ko">제품 보기</span>
-          <span data-lang="en" data-nosnippet>See our products</span>
+        <a class="btn btn-primary" href="#hit">
+          <span data-lang="ko">대표작 보기</span>
+          <span data-lang="en" data-nosnippet>See our flagship</span>
         </a>
         <a class="btn btn-ghost" href="mailto:contact@ytlab.site?subject=협업%20문의">
           <span data-lang="ko">함께 일하기</span>
@@ -971,8 +1018,115 @@
         <a href="https://www.youtube.com/@VibeBuilderkr" target="_blank" rel="noopener">YouTube</a>
       </div>
     </div>
-    <div class="wall" id="wall" aria-hidden="true"></div>
+    <div class="stage" id="stage"></div>
   </main>
+
+  <section class="work hit" id="hit">
+    <div class="work-inner">
+      <span class="badge reveal">
+        <span data-lang="ko">대표작</span>
+        <span data-lang="en" data-nosnippet>Flagship</span>
+      </span>
+      <div class="hit-grid">
+        <div class="hit-copy">
+          <div class="hit-id reveal">
+            <img class="hit-ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/a1/37/c6a137b1-8948-0b43-7df1-8decad38e3da/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg" alt="" />
+            <div>
+              <h2><span data-lang="ko">축구선수 키우기</span><span data-lang="en" data-nosnippet>Football Career Sim</span></h2>
+              <p class="hit-meta"><span data-lang="ko">축구 커리어 시뮬레이션 · 2026.09.21 출시 · 13개 언어</span><span data-lang="en" data-nosnippet>Football career sim · Launched Sep 21, 2026 · 13 languages</span></p>
+            </div>
+          </div>
+          <p class="lead2 reveal"><span data-lang="ko">열일곱 살 유스 선수로 시작해 이적, 국가대표, 은퇴까지 한 선수의 커리어를 직접 고릅니다. 은퇴한 선수는 주간 리그에서 내 구단의 선수단이 됩니다.</span><span data-lang="en" data-nosnippet>Start as a seventeen-year-old academy player and choose every step of one career — transfers, call-ups, retirement. Retired players join your club in the Weekly League.</span></p>
+          <ul class="hit-feats reveal">
+            <li><span data-lang="ko">포지션 5종, 유스부터 은퇴까지 월 단위로 진행</span><span data-lang="en" data-nosnippet>Five positions, month by month from youth team to retirement</span></li>
+            <li><span data-lang="ko">두 시즌마다 성장 카드 3장 중 하나를 고르는 육성</span><span data-lang="en" data-nosnippet>Every two seasons, pick one of three Growth Cards</span></li>
+            <li><span data-lang="ko">승강제가 있는 주간 리그와 친구 대결</span><span data-lang="en" data-nosnippet>A Weekly League with promotion and relegation, plus friend matches</span></li>
+          </ul>
+          <div class="cta reveal">
+            <a class="btn btn-primary" href="https://apps.apple.com/kr/app/id6807107830" target="_blank" rel="noopener">App Store ↗</a>
+            <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career" target="_blank" rel="noopener">Google Play ↗</a>
+          </div>
+          <p class="hit-links reveal"><a href="/soccer-career/ko/web/"><span data-lang="ko">웹 체험</span><span data-lang="en" data-nosnippet>Play in browser</span></a><a href="/soccer-career/ko/"><span data-lang="ko">게임 소개</span><span data-lang="en" data-nosnippet>About the game</span></a><a href="/soccer-career/ko/guide/"><span data-lang="ko">공략</span><span data-lang="en" data-nosnippet>Guide</span></a><a href="/press/football-career/"><span data-lang="ko">프레스 킷</span><span data-lang="en" data-nosnippet>Press kit</span></a></p>
+        </div>
+        <div class="hit-shots reveal" aria-hidden="true"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/48/b4/97/48b497ac-d8ec-4575-d805-24faa56c1278/ko_02retired.png/626x0w.webp" alt="" loading="lazy" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/ef/58/8eef58f3-aa35-fd00-9456-789e949b2900/ko_01world.png/626x0w.webp" alt="" loading="lazy" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/23/d8/fe23d871-cbcd-0d01-66d3-d111b7f6e54f/ko_03league.png/626x0w.webp" alt="" loading="lazy" /></div>
+      </div>
+      <div class="stats reveal">
+        <div class="stat"><span class="num">36,479</span><span class="lbl"><span data-lang="ko">App Store 첫 다운로드 · 09.21~12.08 · 스토어 전체의 70%</span><span data-lang="en" data-nosnippet>App Store first downloads · Sep 21–Dec 8 · 70% of all</span></span></div>
+        <div class="stat"><span class="num">23,268</span><span class="lbl"><span data-lang="ko">Google Play 사용자 설치 · ~12.05 · 스토어 전체의 75%</span><span data-lang="en" data-nosnippet>Google Play user installs · to Dec 5 · 75% of all</span></span></div>
+        <div class="stat"><span class="num">4.7</span><span class="lbl"><span data-lang="ko">App Store 평점 · 한국 294명</span><span data-lang="en" data-nosnippet>App Store rating · 294 ratings in Korea</span></span></div>
+        <div class="stat"><span class="num">4.7</span><span class="lbl"><span data-lang="ko">Google Play 평점 · 323명</span><span data-lang="en" data-nosnippet>Google Play rating · 323 ratings</span></span></div>
+      </div>
+      <p class="asof"><span data-lang="ko">스토어 공식 리포트와 스토어 표시 평점 · 2026.12.10 확인</span><span data-lang="en" data-nosnippet>Official store reports and listed ratings · checked December 10, 2026</span></p>
+    </div>
+  </section>
+
+  <section class="work" id="stores">
+    <div class="work-inner">
+      <span class="badge reveal">
+        <span data-lang="ko">스토어 게임</span>
+        <span data-lang="en" data-nosnippet>On the stores</span>
+      </span>
+      <h2 class="reveal">
+        <span data-lang="ko">App Store와 Google Play에서 6개의 게임을 운영합니다.</span>
+        <span data-lang="en" data-nosnippet>We run 6 games on the App Store &amp; Google Play.</span>
+      </h2>
+
+      <ul class="apps reveal">
+          <li data-app="soccer" data-key="soccer-career" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/a1/37/c6a137b1-8948-0b43-7df1-8decad38e3da/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg" /><span class="nm">축구선수 키우기</span><span class="tag" data-lang="ko">축구선수 커리어 시뮬레이션</span><span class="tag" data-lang="en" data-nosnippet>Football career sim</span><a class="store" href="https://apps.apple.com/kr/app/id6807107830" rel="noopener" target="_blank">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career" rel="noopener" target="_blank">Google Play</a><span class="pgrow"><a class="page" href="/soccer-career/ko/">게임 소개</a><a class="page" href="/soccer-career/ko/guide/">공략</a><a class="page" href="/soccer-career/ko/web/">웹 체험</a></span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="baseball-career" data-key="baseball-career" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/cc/12/a0cc1232-cd1f-dc79-fc07-3846e7e41232/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg" /><span class="nm">야구선수 키우기 · Five Tool</span><span class="tag" data-lang="ko">야구선수 커리어 시뮬레이션</span><span class="tag" data-lang="en" data-nosnippet>Baseball career simulation</span><a class="store" href="https://apps.apple.com/kr/app/id6822653314" rel="noopener" target="_blank">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=site.ytlab.baseball_career" rel="noopener" target="_blank">Google Play</a><span class="pgrow"><a class="page" href="/games/five-tool/"><span data-lang="ko">게임 소개</span><span data-lang="en" data-nosnippet>About the game</span></a></span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="rimrise" data-key="rimrise" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/59/00/fa590010-6b55-e0a6-fd97-3edbfb7fbe75/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg" /><span class="nm">림라이즈 · 농구선수 키우기</span><span class="tag" data-lang="ko">농구선수 커리어 시뮬레이션</span><span class="tag" data-lang="en" data-nosnippet>Basketball career simulation</span><a class="store" href="https://apps.apple.com/kr/app/%EB%A6%BC%EB%9D%BC%EC%9D%B4%EC%A6%88-%EB%86%8D%EA%B5%AC-%EC%84%A0%EC%88%98-%ED%82%A4%EC%9A%B0%EA%B8%B0-%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98/id6816143700?uo=4" rel="noopener" target="_blank">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=site.ytlab.basketball_career" rel="noopener" target="_blank">Google Play</a><span class="pgrow"><a class="page" href="/games/rimrise/"><span data-lang="ko">게임 소개</span><span data-lang="en" data-nosnippet>About the game</span></a></span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="sack-race" data-key="sack-race" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/f2/b2/b8f2b29a-97f1-736e-09c5-ea2f1348eb64/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg" /><span class="nm">축구감독 키우기 · Sack Race</span><span class="tag" data-lang="ko">축구 감독·구단 운영 게임</span><span class="tag" data-lang="en" data-nosnippet>Football manager career game</span><a class="store" href="https://apps.apple.com/kr/app/id6816726503" rel="noopener" target="_blank">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=site.ytlab.sack_race" rel="noopener" target="_blank">Google Play</a><span class="pgrow"><a class="page" href="/games/sack-race/"><span data-lang="ko">게임 소개</span><span data-lang="en" data-nosnippet>About the game</span></a></span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="banpick" data-key="banpick" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/fa/8f/97fa8fb8-a38a-9bb5-7683-36fed80302bb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg" /><span class="nm">밴픽 매니저</span><span class="tag" data-lang="ko">e스포츠 구단 경영 게임</span><span class="tag" data-lang="en" data-nosnippet>Esports team manager</span><a class="store" href="https://apps.apple.com/kr/app/id6802333370" rel="noopener" target="_blank">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=com.ytlab.esports_gm" rel="noopener" target="_blank">Google Play</a><span class="pgrow"><a class="page" href="/games/ban-pick/"><span data-lang="ko">게임 소개</span><span data-lang="en" data-nosnippet>About the game</span></a></span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="baseball-manager" data-key="baseball-manager" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://play-lh.googleusercontent.com/R_eVAAsOkbEL2hUTO0wB_WU1ntt1KAfwp5sz-Hg4okd0TkLc0BETp7VdLdVuJQIbpj3ldkPUGRkc-7PYnacAJQ=s256" /><span class="nm">야구감독 키우기 · Squeeze Play</span><span class="tag" data-lang="ko">라인업·로테이션·이적시장 야구 감독 게임</span><span class="tag" data-lang="en" data-nosnippet>Baseball lineup, rotation &amp; transfers</span><a class="store" href="https://play.google.com/store/apps/details?id=site.ytlab.baseball_manager" rel="noopener" target="_blank">Google Play</a><span class="pgrow"><a class="page" href="/games/squeeze-play/"><span data-lang="ko">게임 소개</span><span data-lang="en" data-nosnippet>About the game</span></a></span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+        </ul>
+
+      <p class="asof">
+        <span data-lang="ko">2026.12.10 공개 상태 확인 기준</span>
+        <span data-lang="en" data-nosnippet>Public listings checked December 10, 2026</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="work" id="traction">
+    <div class="work-inner">
+      <span class="badge reveal">
+        <span data-lang="ko">성과</span>
+        <span data-lang="en" data-nosnippet>Traction</span>
+      </span>
+      <h2 class="reveal">
+        <span data-lang="ko">숫자로 보는 YT Lab.</span>
+        <span data-lang="en" data-nosnippet>YT Lab by the numbers.</span>
+      </h2>
+
+      <div class="stats reveal">
+        <div class="stat"><span class="num">51,740</span><span class="lbl"><span data-lang="ko">App Store 첫 다운로드 · 2026.06.15~12.08</span><span data-lang="en" data-nosnippet>App Store first downloads · Jun 15–Dec 8, 2026</span></span></div>
+        <div class="stat"><span class="num">31,065</span><span class="lbl"><span data-lang="ko">Google Play 사용자 설치 · 2026.05.01~12.05</span><span data-lang="en" data-nosnippet>Google Play user installs · May 1–Dec 5, 2026</span></span></div>
+        <div class="stat"><span class="num">6</span><span class="lbl"><span data-lang="ko">스토어 게임 · App Store 5 · Google Play 6</span><span data-lang="en" data-nosnippet>store games · 5 on the App Store · 6 on Google Play</span></span></div>
+        <div class="stat"><span class="num">323,189</span><span class="lbl"><span data-lang="ko">유튜브 누적 조회수 · 바이브빌더 · 2026.12.10</span><span data-lang="en" data-nosnippet>YouTube views · Vibe Builder · Dec 10, 2026</span></span></div>
+      </div>
+
+      <figure class="chart reveal" id="dlChart">
+        <div class="chart-head">
+          <figcaption class="chart-title">
+            <span data-lang="ko">스토어 누적 다운로드·설치</span><span data-lang="en" data-nosnippet>Cumulative store downloads &amp; installs</span>
+            <span class="chart-sub"><span data-lang="ko">스토어 공식 일별 리포트 · 2026.05.01~12.08</span><span data-lang="en" data-nosnippet>Official daily store reports · May 1–Dec 8, 2026</span></span>
+          </figcaption>
+          <ul class="chart-legend">
+            <li><i style="--c:var(--accent)"></i><span data-lang="ko">App Store 첫 다운로드</span><span data-lang="en" data-nosnippet>App Store first downloads</span></li>
+            <li><i style="--c:var(--soft)"></i><span data-lang="ko">Google Play 사용자 설치</span><span data-lang="en" data-nosnippet>Google Play user installs</span></li>
+          </ul>
+        </div>
+        <div class="plot" tabindex="0" role="img"></div>
+      </figure>
+
+      <ul class="wins reveal">
+        <li><span data-lang="ko">축구선수 키우기 한 작품이 App Store 첫 다운로드의 <b>70%</b>, Google Play 설치의 <b>75%</b></span><span data-lang="en" data-nosnippet>Football Career Sim alone accounts for <b>70%</b> of App Store first downloads and <b>75%</b> of Google Play installs</span></li>
+        <li><span data-lang="ko">스토어 게임 <b>6종</b> — App Store 5종 · Google Play 6종</span><span data-lang="en" data-nosnippet><b>6 store games</b> — 5 on the App Store · 6 on Google Play</span></li>
+        <li><span data-lang="ko">다운로드·설치는 <b>스토어 공식 리포트</b> 기준입니다. 플랫폼별 지표와 집계 기간이 달라 합치지 않았습니다.</span><span data-lang="en" data-nosnippet>Downloads and installs come from <b>official store reports</b>. Each platform uses a different metric and reporting period, so totals are shown separately.</span></li>
+      </ul>
+      <p class="asof reveal"><span data-lang="ko">App Store는 첫 다운로드, Google Play는 공개 출시 앱의 사용자 설치입니다. 재다운로드·업데이트·인앱 구매는 App Store 집계에서 제외했습니다. 판매를 종료한 앱의 다운로드·설치도 포함합니다. 신규 앱의 리포트 반영에는 지연이 있습니다. 2026.12.10 확인.</span><span data-lang="en" data-nosnippet>App Store counts first downloads; Google Play counts user installs for publicly released apps. App Store totals exclude redownloads, updates, and in-app purchases. Apps no longer on sale are included. New app reports may lag. Checked December 10, 2026.</span></p>
+    </div>
+  </section>
 
   <section class="approach" id="approach">
     <div class="approach-inner">
@@ -1023,120 +1177,6 @@
           </p>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="work" id="traction">
-    <div class="work-inner">
-      <span class="badge reveal">
-        <span data-lang="ko">성과</span>
-        <span data-lang="en" data-nosnippet>Traction</span>
-      </span>
-      <h2 class="reveal">
-        <span data-lang="ko">숫자로 보는 YT Lab.</span>
-        <span data-lang="en" data-nosnippet>YT Lab by the numbers.</span>
-      </h2>
-
-      <div class="stats reveal">
-        <div class="stat"><span class="num">24</span><span class="lbl"><span data-lang="ko">운영 서비스 · 앱인토스 24 · 스토어 6 · 중복 6 제외</span><span data-lang="en" data-nosnippet>services · 24 mini-apps + 6 store games − 6 shared</span></span></div>
-        <div class="stat"><span class="num">323,189</span><span class="lbl"><span data-lang="ko">유튜브 누적 조회수 · 바이브빌더 · 2026.12.10</span><span data-lang="en" data-nosnippet>YouTube views · Vibe Builder · Dec 10, 2026</span></span></div>
-        <div class="stat"><span class="num">51,740</span><span class="lbl"><span data-lang="ko">App Store 첫 다운로드 · 2026.06.15~12.08</span><span data-lang="en" data-nosnippet>App Store first downloads · Jun 15–Dec 8, 2026</span></span></div>
-        <div class="stat"><span class="num">31,065</span><span class="lbl"><span data-lang="ko">Google Play 사용자 설치 · 2026.05.01~12.05</span><span data-lang="en" data-nosnippet>Google Play user installs · May 1–Dec 5, 2026</span></span></div>
-      </div>
-
-      <figure class="chart reveal" id="dlChart">
-        <div class="chart-head">
-          <figcaption class="chart-title">
-            <span data-lang="ko">스토어 누적 다운로드·설치</span><span data-lang="en" data-nosnippet>Cumulative store downloads &amp; installs</span>
-            <span class="chart-sub"><span data-lang="ko">스토어 공식 일별 리포트 · 2026.05.01~12.08</span><span data-lang="en" data-nosnippet>Official daily store reports · May 1–Dec 8, 2026</span></span>
-          </figcaption>
-          <ul class="chart-legend">
-            <li><i style="--c:var(--accent)"></i><span data-lang="ko">App Store 첫 다운로드</span><span data-lang="en" data-nosnippet>App Store first downloads</span></li>
-            <li><i style="--c:var(--soft)"></i><span data-lang="ko">Google Play 사용자 설치</span><span data-lang="en" data-nosnippet>Google Play user installs</span></li>
-          </ul>
-        </div>
-        <div class="plot" tabindex="0" role="img"></div>
-      </figure>
-
-      <ul class="wins reveal">
-        <li><span data-lang="ko">스토어 게임 <b>6종</b> — App Store 5종 · Google Play 6종</span><span data-lang="en" data-nosnippet><b>6 store games</b> — 5 on the App Store · 6 on Google Play</span></li>
-        <li><span data-lang="ko">앱인토스 미니앱 <b>24종</b> 운영 — 게임 · 금융 · 생산성 · 생활</span><span data-lang="en" data-nosnippet><b>24 live mini-apps</b> on Apps in Toss — games, finance, productivity, lifestyle</span></li>
-        <li><span data-lang="ko">스토어 게임 6종은 앱인토스에도 있어 한 번만 계산한 <b>24개 서비스</b></span><span data-lang="en" data-nosnippet><b>24 distinct services</b> — the 6 store games also run on Apps in Toss and are counted once</span></li>
-        <li><span data-lang="ko">다운로드·설치는 <b>스토어 공식 리포트</b> 기준입니다. 플랫폼별 지표와 집계 기간이 달라 합치지 않았습니다.</span><span data-lang="en" data-nosnippet>Downloads and installs come from <b>official store reports</b>. Each platform uses a different metric and reporting period, so totals are shown separately.</span></li>
-      </ul>
-      <p class="asof reveal"><span data-lang="ko">App Store는 첫 다운로드, Google Play는 공개 출시 앱의 사용자 설치입니다. 재다운로드·업데이트·인앱 구매는 App Store 집계에서 제외했습니다. 판매를 종료한 앱의 다운로드·설치도 포함합니다. 신규 앱의 리포트 반영에는 지연이 있습니다. 2026.12.10 확인.</span><span data-lang="en" data-nosnippet>App Store counts first downloads; Google Play counts user installs for publicly released apps. App Store totals exclude redownloads, updates, and in-app purchases. Apps no longer on sale are included. New app reports may lag. Checked December 10, 2026.</span></p>
-    </div>
-  </section>
-
-  <section class="work" id="work">
-    <div class="work-inner">
-      <span class="badge reveal">
-        <span data-lang="ko">운영 중</span>
-        <span data-lang="en" data-nosnippet>Live</span>
-      </span>
-      <h2 class="reveal">
-        <span data-lang="ko">앱인토스에서 24개의 미니앱을 운영합니다.</span>
-        <span data-lang="en" data-nosnippet>We run 24 mini-apps on Apps in Toss.</span>
-      </h2>
-
-      <ul class="apps reveal">
-          <li data-app="airent" data-key="ai-rent" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/87dae129-58d7-4cd9-972e-13f988b6ffaa.png" /><span class="nm">AI 월세</span><span class="tag" data-lang="ko">AI 구독비 관리</span><span class="tag" data-lang="en" data-nosnippet>AI subscription tracker</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="quiz" data-key="today-trivia" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/1c159c11-bfc0-4df9-9ca2-72c20b833120.png" /><span class="nm">오늘의 상식</span><span class="tag" data-lang="ko">상식 퀴즈 · 리워드</span><span class="tag" data-lang="en" data-nosnippet>Trivia quiz, rewards</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="ifbought" data-key="if-bought" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/d315f890-bb3b-469c-9cf2-03f28e7d4cae.png" /><span class="nm">그때 샀더라면</span><span class="tag" data-lang="ko">주식 · 코인 가정 수익률</span><span class="tag" data-lang="en" data-nosnippet>Stock &amp; crypto returns</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="savequest" data-key="spend-mission" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/b723844a-2b54-4d7f-93b5-44e1c99a5efb.png" /><span class="nm">오늘의 소비 미션</span><span class="tag" data-lang="ko">소비 절약 미션 · 리워드</span><span class="tag" data-lang="en" data-nosnippet>Spend less, earn rewards</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="dailyrecap" data-key="today-diary" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/7831fe00-5ad3-4d9e-be42-d34ccd0aa138.png" /><span class="nm">오늘하루</span><span class="tag" data-lang="ko">AI 감정 일기</span><span class="tag" data-lang="en" data-nosnippet>AI journaling</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="toss-animal-pop" data-key="animal-pop" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/13ee6c7f-08f9-42ef-8294-dafbb535be7f.png" /><span class="nm">애니멀 팝: 동물 합치기</span><span class="tag" data-lang="ko">동물 합치기 퍼즐</span><span class="tag" data-lang="en" data-nosnippet>Animal merge puzzle</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="onedaycard" data-key="haru-card" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/522fcc38-1ab0-40c9-bdad-1e02c7fc32c1.png" /><span class="nm">하루카드</span><span class="tag" data-lang="ko">안부 그림 카드</span><span class="tag" data-lang="en" data-nosnippet>Family greeting cards</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="dailyjin" data-key="today-fortune" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/6f06242c-eed9-4039-8892-ccbb0dc5802a.png" /><span class="nm">오늘일진</span><span class="tag" data-lang="ko">사주 운세 카드</span><span class="tag" data-lang="en" data-nosnippet>Daily saju fortune</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="word5" data-key="today-word" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/3129b2a5-6bac-46fa-9d91-086580e8f040.png" /><span class="nm">오늘의 영단어</span><span class="tag" data-lang="ko">하루 5단어 영어</span><span class="tag" data-lang="en" data-nosnippet>5 English words a day</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="econews" data-key="mypopol" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/87ac48da-ac12-40ab-af73-685806d6a5dd.png" /><span class="nm">오늘의 경제뉴스</span><span class="tag" data-lang="ko">경제 뉴스 브리핑</span><span class="tag" data-lang="en" data-nosnippet>Daily economy briefing</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="lowprice" data-key="jangbogo" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/8807db79-665f-4554-8b80-805c832191bd.png" /><span class="nm">우리동네 최저가</span><span class="tag" data-lang="ko">생필품 최저가 정보</span><span class="tag" data-lang="en" data-nosnippet>Local lowest prices</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="numrush" data-key="one-to-fifty" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/427c72d7-3a30-4fd9-9962-b1d1dd45be71.png" /><span class="nm">숫자 러시</span><span class="tag" data-lang="ko">숫자 순서 게임</span><span class="tag" data-lang="en" data-nosnippet>Number tap race</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="calcking" data-key="sumdash" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/75c44346-16bd-4fe5-a662-2b4686d26e3b.png" /><span class="nm">순간계산왕</span><span class="tag" data-lang="ko">암산 스피드 게임</span><span class="tag" data-lang="en" data-nosnippet>Mental math speed game</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="toss-malang-brain" data-key="malang-brain" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/5829742d-25ca-4ac6-9545-ae98b48c86b7.png" /><span class="nm">말랑브레인:두뇌게임</span><span class="tag" data-lang="ko">두뇌 게임 모음</span><span class="tag" data-lang="en" data-nosnippet>Brain game collection</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="treble-t" data-key="road-to-treble" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/b883d566-9893-4f8c-a062-ef1417c19aed.png" /><span class="nm">로드 투 트레블</span><span class="tag" data-lang="ko">축구 드래프트 게임</span><span class="tag" data-lang="en" data-nosnippet>Football draft game</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="chess-t" data-key="twelve-chess" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/402ad9de-57ad-44c6-b71c-5b45c078f3c9.png" /><span class="nm">십이장기</span><span class="tag" data-lang="ko">3×4 판 미니 체스</span><span class="tag" data-lang="en" data-nosnippet>12-square mini chess</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="blindduel-t" data-key="blind-duel" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/8bb60a81-ea9c-4e5d-b51b-792a6364c379.png" /><span class="nm">블라인드 듀얼</span><span class="tag" data-lang="ko">한 장 심리전 카드게임</span><span class="tag" data-lang="en" data-nosnippet>One-card bluffing duel</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="toss-banpick" data-key="banpick" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/live-managed-v1-337fe368-05fa-4a0a-a306-552de1d6dcdc.png" /><span class="nm">밴픽 매니저</span><span class="tag" data-lang="ko">e스포츠 구단 경영 게임</span><span class="tag" data-lang="en" data-nosnippet>Esports team manager</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="toss-sack-race" data-key="sack-race" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/mcp-images/222caa35-c7ea-4c07-877e-5ebdd3df3b9e/0.png" /><span class="nm">축구감독 키우기</span><span class="tag" data-lang="ko">축구 감독·구단 운영 게임</span><span class="tag" data-lang="en" data-nosnippet>Football manager career game</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="soccer-t" data-key="soccer-career" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/mcp-images/cd318213-84b5-4bd7-b4d5-26ce595ead24/0.png" /><span class="nm">축구선수 키우기</span><span class="tag" data-lang="ko">축구선수 커리어 시뮬레이션</span><span class="tag" data-lang="en" data-nosnippet>Football career sim</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="toss-road-to-crown" data-key="road-to-crown" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/live-managed-v1-f1560187-2601-47c9-b478-e26574f4fd94.png" /><span class="nm">로드 투 크라운</span><span class="tag" data-lang="ko">야구 드래프트 게임</span><span class="tag" data-lang="en" data-nosnippet>Baseball draft game</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="toss-rimrise" data-key="rimrise" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/live-managed-v1-8e8f52ef-9144-4ec9-b775-9d8b285e2b5d.png" /><span class="nm">농구선수 키우기</span><span class="tag" data-lang="ko">농구선수 커리어 시뮬레이션</span><span class="tag" data-lang="en" data-nosnippet>Basketball career simulation</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="toss-baseball-manager" data-key="baseball-manager" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/mcp-images/073ec891-3d7f-4f75-812d-de5906fab47c/0.png" /><span class="nm">야구감독 키우기</span><span class="tag" data-lang="ko">라인업·로테이션 야구 감독 게임</span><span class="tag" data-lang="en" data-nosnippet>Baseball lineup, rotation &amp; transfers</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="toss-baseball-career" data-key="baseball-career" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/live-managed-v1-658e66c3-540b-42ee-9f34-2a6db951f5ed.png" /><span class="nm">야구선수 키우기</span><span class="tag" data-lang="ko">야구선수 커리어 시뮬레이션</span><span class="tag" data-lang="en" data-nosnippet>Baseball career simulation</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-        </ul>
-
-      <p class="asof">
-        <span data-lang="ko">2026.12.10 공개 상태 확인 기준</span>
-        <span data-lang="en" data-nosnippet>Public listings checked December 10, 2026</span>
-      </p>
-    </div>
-  </section>
-
-  <section class="work" id="stores">
-    <div class="work-inner">
-      <span class="badge reveal">
-        <span data-lang="ko">스토어 게임</span>
-        <span data-lang="en" data-nosnippet>On the stores</span>
-      </span>
-      <h2 class="reveal">
-        <span data-lang="ko">App Store와 Google Play에서 6개의 게임을 운영합니다.</span>
-        <span data-lang="en" data-nosnippet>We run 6 games on the App Store &amp; Google Play.</span>
-      </h2>
-
-      <ul class="apps reveal">
-          <li data-app="soccer" data-key="soccer-career" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/a1/37/c6a137b1-8948-0b43-7df1-8decad38e3da/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg" /><span class="nm">축구선수 키우기</span><span class="tag" data-lang="ko">축구선수 커리어 시뮬레이션</span><span class="tag" data-lang="en" data-nosnippet>Football career sim</span><a class="store" href="https://apps.apple.com/kr/app/id6807107830" rel="noopener" target="_blank">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career" rel="noopener" target="_blank">Google Play</a><span class="pgrow"><a class="page" href="/soccer-career/ko/">게임 소개</a><a class="page" href="/soccer-career/ko/guide/">공략</a><a class="page" href="/soccer-career/ko/web/">웹 체험</a></span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="baseball-career" data-key="baseball-career" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/cc/12/a0cc1232-cd1f-dc79-fc07-3846e7e41232/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg" /><span class="nm">야구선수 키우기 · Five Tool</span><span class="tag" data-lang="ko">야구선수 커리어 시뮬레이션</span><span class="tag" data-lang="en" data-nosnippet>Baseball career simulation</span><a class="store" href="https://apps.apple.com/kr/app/id6822653314" rel="noopener" target="_blank">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=site.ytlab.baseball_career" rel="noopener" target="_blank">Google Play</a><span class="pgrow"><a class="page" href="/games/five-tool/"><span data-lang="ko">게임 소개</span><span data-lang="en" data-nosnippet>About the game</span></a></span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="rimrise" data-key="rimrise" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/59/00/fa590010-6b55-e0a6-fd97-3edbfb7fbe75/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg" /><span class="nm">림라이즈 · 농구선수 키우기</span><span class="tag" data-lang="ko">농구선수 커리어 시뮬레이션</span><span class="tag" data-lang="en" data-nosnippet>Basketball career simulation</span><a class="store" href="https://apps.apple.com/kr/app/%EB%A6%BC%EB%9D%BC%EC%9D%B4%EC%A6%88-%EB%86%8D%EA%B5%AC-%EC%84%A0%EC%88%98-%ED%82%A4%EC%9A%B0%EA%B8%B0-%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98/id6816143700?uo=4" rel="noopener" target="_blank">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=site.ytlab.basketball_career" rel="noopener" target="_blank">Google Play</a><span class="pgrow"><a class="page" href="/games/rimrise/"><span data-lang="ko">게임 소개</span><span data-lang="en" data-nosnippet>About the game</span></a></span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="sack-race" data-key="sack-race" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/f2/b2/b8f2b29a-97f1-736e-09c5-ea2f1348eb64/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg" /><span class="nm">축구감독 키우기 · Sack Race</span><span class="tag" data-lang="ko">축구 감독·구단 운영 게임</span><span class="tag" data-lang="en" data-nosnippet>Football manager career game</span><a class="store" href="https://apps.apple.com/kr/app/id6816726503" rel="noopener" target="_blank">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=site.ytlab.sack_race" rel="noopener" target="_blank">Google Play</a><span class="pgrow"><a class="page" href="/games/sack-race/"><span data-lang="ko">게임 소개</span><span data-lang="en" data-nosnippet>About the game</span></a></span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="banpick" data-key="banpick" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/fa/8f/97fa8fb8-a38a-9bb5-7683-36fed80302bb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg" /><span class="nm">밴픽 매니저</span><span class="tag" data-lang="ko">e스포츠 구단 경영 게임</span><span class="tag" data-lang="en" data-nosnippet>Esports team manager</span><a class="store" href="https://apps.apple.com/kr/app/id6802333370" rel="noopener" target="_blank">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=com.ytlab.esports_gm" rel="noopener" target="_blank">Google Play</a><span class="pgrow"><a class="page" href="/games/ban-pick/"><span data-lang="ko">게임 소개</span><span data-lang="en" data-nosnippet>About the game</span></a></span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-          <li data-app="baseball-manager" data-key="baseball-manager" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://play-lh.googleusercontent.com/R_eVAAsOkbEL2hUTO0wB_WU1ntt1KAfwp5sz-Hg4okd0TkLc0BETp7VdLdVuJQIbpj3ldkPUGRkc-7PYnacAJQ=s256" /><span class="nm">야구감독 키우기 · Squeeze Play</span><span class="tag" data-lang="ko">라인업·로테이션·이적시장 야구 감독 게임</span><span class="tag" data-lang="en" data-nosnippet>Baseball lineup, rotation &amp; transfers</span><a class="store" href="https://play.google.com/store/apps/details?id=site.ytlab.baseball_manager" rel="noopener" target="_blank">Google Play</a><span class="pgrow"><a class="page" href="/games/squeeze-play/"><span data-lang="ko">게임 소개</span><span data-lang="en" data-nosnippet>About the game</span></a></span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
-        </ul>
-
-      <p class="asof">
-        <span data-lang="ko">2026.12.10 공개 상태 확인 기준</span>
-        <span data-lang="en" data-nosnippet>Public listings checked December 10, 2026</span>
-      </p>
     </div>
   </section>
 
@@ -1203,6 +1243,52 @@
     </div>
   </section>
 
+  <section class="work" id="toss">
+    <div class="work-inner">
+      <span class="badge reveal">
+        <span data-lang="ko">앱인토스</span>
+        <span data-lang="en" data-nosnippet>Apps in Toss</span>
+      </span>
+      <h2 class="reveal">
+        <span data-lang="ko">토스 안에서도 미니앱 24종을 운영합니다.</span>
+        <span data-lang="en" data-nosnippet>We also run 24 mini-apps inside Toss.</span>
+      </h2>
+      <p class="toss-note reveal"><span data-lang="ko">게임 14종 · 생활·금융 10종. 스토어 게임 6종도 토스에서 바로 실행됩니다.</span><span data-lang="en" data-nosnippet>14 games and 10 lifestyle and finance apps. All six store games also run inside Toss.</span></p>
+
+      <ul class="apps mini reveal">
+          <li data-app="airent" data-key="ai-rent" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/87dae129-58d7-4cd9-972e-13f988b6ffaa.png" /><span class="nm">AI 월세</span><span class="tag" data-lang="ko">AI 구독비 관리</span><span class="tag" data-lang="en" data-nosnippet>AI subscription tracker</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="quiz" data-key="today-trivia" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/1c159c11-bfc0-4df9-9ca2-72c20b833120.png" /><span class="nm">오늘의 상식</span><span class="tag" data-lang="ko">상식 퀴즈 · 리워드</span><span class="tag" data-lang="en" data-nosnippet>Trivia quiz, rewards</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="ifbought" data-key="if-bought" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/d315f890-bb3b-469c-9cf2-03f28e7d4cae.png" /><span class="nm">그때 샀더라면</span><span class="tag" data-lang="ko">주식 · 코인 가정 수익률</span><span class="tag" data-lang="en" data-nosnippet>Stock &amp; crypto returns</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="savequest" data-key="spend-mission" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/b723844a-2b54-4d7f-93b5-44e1c99a5efb.png" /><span class="nm">오늘의 소비 미션</span><span class="tag" data-lang="ko">소비 절약 미션 · 리워드</span><span class="tag" data-lang="en" data-nosnippet>Spend less, earn rewards</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="dailyrecap" data-key="today-diary" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/7831fe00-5ad3-4d9e-be42-d34ccd0aa138.png" /><span class="nm">오늘하루</span><span class="tag" data-lang="ko">AI 감정 일기</span><span class="tag" data-lang="en" data-nosnippet>AI journaling</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="toss-animal-pop" data-key="animal-pop" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/13ee6c7f-08f9-42ef-8294-dafbb535be7f.png" /><span class="nm">애니멀 팝: 동물 합치기</span><span class="tag" data-lang="ko">동물 합치기 퍼즐</span><span class="tag" data-lang="en" data-nosnippet>Animal merge puzzle</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="onedaycard" data-key="haru-card" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/522fcc38-1ab0-40c9-bdad-1e02c7fc32c1.png" /><span class="nm">하루카드</span><span class="tag" data-lang="ko">안부 그림 카드</span><span class="tag" data-lang="en" data-nosnippet>Family greeting cards</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="dailyjin" data-key="today-fortune" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/6f06242c-eed9-4039-8892-ccbb0dc5802a.png" /><span class="nm">오늘일진</span><span class="tag" data-lang="ko">사주 운세 카드</span><span class="tag" data-lang="en" data-nosnippet>Daily saju fortune</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="word5" data-key="today-word" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/3129b2a5-6bac-46fa-9d91-086580e8f040.png" /><span class="nm">오늘의 영단어</span><span class="tag" data-lang="ko">하루 5단어 영어</span><span class="tag" data-lang="en" data-nosnippet>5 English words a day</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="econews" data-key="mypopol" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/87ac48da-ac12-40ab-af73-685806d6a5dd.png" /><span class="nm">오늘의 경제뉴스</span><span class="tag" data-lang="ko">경제 뉴스 브리핑</span><span class="tag" data-lang="en" data-nosnippet>Daily economy briefing</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="lowprice" data-key="jangbogo" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/8807db79-665f-4554-8b80-805c832191bd.png" /><span class="nm">우리동네 최저가</span><span class="tag" data-lang="ko">생필품 최저가 정보</span><span class="tag" data-lang="en" data-nosnippet>Local lowest prices</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="numrush" data-key="one-to-fifty" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/427c72d7-3a30-4fd9-9962-b1d1dd45be71.png" /><span class="nm">숫자 러시</span><span class="tag" data-lang="ko">숫자 순서 게임</span><span class="tag" data-lang="en" data-nosnippet>Number tap race</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="calcking" data-key="sumdash" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/75c44346-16bd-4fe5-a662-2b4686d26e3b.png" /><span class="nm">순간계산왕</span><span class="tag" data-lang="ko">암산 스피드 게임</span><span class="tag" data-lang="en" data-nosnippet>Mental math speed game</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="toss-malang-brain" data-key="malang-brain" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/5829742d-25ca-4ac6-9545-ae98b48c86b7.png" /><span class="nm">말랑브레인:두뇌게임</span><span class="tag" data-lang="ko">두뇌 게임 모음</span><span class="tag" data-lang="en" data-nosnippet>Brain game collection</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="treble-t" data-key="road-to-treble" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/b883d566-9893-4f8c-a062-ef1417c19aed.png" /><span class="nm">로드 투 트레블</span><span class="tag" data-lang="ko">축구 드래프트 게임</span><span class="tag" data-lang="en" data-nosnippet>Football draft game</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="chess-t" data-key="twelve-chess" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/402ad9de-57ad-44c6-b71c-5b45c078f3c9.png" /><span class="nm">십이장기</span><span class="tag" data-lang="ko">3×4 판 미니 체스</span><span class="tag" data-lang="en" data-nosnippet>12-square mini chess</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="blindduel-t" data-key="blind-duel" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/8bb60a81-ea9c-4e5d-b51b-792a6364c379.png" /><span class="nm">블라인드 듀얼</span><span class="tag" data-lang="ko">한 장 심리전 카드게임</span><span class="tag" data-lang="en" data-nosnippet>One-card bluffing duel</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="toss-banpick" data-key="banpick" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/live-managed-v1-337fe368-05fa-4a0a-a306-552de1d6dcdc.png" /><span class="nm">밴픽 매니저</span><span class="tag" data-lang="ko">e스포츠 구단 경영 게임</span><span class="tag" data-lang="en" data-nosnippet>Esports team manager</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="toss-sack-race" data-key="sack-race" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/mcp-images/222caa35-c7ea-4c07-877e-5ebdd3df3b9e/0.png" /><span class="nm">축구감독 키우기</span><span class="tag" data-lang="ko">축구 감독·구단 운영 게임</span><span class="tag" data-lang="en" data-nosnippet>Football manager career game</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="soccer-t" data-key="soccer-career" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/mcp-images/cd318213-84b5-4bd7-b4d5-26ce595ead24/0.png" /><span class="nm">축구선수 키우기</span><span class="tag" data-lang="ko">축구선수 커리어 시뮬레이션</span><span class="tag" data-lang="en" data-nosnippet>Football career sim</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="toss-road-to-crown" data-key="road-to-crown" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/live-managed-v1-f1560187-2601-47c9-b478-e26574f4fd94.png" /><span class="nm">로드 투 크라운</span><span class="tag" data-lang="ko">야구 드래프트 게임</span><span class="tag" data-lang="en" data-nosnippet>Baseball draft game</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="toss-rimrise" data-key="rimrise" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/live-managed-v1-8e8f52ef-9144-4ec9-b775-9d8b285e2b5d.png" /><span class="nm">농구선수 키우기</span><span class="tag" data-lang="ko">농구선수 커리어 시뮬레이션</span><span class="tag" data-lang="en" data-nosnippet>Basketball career simulation</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="toss-baseball-manager" data-key="baseball-manager" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/mcp-images/073ec891-3d7f-4f75-812d-de5906fab47c/0.png" /><span class="nm">야구감독 키우기</span><span class="tag" data-lang="ko">라인업·로테이션 야구 감독 게임</span><span class="tag" data-lang="en" data-nosnippet>Baseball lineup, rotation &amp; transfers</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+          <li data-app="toss-baseball-career" data-key="baseball-career" tabindex="0"><img class="ic" loading="lazy" alt="" src="https://static.toss.im/appsintoss/25373/live-managed-v1-658e66c3-540b-42ee-9f34-2a6db951f5ed.png" /><span class="nm">야구선수 키우기</span><span class="tag" data-lang="ko">야구선수 커리어 시뮬레이션</span><span class="tag" data-lang="en" data-nosnippet>Baseball career simulation</span><span class="more"><span data-lang="ko">자세히 보기 →</span><span data-lang="en" data-nosnippet>Details →</span></span></li>
+        </ul>
+
+      <p class="asof">
+        <span data-lang="ko">2026.12.10 공개 상태 확인 기준</span>
+        <span data-lang="en" data-nosnippet>Public listings checked December 10, 2026</span>
+      </p>
+    </div>
+  </section>
+
   <section class="collab" id="collab">
     <div class="collab-inner">
       <div class="collab-panel">
@@ -1224,9 +1310,9 @@
           <span data-lang="ko">제작 문의하기</span>
           <span data-lang="en" data-nosnippet>Start a project</span>
         </a>
-        <a class="btn btn-ghost" href="#work">
-          <span data-lang="ko">제품 먼저 보기</span>
-          <span data-lang="en" data-nosnippet>See our products</span>
+        <a class="btn btn-ghost" href="#stores">
+          <span data-lang="ko">게임 먼저 보기</span>
+          <span data-lang="en" data-nosnippet>See our games</span>
         </a>
       </div>
       </div>
@@ -1236,9 +1322,9 @@
   <footer>
     <span>© <span id="year"></span> YT Lab</span>
     <div class="fnav">
-      <a href="#approach"><span data-lang="ko">방식</span><span data-lang="en" data-nosnippet>Approach</span></a>
+      <a href="#hit"><span data-lang="ko">대표작</span><span data-lang="en" data-nosnippet>Flagship</span></a>
+      <a href="#stores"><span data-lang="ko">게임</span><span data-lang="en" data-nosnippet>Games</span></a>
       <a href="#traction"><span data-lang="ko">성과</span><span data-lang="en" data-nosnippet>Traction</span></a>
-      <a href="#work"><span data-lang="ko">제품</span><span data-lang="en" data-nosnippet>Products</span></a>
       <a href="#collab"><span data-lang="ko">협업</span><span data-lang="en" data-nosnippet>Hire us</span></a>
       <a href="https://www.youtube.com/@VibeBuilderkr" target="_blank" rel="noopener">YouTube</a>
       <a href="mailto:contact@ytlab.site">contact@ytlab.site</a>
@@ -1352,7 +1438,7 @@
 
     // Reveal comes first so that a failure further down can never leave the page hidden.
     function revealAll() {
-      each(".reveal, .apps li, .wordmark, .split, .hero, .wall", function (el) {
+      each(".reveal, .apps li, .wordmark, .split, .hero, .stage", function (el) {
         el.classList.add("in", "ready");
         if (el._in) { var f = el._in; el._in = null; f(); }
       });
@@ -1814,98 +1900,89 @@
     });
 
     // ---- hero entrance: wait for the web font so the headline does not reflow mid-rise ----
-    var hero = document.querySelector(".hero"), h1 = document.querySelector("h1"), wall = document.getElementById("wall");
-    function heroIn() { hero.classList.add("ready"); h1.classList.add("in"); wall.classList.add("ready"); }
+    var hero = document.querySelector(".hero"), h1 = document.querySelector("h1"), stage = document.getElementById("stage");
+    function heroIn() { hero.classList.add("ready"); h1.classList.add("in"); stage.classList.add("ready"); }
     if (reduce || !document.fonts || !document.fonts.ready) heroIn();
     else Promise.race([document.fonts.ready, new Promise(function (r) { setTimeout(r, 600); })]).then(function () { requestAnimationFrame(heroIn); });
 
-    // ---- hero wall: every live product, drifting in six columns ----
-    var colAnims = [];
-    (function () {
-      var seen = {}, apps = [];
-      // store listings first: their icon is the one a product shared with Toss is known by
-      each("#stores .apps li, #work .apps li", function (li) {
-        if (seen[li.dataset.key]) return;
-        seen[li.dataset.key] = 1;
-        apps.push(li);
+    // ---- hero stage: the three career games, played on one phone ----
+    var games = [], stageTimers = [];
+    var STAGE_NAMES = { "soccer": ["축구선수 키우기", "Football Career Sim"], "baseball-career": ["야구선수 키우기", "Five Tool: Baseball Career Sim"], "rimrise": ["농구선수 키우기", "Rimrise: Basketball Career Sim"] };
+    each('#stores .apps li[data-app="soccer"], #stores .apps li[data-app="baseball-career"], #stores .apps li[data-app="rimrise"]', function (li) {
+      var d = APPS[li.dataset.app] || {}, ko = li.querySelector('.tag[data-lang="ko"]'), en = li.querySelector('.tag[data-lang="en"]');
+      var nm = STAGE_NAMES[li.dataset.app];
+      games.push({
+        li: li, nm: nm[0], nmEn: nm[1], icon: li.querySelector(".ic").getAttribute("src"),
+        shots: (d.shots || []).slice(0, 4), ko: ko ? ko.textContent : "", en: en ? en.textContent : ""
       });
-      if (!apps.length) return;
-      var tilt = document.createElement("div"), COLS = 6, PER = 8, DUR = [52, 64, 44, 70, 58, 48];
-      tilt.className = "wall-tilt";
-      for (var c = 0; c < COLS; c++) {
-        var col = document.createElement("div");
-        col.className = "wall-col";
-        col.style.setProperty("--dur", DUR[c] + "s");
-        for (var r = 0; r < PER * 2; r++) {      // the set twice, so the loop has no seam
-          var li = apps[(c * PER + (r % PER) * 3) % apps.length];
-          var cell = document.createElement("span"), img = new Image();
-          cell.className = "wi";
-          cell.style.setProperty("--i", (r % PER) + c * 2);
-          img.alt = "";
-          img.decoding = "async";
-          img.draggable = false;
-          img.src = li.querySelector(".ic").getAttribute("src");
-          img._li = li;
-          cell.appendChild(img);
-          col.appendChild(cell);
-        }
-        tilt.appendChild(col);
-      }
-      wall.appendChild(tilt);
-
-      // the mask fades the edges but does not stop clicks, so only the lit middle responds
-      function lit(e) {
-        var b = wall.getBoundingClientRect(), x = (e.clientX - b.left) / b.width, y = (e.clientY - b.top) / b.height;
-        return x > .12 && x < .9 && y > .12 && y < .88;
-      }
-      var tip = document.createElement("div"), hot = null, tipLoop = false;
-      tip.className = "walltip";
-      document.body.appendChild(tip);
-      function placeTip() {
-        if (!hot) { tipLoop = false; return; }
-        var b = hot.getBoundingClientRect();
-        tip.style.transform = "translate(" + Math.round(b.left + b.width / 2 - tip.offsetWidth / 2) + "px," + Math.round(b.top - tip.offsetHeight - 8) + "px)";
-        requestAnimationFrame(placeTip);
-      }
-      wall.addEventListener("pointerover", function (e) {
-        if (e.pointerType !== "mouse" || e.target.tagName !== "IMG" || !lit(e)) return;
-        hot = e.target;
-        tip.textContent = hot._li.querySelector(".nm").textContent;
-        tip.classList.add("on");
-        if (!tipLoop) { tipLoop = true; placeTip(); }
-      });
-      wall.addEventListener("pointerout", function (e) {
-        if (e.target === hot) { hot = null; tip.classList.remove("on"); }
-      });
-      wall.addEventListener("click", function (e) {
-        if (e.target.tagName === "IMG" && lit(e)) openAppModal(e.target._li, e.target);
-      });
-
-      if (!reduce && col.getAnimations) {
-        each(".wall-col", function (el) { colAnims = colAnims.concat(el.getAnimations()); }, wall);
-      }
-    })();
-
-    // The columns speed up with the scroll and slow to a crawl under the pointer.
-    var tiltEl = wall.firstChild, heroBand = document.querySelector("main");
-    var rate = 1, rateTo = 1, rateBase = 1, rateBusy = false;
-    function rateStep() {
-      rateTo += (rateBase - rateTo) * .06;
-      rate += (rateTo - rate) * .14;
-      if (Math.abs(rate - rateBase) < .01 && Math.abs(rateTo - rateBase) < .01) { rate = rateBase; rateBusy = false; }
-      colAnims.forEach(function (a) { a.updatePlaybackRate(rate); });
-      if (rateBusy) requestAnimationFrame(rateStep);
+    });
+    function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return "&#" + c.charCodeAt(0) + ";"; }); }
+    function sub(g) { return '<span class="tx-sub" data-lang="ko">' + esc(g.ko) + '</span><span class="tx-sub" data-lang="en" data-nosnippet>' + esc(g.en) + "</span>"; }
+    var stageSeen = true;
+    function every(ms, fn) {
+      var id = setInterval(function () { if (!document.hidden && stageSeen && !stage.classList.contains("hold")) fn(); }, ms);
+      stageTimers.push(id);
     }
-    function rateKick() { if (!rateBusy && colAnims.length) { rateBusy = true; requestAnimationFrame(rateStep); } }
-    wall.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") { rateBase = .15; rateKick(); } });
-    wall.addEventListener("pointerleave", function () { rateBase = 1; rateKick(); });
-    if (colAnims.length && "IntersectionObserver" in window) {
-      new IntersectionObserver(function (es) {
-        es.forEach(function (e) { colAnims.forEach(function (a) { if (e.isIntersecting) a.play(); else a.pause(); }); });
-      }).observe(wall);
+    stage.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") stage.classList.add("hold"); });
+    stage.addEventListener("pointerleave", function () { stage.classList.remove("hold"); });
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { stageSeen = es[0].isIntersecting; }).observe(stage);
+
+    function buildPhone() {
+      var PER = 3, STEP = 2600;
+      stage.className = "stage show ready";
+      stage.innerHTML = '<div class="glow" aria-hidden="true"><img alt="" /></div><div class="phone" role="button" tabindex="0"><div class="screen"><div class="reel"></div></div></div>' +
+        '<ol class="dock">' + games.map(function (g, i) {
+          return '<li><button type="button" data-i="' + i + '" aria-label="' + esc(g.nm) + '"><img alt="" src="' + esc(g.icon) + '" /><span class="dk-tx"><b><span data-lang="ko">' + esc(g.nm) + '</span><span data-lang="en" data-nosnippet>' + esc(g.nmEn) + "</span></b>" + sub(g) + '</span><i class="dk-bar"></i></button></li>';
+        }).join("") + "</ol>";
+      var reel = stage.querySelector(".reel"), glow = stage.querySelector(".glow img"), btns = stage.querySelectorAll(".dock button");
+      var gi = 0, k = 0;
+      function show(i) {
+        gi = i;
+        k = 0;
+        var g = games[i], list = g.shots.slice(0, PER);
+        reel.classList.add("swap");
+        setTimeout(function () {
+          reel.style.transition = "none";
+          reel.style.transform = "none";
+          reel.innerHTML = list.map(function (u) { return '<img alt="" src="' + esc(u) + '" />'; }).join("");
+          void reel.offsetWidth;
+          reel.style.transition = "";
+          reel.classList.remove("swap");
+        }, reel.children.length ? 250 : 0);
+        glow.src = g.icon;
+        Array.prototype.forEach.call(btns, function (b, j) {
+          b.classList.remove("on");
+          if (j === i) { b.style.setProperty("--dur", (reduce ? 0 : list.length * STEP) + "ms"); void b.offsetWidth; b.classList.add("on"); }
+        });
+      }
+      function tick() {
+        if (k + 1 < reel.children.length) { k++; reel.style.transform = "translateX(" + -k * 100 + "%)"; }
+        else show((gi + 1) % games.length);
+      }
+      function run() {
+        stageTimers.forEach(clearInterval);
+        stageTimers = [];
+        if (!reduce) every(STEP, tick);
+      }
+      show(0);
+      run();
+      stage.onclick = function (e) {
+        var b = e.target.closest(".dock button");
+        if (b) { show(+b.dataset.i); run(); return; }
+        if (e.target.closest(".phone")) openAppModal(games[gi].li, btns[gi].querySelector("img"));
+      };
     }
 
-    // ---- scroll: progress hairline, bar border, wall parallax ----
+    function buildStage() {
+      stageTimers.forEach(clearInterval);
+      stageTimers = [];
+      if (!games.length) return;
+      buildPhone();
+      if (!hero.classList.contains("ready")) stage.classList.remove("ready");
+    }
+    buildStage();
+
+    // ---- scroll: progress hairline, bar border ----
     var bar = document.querySelector(".topbar"), prog = document.getElementById("progress");
     var lastY = window.scrollY, lastT = performance.now(), ticking = false;
     function onFrame() {
@@ -1914,37 +1991,11 @@
       prog.style.transform = "scaleX(" + (max > 0 ? clamp(y / max, 0, 1) : 0).toFixed(4) + ")";
       bar.classList.toggle("stuck", y > 8);
       if (max > 0 && y >= max - 2) revealAll();      // nothing may stay hidden at the end of the page
-      if (!reduce && tiltEl && y < heroBand.offsetHeight + 200) {
-        tiltEl.style.setProperty("--sy", (y * -.22).toFixed(1) + "px");
-        var v = Math.abs(y - lastY) / Math.max(16, now - lastT);      // px per ms
-        rateTo = Math.max(rateTo, Math.min(1 + v * 4, 9));
-        rateKick();
-      }
       lastY = y;
       lastT = now;
     }
     window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(onFrame); } }, { passive: true });
     onFrame();
-
-    if (finePointer && !reduce && tiltEl) {
-      var px = 0, py = 0, pBusy = false;
-      heroBand.addEventListener("pointermove", function (e) {
-        var b = heroBand.getBoundingClientRect();
-        px = (e.clientX - b.left) / b.width - .5;
-        py = (e.clientY - b.top) / b.height - .5;
-        if (pBusy) return;
-        pBusy = true;
-        requestAnimationFrame(function () {
-          pBusy = false;
-          tiltEl.style.setProperty("--ry", (px * 7).toFixed(2) + "deg");
-          tiltEl.style.setProperty("--rx", (py * -5).toFixed(2) + "deg");
-        });
-      });
-      heroBand.addEventListener("pointerleave", function () {
-        tiltEl.style.setProperty("--ry", "0deg");
-        tiltEl.style.setProperty("--rx", "0deg");
-      });
-    }
 
     // ---- graph paper: a dot sheet with one crest of light crossing it ----
     function dotGrid(cv) {
@@ -2013,11 +2064,10 @@
       el.appendChild(sr);
       el.appendChild(vis);
     }
-    var statsEl = document.querySelector(".stats");
-    if (statsEl && !reduce) {
+    if (!reduce) each(".stats", function (statsEl) {
       each(".stat .num", odometer, statsEl);
       statsEl._in = function () { each(".od > span", function (s) { s.style.transform = s._to; }, statsEl); };
-    }
+    });
 
     // ---- cumulative downloads: both lines draw across, their totals ride the tips ----
     var DL = { ios: { from: "2026-06-15", d: [2,0,0,9,3,2,2,3,3,0,0,0,0,1,1,7,11,12,14,11,9,8,8,8,6,7,6,2,6,9,4,5,8,6,5,5,7,5,6,4,5,4,12,9,17,11,12,20,13,9,13,15,15,13,19,19,22,13,19,11,15,19,21,21,19,15,7,14,17,13,18,14,19,17,9,22,26,17,12,14,36,26,31,32,35,31,27,16,19,15,23,21,20,19,20,17,10,13,34,41,57,120,169,166,166,125,125,138,133,186,234,246,230,224,215,232,319,745,574,441,436,442,497,476,542,686,492,485,483,592,593,594,879,982,1272,1257,1228,1137,1398,1299,1135,1313,1168,1208,1111,1692,1287,1034,917,886,919,866,1136,1030,861,806,635,544,553,568,637,473,484,516,489,529,660,604,471,589,656,619,614,758,734,606,726] }, play: { from: "2026-05-01", d: [0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,2,0,0,0,0,0,1,3,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,3,0,0,0,1,0,2,1,0,1,2,0,0,2,1,1,3,0,0,0,0,1,2,4,2,7,4,2,2,2,2,1,3,1,5,4,2,3,3,3,4,6,2,1,6,1,0,3,22,14,19,15,11,14,18,16,21,41,41,57,21,43,46,70,78,46,44,53,92,77,88,95,76,47,61,70,79,97,103,102,103,105,115,121,131,155,156,142,133,148,167,180,158,187,166,175,211,344,402,413,436,441,439,481,478,569,603,502,423,501,456,433,516,542,520,588,742,672,639,880,700,645,604,791,821,701,706,714,597,568,595,585,634,698,828,668,633,605,541,634,712,730] } };
@@ -2213,7 +2263,7 @@
         es.forEach(function (e) {
           if (!e.isIntersecting) return;
           each(".navlinks a.on", function (a) { a.classList.remove("on"); });
-          var a = navLinks[e.target.id === "stores" ? "work" : e.target.id];
+          var a = navLinks[e.target.id];
           if (a) a.classList.add("on");
         });
       }, { rootMargin: "-45% 0px -50% 0px" });
