@@ -32,7 +32,7 @@ supportForm.addEventListener("submit", async event => {
   data.type = typeField.selectedOptions[0].textContent.trim();
   data.email = data.email.trim();
   data.message = message;
-  data._subject = "YTLab Games 문의 - " + data.game + " / " + data.type;
+  data._subject = "YT Lab 문의 - " + data.game + " / " + data.type;
 
   successNotice.hidden = true;
   errorNotice.hidden = true;

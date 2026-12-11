@@ -5,7 +5,7 @@ const sortButtons = Array.from(sortControls?.querySelectorAll("[data-sort]") ?? 
 const recommendedGames = Array.from(gameList?.children ?? []);
 let gameOrder = "recommended";
 const titleKo = document.title;
-const titleEn = document.documentElement.dataset.titleEn ?? "YTLab Games | Mobile indie game studio";
+const titleEn = document.documentElement.dataset.titleEn ?? "YT Lab | Mobile indie game studio";
 const localizedLinks = Array.from(document.querySelectorAll("[data-href-en]"), link => ({
   link,
   ko: link.getAttribute("href"),
