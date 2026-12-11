@@ -53,6 +53,14 @@
       document.getElementById('t').textContent = 'Football Career';
       document.getElementById('d').textContent = 'Debut to retirement - your own football career.';
     }
+    // ?s= says which shared picture or line sent them (card, share, award,
+    // cup, recap). Play hands it to the app as the install referrer; the app
+    // logs it as install_source other|share|app|<s>.
+    var from = (/[?&]s=([a-z0-9_-]{1,20})(?:&|$)/.exec(location.search) || [])[1];
+    if (from) {
+      document.getElementById('android').href +=
+        '&referrer=' + encodeURIComponent('utm_source=share&utm_medium=app&utm_campaign=' + from);
+    }
     if (ios) location.replace(document.getElementById('ios').href);
     else if (android) location.replace(document.getElementById('android').href);
   })();
