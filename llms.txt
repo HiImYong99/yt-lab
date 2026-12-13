@@ -10,7 +10,7 @@ English: Football Career Sim: Be a Pro / Football Career Sim.
 繁體中文: 綠茵人生：足球員養成模擬 / 綠茵人生.
 
 Develop a youth football player from age seventeen through retirement.
-Choose Growth Cards to shape the player's development and career.
+Choose Growth Cards to shape the player's development and career; the whole card set changes every two weeks.
 Progress through matches, transfers, contract renewals and national-team opportunities.
 Retired players become the squad of your club in the Weekly League, a separate online mode with promotion and relegation.
 A free browser trial covers the first five seasons of the same game.

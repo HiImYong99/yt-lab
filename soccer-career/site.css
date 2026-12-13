@@ -139,11 +139,6 @@ ul.plain li + li { margin-top: 6px; }
 .updated { font-size: 14px; color: var(--mid); }
 
 /* Next-page links */
-.more { display: grid; gap: 14px; margin: 24px 0 0; }
-.more a { display: block; padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; color: var(--text); text-decoration: none; }
-.more a span { display: block; font-size: 15px; color: var(--mid); margin-top: 4px; }
-.more a:hover { border-color: var(--amber); }
-@media (min-width: 860px) { .more { grid-template-columns: 1fr 1fr; } }
 
 /* Footer */
 footer { border-top: 1px solid var(--line); padding: 36px 0 120px; font-size: 14px; color: var(--mid); }

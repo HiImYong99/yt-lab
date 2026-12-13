@@ -34,7 +34,7 @@ const base = process.env.SITE_URL || 'http://127.0.0.1:8765';
         assert.equal(await page.locator('.demo-confirm').textContent(), strings['demo.confirm']);
         await page.locator('.demo-confirm').click();
         await page.locator('#demo.paid').waitFor();
-        assert.equal(await page.locator('.payout .got').textContent(), data.ui['gc.reward.got'].replace('{0}', data.ui['gc.epic']));
+        assert.equal(await page.locator('.payout .got').textContent(), data.ui['gc.reward.got'].replace('{0}', data.ui['gc.' + data.firstRarity]));
         assert.equal(await page.locator('.ovr .to').textContent(), String(data.cards[data.firstHand[0]].ovr[1]));
         assert.equal(await page.locator('.acts .go').getAttribute('href'), '#get');
         await page.locator('.again').click();
