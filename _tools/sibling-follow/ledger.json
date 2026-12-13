@@ -20,6 +20,11 @@
       "basketball-career": "skip: weekend cups are football league only (siblings have no league)",
       "baseball-career": "skip: weekend cups are football league only (siblings have no league)",
       "sack-race": "skip: weekend cups are football league only (siblings have no league)"
+    },
+    "result-season-1795996800000": {
+      "basketball-career": "skip: football season podium from football data; a sibling podium notice needs its own pipeline (port on owner request)",
+      "baseball-career": "skip: football season podium from football data; a sibling podium notice needs its own pipeline (port on owner request)",
+      "sack-race": "skip: football season podium from football data; a sibling podium notice needs its own pipeline (port on owner request)"
     }
   }
 }
