@@ -1,5 +1,97 @@
 [
   {
+    "id": "2026-12-14-christmas-open",
+    "date": "2026-12-14",
+    "title": "크리스마스 이벤트 시작 — 첫 접속 선물 받기",
+    "body": "- 크리스마스 이벤트가 시작됐어요. 기간: 12월 14일(월) ~ 12월 27일(일), 한국 시간\n- 이벤트 기간에 처음 들어오면 골드 500과 리롤권 20장을 선물함으로 드려요.\n- 14일 동안 들어온 날마다 그날의 출석 선물을 받아요. 12월 25일(금)엔 눈꽃 윙어와 크리스마스 카드를 드리고, 그날을 놓쳐도 이벤트 기간 안에 들어오면 받아요.\n- 이벤트 상점과 은퇴 보상은 이벤트 창에서 볼 수 있어요. 이벤트 창은 2.7.6 이상 버전에서 제대로 보여요.\n- 12월 28일부터는 새해 이벤트가 이어져요.",
+    "important": true,
+    "category": "event",
+    "period": {
+      "start": "2026-12-14T00:00:00+09:00",
+      "end": "2026-12-27T23:59:59+09:00"
+    },
+    "summary": "12월 27일까지 크리스마스 이벤트. 처음 들어오면 골드 500·리롤권 20, 12월 25일엔 눈꽃 윙어와 크리스마스 카드를 드려요.",
+    "translations": {
+      "ko": {
+        "title": "크리스마스 이벤트 시작 — 첫 접속 선물 받기",
+        "body": "- 크리스마스 이벤트가 시작됐어요. 기간: 12월 14일(월) ~ 12월 27일(일), 한국 시간\n- 이벤트 기간에 처음 들어오면 골드 500과 리롤권 20장을 선물함으로 드려요.\n- 14일 동안 들어온 날마다 그날의 출석 선물을 받아요. 12월 25일(금)엔 눈꽃 윙어와 크리스마스 카드를 드리고, 그날을 놓쳐도 이벤트 기간 안에 들어오면 받아요.\n- 이벤트 상점과 은퇴 보상은 이벤트 창에서 볼 수 있어요. 이벤트 창은 2.7.6 이상 버전에서 제대로 보여요.\n- 12월 28일부터는 새해 이벤트가 이어져요.",
+        "summary": "12월 27일까지 크리스마스 이벤트. 처음 들어오면 골드 500·리롤권 20, 12월 25일엔 눈꽃 윙어와 크리스마스 카드를 드려요."
+      },
+      "en": {
+        "title": "The Christmas event is on — claim your welcome gift",
+        "body": "- The Christmas event has started. Dec 14 (Mon) – Dec 27 (Sun), Korea time.\n- Your first visit during the event sends 500 gold and 20 rerolls to your gift box.\n- For 14 days, each day you log in brings that day's gift. On Fri, Dec 25 you get the Snowflake Winger and the Christmas card, and they are still yours if you come in later during the event.\n- The event shop and retirement reward are in the event window, which shows properly on version 2.7.6 or later.\n- The New Year event follows from Dec 28.",
+        "summary": "Christmas event until Dec 27. Your first visit brings 500 gold and 20 rerolls, and Dec 25 brings the Snowflake Winger and the Christmas card."
+      },
+      "ja": {
+        "title": "クリスマスイベント開始 — 初回ログインプレゼント",
+        "body": "- クリスマスイベントが始まりました。期間：12月14日（月）〜12月27日（日）、韓国時間\n- イベント期間中に初めてログインすると、500ゴールドとリロール20枚をプレゼントボックスにお届けします。\n- 14日間、ログインした日ごとにその日のログインプレゼントを受け取れます。12月25日（金）は雪の結晶ウイングとクリスマスカード。当日を逃しても、イベント期間中にログインすれば受け取れます。\n- イベントショップと引退報酬はイベント画面で確認できます。イベント画面はバージョン2.7.6以上で正しく表示されます。\n- 12月28日からは新年イベントが続きます。",
+        "summary": "12月27日までクリスマスイベント開催。初回ログインで500ゴールドとリロール20枚、12月25日には雪の結晶ウイングとクリスマスカードをプレゼント。"
+      },
+      "zh": {
+        "title": "圣诞活动开始 — 领取首次登录礼物",
+        "body": "- 圣诞活动已开始。时间：12月14日（周一）至12月27日（周日），韩国时间\n- 活动期间首次登录，即可在礼物箱领取500金币和20张重掷券。\n- 14天内，每天登录都能领取当天的签到礼物。12月25日（周五）送雪花边锋和圣诞卡牌，错过当天也可在活动期间登录领取。\n- 活动商店和退役奖励可在活动窗口查看。活动窗口需2.7.6及以上版本才能正常显示。\n- 12月28日起将接续新年活动。",
+        "summary": "圣诞活动持续到12月27日。首次登录送500金币和20张重掷券，12月25日送雪花边锋和圣诞卡牌。"
+      },
+      "es": {
+        "title": "Empieza el evento de Navidad: recoge tu regalo de bienvenida",
+        "body": "- Ha empezado el evento de Navidad. Del 14 de diciembre (lun) al 27 de diciembre (dom), hora de Corea.\n- Tu primera visita durante el evento envía 500 de oro y 20 tiradas a tu buzón de regalos.\n- Durante 14 días, cada día que entres recibes el regalo de ese día. El viernes 25 de diciembre llegan la Extrema copo de nieve y la carta de Navidad, y siguen siendo tuyas si entras más tarde durante el evento.\n- La tienda del evento y la recompensa por retiro están en la ventana del evento, que se ve bien desde la versión 2.7.6.\n- Desde el 28 de diciembre sigue el evento de Año Nuevo.",
+        "summary": "Evento de Navidad hasta el 27 de diciembre. Tu primera visita trae 500 de oro y 20 tiradas, y el 25 de diciembre llegan la Extrema copo de nieve y la carta de Navidad."
+      },
+      "pt": {
+        "title": "Começou o evento de Natal: pegue seu presente de boas-vindas",
+        "body": "- O evento de Natal começou. De 14 de dezembro (seg) a 27 de dezembro (dom), horário da Coreia.\n- Na sua primeira visita durante o evento, 500 de ouro e 20 rolagens vão para a sua caixa de presentes.\n- Durante 14 dias, cada dia em que você entra rende o presente daquele dia. Na sexta, 25 de dezembro, chegam a Ponta floco de neve e a carta de Natal, e elas continuam sendo suas se você entrar depois, ainda durante o evento.\n- A loja do evento e a recompensa de aposentadoria ficam na janela do evento, que aparece corretamente a partir da versão 2.7.6.\n- A partir de 28 de dezembro começa o evento de Ano-Novo.",
+        "summary": "Evento de Natal até 27 de dezembro. Sua primeira visita rende 500 de ouro e 20 rolagens, e em 25 de dezembro chegam a Ponta floco de neve e a carta de Natal."
+      },
+      "fr": {
+        "title": "L’événement de Noël commence : récupérez votre cadeau de bienvenue",
+        "body": "- L’événement de Noël a commencé. Du 14 décembre (lun.) au 27 décembre (dim.), heure de Corée.\n- Lors de votre première visite pendant l’événement, 500 or et 20 tirages arrivent dans votre boîte à cadeaux.\n- Pendant 14 jours, chaque jour de connexion rapporte le cadeau du jour. Le vendredi 25 décembre : l’Ailière flocon de neige et la carte de Noël, que vous recevez aussi si vous venez plus tard pendant l’événement.\n- La boutique et la récompense de retraite se trouvent dans la fenêtre de l’événement, qui s’affiche correctement à partir de la version 2.7.6.\n- L’événement du Nouvel An prend le relais dès le 28 décembre.",
+        "summary": "Événement de Noël jusqu’au 27 décembre. Votre première visite rapporte 500 or et 20 tirages, et le 25 décembre arrivent l’Ailière flocon de neige et la carte de Noël."
+      },
+      "de": {
+        "title": "Das Weihnachtsevent beginnt: Hol dir dein Willkommensgeschenk",
+        "body": "- Das Weihnachtsevent hat begonnen. 14. Dezember (Mo) bis 27. Dezember (So), koreanische Zeit.\n- Bei deinem ersten Besuch im Event landen 500 Gold und 20 Neuwürfe in deiner Geschenkbox.\n- 14 Tage lang bringt jeder Tag, an dem du spielst, das Geschenk des Tages. Am Freitag, 25. Dezember, gibt es die Schneeflocken-Flügelspielerin und die Weihnachtskarte. Sie gehören dir auch, wenn du erst später im Event vorbeischaust.\n- Eventshop und Ruhestandsbelohnung findest du im Eventfenster. Es wird ab Version 2.7.6 richtig angezeigt.\n- Ab 28. Dezember folgt das Neujahrsevent.",
+        "summary": "Weihnachtsevent bis 27. Dezember. Dein erster Besuch bringt 500 Gold und 20 Neuwürfe, am 25. Dezember gibt es die Schneeflocken-Flügelspielerin und die Weihnachtskarte."
+      },
+      "it": {
+        "title": "Inizia l’evento di Natale: ritira il regalo di benvenuto",
+        "body": "- L’evento di Natale è iniziato. Dal 14 dicembre (lun) al 27 dicembre (dom), ora coreana.\n- Al primo accesso durante l’evento ricevi 500 oro e 20 rilanci nella scatola dei regali.\n- Per 14 giorni, ogni giorno in cui entri ricevi il regalo del giorno. Venerdì 25 dicembre arrivano l’Esterna fiocco di neve e la carta di Natale, e restano tue anche se entri più tardi durante l’evento.\n- Il negozio dell’evento e il premio per il ritiro sono nella finestra dell’evento, che si vede correttamente dalla versione 2.7.6.\n- Dal 28 dicembre segue l’evento di Capodanno.",
+        "summary": "Evento di Natale fino al 27 dicembre. Il primo accesso porta 500 oro e 20 rilanci, e il 25 dicembre arrivano l’Esterna fiocco di neve e la carta di Natale."
+      },
+      "tr": {
+        "title": "Noel etkinliği başladı: hoş geldin hediyeni al",
+        "body": "- Noel etkinliği başladı. 14 Aralık (Pzt) – 27 Aralık (Paz), Kore saati.\n- Etkinlik boyunca ilk girişinde 500 altın ve 20 zar hediye kutuna gelir.\n- 14 gün boyunca giriş yaptığın her gün o günün hediyesini alırsın. 25 Aralık Cuma günü Kar tanesi kanat ve Noel kartı gelir; o günü kaçırsan da etkinlik bitmeden girersen alırsın.\n- Etkinlik mağazası ve emeklilik ödülü etkinlik penceresinde. Pencere 2.7.6 ve üzeri sürümlerde düzgün görünür.\n- 28 Aralık'tan itibaren Yılbaşı etkinliği başlıyor.",
+        "summary": "Noel etkinliği 27 Aralık'a kadar. İlk girişinde 500 altın ve 20 zar, 25 Aralık'ta Kar tanesi kanat ve Noel kartı seni bekliyor."
+      },
+      "id": {
+        "title": "Event Natal dimulai: ambil hadiah sambutanmu",
+        "body": "- Event Natal sudah dimulai. 14 Desember (Sen) – 27 Desember (Min), waktu Korea.\n- Saat pertama kali masuk selama event, 500 emas dan 20 undian dikirim ke kotak hadiahmu.\n- Selama 14 hari, setiap hari kamu masuk, kamu mendapat hadiah hari itu. Pada Jumat, 25 Desember, ada Pemain sayap kepingan salju dan kartu Natal, dan tetap bisa kamu ambil jika masuk lebih lambat selama event.\n- Toko event dan hadiah pensiun ada di jendela event, yang tampil dengan benar di versi 2.7.6 ke atas.\n- Mulai 28 Desember, event Tahun Baru menyusul.",
+        "summary": "Event Natal sampai 27 Desember. Kunjungan pertamamu memberi 500 emas dan 20 undian, dan pada 25 Desember ada Pemain sayap kepingan salju serta kartu Natal."
+      },
+      "ar": {
+        "title": "بدأت فعالية الكريسماس: استلم هدية الترحيب",
+        "body": "- بدأت فعالية الكريسماس. من 14 ديسمبر (الاثنين) إلى 27 ديسمبر (الأحد) بتوقيت كوريا.\n- عند أول دخول خلال الفعالية تصل 500 ذهب و20 إعادة سحب إلى صندوق الهدايا.\n- لمدة 14 يومًا، تحصل في كل يوم تدخل فيه على هدية ذلك اليوم. يوم الجمعة 25 ديسمبر تحصل على جناح ندفة الثلج وبطاقة الكريسماس، وتبقى لك إن دخلت لاحقًا خلال الفعالية.\n- متجر الفعالية ومكافأة الاعتزال في نافذة الفعالية، وتظهر بشكل صحيح في الإصدار 2.7.6 أو أحدث.\n- تبدأ فعالية رأس السنة من 28 ديسمبر.",
+        "summary": "فعالية الكريسماس حتى 27 ديسمبر. أول دخول يمنحك 500 ذهب و20 إعادة سحب، وفي 25 ديسمبر تحصل على جناح ندفة الثلج وبطاقة الكريسماس."
+      }
+    },
+    "cta": {
+      "route": "event",
+      "label": {
+        "ko": "이벤트 열기",
+        "en": "Open event",
+        "ja": "イベントを開く",
+        "zh": "打开活动",
+        "es": "Abrir evento",
+        "pt": "Abrir evento",
+        "fr": "Ouvrir l’événement",
+        "de": "Event öffnen",
+        "it": "Apri evento",
+        "tr": "Etkinliği aç",
+        "id": "Buka event",
+        "ar": "فتح الفعالية"
+      }
+    }
+  },
+  {
     "id": "result-season-1795996800000",
     "date": "2026-12-13",
     "title": "시즌 9 레거시 1위, IM QUIT THISGAME",
