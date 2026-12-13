@@ -1,5 +1,107 @@
 [
   {
+    "id": "result-cup-2026-12-07",
+    "date": "2026-12-13",
+    "title": "시즌 10 골드 컵 우승, 금융FC",
+    "body": "이번 주 골드 컵 우승은 **금융FC**! 결승에서 점민에 2 : 0로 이겼어요. 첫 골드 컵 우승이에요.\n\n## 골드 컵\n- 우승 **금융FC** (구단주 초이) — 자금 5,000, 칭호 '골드 컵 챔피언', 골드 컵 엠블럼\n- 준우승 **점민** — 자금 2,500\n\n## 실버 컵\n- 우승 **꼼틀 FC** (구단주 꼼틀보이) — 자금 2,500, 실버 컵 배지\n- 준우승 **Talla** (구단주 pp124) — 자금 1,250\n\n브론즈 컵은 97개 대회가 열렸어요. 각 대회 우승 클럽에는 자금 1,250, 준우승 클럽에는 625가 지급됐어요.\n\n> 보상은 선물함에서 받을 수 있어요.",
+    "important": false,
+    "category": "result",
+    "summary": "결승 2 : 0 점민 · 실버 컵 우승 꼼틀 FC",
+    "content": "이번 주 골드 컵 우승은 **금융FC**! 결승에서 점민에 2 : 0로 이겼어요. 첫 골드 컵 우승이에요.\n\n## 골드 컵\n- 우승 **금융FC** (구단주 초이) — 자금 5,000, 칭호 '골드 컵 챔피언', 골드 컵 엠블럼\n- 준우승 **점민** — 자금 2,500\n\n## 실버 컵\n- 우승 **꼼틀 FC** (구단주 꼼틀보이) — 자금 2,500, 실버 컵 배지\n- 준우승 **Talla** (구단주 pp124) — 자금 1,250\n\n브론즈 컵은 97개 대회가 열렸어요. 각 대회 우승 클럽에는 자금 1,250, 준우승 클럽에는 625가 지급됐어요.\n\n> 보상은 선물함에서 받을 수 있어요.",
+    "banner": "/notice-art/results/cup-2026-12-07.png",
+    "hero": "/notice-art/results/cup-2026-12-07-hero.png",
+    "heroRatio": 1.432,
+    "result": {
+      "kind": "cup",
+      "season": 10,
+      "week": "2026-12-07",
+      "bronzeCups": 97,
+      "bronzePay": [
+        1250,
+        625
+      ],
+      "groups": [
+        {
+          "tier": "gold",
+          "score": [
+            2,
+            0
+          ],
+          "extraTime": false,
+          "pens": null,
+          "places": [
+            {
+              "place": 1,
+              "club": "금융FC",
+              "owner": "초이",
+              "avatar": "pr_char_crown",
+              "funds": 5000,
+              "items": [
+                "title.league.goldCupChampion",
+                "crest.41"
+              ],
+              "wins": 1
+            },
+            {
+              "place": 2,
+              "club": "점민",
+              "owner": "점민",
+              "avatar": "freestyler",
+              "funds": 2500,
+              "items": [],
+              "wins": 0
+            }
+          ]
+        },
+        {
+          "tier": "silver",
+          "score": [
+            2,
+            1
+          ],
+          "extraTime": false,
+          "pens": null,
+          "places": [
+            {
+              "place": 1,
+              "club": "꼼틀 FC",
+              "owner": "꼼틀보이",
+              "avatar": "pixel_01",
+              "funds": 2500,
+              "items": [
+                "silverCupBadge"
+              ],
+              "wins": 1
+            },
+            {
+              "place": 2,
+              "club": "Talla",
+              "owner": "pp124",
+              "avatar": "pixel_13",
+              "funds": 1250,
+              "items": [],
+              "wins": 0
+            }
+          ]
+        }
+      ]
+    },
+    "translations": {
+      "ko": {
+        "title": "시즌 10 골드 컵 우승, 금융FC",
+        "body": "이번 주 골드 컵 우승은 **금융FC**! 결승에서 점민에 2 : 0로 이겼어요. 첫 골드 컵 우승이에요.\n\n## 골드 컵\n- 우승 **금융FC** (구단주 초이) — 자금 5,000, 칭호 '골드 컵 챔피언', 골드 컵 엠블럼\n- 준우승 **점민** — 자금 2,500\n\n## 실버 컵\n- 우승 **꼼틀 FC** (구단주 꼼틀보이) — 자금 2,500, 실버 컵 배지\n- 준우승 **Talla** (구단주 pp124) — 자금 1,250\n\n브론즈 컵은 97개 대회가 열렸어요. 각 대회 우승 클럽에는 자금 1,250, 준우승 클럽에는 625가 지급됐어요.\n\n> 보상은 선물함에서 받을 수 있어요.",
+        "summary": "결승 2 : 0 점민 · 실버 컵 우승 꼼틀 FC",
+        "content": "이번 주 골드 컵 우승은 **금융FC**! 결승에서 점민에 2 : 0로 이겼어요. 첫 골드 컵 우승이에요.\n\n## 골드 컵\n- 우승 **금융FC** (구단주 초이) — 자금 5,000, 칭호 '골드 컵 챔피언', 골드 컵 엠블럼\n- 준우승 **점민** — 자금 2,500\n\n## 실버 컵\n- 우승 **꼼틀 FC** (구단주 꼼틀보이) — 자금 2,500, 실버 컵 배지\n- 준우승 **Talla** (구단주 pp124) — 자금 1,250\n\n브론즈 컵은 97개 대회가 열렸어요. 각 대회 우승 클럽에는 자금 1,250, 준우승 클럽에는 625가 지급됐어요.\n\n> 보상은 선물함에서 받을 수 있어요."
+      },
+      "en": {
+        "title": "Season 10 Gold Cup won by 금융FC",
+        "body": "This week's Gold Cup goes to **금융FC**, who beat 점민 2–0 in the final: their first Gold Cup.\n\n## Gold Cup\n- Winner **금융FC** (owner 초이): 5,000 funds, title 'Gold Cup Champion', Gold Cup crest\n- Runner-up **점민**: 2,500 funds\n\n## Silver Cup\n- Winner **꼼틀 FC** (owner 꼼틀보이): 2,500 funds, Silver Cup Badge\n- Runner-up **Talla** (owner pp124): 1,250 funds\n\n97 Bronze Cups were played too: each winner got 1,250 funds and each runner-up 625.\n\n> Rewards are waiting in your gift box.",
+        "summary": "Final 2–0 vs 점민 · Silver Cup: 꼼틀 FC",
+        "content": "This week's Gold Cup goes to **금융FC**, who beat 점민 2–0 in the final: their first Gold Cup.\n\n## Gold Cup\n- Winner **금융FC** (owner 초이): 5,000 funds, title 'Gold Cup Champion', Gold Cup crest\n- Runner-up **점민**: 2,500 funds\n\n## Silver Cup\n- Winner **꼼틀 FC** (owner 꼼틀보이): 2,500 funds, Silver Cup Badge\n- Runner-up **Talla** (owner pp124): 1,250 funds\n\n97 Bronze Cups were played too: each winner got 1,250 funds and each runner-up 625.\n\n> Rewards are waiting in your gift box."
+      }
+    }
+  },
+  {
     "id": "2026-12-09-race-tiebreak",
     "date": "2026-12-09",
     "title": "기록 레이스 동점 순위 규칙을 적용했습니다",
