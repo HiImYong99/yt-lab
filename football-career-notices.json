@@ -1,5 +1,96 @@
 [
   {
+    "id": "result-season-1796601600000",
+    "date": "2026-12-14",
+    "title": "시즌 10 레거시 1위, 김2노",
+    "body": "시즌 10 레거시 랭킹이 확정됐어요. 4,842명이 참가했어요.\n\n## 포디움\n- 1위 **김2노** (선수 웨슬리 폰치스) 3,151점 — 골드 900, 티켓 10\n- 2위 **IM QUIT THISGAME** (선수 TOUCH THE SKY) 3,132점 — 골드 450, 티켓 6, 상위 10% 카드\n- 3위 **연어** (선수 훔멜츠) 3,116점 — 골드 270, 티켓 5, 시상대 단골 배지\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~485위) — 골드 80, 티켓 2\n- 상위 30% (486~1,453위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요.",
+    "important": false,
+    "category": "result",
+    "summary": "2위 IM QUIT THISGAME · 3위 연어",
+    "content": "시즌 10 레거시 랭킹이 확정됐어요. 4,842명이 참가했어요.\n\n## 포디움\n- 1위 **김2노** (선수 웨슬리 폰치스) 3,151점 — 골드 900, 티켓 10\n- 2위 **IM QUIT THISGAME** (선수 TOUCH THE SKY) 3,132점 — 골드 450, 티켓 6, 상위 10% 카드\n- 3위 **연어** (선수 훔멜츠) 3,116점 — 골드 270, 티켓 5, 시상대 단골 배지\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~485위) — 골드 80, 티켓 2\n- 상위 30% (486~1,453위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요.",
+    "banner": "/notice-art/results/season-1796601600000.png",
+    "hero": "/notice-art/results/season-1796601600000-hero.png",
+    "heroRatio": 1.778,
+    "result": {
+      "kind": "season",
+      "season": 10,
+      "participants": 4842,
+      "bands": [
+        {
+          "kind": "ranks",
+          "from": 4,
+          "to": 10,
+          "gold": 200,
+          "tickets": 5
+        },
+        {
+          "kind": "top10",
+          "from": 11,
+          "to": 485,
+          "gold": 80,
+          "tickets": 2
+        },
+        {
+          "kind": "top30",
+          "from": 486,
+          "to": 1453,
+          "gold": 0,
+          "tickets": 1
+        }
+      ],
+      "places": [
+        {
+          "rank": 1,
+          "name": "김2노",
+          "career": "웨슬리 폰치스",
+          "score": 3151,
+          "avatar": "diamondVip",
+          "gold": 900,
+          "tickets": 10,
+          "items": []
+        },
+        {
+          "rank": 2,
+          "name": "IM QUIT THISGAME",
+          "career": "TOUCH THE SKY",
+          "score": 3132,
+          "avatar": "seasonChampion",
+          "gold": 450,
+          "tickets": 6,
+          "items": [
+            "topTenCard"
+          ]
+        },
+        {
+          "rank": 3,
+          "name": "연어",
+          "career": "훔멜츠",
+          "score": 3116,
+          "avatar": "pr_char_crown",
+          "gold": 270,
+          "tickets": 5,
+          "items": [
+            "podiumBadge"
+          ]
+        }
+      ]
+    },
+    "translations": {
+      "ko": {
+        "title": "시즌 10 레거시 1위, 김2노",
+        "body": "시즌 10 레거시 랭킹이 확정됐어요. 4,842명이 참가했어요.\n\n## 포디움\n- 1위 **김2노** (선수 웨슬리 폰치스) 3,151점 — 골드 900, 티켓 10\n- 2위 **IM QUIT THISGAME** (선수 TOUCH THE SKY) 3,132점 — 골드 450, 티켓 6, 상위 10% 카드\n- 3위 **연어** (선수 훔멜츠) 3,116점 — 골드 270, 티켓 5, 시상대 단골 배지\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~485위) — 골드 80, 티켓 2\n- 상위 30% (486~1,453위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요.",
+        "summary": "2위 IM QUIT THISGAME · 3위 연어",
+        "content": "시즌 10 레거시 랭킹이 확정됐어요. 4,842명이 참가했어요.\n\n## 포디움\n- 1위 **김2노** (선수 웨슬리 폰치스) 3,151점 — 골드 900, 티켓 10\n- 2위 **IM QUIT THISGAME** (선수 TOUCH THE SKY) 3,132점 — 골드 450, 티켓 6, 상위 10% 카드\n- 3위 **연어** (선수 훔멜츠) 3,116점 — 골드 270, 티켓 5, 시상대 단골 배지\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~485위) — 골드 80, 티켓 2\n- 상위 30% (486~1,453위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요."
+      },
+      "en": {
+        "title": "Season 10 legacy #1: 김2노",
+        "body": "Season 10 legacy ranking is final. 4,842 players took part.\n\n## Podium\n- #1 **김2노** (player 웨슬리 폰치스), 3,151 pts: 900 gold, 10 tickets\n- #2 **IM QUIT THISGAME** (player TOUCH THE SKY), 3,132 pts: 450 gold, 6 tickets, Top 10% card\n- #3 **연어** (player 훔멜츠), 3,116 pts: 270 gold, 5 tickets, Podium Regular badge\n\n## Rank rewards\n- #4–10: 200 gold, 5 tickets\n- Top 10% (#11–485): 80 gold, 2 tickets\n- Top 30% (#486–1453): 1 ticket\n\n> Rewards are waiting in your gift box.",
+        "summary": "#2 IM QUIT THISGAME · #3 연어",
+        "content": "Season 10 legacy ranking is final. 4,842 players took part.\n\n## Podium\n- #1 **김2노** (player 웨슬리 폰치스), 3,151 pts: 900 gold, 10 tickets\n- #2 **IM QUIT THISGAME** (player TOUCH THE SKY), 3,132 pts: 450 gold, 6 tickets, Top 10% card\n- #3 **연어** (player 훔멜츠), 3,116 pts: 270 gold, 5 tickets, Podium Regular badge\n\n## Rank rewards\n- #4–10: 200 gold, 5 tickets\n- Top 10% (#11–485): 80 gold, 2 tickets\n- Top 30% (#486–1453): 1 ticket\n\n> Rewards are waiting in your gift box."
+      }
+    }
+  },
+  {
     "id": "2026-12-14-christmas-open",
     "date": "2026-12-14",
     "title": "크리스마스 이벤트 시작 — 첫 접속 선물 받기",
@@ -88,100 +179,6 @@
         "tr": "Etkinliği aç",
         "id": "Buka event",
         "ar": "فتح الفعالية"
-      }
-    }
-  },
-  {
-    "id": "result-season-1795996800000",
-    "date": "2026-12-13",
-    "title": "시즌 9 레거시 1위, IM QUIT THISGAME",
-    "body": "시즌 9 레거시 랭킹이 확정됐어요. 4,006명이 참가했어요.\n\n## 포디움\n- 1위 **IM QUIT THISGAME** (선수 CCLONE) 3,185점 — 골드 900, 티켓 10, 포디움 스타 캐릭터, 시즌 챔피언 캐릭터\n- 2위 **김2노** (선수 하파엘 테이셰이라) 3,177점 — 골드 450, 티켓 6, 시상대 단골 배지\n- 3위 **명문 오남고** (선수 하파엘 코르데이루) 3,152점 — 골드 270, 티켓 5, 포디움 스타 캐릭터\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~401위) — 골드 80, 티켓 2\n- 상위 30% (402~1,202위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요.",
-    "important": false,
-    "category": "result",
-    "summary": "2위 김2노 · 3위 명문 오남고",
-    "content": "시즌 9 레거시 랭킹이 확정됐어요. 4,006명이 참가했어요.\n\n## 포디움\n- 1위 **IM QUIT THISGAME** (선수 CCLONE) 3,185점 — 골드 900, 티켓 10, 포디움 스타 캐릭터, 시즌 챔피언 캐릭터\n- 2위 **김2노** (선수 하파엘 테이셰이라) 3,177점 — 골드 450, 티켓 6, 시상대 단골 배지\n- 3위 **명문 오남고** (선수 하파엘 코르데이루) 3,152점 — 골드 270, 티켓 5, 포디움 스타 캐릭터\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~401위) — 골드 80, 티켓 2\n- 상위 30% (402~1,202위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요.",
-    "banner": "/notice-art/results/season-1795996800000.png",
-    "hero": "/notice-art/results/season-1795996800000-hero.png",
-    "heroRatio": 1.778,
-    "result": {
-      "kind": "season",
-      "season": 9,
-      "participants": 4006,
-      "bands": [
-        {
-          "kind": "ranks",
-          "from": 4,
-          "to": 10,
-          "gold": 200,
-          "tickets": 5
-        },
-        {
-          "kind": "top10",
-          "from": 11,
-          "to": 401,
-          "gold": 80,
-          "tickets": 2
-        },
-        {
-          "kind": "top30",
-          "from": 402,
-          "to": 1202,
-          "gold": 0,
-          "tickets": 1
-        }
-      ],
-      "places": [
-        {
-          "rank": 1,
-          "name": "IM QUIT THISGAME",
-          "career": "CCLONE",
-          "score": 3185,
-          "avatar": "seasonChampion",
-          "gold": 900,
-          "tickets": 10,
-          "items": [
-            "podiumStar",
-            "seasonChampion"
-          ]
-        },
-        {
-          "rank": 2,
-          "name": "김2노",
-          "career": "하파엘 테이셰이라",
-          "score": 3177,
-          "avatar": "diamondVip",
-          "gold": 450,
-          "tickets": 6,
-          "items": [
-            "podiumBadge"
-          ]
-        },
-        {
-          "rank": 3,
-          "name": "명문 오남고",
-          "career": "하파엘 코르데이루",
-          "score": 3152,
-          "avatar": "podiumStar",
-          "gold": 270,
-          "tickets": 5,
-          "items": [
-            "podiumStar"
-          ]
-        }
-      ]
-    },
-    "translations": {
-      "ko": {
-        "title": "시즌 9 레거시 1위, IM QUIT THISGAME",
-        "body": "시즌 9 레거시 랭킹이 확정됐어요. 4,006명이 참가했어요.\n\n## 포디움\n- 1위 **IM QUIT THISGAME** (선수 CCLONE) 3,185점 — 골드 900, 티켓 10, 포디움 스타 캐릭터, 시즌 챔피언 캐릭터\n- 2위 **김2노** (선수 하파엘 테이셰이라) 3,177점 — 골드 450, 티켓 6, 시상대 단골 배지\n- 3위 **명문 오남고** (선수 하파엘 코르데이루) 3,152점 — 골드 270, 티켓 5, 포디움 스타 캐릭터\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~401위) — 골드 80, 티켓 2\n- 상위 30% (402~1,202위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요.",
-        "summary": "2위 김2노 · 3위 명문 오남고",
-        "content": "시즌 9 레거시 랭킹이 확정됐어요. 4,006명이 참가했어요.\n\n## 포디움\n- 1위 **IM QUIT THISGAME** (선수 CCLONE) 3,185점 — 골드 900, 티켓 10, 포디움 스타 캐릭터, 시즌 챔피언 캐릭터\n- 2위 **김2노** (선수 하파엘 테이셰이라) 3,177점 — 골드 450, 티켓 6, 시상대 단골 배지\n- 3위 **명문 오남고** (선수 하파엘 코르데이루) 3,152점 — 골드 270, 티켓 5, 포디움 스타 캐릭터\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~401위) — 골드 80, 티켓 2\n- 상위 30% (402~1,202위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요."
-      },
-      "en": {
-        "title": "Season 9 legacy #1: IM QUIT THISGAME",
-        "body": "Season 9 legacy ranking is final. 4,006 players took part.\n\n## Podium\n- #1 **IM QUIT THISGAME** (player CCLONE), 3,185 pts: 900 gold, 10 tickets, Podium Star character, Season Champion character\n- #2 **김2노** (player 하파엘 테이셰이라), 3,177 pts: 450 gold, 6 tickets, Podium Regular badge\n- #3 **명문 오남고** (player 하파엘 코르데이루), 3,152 pts: 270 gold, 5 tickets, Podium Star character\n\n## Rank rewards\n- #4–10: 200 gold, 5 tickets\n- Top 10% (#11–401): 80 gold, 2 tickets\n- Top 30% (#402–1202): 1 ticket\n\n> Rewards are waiting in your gift box.",
-        "summary": "#2 김2노 · #3 명문 오남고",
-        "content": "Season 9 legacy ranking is final. 4,006 players took part.\n\n## Podium\n- #1 **IM QUIT THISGAME** (player CCLONE), 3,185 pts: 900 gold, 10 tickets, Podium Star character, Season Champion character\n- #2 **김2노** (player 하파엘 테이셰이라), 3,177 pts: 450 gold, 6 tickets, Podium Regular badge\n- #3 **명문 오남고** (player 하파엘 코르데이루), 3,152 pts: 270 gold, 5 tickets, Podium Star character\n\n## Rank rewards\n- #4–10: 200 gold, 5 tickets\n- Top 10% (#11–401): 80 gold, 2 tickets\n- Top 30% (#402–1202): 1 ticket\n\n> Rewards are waiting in your gift box."
       }
     }
   },
