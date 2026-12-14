@@ -1,5 +1,98 @@
 [
   {
+    "id": "result-season-1796601600000",
+    "date": "2026-12-14",
+    "title": "시즌 10 레거시 1위, Al",
+    "body": "시즌 10 레거시 랭킹이 확정됐어요. 593명이 참가했어요.\n\n## 포디움\n- 1위 **Al** (선수 Trey Crenshaw) 3,385점 — 골드 900, 리롤 티켓 10, 시즌 챔피언 캐릭터, 엘리트 프레임\n- 2위 **Sønįnhø** (선수 Gabriel Fontes) 3,313점 — 골드 450, 리롤 티켓 6, 포디움 스타 캐릭터, 엘리트 에디션 카드\n- 3위 **theVagabond** (선수 Yanis Delacroix) 3,243점 — 골드 270, 리롤 티켓 5\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤 티켓 5\n- 상위 10% (11~60위) — 골드 80, 리롤 티켓 2\n- 상위 30% (61~178위) — 리롤 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요.",
+    "important": false,
+    "category": "result",
+    "summary": "2위 Sønįnhø · 3위 theVagabond",
+    "content": "시즌 10 레거시 랭킹이 확정됐어요. 593명이 참가했어요.\n\n## 포디움\n- 1위 **Al** (선수 Trey Crenshaw) 3,385점 — 골드 900, 리롤 티켓 10, 시즌 챔피언 캐릭터, 엘리트 프레임\n- 2위 **Sønįnhø** (선수 Gabriel Fontes) 3,313점 — 골드 450, 리롤 티켓 6, 포디움 스타 캐릭터, 엘리트 에디션 카드\n- 3위 **theVagabond** (선수 Yanis Delacroix) 3,243점 — 골드 270, 리롤 티켓 5\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤 티켓 5\n- 상위 10% (11~60위) — 골드 80, 리롤 티켓 2\n- 상위 30% (61~178위) — 리롤 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요.",
+    "banner": "/notice-art/results/basketball-career/season-1796601600000.png",
+    "hero": "/notice-art/results/basketball-career/season-1796601600000-hero.png",
+    "heroRatio": 1.193,
+    "result": {
+      "kind": "season",
+      "season": 10,
+      "participants": 593,
+      "bands": [
+        {
+          "kind": "ranks",
+          "from": 4,
+          "to": 10,
+          "gold": 200,
+          "tickets": 5
+        },
+        {
+          "kind": "top10",
+          "from": 11,
+          "to": 60,
+          "gold": 80,
+          "tickets": 2
+        },
+        {
+          "kind": "top30",
+          "from": 61,
+          "to": 178,
+          "gold": 0,
+          "tickets": 1
+        }
+      ],
+      "places": [
+        {
+          "rank": 1,
+          "name": "Al",
+          "career": "Trey Crenshaw",
+          "score": 3385,
+          "avatar": "pixel_14",
+          "gold": 900,
+          "tickets": 10,
+          "items": [
+            "seasonChampion",
+            "topTenFrame"
+          ]
+        },
+        {
+          "rank": 2,
+          "name": "Sønįnhø",
+          "career": "Gabriel Fontes",
+          "score": 3313,
+          "avatar": "podiumStar",
+          "gold": 450,
+          "tickets": 6,
+          "items": [
+            "podiumStar",
+            "topTenCard"
+          ]
+        },
+        {
+          "rank": 3,
+          "name": "theVagabond",
+          "career": "Yanis Delacroix",
+          "score": 3243,
+          "avatar": "pr_char_crown",
+          "gold": 270,
+          "tickets": 5,
+          "items": []
+        }
+      ]
+    },
+    "translations": {
+      "ko": {
+        "title": "시즌 10 레거시 1위, Al",
+        "body": "시즌 10 레거시 랭킹이 확정됐어요. 593명이 참가했어요.\n\n## 포디움\n- 1위 **Al** (선수 Trey Crenshaw) 3,385점 — 골드 900, 리롤 티켓 10, 시즌 챔피언 캐릭터, 엘리트 프레임\n- 2위 **Sønįnhø** (선수 Gabriel Fontes) 3,313점 — 골드 450, 리롤 티켓 6, 포디움 스타 캐릭터, 엘리트 에디션 카드\n- 3위 **theVagabond** (선수 Yanis Delacroix) 3,243점 — 골드 270, 리롤 티켓 5\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤 티켓 5\n- 상위 10% (11~60위) — 골드 80, 리롤 티켓 2\n- 상위 30% (61~178위) — 리롤 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요.",
+        "summary": "2위 Sønįnhø · 3위 theVagabond",
+        "content": "시즌 10 레거시 랭킹이 확정됐어요. 593명이 참가했어요.\n\n## 포디움\n- 1위 **Al** (선수 Trey Crenshaw) 3,385점 — 골드 900, 리롤 티켓 10, 시즌 챔피언 캐릭터, 엘리트 프레임\n- 2위 **Sønįnhø** (선수 Gabriel Fontes) 3,313점 — 골드 450, 리롤 티켓 6, 포디움 스타 캐릭터, 엘리트 에디션 카드\n- 3위 **theVagabond** (선수 Yanis Delacroix) 3,243점 — 골드 270, 리롤 티켓 5\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤 티켓 5\n- 상위 10% (11~60위) — 골드 80, 리롤 티켓 2\n- 상위 30% (61~178위) — 리롤 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요."
+      },
+      "en": {
+        "title": "Season 10 legacy #1: Al",
+        "body": "Season 10 legacy ranking is final. 593 players took part.\n\n## Podium\n- #1 **Al** (player Trey Crenshaw), 3,385 pts: 900 gold, 10 reroll tickets, Season Champion character, Elite Frame\n- #2 **Sønįnhø** (player Gabriel Fontes), 3,313 pts: 450 gold, 6 reroll tickets, Podium Star character, Elite Edition card\n- #3 **theVagabond** (player Yanis Delacroix), 3,243 pts: 270 gold, 5 reroll tickets\n\n## Rank rewards\n- #4–10: 200 gold, 5 reroll tickets\n- Top 10% (#11–60): 80 gold, 2 reroll tickets\n- Top 30% (#61–178): 1 reroll ticket\n\n> Rewards are waiting in your gift box.",
+        "summary": "#2 Sønįnhø · #3 theVagabond",
+        "content": "Season 10 legacy ranking is final. 593 players took part.\n\n## Podium\n- #1 **Al** (player Trey Crenshaw), 3,385 pts: 900 gold, 10 reroll tickets, Season Champion character, Elite Frame\n- #2 **Sønįnhø** (player Gabriel Fontes), 3,313 pts: 450 gold, 6 reroll tickets, Podium Star character, Elite Edition card\n- #3 **theVagabond** (player Yanis Delacroix), 3,243 pts: 270 gold, 5 reroll tickets\n\n## Rank rewards\n- #4–10: 200 gold, 5 reroll tickets\n- Top 10% (#11–60): 80 gold, 2 reroll tickets\n- Top 30% (#61–178): 1 reroll ticket\n\n> Rewards are waiting in your gift box."
+      }
+    }
+  },
+  {
     "id": "2026-12-08-attendance-season2",
     "date": "2026-12-08",
     "title": "출석판 시즌 2 — 전지훈련 캐릭터 받기",
