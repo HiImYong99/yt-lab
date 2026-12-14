@@ -1,5 +1,79 @@
 [
   {
+    "id": "2026-12-14-daily-rules",
+    "date": "2026-12-14",
+    "title": "데일리 챌린지가 6시즌으로 짧아지고, 요일마다 룰이 바뀝니다",
+    "body": "한 판이 길어 끝까지 가지 못한 분이 많았고, 여러 판을 돌릴수록 순위에서 유리했습니다. 그래서 12월 15일(화) 0시(한국 시간)부터 데일리 챌린지를 이렇게 바꿉니다.\n- 한 판: 8시즌 → 6시즌\n- 랭크 도전: 하루 5번 → 3번. 광고를 보고 최대 2번 더 도전하는 건 그대로예요.\n- 오늘의 룰: '오늘의 보너스' 대신 요일마다 다른 룰이 걸려요. 월 벤치에서 출발 · 화 승부처 두 번 · 수 매년 감독 교체 · 목 매 시즌 성장카드 · 금 이적시장 닫힘 · 토 대륙컵 개막 · 일 강훈련의 날\n- 동점: 골+도움이 많은 쪽이 앞서요. 골키퍼와 수비수는 클린시트로 가리고, 그것도 같으면 먼저 제출한 쪽이 앞서요.\n- 순위 보상과 주간 보상은 그대로예요.\n바뀐 데일리 챌린지는 2.7.7 이상에서 참가할 수 있어요. 이전 버전에서는 이날부터 데일리 챌린지가 보이지 않으니 스토어에서 업데이트해 주세요.",
+    "important": true,
+    "popup": {
+      "until": "2026-12-21"
+    },
+    "category": "notice",
+    "summary": "12월 15일(화) 0시부터 데일리 챌린지 한 판이 6시즌으로 짧아지고, 요일마다 다른 '오늘의 룰'이 걸립니다. 2.7.7 이상 버전에서 참가할 수 있어요.",
+    "translations": {
+      "ko": {
+        "title": "데일리 챌린지가 6시즌으로 짧아지고, 요일마다 룰이 바뀝니다",
+        "body": "한 판이 길어 끝까지 가지 못한 분이 많았고, 여러 판을 돌릴수록 순위에서 유리했습니다. 그래서 12월 15일(화) 0시(한국 시간)부터 데일리 챌린지를 이렇게 바꿉니다.\n- 한 판: 8시즌 → 6시즌\n- 랭크 도전: 하루 5번 → 3번. 광고를 보고 최대 2번 더 도전하는 건 그대로예요.\n- 오늘의 룰: '오늘의 보너스' 대신 요일마다 다른 룰이 걸려요. 월 벤치에서 출발 · 화 승부처 두 번 · 수 매년 감독 교체 · 목 매 시즌 성장카드 · 금 이적시장 닫힘 · 토 대륙컵 개막 · 일 강훈련의 날\n- 동점: 골+도움이 많은 쪽이 앞서요. 골키퍼와 수비수는 클린시트로 가리고, 그것도 같으면 먼저 제출한 쪽이 앞서요.\n- 순위 보상과 주간 보상은 그대로예요.\n바뀐 데일리 챌린지는 2.7.7 이상에서 참가할 수 있어요. 이전 버전에서는 이날부터 데일리 챌린지가 보이지 않으니 스토어에서 업데이트해 주세요.",
+        "summary": "12월 15일(화) 0시부터 데일리 챌린지 한 판이 6시즌으로 짧아지고, 요일마다 다른 '오늘의 룰'이 걸립니다. 2.7.7 이상 버전에서 참가할 수 있어요."
+      },
+      "en": {
+        "title": "Daily Challenge: 6-season runs and a new rule each weekday",
+        "body": "Many players never reached the end of a run, and playing more runs gave a clear edge on the board. So from December 15, 00:00 KST, the Daily Challenge changes:\n- Run length: 8 seasons → 6 seasons\n- Ranked tries: 5 a day → 3 a day. You can still get up to 2 more with ads.\n- Today's rule: instead of Today's bonus, each weekday has its own rule. Mon Start on the Bench · Tue Two Big Moments · Wed New Coach Every Year · Thu Growth Cards Every Year · Fri Transfer Market Closed · Sat Continental Kickoff · Sun Maximum Training\n- Ties: more goals plus assists wins (clean sheets for keepers and defenders), then the earlier submission.\n- Ranking and weekly rewards stay the same.\nThe new Daily Challenge needs version 2.7.7 or later. On older versions it will no longer appear from that day, so please update from the store.",
+        "summary": "From December 15, Daily Challenge runs last 6 seasons, and each weekday has its own rule. You need version 2.7.7 or later to play."
+      },
+      "ja": {
+        "title": "デイリーチャレンジが6シーズンに短縮、曜日ごとにルールが変わります",
+        "body": "1回が長くて最後まで進めない方が多く、何度も挑戦するほど順位で有利になっていました。そこで12月15日(火)0時(韓国時間)から、デイリーチャレンジを次のように変更します。\n- 1回の長さ: 8シーズン → 6シーズン\n- ランク挑戦: 1日5回 → 3回。広告で最大2回追加できるのはそのままです。\n- 今日のルール: 「今日のボーナス」の代わりに、曜日ごとのルールが適用されます。月 ベンチからスタート · 火 勝負どころは2回 · 水 毎年監督交代 · 木 毎季成長カード · 金 移籍市場クローズ · 土 大陸カップ開幕 · 日 猛トレーニング\n- 同点の場合: 得点＋アシスト(GK・DFは無失点試合)が多い方が上位、それも同じなら先に提出した方が上位です。\n- 順位報酬と週間報酬はそのままです。\n新しいデイリーチャレンジにはバージョン2.7.7以上が必要です。以前のバージョンではこの日から表示されなくなるため、ストアでアップデートしてください。",
+        "summary": "12月15日(火)0時から、デイリーチャレンジは1回6シーズンになり、曜日ごとに違う「今日のルール」が適用されます。バージョン2.7.7以上で参加できます。"
+      },
+      "zh": {
+        "title": "每日挑战缩短为6个赛季，每天规则不同",
+        "body": "此前每局较长，不少玩家没能打完，而挑战次数越多，排名越占优势。因此从12月15日0点（韩国时间）起，每日挑战将作如下调整：\n- 每局长度：8个赛季 → 6个赛季\n- 排位挑战：每天5次 → 3次。观看广告最多再加2次保持不变。\n- 今日规则：取代“今日加成”，按星期适用不同规则。周一 从替补席起步 · 周二 两次关键抉择 · 周三 每年更换教练 · 周四 每季成长卡 · 周五 转会市场关闭 · 周六 洲际杯开赛 · 周日 高强度训练日\n- 同分时：进球加助攻较多者优先（门将和后卫比较零封场次），仍相同则先提交者优先。\n- 排名奖励和每周奖励不变。\n新的每日挑战需要2.7.7或更高版本。旧版本从当天起将不再显示每日挑战，请前往商店更新。",
+        "summary": "12月15日0点起，每日挑战每局缩短为6个赛季，并按星期适用不同的“今日规则”。需要2.7.7或更高版本。"
+      },
+      "es": {
+        "title": "Desafío diario: 6 temporadas y una regla distinta cada día de la semana",
+        "body": "Muchos jugadores no llegaban al final de la partida, y jugar más partidas daba una clara ventaja en la clasificación. Por eso, desde el 15 de diciembre a las 00:00 (hora de Corea), el Desafío diario cambia así:\n- Duración: 8 temporadas → 6 temporadas\n- Intentos de ranking: 5 al día → 3 al día. Sigues pudiendo conseguir hasta 2 más con anuncios.\n- Regla de hoy: en lugar del Bonus de hoy, cada día de la semana tiene su propia regla. Lun Empieza en el banquillo · Mar Dos momentos clave · Mié Nuevo técnico cada año · Jue Cartas cada temporada · Vie Mercado de fichajes cerrado · Sáb Arranca la copa continental · Dom Entrenamiento máximo\n- Empates: cuentan los goles más las asistencias (porterías a cero para porteros y defensas) y luego el primer envío.\n- Los premios de clasificación y semanales no cambian.\nEl nuevo Desafío diario requiere la versión 2.7.7 o posterior. En versiones anteriores dejará de aparecer desde ese día, así que actualiza desde la tienda.",
+        "summary": "Desde el 15 de diciembre, cada partida del Desafío diario dura 6 temporadas y cada día de la semana tiene su propia regla. Necesitas la versión 2.7.7 o posterior."
+      },
+      "pt": {
+        "title": "Desafio diário: 6 temporadas e uma regra diferente a cada dia da semana",
+        "body": "Muitos jogadores não chegavam ao fim da partida, e jogar mais vezes dava uma clara vantagem no ranking. Por isso, a partir de 15 de dezembro, às 00:00 (horário da Coreia), o Desafio diário muda assim:\n- Duração: 8 temporadas → 6 temporadas\n- Tentativas ranqueadas: 5 por dia → 3 por dia. Você ainda pode ganhar até 2 a mais com anúncios.\n- Regra de hoje: no lugar do Bônus de hoje, cada dia da semana tem sua própria regra. Seg Comece no banco · Ter Dois momentos decisivos · Qua Novo técnico a cada ano · Qui Cartas toda temporada · Sex Mercado de transferências fechado · Sáb Começa a copa continental · Dom Treino no máximo\n- Empates: valem mais gols e assistências (jogos sem sofrer gols para goleiros e defensores), depois o envio mais cedo.\n- Os prêmios do ranking e os semanais continuam iguais.\nO novo Desafio diário exige a versão 2.7.7 ou superior. Em versões anteriores ele deixa de aparecer a partir desse dia, então atualize na loja.",
+        "summary": "A partir de 15 de dezembro, cada partida do Desafio diário dura 6 temporadas e cada dia da semana tem sua própria regra. É preciso ter a versão 2.7.7 ou superior."
+      },
+      "fr": {
+        "title": "Défi du jour : 6 saisons et une règle différente chaque jour de la semaine",
+        "body": "Beaucoup de joueurs n’allaient pas au bout d’une partie, et en jouer davantage donnait un net avantage au classement. À partir du 15 décembre à 00:00 (heure de Corée), le Défi du jour change donc ainsi :\n- Durée : 8 saisons → 6 saisons\n- Essais classés : 5 par jour → 3 par jour. Tu peux toujours en obtenir jusqu’à 2 de plus avec des pubs.\n- Règle du jour : à la place du Bonus du jour, chaque jour de la semaine a sa propre règle. Lun Départ sur le banc · Mar Deux moments clés · Mer Un nouveau coach par an · Jeu Des cartes chaque saison · Ven Marché des transferts fermé · Sam Coup d’envoi continental · Dim Entraînement maximal\n- Égalité : le total de buts et de passes décisives départage (matchs sans encaisser pour les gardiens et défenseurs), puis l’envoi le plus tôt.\n- Les récompenses du classement et de la semaine ne changent pas.\nLe nouveau Défi du jour nécessite la version 2.7.7 ou ultérieure. Sur les versions précédentes, il n’apparaîtra plus à partir de ce jour : pense à faire la mise à jour depuis le store.",
+        "summary": "À partir du 15 décembre, une partie du Défi du jour dure 6 saisons et chaque jour de la semaine a sa propre règle. La version 2.7.7 ou ultérieure est requise."
+      },
+      "de": {
+        "title": "Tägliche Challenge: 6 Saisons und jeden Wochentag eine andere Regel",
+        "body": "Viele haben einen Durchgang nicht bis zum Ende gespielt, und mehr Durchgänge brachten einen klaren Vorteil in der Rangliste. Deshalb ändert sich die Tägliche Challenge ab dem 15. Dezember, 00:00 Uhr (koreanische Zeit):\n- Länge: 8 Saisons → 6 Saisons\n- Rangversuche: 5 pro Tag → 3 pro Tag. Mit Werbung gibt es weiterhin bis zu 2 weitere.\n- Regel des Tages: Statt des Heutigen Bonus hat jeder Wochentag seine eigene Regel. Mo Start auf der Bank · Di Zwei Schlüsselmomente · Mi Jedes Jahr ein neuer Trainer · Do Entwicklungskarten jedes Jahr · Fr Transferstopp · Sa Kontinentalpokal startet · So Maximales Training\n- Gleichstand: Es zählen mehr Tore plus Vorlagen (Zu-null-Spiele bei Torhütern und Verteidigern), dann die frühere Einreichung.\n- Ranglisten- und Wochenbelohnungen bleiben gleich.\nFür die neue Tägliche Challenge brauchst du Version 2.7.7 oder neuer. In älteren Versionen wird sie ab diesem Tag nicht mehr angezeigt, also aktualisiere bitte im Store.",
+        "summary": "Ab dem 15. Dezember dauert ein Durchgang der Täglichen Challenge 6 Saisons, und jeder Wochentag hat seine eigene Regel. Du brauchst Version 2.7.7 oder neuer."
+      },
+      "it": {
+        "title": "Sfida del giorno: 6 stagioni e una regola diversa per ogni giorno della settimana",
+        "body": "Molti giocatori non arrivavano alla fine della partita, e giocarne di più dava un chiaro vantaggio in classifica. Per questo, dal 15 dicembre alle 00:00 (ora coreana), la Sfida del giorno cambia così:\n- Durata: 8 stagioni → 6 stagioni\n- Tentativi in classifica: 5 al giorno → 3 al giorno. Puoi sempre averne fino a 2 in più con gli annunci.\n- Regola di oggi: al posto del Bonus di oggi, ogni giorno della settimana ha la sua regola. Lun Partenza in panchina · Mar Due momenti decisivi · Mer Un nuovo mister ogni anno · Gio Carte ogni stagione · Ven Mercato chiuso · Sab Al via la coppa continentale · Dom Allenamento al massimo\n- Parità: prevale chi ha più gol e assist (partite senza subire gol per portieri e difensori), poi chi ha inviato prima.\n- I premi della classifica e quelli settimanali non cambiano.\nLa nuova Sfida del giorno richiede la versione 2.7.7 o successiva. Nelle versioni precedenti non comparirà più da quel giorno: aggiorna dallo store.",
+        "summary": "Dal 15 dicembre una partita della Sfida del giorno dura 6 stagioni e ogni giorno della settimana ha la sua regola. Serve la versione 2.7.7 o successiva."
+      },
+      "id": {
+        "title": "Tantangan Harian: 6 musim dan aturan berbeda tiap hari",
+        "body": "Banyak pemain tidak sampai ke akhir permainan, dan bermain lebih banyak memberi keuntungan jelas di peringkat. Karena itu, mulai 15 Desember pukul 00.00 (waktu Korea), Tantangan Harian berubah menjadi:\n- Panjang: 8 musim → 6 musim\n- Kesempatan peringkat: 5 per hari → 3 per hari. Kamu tetap bisa mendapat hingga 2 lagi dengan iklan.\n- Aturan hari ini: menggantikan Bonus hari ini, tiap hari punya aturannya sendiri. Sen Mulai dari Bangku Cadangan · Sel Dua Momen Penentu · Rab Pelatih Baru Tiap Tahun · Kam Kartu Pertumbuhan Tiap Musim · Jum Bursa Transfer Tutup · Sab Piala Kontinental Dimulai · Min Latihan Maksimal\n- Skor sama: total gol dan asis menentukan (nirbobol untuk kiper dan bek), lalu pengiriman paling awal.\n- Hadiah peringkat dan hadiah mingguan tetap sama.\nTantangan Harian yang baru memerlukan versi 2.7.7 atau lebih baru. Di versi lama, tantangan ini tidak akan muncul lagi mulai hari itu, jadi perbarui lewat store.",
+        "summary": "Mulai 15 Desember, satu permainan Tantangan Harian berlangsung 6 musim, dan tiap hari dalam seminggu punya aturannya sendiri. Perlu versi 2.7.7 atau lebih baru."
+      },
+      "tr": {
+        "title": "Günlük Meydan Okuma: 6 sezon ve haftanın her günü farklı bir kural",
+        "body": "Birçok oyuncu turu sonuna kadar oynayamıyordu ve daha çok tur oynamak sıralamada belirgin bir avantaj sağlıyordu. Bu yüzden 15 Aralık 00.00'dan (Kore saati) itibaren Günlük Meydan Okuma şöyle değişiyor:\n- Tur uzunluğu: 8 sezon → 6 sezon\n- Dereceli hak: günde 5 → günde 3. Reklam izleyerek en fazla 2 hak daha alabilirsin.\n- Günün kuralı: Bugünün bonusu yerine haftanın her gününün kendi kuralı var. Pzt Yedek Kulübesinden Başla · Sal İki Kritik An · Çar Her Yıl Yeni Teknik Direktör · Per Her Sezon Gelişim Kartı · Cum Transfer Pazarı Kapalı · Cmt Kıta Kupası Başlıyor · Paz En Yoğun Antrenman\n- Eşitlik: gol ve asist toplamı (kaleci ve savunmacılar için gol yemeden biten maçlar), sonra erken gönderim belirler.\n- Sıralama ve haftalık ödüller aynı kalıyor.\nYeni Günlük Meydan Okuma için 2.7.7 veya üzeri sürüm gerekir. Eski sürümlerde o günden itibaren görünmeyecek, lütfen mağazadan güncelle.",
+        "summary": "15 Aralık itibarıyla Günlük Meydan Okuma'da bir tur 6 sezon sürüyor ve haftanın her gününün kendi kuralı var. 2.7.7 veya üzeri sürüm gerekir."
+      },
+      "ar": {
+        "title": "التحدي اليومي: 6 مواسم وقاعدة مختلفة لكل يوم من أيام الأسبوع",
+        "body": "كثير من اللاعبين لم يكملوا الجولة حتى نهايتها، ومن لعب جولات أكثر كانت له أفضلية واضحة في الترتيب. لذلك يتغير التحدي اليومي ابتداءً من 15 ديسمبر الساعة 00:00 (بتوقيت كوريا):\n- مدة الجولة: من 8 مواسم إلى 6 مواسم\n- محاولات الترتيب: من 5 إلى 3 يوميًا، وما زال بإمكانك الحصول على محاولتين إضافيتين كحد أقصى بالإعلانات.\n- قاعدة اليوم: بدلًا من مكافأة اليوم، لكل يوم من أيام الأسبوع قاعدته. الاثنين: البداية من دكة البدلاء · الثلاثاء: لحظتان حاسمتان · الأربعاء: مدرب جديد كل عام · الخميس: بطاقات تطوير كل موسم · الجمعة: سوق الانتقالات مغلق · السبت: انطلاق الكأس القارية · الأحد: يوم التدريب المكثف\n- عند التعادل: يتقدم صاحب مجموع الأهداف والتمريرات الحاسمة الأعلى (الشباك النظيفة للحراس والمدافعين)، ثم من أرسل نتيجته أولًا.\n- مكافآت الترتيب والمكافآت الأسبوعية كما هي.\nيتطلب التحدي اليومي الجديد الإصدار 2.7.7 أو أحدث. في الإصدارات الأقدم لن يظهر ابتداءً من ذلك اليوم، لذا يرجى التحديث من المتجر.",
+        "summary": "ابتداءً من 15 ديسمبر تصبح جولة التحدي اليومي 6 مواسم، ولكل يوم من أيام الأسبوع قاعدته الخاصة. يلزم الإصدار 2.7.7 أو أحدث."
+      }
+    }
+  },
+  {
     "id": "result-season-1796601600000",
     "date": "2026-12-14",
     "title": "시즌 10 레거시 1위, 김2노",

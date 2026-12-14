@@ -25,6 +25,11 @@
       "basketball-career": "skip: football season podium from football data; a sibling podium notice needs its own pipeline (port on owner request)",
       "baseball-career": "skip: football season podium from football data; a sibling podium notice needs its own pipeline (port on owner request)",
       "sack-race": "skip: football season podium from football data; a sibling podium notice needs its own pipeline (port on owner request)"
+    },
+    "2026-12-14-daily-rules": {
+      "basketball-career": "skip: daily challenge rules; the sibling has no daily challenge",
+      "baseball-career": "skip: daily challenge rules; the sibling has no daily challenge",
+      "sack-race": "skip: daily challenge rules; the sibling has no daily challenge"
     }
   }
 }
