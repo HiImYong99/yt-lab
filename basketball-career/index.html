@@ -48,6 +48,14 @@
       document.getElementById('t').textContent = 'Rimrise: Basketball Career';
       document.getElementById('d').textContent = 'High school to retirement - your own basketball career.';
     }
+    // ?s= says which shared picture or line sent them (card, share, award,
+    // recap). Play hands it to the app as the install referrer; the app logs
+    // it as install_source (lib/net/retention.dart sourceDetail).
+    var from = (/[?&]s=([a-z0-9_-]{1,20})(?:&|$)/.exec(location.search) || [])[1];
+    if (from) {
+      document.getElementById('android').href +=
+        '&referrer=' + encodeURIComponent('utm_source=share&utm_medium=app&utm_campaign=' + from);
+    }
     if (ios) location.replace(document.getElementById('ios').href);
     else if (android) location.replace(document.getElementById('android').href);
   })();

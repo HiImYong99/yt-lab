@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- The share card's QR target (lib/ui/share/share_card.dart shareLink):
+     it sends phones straight to their store. -->
+<title>야구선수 키우기</title>
+<meta name="description" content="17살 고교생에서 빅리그 전설까지, 나만의 야구 커리어. 무료 · App Store · Google Play">
+<meta property="og:type" content="website">
+<meta property="og:title" content="야구선수 키우기">
+<meta property="og:description" content="너의 야구 인생은 어떻게 끝날까? 고교야구에서 은퇴까지, 무료로 시작하기">
+<meta property="og:image" content="https://ytlab.site/baseball-career/og.jpg?v=20261214">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="야구선수 키우기 - 17살 고교생에서 빅리그 전설까지">
+<meta property="og:url" content="https://ytlab.site/baseball-career/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ytlab.site/baseball-career/og.jpg?v=20261214">
+<meta name="theme-color" content="#0A1020">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: #0A1020; color: #EAF0FA; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+  main { width: min(420px, calc(100% - 32px)); text-align: center; }
+  img.icon { width: 96px; height: 96px; border-radius: 22px; }
+  h1 { font-size: 26px; margin: 16px 0 6px; }
+  p { color: #9EABC2; margin: 0 0 24px; line-height: 1.5; }
+  a.store { display: block; margin: 10px 0; padding: 15px; border-radius: 14px; font-weight: 800; text-decoration: none; }
+  a.ios { background: #FFC530; color: #0A1020; }
+  a.android { background: #18223A; color: #EAF0FA; border: 1px solid #27345A; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png?v=20261214" alt="">
+  <h1 id="t">야구선수 키우기</h1>
+  <p id="d">17살 고교생에서 빅리그 전설까지, 나만의 야구 커리어</p>
+  <a class="store ios" id="ios" href="https://apps.apple.com/app/id6822653314">App Store</a>
+  <a class="store android" id="android" href="https://play.google.com/store/apps/details?id=site.ytlab.baseball_career">Google Play</a>
+</main>
+<script>
+  // One address for the share card's QR: each phone goes to its own store,
+  // and anything else sees both buttons.
+  (function () {
+    var ua = navigator.userAgent || '';
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document);
+    var android = /Android/i.test(ua);
+    if (!/^ko\b/i.test(navigator.language || '')) {
+      document.documentElement.lang = 'en';
+      document.getElementById('t').textContent = 'Five Tool: Baseball Career';
+      document.getElementById('d').textContent = 'High-school prospect to big-league legend - your own baseball career.';
+    }
+    // ?s= says which shared picture or line sent them (card, share, award,
+    // recap). Play hands it to the app as the install referrer; the app logs
+    // it as install_source (lib/net/retention.dart sourceDetail).
+    var from = (/[?&]s=([a-z0-9_-]{1,20})(?:&|$)/.exec(location.search) || [])[1];
+    if (from) {
+      document.getElementById('android').href +=
+        '&referrer=' + encodeURIComponent('utm_source=share&utm_medium=app&utm_campaign=' + from);
+    }
+    if (ios) location.replace(document.getElementById('ios').href);
+    else if (android) location.replace(document.getElementById('android').href);
+  })();
+</script>
+</body>
+</html>
