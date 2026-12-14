@@ -1,5 +1,98 @@
 [
   {
+    "id": "result-season-1796601600000",
+    "date": "2026-12-14",
+    "title": "시즌 7 레거시 1위, 김대환",
+    "body": "시즌 7 레거시 랭킹이 확정됐어요. 747명이 참가했어요.\n\n## 포디움\n- 1위 **김대환** (선수 이우진) 3,150점 — 골드 900, 리롤권 10, 포디움 스타 캐릭터, 시즌 챔피언 캐릭터, 엘리트 프레임\n- 2위 **국리** (선수 오준서) 3,079점 — 골드 450, 리롤권 6, 엘리트 에디션 카드\n- 3위 **ㅓㅡㅏ** (선수 다카하시 렌) 2,908점 — 골드 270, 리롤권 5\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤권 5\n- 상위 10% (11~75위) — 골드 80, 리롤권 2\n- 상위 30% (76~225위) — 리롤권 1\n\n> 보상은 선물함에서 받을 수 있어요.",
+    "important": false,
+    "category": "result",
+    "summary": "2위 국리 · 3위 ㅓㅡㅏ",
+    "content": "시즌 7 레거시 랭킹이 확정됐어요. 747명이 참가했어요.\n\n## 포디움\n- 1위 **김대환** (선수 이우진) 3,150점 — 골드 900, 리롤권 10, 포디움 스타 캐릭터, 시즌 챔피언 캐릭터, 엘리트 프레임\n- 2위 **국리** (선수 오준서) 3,079점 — 골드 450, 리롤권 6, 엘리트 에디션 카드\n- 3위 **ㅓㅡㅏ** (선수 다카하시 렌) 2,908점 — 골드 270, 리롤권 5\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤권 5\n- 상위 10% (11~75위) — 골드 80, 리롤권 2\n- 상위 30% (76~225위) — 리롤권 1\n\n> 보상은 선물함에서 받을 수 있어요.",
+    "banner": "/notice-art/results/baseball-career/season-1796601600000.png",
+    "hero": "/notice-art/results/baseball-career/season-1796601600000-hero.png",
+    "heroRatio": 1.226,
+    "result": {
+      "kind": "season",
+      "season": 7,
+      "participants": 747,
+      "bands": [
+        {
+          "kind": "ranks",
+          "from": 4,
+          "to": 10,
+          "gold": 200,
+          "tickets": 5
+        },
+        {
+          "kind": "top10",
+          "from": 11,
+          "to": 75,
+          "gold": 80,
+          "tickets": 2
+        },
+        {
+          "kind": "top30",
+          "from": 76,
+          "to": 225,
+          "gold": 0,
+          "tickets": 1
+        }
+      ],
+      "places": [
+        {
+          "rank": 1,
+          "name": "김대환",
+          "career": "이우진",
+          "score": 3150,
+          "avatar": "pr_char_crown",
+          "gold": 900,
+          "tickets": 10,
+          "items": [
+            "podiumStar",
+            "seasonChampion",
+            "topTenFrame"
+          ]
+        },
+        {
+          "rank": 2,
+          "name": "국리",
+          "career": "오준서",
+          "score": 3079,
+          "avatar": "podiumStar",
+          "gold": 450,
+          "tickets": 6,
+          "items": [
+            "topTenCard"
+          ]
+        },
+        {
+          "rank": 3,
+          "name": "ㅓㅡㅏ",
+          "career": "다카하시 렌",
+          "score": 2908,
+          "avatar": "legend",
+          "gold": 270,
+          "tickets": 5,
+          "items": []
+        }
+      ]
+    },
+    "translations": {
+      "ko": {
+        "title": "시즌 7 레거시 1위, 김대환",
+        "body": "시즌 7 레거시 랭킹이 확정됐어요. 747명이 참가했어요.\n\n## 포디움\n- 1위 **김대환** (선수 이우진) 3,150점 — 골드 900, 리롤권 10, 포디움 스타 캐릭터, 시즌 챔피언 캐릭터, 엘리트 프레임\n- 2위 **국리** (선수 오준서) 3,079점 — 골드 450, 리롤권 6, 엘리트 에디션 카드\n- 3위 **ㅓㅡㅏ** (선수 다카하시 렌) 2,908점 — 골드 270, 리롤권 5\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤권 5\n- 상위 10% (11~75위) — 골드 80, 리롤권 2\n- 상위 30% (76~225위) — 리롤권 1\n\n> 보상은 선물함에서 받을 수 있어요.",
+        "summary": "2위 국리 · 3위 ㅓㅡㅏ",
+        "content": "시즌 7 레거시 랭킹이 확정됐어요. 747명이 참가했어요.\n\n## 포디움\n- 1위 **김대환** (선수 이우진) 3,150점 — 골드 900, 리롤권 10, 포디움 스타 캐릭터, 시즌 챔피언 캐릭터, 엘리트 프레임\n- 2위 **국리** (선수 오준서) 3,079점 — 골드 450, 리롤권 6, 엘리트 에디션 카드\n- 3위 **ㅓㅡㅏ** (선수 다카하시 렌) 2,908점 — 골드 270, 리롤권 5\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤권 5\n- 상위 10% (11~75위) — 골드 80, 리롤권 2\n- 상위 30% (76~225위) — 리롤권 1\n\n> 보상은 선물함에서 받을 수 있어요."
+      },
+      "en": {
+        "title": "Season 7 legacy #1: 김대환",
+        "body": "Season 7 legacy ranking is final. 747 players took part.\n\n## Podium\n- #1 **김대환** (player 이우진), 3,150 pts: 900 gold, 10 reroll tickets, Podium Star character, Season Champion character, Elite Frame\n- #2 **국리** (player 오준서), 3,079 pts: 450 gold, 6 reroll tickets, Elite Edition card\n- #3 **ㅓㅡㅏ** (player 다카하시 렌), 2,908 pts: 270 gold, 5 reroll tickets\n\n## Rank rewards\n- #4–10: 200 gold, 5 reroll tickets\n- Top 10% (#11–75): 80 gold, 2 reroll tickets\n- Top 30% (#76–225): 1 reroll ticket\n\n> Rewards are waiting in your gift box.",
+        "summary": "#2 국리 · #3 ㅓㅡㅏ",
+        "content": "Season 7 legacy ranking is final. 747 players took part.\n\n## Podium\n- #1 **김대환** (player 이우진), 3,150 pts: 900 gold, 10 reroll tickets, Podium Star character, Season Champion character, Elite Frame\n- #2 **국리** (player 오준서), 3,079 pts: 450 gold, 6 reroll tickets, Elite Edition card\n- #3 **ㅓㅡㅏ** (player 다카하시 렌), 2,908 pts: 270 gold, 5 reroll tickets\n\n## Rank rewards\n- #4–10: 200 gold, 5 reroll tickets\n- Top 10% (#11–75): 80 gold, 2 reroll tickets\n- Top 30% (#76–225): 1 reroll ticket\n\n> Rewards are waiting in your gift box."
+      }
+    }
+  },
+  {
     "id": "2026-12-08-attendance-season2",
     "date": "2026-12-08",
     "title": "출석판 시즌 2 — 전지훈련 캐릭터 받기",
