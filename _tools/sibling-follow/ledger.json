@@ -30,6 +30,11 @@
       "basketball-career": "skip: daily challenge rules; the sibling has no daily challenge",
       "baseball-career": "skip: daily challenge rules; the sibling has no daily challenge",
       "sack-race": "skip: daily challenge rules; the sibling has no daily challenge"
+    },
+    "2026-12-14-release-date": {
+      "basketball-career": "skip: football only: release-date notice about a football rival",
+      "baseball-career": "skip: football only: release-date notice about a football rival",
+      "sack-race": "skip: football only: release-date notice about a football rival"
     }
   }
 }
