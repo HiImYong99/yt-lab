@@ -35,6 +35,11 @@
       "basketball-career": "skip: football only: release-date notice about a football rival",
       "baseball-career": "skip: football only: release-date notice about a football rival",
       "sack-race": "skip: football only: release-date notice about a football rival"
+    },
+    "2026-12-15-nonstop-best3": {
+      "basketball-career": "skip: Nonstop ranking cap; the sibling has no Nonstop mode",
+      "baseball-career": "skip: Nonstop ranking cap; the sibling has no Nonstop mode",
+      "sack-race": "skip: Nonstop ranking cap; the sibling has no Nonstop mode"
     }
   }
 }
