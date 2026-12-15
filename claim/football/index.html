@@ -65,24 +65,44 @@ p { margin: 0; color: var(--dim); font-size: 14px; }
     </div>
     <p>이 이벤트는 Instagram이 후원·보증·관리하지 않으며 Instagram과 관련이 없습니다. · This event is not sponsored, endorsed or administered by, or associated with, Instagram.</p>
   </section>
+
+  <!-- Naver Game lounge campaigns (?t=naver.…): Korean-only lounge. -->
+  <section id="campaign-naver" style="display:contents" hidden>
+    <h1>공식 라운지 오픈 기념<br>리롤권 5장 받기</h1>
+    <a class="open" id="naver-android-open" href="#" hidden>게임에서 받기</a>
+    <div class="card">
+      <ol>
+        <li>축구선수 키우기를 최신 버전으로 업데이트해 주세요.</li>
+        <li id="naver-ios-step" hidden>iPhone: 이 화면을 Safari에서 연 뒤(네이버 앱이라면 메뉴에서 'Safari로 열기'), 화면 맨 위 배너의 '열기'를 누르세요.</li>
+        <li id="naver-android-step" hidden>Android: 위의 '게임에서 받기'를 누르세요.</li>
+        <li>게임이 열리면 선물함으로 리롤권 5장이 도착해요. 게임 계정마다 한 번 받을 수 있어요.</li>
+      </ol>
+    </div>
+    <div class="stores">
+      <a href="https://apps.apple.com/app/id6807107830">App Store</a>
+      <a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career">Google Play</a>
+    </div>
+  </section>
 </main>
 <script>
   const token = new URLSearchParams(location.search).get('t') || '';
-  if (/^ig\.[A-Za-z0-9_-]+$/.test(token)) {
+  const kind = (token.match(/^(ig|naver)\.[A-Za-z0-9_-]+$/) || [])[1];
+  if (kind) {
+    const p = kind === 'naver' ? 'naver-' : '';
     document.getElementById('discord').hidden = true;
-    document.getElementById('campaign').hidden = false;
+    document.getElementById(kind === 'naver' ? 'campaign-naver' : 'campaign').hidden = false;
     const ua = navigator.userAgent;
     if (/Android/i.test(ua)) {
       // App Links from a webview: an intent link opens the game when it is
       // installed and falls back to the store page when it is not.
       const store = 'https://play.google.com/store/apps/details?id=site.ytlab.soccer_career';
-      const open = document.getElementById('android-open');
+      const open = document.getElementById(p + 'android-open');
       open.href = 'intent://ytlab.site/claim/football/?t=' + encodeURIComponent(token) +
         '#Intent;scheme=https;package=site.ytlab.soccer_career;S.browser_fallback_url=' + encodeURIComponent(store) + ';end';
       open.hidden = false;
-      document.getElementById('android-step').hidden = false;
+      document.getElementById(p + 'android-step').hidden = false;
     } else {
-      document.getElementById('ios-step').hidden = false;
+      document.getElementById(p + 'ios-step').hidden = false;
     }
   }
 </script>
