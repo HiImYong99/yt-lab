@@ -6,10 +6,15 @@
     "body": "논스톱으로 키운 커리어가 비슷한 조건에서 출발해 직접 키운 커리어보다 레거시가 꽤 높게 나와서, 논스톱을 많이 돌릴수록 시즌 순위가 올라가고 있었어요. 직접 키운 커리어가 순위에서 계속 의미 있도록 오늘(12월 15일)부터 시즌 랭킹 합산 방식을 바꿨어요.\n- 레거시가 높은 커리어 3개를 합산하는 건 그대로지만, 그중 논스톱 커리어는 1개까지만 들어가요.\n- 이번 시즌(시즌 11)부터 적용했고, 이번 시즌에 이미 은퇴한 커리어도 같은 기준으로 다시 합산했어요.\n- 논스톱 커리어의 레거시와 선수 순위, 기록은 그대로예요.\n- 앱 업데이트 없이 바로 적용돼요.\n근거: 논스톱 출시 후 이틀(12월 14~15일) 동안 은퇴한 커리어 기준으로, 논스톱 커리어는 평균 레거시 760, 비슷한 조건에서 출발해 직접 키운 커리어는 평균 640 안팎이었어요.\n다음 주 실측을 보고 필요하면 다시 맞출게요.",
     "important": true,
     "popup": {
-      "until": "2026-12-21"
+      "until": "2026-12-21",
+      "art": [
+        "/notice-art/rules/2026-12-15-nonstop-best3-square.png"
+      ]
     },
     "category": "notice",
     "summary": "오늘부터 시즌 랭킹 베스트 3에는 논스톱 커리어를 1개까지만 합산해요. 이번 시즌부터 적용했고, 논스톱 커리어의 레거시와 기록은 그대로예요.",
+    "banner": "/notice-art/rules/2026-12-15-nonstop-best3-square.png",
+    "hero": "/notice-art/rules/2026-12-15-nonstop-best3-ko.png",
     "cta": {
       "route": "ranking",
       "label": {
@@ -31,62 +36,77 @@
       "ko": {
         "title": "시즌 랭킹 베스트 3에는 논스톱 커리어를 1개까지만 합산해요",
         "body": "논스톱으로 키운 커리어가 비슷한 조건에서 출발해 직접 키운 커리어보다 레거시가 꽤 높게 나와서, 논스톱을 많이 돌릴수록 시즌 순위가 올라가고 있었어요. 직접 키운 커리어가 순위에서 계속 의미 있도록 오늘(12월 15일)부터 시즌 랭킹 합산 방식을 바꿨어요.\n- 레거시가 높은 커리어 3개를 합산하는 건 그대로지만, 그중 논스톱 커리어는 1개까지만 들어가요.\n- 이번 시즌(시즌 11)부터 적용했고, 이번 시즌에 이미 은퇴한 커리어도 같은 기준으로 다시 합산했어요.\n- 논스톱 커리어의 레거시와 선수 순위, 기록은 그대로예요.\n- 앱 업데이트 없이 바로 적용돼요.\n근거: 논스톱 출시 후 이틀(12월 14~15일) 동안 은퇴한 커리어 기준으로, 논스톱 커리어는 평균 레거시 760, 비슷한 조건에서 출발해 직접 키운 커리어는 평균 640 안팎이었어요.\n다음 주 실측을 보고 필요하면 다시 맞출게요.",
-        "summary": "오늘부터 시즌 랭킹 베스트 3에는 논스톱 커리어를 1개까지만 합산해요. 이번 시즌부터 적용했고, 논스톱 커리어의 레거시와 기록은 그대로예요."
+        "summary": "오늘부터 시즌 랭킹 베스트 3에는 논스톱 커리어를 1개까지만 합산해요. 이번 시즌부터 적용했고, 논스톱 커리어의 레거시와 기록은 그대로예요.",
+        "hero": "/notice-art/rules/2026-12-15-nonstop-best3-ko.png"
       },
       "en": {
         "title": "Season ranking: only one Nonstop career counts in your best 3",
         "body": "Nonstop careers were scoring well above careers you build yourself from a similar start, so running more Nonstop careers kept pushing players up the season ranking. To keep the careers you build yourself meaningful there, the season ranking adds up scores differently from today (December 15).\n- Your 3 highest career scores still make up your total, but only one of them can be a Nonstop career.\n- It applies from this season (Season 11), and careers already retired this season have been recounted the same way.\n- Nonstop careers keep their career score, player ranking and records.\n- It applies right away, no app update needed.\nData: careers retired in the first two days after Nonstop launched (December 14–15). Nonstop careers averaged a career score of 760; careers built by hand from a similar start averaged about 640.\nWe’ll check next week’s numbers and adjust again if needed.",
-        "summary": "From today, only one Nonstop career counts toward your best 3 in the season ranking. It applies from this season, and Nonstop careers keep their score and records."
+        "summary": "From today, only one Nonstop career counts toward your best 3 in the season ranking. It applies from this season, and Nonstop careers keep their score and records.",
+        "hero": "/notice-art/rules/2026-12-15-nonstop-best3-en.png"
       },
       "ja": {
         "title": "シーズンランキングのベスト3に入るノンストップのキャリアは1つまでになります",
         "body": "ノンストップで育てたキャリアは、近い条件からスタートして自分で育てたキャリアよりレガシーがかなり高く、ノンストップを多く回すほどシーズン順位が上がる状態でした。自分で育てたキャリアが順位でしっかり意味を持つよう、本日(12月15日)からシーズンランキングの合算方法を変更しました。\n- レガシーの高いキャリア3つを合算するのは変わりませんが、そのうちノンストップのキャリアは1つまでです。\n- 今シーズン(シーズン11)から適用し、今シーズンすでに引退したキャリアも同じ基準で合算し直しました。\n- ノンストップのキャリアのレガシー、選手ランキング、記録はそのままです。\n- アプリのアップデートなしですぐに適用されます。\n根拠: ノンストップ配信後の2日間(12月14〜15日)に引退したキャリアでは、ノンストップの平均レガシーが760、近い条件からスタートして自分で育てたキャリアは平均640前後でした。\n来週の実測を見て、必要であれば再度調整します。",
-        "summary": "本日から、シーズンランキングのベスト3に合算されるノンストップのキャリアは1つまでです。今シーズンから適用し、ノンストップのキャリアのレガシーと記録はそのままです。"
+        "summary": "本日から、シーズンランキングのベスト3に合算されるノンストップのキャリアは1つまでです。今シーズンから適用し、ノンストップのキャリアのレガシーと記録はそのままです。",
+        "hero": "/notice-art/rules/2026-12-15-nonstop-best3-ja.png"
       },
       "zh": {
         "title": "赛季排名的最佳3次生涯中，一路直达生涯最多只计入1次",
         "body": "用一路直达培养的生涯，传奇分明显高于从相近条件起步、亲自培养的生涯，导致一路直达跑得越多，赛季排名就越高。为了让亲自培养的生涯在排名中依然有意义，从今天（12月15日）起调整赛季排名的合计方式。\n- 仍合计传奇分最高的3次生涯，但其中一路直达生涯最多只计入1次。\n- 从本赛季（赛季11）起适用，本赛季已退役的生涯也按相同标准重新合计。\n- 一路直达生涯的传奇分、球员排名和记录保持不变。\n- 无需更新应用，立即生效。\n依据：一路直达上线后两天（12月14～15日）退役的生涯中，一路直达生涯平均传奇分为760，从相近条件起步、亲自培养的生涯平均约640。\n我们会根据下周的实际数据，必要时再做调整。",
-        "summary": "从今天起，赛季排名的最佳3次生涯中，一路直达生涯最多只计入1次。从本赛季起适用，一路直达生涯的传奇分和记录保持不变。"
+        "summary": "从今天起，赛季排名的最佳3次生涯中，一路直达生涯最多只计入1次。从本赛季起适用，一路直达生涯的传奇分和记录保持不变。",
+        "hero": "/notice-art/rules/2026-12-15-nonstop-best3-zh.png"
       },
       "es": {
         "title": "Clasificación de temporada: solo cuenta una carrera Sin parar entre tus 3 mejores",
         "body": "Las carreras Sin parar sacaban bastante más legado que las que juegas tú mismo desde un comienzo parecido, así que cuantas más carreras Sin parar se jugaban, más se subía en la clasificación de temporada. Para que las carreras que juegas tú sigan contando de verdad, desde hoy (15 de diciembre) la clasificación de temporada suma de otra forma.\n- Se siguen sumando tus 3 carreras con más legado, pero solo una de ellas puede ser Sin parar.\n- Se aplica desde esta temporada (Temporada 11), y las carreras ya retiradas esta temporada se han vuelto a sumar con el mismo criterio.\n- Las carreras Sin parar conservan su legado, su puesto en la clasificación de jugadores y sus récords.\n- Se aplica ya, sin actualizar la app.\nDatos: carreras retiradas en los dos primeros días tras el lanzamiento de Sin parar (14 y 15 de diciembre). Las carreras Sin parar promediaron 760 de legado; las jugadas a mano desde un comienzo parecido, unos 640.\nRevisaremos los datos de la próxima semana y volveremos a ajustar si hace falta.",
-        "summary": "Desde hoy, solo una carrera Sin parar cuenta entre tus 3 mejores en la clasificación de temporada. Se aplica desde esta temporada, y las carreras Sin parar conservan su legado y sus récords."
+        "summary": "Desde hoy, solo una carrera Sin parar cuenta entre tus 3 mejores en la clasificación de temporada. Se aplica desde esta temporada, y las carreras Sin parar conservan su legado y sus récords.",
+        "hero": "/notice-art/rules/2026-12-15-nonstop-best3-es.png"
       },
       "pt": {
         "title": "Classificação da temporada: só uma carreira Sem parar conta entre suas 3 melhores",
         "body": "As carreiras no modo Sem parar estavam marcando bem mais legado do que as que você joga por conta própria a partir de um começo parecido, então quanto mais carreiras Sem parar alguém rodava, mais subia na classificação da temporada. Para que as carreiras que você mesmo joga continuem valendo, a partir de hoje (15 de dezembro) a classificação da temporada soma de outro jeito.\n- Continuam contando as suas 3 carreiras com mais legado, mas só uma delas pode ser do modo Sem parar.\n- Vale a partir desta temporada (Temporada 11), e as carreiras já encerradas nesta temporada foram somadas de novo pelo mesmo critério.\n- As carreiras Sem parar mantêm o legado, a posição na classificação de jogadores e os recordes.\n- Vale na hora, sem atualizar o app.\nDados: carreiras encerradas nos dois primeiros dias após o lançamento do modo Sem parar (14 e 15 de dezembro). As carreiras Sem parar tiveram média de 760 de legado; as jogadas à mão a partir de um começo parecido, cerca de 640.\nVamos olhar os dados da próxima semana e ajustar de novo se for preciso.",
-        "summary": "A partir de hoje, só uma carreira Sem parar conta entre suas 3 melhores na classificação da temporada. Vale desde esta temporada, e as carreiras Sem parar mantêm o legado e os recordes."
+        "summary": "A partir de hoje, só uma carreira Sem parar conta entre suas 3 melhores na classificação da temporada. Vale desde esta temporada, e as carreiras Sem parar mantêm o legado e os recordes.",
+        "hero": "/notice-art/rules/2026-12-15-nonstop-best3-pt.png"
       },
       "fr": {
         "title": "Classement de saison : une seule carrière Non-stop compte parmi tes 3 meilleures",
         "body": "Les carrières en mode Non-stop obtenaient un héritage nettement plus élevé que celles que tu joues toi-même avec un départ comparable, si bien que plus on lançait de carrières Non-stop, plus on montait au classement de saison. Pour que les carrières que tu joues toi-même gardent tout leur sens, le classement de saison se calcule autrement à partir d’aujourd’hui (15 décembre).\n- Tes 3 carrières avec le plus d’héritage s’additionnent toujours, mais une seule d’entre elles peut être une carrière Non-stop.\n- La règle s’applique dès cette saison (Saison 11), et les carrières déjà terminées cette saison ont été recomptées de la même façon.\n- Les carrières Non-stop gardent leur héritage, leur place au classement des joueurs et leurs records.\n- C’est appliqué tout de suite, sans mise à jour de l’app.\nDonnées : carrières terminées pendant les deux premiers jours après le lancement du mode Non-stop (14 et 15 décembre). Les carrières Non-stop ont obtenu 760 d’héritage en moyenne ; celles jouées à la main avec un départ comparable, environ 640.\nNous regarderons les chiffres de la semaine prochaine et ajusterons à nouveau si besoin.",
-        "summary": "À partir d’aujourd’hui, une seule carrière Non-stop compte parmi tes 3 meilleures au classement de saison. C’est appliqué dès cette saison, et les carrières Non-stop gardent leur héritage et leurs records."
+        "summary": "À partir d’aujourd’hui, une seule carrière Non-stop compte parmi tes 3 meilleures au classement de saison. C’est appliqué dès cette saison, et les carrières Non-stop gardent leur héritage et leurs records.",
+        "hero": "/notice-art/rules/2026-12-15-nonstop-best3-fr.png"
       },
       "de": {
         "title": "Saisonrangliste: Von deinen besten 3 Karrieren zählt nur eine Nonstop-Karriere",
         "body": "Nonstop-Karrieren erzielten deutlich mehr Vermächtnis als Karrieren, die du bei ähnlichem Start selbst spielst. Wer mehr Nonstop-Karrieren laufen ließ, stieg dadurch in der Saisonrangliste auf. Damit selbst gespielte Karrieren dort weiter zählen, wird die Saisonrangliste ab heute (15. Dezember) anders zusammengerechnet.\n- Deine 3 Karrieren mit dem höchsten Vermächtnis zählen weiterhin, aber nur eine davon darf eine Nonstop-Karriere sein.\n- Das gilt ab dieser Saison (Saison 11), und bereits beendete Karrieren dieser Saison wurden nach derselben Regel neu gezählt.\n- Nonstop-Karrieren behalten ihr Vermächtnis, ihren Platz in der Spielerrangliste und ihre Rekorde.\n- Es gilt sofort, ohne App-Update.\nDaten: Karrieren, die in den ersten zwei Tagen nach dem Start von Nonstop endeten (14.–15. Dezember). Nonstop-Karrieren kamen im Schnitt auf 760 Vermächtnis, selbst gespielte Karrieren mit ähnlichem Start auf rund 640.\nWir schauen uns die Zahlen der nächsten Woche an und passen bei Bedarf erneut an.",
-        "summary": "Ab heute zählt von deinen besten 3 Karrieren in der Saisonrangliste nur eine Nonstop-Karriere. Das gilt ab dieser Saison; Nonstop-Karrieren behalten ihr Vermächtnis und ihre Rekorde."
+        "summary": "Ab heute zählt von deinen besten 3 Karrieren in der Saisonrangliste nur eine Nonstop-Karriere. Das gilt ab dieser Saison; Nonstop-Karrieren behalten ihr Vermächtnis und ihre Rekorde.",
+        "hero": "/notice-art/rules/2026-12-15-nonstop-best3-de.png"
       },
       "it": {
         "title": "Classifica stagionale: tra le tue 3 migliori conta una sola carriera Non-stop",
         "body": "Le carriere in modalità Non-stop ottenevano un’eredità ben più alta di quelle che giochi tu con una partenza simile, quindi più carriere Non-stop si facevano, più si saliva nella classifica stagionale. Perché le carriere che giochi tu continuino a contare davvero, da oggi (15 dicembre) la classifica stagionale si calcola in un altro modo.\n- Si sommano sempre le tue 3 carriere con l’eredità più alta, ma solo una di esse può essere Non-stop.\n- Vale da questa stagione (Stagione 11), e le carriere già concluse in questa stagione sono state ricalcolate con lo stesso criterio.\n- Le carriere Non-stop mantengono eredità, posizione nella classifica giocatori e record.\n- È già attivo, senza aggiornare l’app.\nDati: carriere concluse nei primi due giorni dopo il lancio della modalità Non-stop (14 e 15 dicembre). Le carriere Non-stop hanno avuto in media 760 di eredità; quelle giocate a mano con una partenza simile circa 640.\nGuarderemo i dati della prossima settimana e, se serve, faremo altri aggiustamenti.",
-        "summary": "Da oggi, tra le tue 3 migliori carriere nella classifica stagionale conta una sola carriera Non-stop. Vale da questa stagione e le carriere Non-stop mantengono eredità e record."
+        "summary": "Da oggi, tra le tue 3 migliori carriere nella classifica stagionale conta una sola carriera Non-stop. Vale da questa stagione e le carriere Non-stop mantengono eredità e record.",
+        "hero": "/notice-art/rules/2026-12-15-nonstop-best3-it.png"
       },
       "id": {
         "title": "Peringkat musim: hanya satu karier Nonstop yang dihitung di 3 karier terbaikmu",
         "body": "Karier Nonstop mendapat warisan jauh lebih tinggi daripada karier yang kamu mainkan sendiri dari awal yang mirip, sehingga makin banyak karier Nonstop yang dijalankan, makin naik posisi di peringkat musim. Agar karier yang kamu mainkan sendiri tetap berarti di peringkat, mulai hari ini (15 Desember) cara penjumlahan peringkat musim diubah.\n- 3 karier dengan warisan tertinggi tetap dijumlahkan, tetapi hanya satu di antaranya boleh karier Nonstop.\n- Berlaku mulai musim ini (Musim 11), dan karier yang sudah pensiun di musim ini juga dihitung ulang dengan aturan yang sama.\n- Karier Nonstop tetap menyimpan warisan, posisi di peringkat pemain, dan rekornya.\n- Langsung berlaku tanpa perlu memperbarui aplikasi.\nData: karier yang pensiun dalam dua hari pertama setelah Nonstop rilis (14–15 Desember). Karier Nonstop rata-rata mendapat warisan 760, sedangkan karier yang dimainkan sendiri dari awal yang mirip sekitar 640.\nKami akan melihat data minggu depan dan menyesuaikan lagi bila perlu.",
-        "summary": "Mulai hari ini, hanya satu karier Nonstop yang dihitung di 3 karier terbaikmu pada peringkat musim. Berlaku mulai musim ini, dan karier Nonstop tetap menyimpan warisan dan rekornya."
+        "summary": "Mulai hari ini, hanya satu karier Nonstop yang dihitung di 3 karier terbaikmu pada peringkat musim. Berlaku mulai musim ini, dan karier Nonstop tetap menyimpan warisan dan rekornya.",
+        "hero": "/notice-art/rules/2026-12-15-nonstop-best3-id.png"
       },
       "tr": {
         "title": "Sezon sıralaması: En iyi 3 kariyerinde yalnızca bir Nonstop kariyeri sayılır",
         "body": "Nonstop kariyerleri, benzer bir başlangıçla kendi oynadığın kariyerlerden belirgin şekilde daha yüksek miras puanı alıyordu; bu yüzden ne kadar çok Nonstop kariyeri oynanırsa sezon sıralamasında o kadar yükseliniyordu. Kendi oynadığın kariyerlerin sıralamada anlamını koruması için bugünden (15 Aralık) itibaren sezon sıralaması farklı toplanıyor.\n- En yüksek miras puanlı 3 kariyerin toplanmaya devam ediyor, ancak bunlardan yalnızca biri Nonstop kariyeri olabilir.\n- Bu sezondan (Sezon 11) itibaren geçerli; bu sezon emekli olmuş kariyerler de aynı kurala göre yeniden toplandı.\n- Nonstop kariyerlerinin miras puanı, oyuncu sıralamasındaki yeri ve rekorları aynen kalıyor.\n- Uygulama güncellemesi gerekmeden hemen geçerli.\nVeri: Nonstop çıktıktan sonraki ilk iki günde (14–15 Aralık) emekli olan kariyerler. Nonstop kariyerlerinin ortalama mirası 760, benzer bir başlangıçla elle oynanan kariyerlerinki yaklaşık 640 oldu.\nGelecek haftanın verilerine bakıp gerekirse yeniden ayarlayacağız.",
-        "summary": "Bugünden itibaren sezon sıralamasında en iyi 3 kariyerine yalnızca bir Nonstop kariyeri sayılır. Bu sezondan itibaren geçerli; Nonstop kariyerlerinin mirası ve rekorları aynen kalıyor."
+        "summary": "Bugünden itibaren sezon sıralamasında en iyi 3 kariyerine yalnızca bir Nonstop kariyeri sayılır. Bu sezondan itibaren geçerli; Nonstop kariyerlerinin mirası ve rekorları aynen kalıyor.",
+        "hero": "/notice-art/rules/2026-12-15-nonstop-best3-tr.png"
       },
       "ar": {
         "title": "ترتيب الموسم: تُحتسب مسيرة واحدة فقط في وضع بلا توقف ضمن أفضل 3 مسيرات",
         "body": "كانت المسيرات في وضع بلا توقف تحقق إرثًا أعلى بكثير من المسيرات التي تلعبها بنفسك من بداية مشابهة، فكلما شغّل اللاعب مسيرات أكثر في وضع بلا توقف ارتفع في ترتيب الموسم. ولكي تبقى المسيرات التي تلعبها بنفسك ذات قيمة في الترتيب، تغيّرت طريقة جمع ترتيب الموسم ابتداءً من اليوم (15 ديسمبر).\n- ما زالت أعلى 3 مسيرات إرثًا تُجمع، لكن واحدة فقط منها يمكن أن تكون في وضع بلا توقف.\n- يُطبَّق ذلك من هذا الموسم (الموسم 11)، وأُعيد جمع المسيرات التي اعتزلت هذا الموسم بالقاعدة نفسها.\n- تحتفظ مسيرات وضع بلا توقف بإرثها ومركزها في ترتيب اللاعبين وأرقامها القياسية.\n- يُطبَّق فورًا دون تحديث التطبيق.\nالبيانات: المسيرات التي اعتزلت في أول يومين بعد إطلاق وضع بلا توقف (14 و15 ديسمبر). بلغ متوسط إرث مسيرات بلا توقف 760، ومتوسط المسيرات التي لُعبت يدويًا من بداية مشابهة نحو 640.\nسنراجع بيانات الأسبوع القادم ونعدّل مرة أخرى إذا لزم الأمر.",
-        "summary": "ابتداءً من اليوم تُحتسب مسيرة واحدة فقط في وضع بلا توقف ضمن أفضل 3 مسيرات في ترتيب الموسم. يُطبَّق من هذا الموسم، وتحتفظ مسيرات بلا توقف بإرثها وأرقامها القياسية."
+        "summary": "ابتداءً من اليوم تُحتسب مسيرة واحدة فقط في وضع بلا توقف ضمن أفضل 3 مسيرات في ترتيب الموسم. يُطبَّق من هذا الموسم، وتحتفظ مسيرات بلا توقف بإرثها وأرقامها القياسية.",
+        "hero": "/notice-art/rules/2026-12-15-nonstop-best3-ar.png"
+      },
+      "zh_Hant": {
+        "hero": "/notice-art/rules/2026-12-15-nonstop-best3-zh_Hant.png"
       }
     }
   },
