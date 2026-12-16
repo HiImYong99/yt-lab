@@ -34,8 +34,11 @@ SM = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 XHTML = 'http://www.w3.org/1999/xhtml'
 TOPICS = ('goalkeeper', 'awards', 'positions', 'offline', 'web')
 RELEASED = '2026-09-21'
+TOPICS_PUBLISHED = '2026-11-02'
 # Bump when the main page's copy changes; feeds JSON-LD and the sitemap.
 LANDING_UPDATED = '2026-12-16'
+# Bump when the guide or topic pages change by more than their numbers.
+PAGES_UPDATED = '2026-12-16'
 ORG_PROFILES = ['https://www.instagram.com/soccer.career.global/']
 APP_PROFILES = ['https://namu.wiki/w/%EC%B6%95%EA%B5%AC%EC%84%A0%EC%88%98%20%ED%82%A4%EC%9A%B0%EA%B8%B0']
 PRETENDARD = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css'
@@ -214,6 +217,36 @@ DOCK_SCRIPT = '''<script>
 </script>'''
 
 
+PEAKS = (('winger', 26, 'p4'), ('striker', 27, 'p1'), ('midfielder', 28, 'p7'), ('defender', 29, 'p3'), ('keeper', 31, 'p16'))
+POSITION_ORDER = ('striker', 'winger', 'midfielder', 'defender', 'keeper')
+# A scene above each guide chapter, by section id.
+GUIDE_SCENES = {'start': 'academy', 'growth': 'training', 'cards': 'final', 'minutes': 'pitch', 'transfer': 'office',
+                'awards': 'hall', 'national': 'national', 'retire': 'tunnel'}
+
+
+def peak_chart(text, assets):
+    rows = ''.join(
+        f'<li><img src="{assets}img/home/{who}.webp" alt="" width="32" height="46" loading="lazy">'
+        f'<span>{escape(text["positions.pos." + key])}</span><i><u style="width:{(age - 20) * 8.6:.0f}%"></u></i>'
+        f'<b>{escape(text["positions.peak"].replace("{0}", str(age)))}</b></li>' for key, age, who in PEAKS)
+    return f'<ul class="peaks" aria-label="{escape(text["positions.th.peak"], quote=True)}">{rows}</ul>'
+
+
+def play_href(code, assets):
+    return f'{assets}play/?lang={"zh_Hant" if code == "zh-hant" else code}&amp;go=1'
+
+
+def play_link(code, assets, label):
+    """Opens the browser trial over the page (play.js); without JavaScript, in its own."""
+    return f'<a class="play-btn" data-play="over" href="{play_href(code, assets)}">{label}</a>'
+
+
+def play_stage(code, assets, label):
+    """The browser trial on its own page: a poster that becomes the game."""
+    return (f'<div class="screen"><a class="poster" data-play="here" href="{play_href(code, assets)}">'
+            f'<img src="{assets}img/home/life1.webp" alt="" width="125" height="240"><span class="play-btn">{label}</span></a></div>')
+
+
 def footer(code, codes, strings, assets, current, lines):
     app, play = store_links(code, current == 'guide')
     return f'''{topics_nav(strings, current)}
@@ -270,6 +303,7 @@ def json_ld(strings, code, guide, image):
                 node['sameAs'] = [app, play] + [url for url in node.get('sameAs', [])
                                               if not url.startswith(('https://apps.apple.com/', 'https://play.google.com/'))]
                 node['sameAs'] += APP_PROFILES
+                node['gamePlatform'] = list(dict.fromkeys(node.get('gamePlatform', []) + ['Web browser']))
                 node['datePublished'] = RELEASED
                 node['dateModified'] = LANDING_UPDATED
                 node['screenshot'] = [f'{ORIGIN}/soccer-career/img/shots/{code}/{s["file"]}.webp' for s in store_shots(code)]
@@ -367,18 +401,27 @@ def render_topic(code, codes, strings, slug, stats):
                 record = ' + '.join(fmt('positions.rec.' + f, stats[pos][f]) for f in fields)
                 rows.append(f'<tr><th scope="row">{escape(text["positions.pos." + pos])}</th><td>{fmt("positions.peak", peak)}</td><td>{format_number(stats[pos]["seasons"], code)}</td><td>{fmt("positions.age", stats[pos]["age"])}</td><td>{record}</td></tr>')
             body.append('<div class="table-scroll"><table class="table"><thead><tr>' + heads + '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table></div>')
+        listed = {('goalkeeper', 4): 'tiles', ('awards', 2): 'doors', ('awards', 4): 'steps',
+                  ('offline', 1): 'yes', ('offline', 2): 'no', ('web', 1): 'yes', ('web', 2): 'no'}.get((slug, n), '')
+        if (slug, n) in (('goalkeeper', 1), ('positions', 7)): body.append(peak_chart(text, '../../'))
+        if slug == 'positions' and 2 <= n <= 6:
+            who = {key: pic for key, _, pic in PEAKS}[POSITION_ORDER[n - 2]]
+            body.insert(0, f'<img class="who-img" src="../../img/home/{who}.webp" alt="" width="76" height="106" loading="lazy">')
+        icons = iter(('nationalTitle', 'leagueTitle', 'topScorer') if listed == 'doors' else ())
         in_list = False
         for key, value in text.items():
             if not key.startswith(base): continue
             part = key[len(base):]
             if re.fullmatch(r'li\d+', part):
-                if not in_list: body.append('<ul>'); in_list = True
-                body.append('<li>' + value + '</li>')
+                if not in_list: body.append(f'<ul class="{listed}">' if listed else '<ul>'); in_list = True
+                icon = next(icons, None)
+                body.append('<li>' + (f'<img src="../../img/home/t_{icon}.webp" alt="" width="72" height="72" loading="lazy">' if icon else '') + value + '</li>')
             elif re.fullmatch(r'p\d+', part):
                 if in_list: body.append('</ul>'); in_list = False
                 body.append('<p>' + value + '</p>')
         if in_list: body.append('</ul>')
-        sections.append('<section><div class="wrap prose">' + ''.join(body) + '</div></section>')
+        shape = ' class="person"' if slug == 'positions' and 2 <= n <= 6 else ''
+        sections.append(f'<section{shape}><div class="wrap prose">' + ''.join(body) + '</div></section>')
     faqs = []
     for n in range(1, 100):
         q, a = f'{slug}.faq{n}.q', f'{slug}.faq{n}.a'
@@ -389,10 +432,18 @@ def render_topic(code, codes, strings, slug, stats):
     graph = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': name, 'item': link} for i, (name, link) in enumerate([('YT Lab', ORIGIN + '/'), (text['topics.home'], ORIGIN + page_path(code)), (text[slug + '.h1'], url)], 1)]},
         {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': plain(q), 'acceptedAnswer': {'@type': 'Answer', 'text': plain(a)}} for q, a in faqs]},
-        {'@type': 'Article', 'headline': plain(text[slug + '.h1']), 'inLanguage': LANGUAGES[code][0], 'dateModified': stats['asOf'], 'author': {'@id': ORIGIN + '/#org'}, 'publisher': {'@id': ORIGIN + '/#org'}}]}
+        {'@type': 'Article', 'headline': plain(text[slug + '.h1']), 'inLanguage': LANGUAGES[code][0], 'datePublished': TOPICS_PUBLISHED, 'dateModified': max(stats['asOf'], PAGES_UPDATED), 'image': ORIGIN + '/soccer-career/img/og-podium.jpg', 'mainEntityOfPage': url, 'author': {'@id': ORIGIN + '/#org'}, 'publisher': {'@id': ORIGIN + '/#org'}}]}
+    if slug == 'web':
+        # The page is the game: opened in place, free, nothing to install.
+        graph['@graph'].append({'@type': ['VideoGame', 'WebApplication'], '@id': url + '#trial', 'name': plain(text['topics.home']),
+                                'url': url, 'description': plain(text['web.desc']), 'inLanguage': LANGUAGES[code][0],
+                                'applicationCategory': 'GameApplication', 'gamePlatform': ['Web browser'], 'operatingSystem': 'Any',
+                                'playMode': 'https://schema.org/SinglePlayer', 'isAccessibleForFree': True,
+                                'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'KRW' if code == 'ko' else 'USD'},
+                                'image': ORIGIN + '/soccer-career/img/og-podium.jpg', 'publisher': {'@id': ORIGIN + '/#org'}})
     kid = KIDS[slug]
     kid_w, kid_h = LIFE_SIZES[int(kid[4:])] if kid.startswith('life') else (126, 176)
-    values = dict(lang=LANGUAGES[code][0], dir='rtl' if code == 'ar' else 'ltr', endonym=LANGUAGES[code][3], head_face=head_face(code, '../../'), store_row=store_row(code, '../../', strings), kid=kid, kid_w=str(kid_w), kid_h=str(kid_h), footer=footer(code, codes, strings, '../../', slug, [text['page.p.051'], text['guide.p.150']]), assets='../../', intro_path=page_path(code), guide_path=page_path(code, True), canonical=url, og_locale=LANGUAGES[code][2], og_image=ORIGIN + '/soccer-career/img/og-podium.jpg', og_width='1280', og_height='720', title=escape(text[slug + '.title']), desc=escape(text[slug + '.desc'], quote=True), h1=escape(text[slug + '.h1']), lede=text[slug + '.lede'], byline=text['topics.byline'], home=escape(text['topics.home']), sections=''.join(sections), faq_heading=escape(text['topics.faq']), faq=''.join('<h3>' + q + '</h3><p>' + a + '</p>' for q, a in faqs), cta=escape(text['topics.cta']), json_ld=script_json(graph), hreflang='\n'.join(f'<link rel="alternate" hreflang="{lang}" href="{link}">' for lang, link in alternates(codes, slug).items()), play=('<p class="play-cta"><a class="play-btn" href="../../play/">' + escape(text[slug + '.play']) + '</a><span>' + escape(text[slug + '.play.note']) + '</span></p>') if slug + '.play' in text else '')
+    values = dict(lang=LANGUAGES[code][0], dir='rtl' if code == 'ar' else 'ltr', endonym=LANGUAGES[code][3], close=escape(app_terms(code)['account.close'], quote=True), head_face=head_face(code, '../../'), store_row=store_row(code, '../../', strings), kid=kid, kid_w=str(kid_w), kid_h=str(kid_h), footer=footer(code, codes, strings, '../../', slug, [text['page.p.051'], text['guide.p.150']]), assets='../../', intro_path=page_path(code), guide_path=page_path(code, True), canonical=url, og_locale=LANGUAGES[code][2], og_image=ORIGIN + '/soccer-career/img/og-podium.jpg', og_width='1280', og_height='720', title=escape(text[slug + '.title']), desc=escape(text[slug + '.desc'], quote=True), h1=escape(text[slug + '.h1']), lede=text[slug + '.lede'], byline=text['topics.byline'], home=escape(text['topics.home']), sections=''.join(sections), faq_heading=escape(text['topics.faq']), faq=''.join('<h3>' + q + '</h3><p>' + a + '</p>' for q, a in faqs), cta=escape(text['topics.cta']), json_ld=script_json(graph), hreflang='\n'.join(f'<link rel="alternate" hreflang="{lang}" href="{link}">' for lang, link in alternates(codes, slug).items()), play=('<p class="play-cta">' + play_link(code, '../../', escape(text['web.play'])) + '<span>' + escape(text['web.play.note']) + '</span></p>' + play_stage(code, '../../', escape(text['web.play']))) if slug == 'web' else '', band_class=' playing' if slug == 'web' else '')
     for k, v in text.items():
         if k not in values:
             values[k] = v
@@ -429,7 +480,7 @@ def render_page(code, codes, strings, guide=False):
     lines = ([values['page.p.051'], values['guide.p.150']] if guide else
              [values['page.p.051'] + ' ' + values['page.p.029'],
               values['page.p.052'] + ' · <a href="/press/football-career/" lang="en">Press kit</a>', values['page.p.053']])
-    values.update(lang=LANGUAGES[code][0], dir='rtl' if code == 'ar' else 'ltr', endonym=LANGUAGES[code][3],
+    values.update(lang=LANGUAGES[code][0], dir='rtl' if code == 'ar' else 'ltr', endonym=LANGUAGES[code][3], close=escape(app_terms(code)['account.close'], quote=True),
                   canonical=ORIGIN + page_path(code, guide), assets=assets,
                   intro_path=page_path(code), guide_path=page_path(code, True),
                   og_locale=LANGUAGES[code][2], og_image=image,
@@ -437,6 +488,10 @@ def render_page(code, codes, strings, guide=False):
                   og_height='630' if og == 'og-guide.jpg' else '720',
                   head_face=head_face(code, assets),
                   store_row=store_row(code, assets, strings, guide),
+                  play_link=play_link(code, assets, escape(strings['web.play'])),
+                  **{f'type.{key}': escape(app_terms(code)[f'growth.type.{key}.line'])
+                     for key in ('early', 'steady', 'late', 'volatile', 'prodigy', 'evergreen')},
+                  **{f'scene_{key}': f'<img class="plate" src="{assets}img/home/{name}.webp" alt="" width="780" height="360" loading="lazy">' for key, name in GUIDE_SCENES.items()},
                   json_ld=json_ld(strings, code, guide, image),
                   footer=footer(code, codes, strings, assets, current, lines),
                   hreflang='\n'.join(f'<link rel="alternate" hreflang="{lang}" href="{url}">'
@@ -523,8 +578,8 @@ def lastmod(code, kind):
     if not kind: return LANDING_UPDATED
     if kind is True:
         strings = json.loads((BUILD / 'i18n' / f'{code}.json').read_text())
-        return strings['schema.guide']['@graph'][0]['dateModified']
-    return json.loads((SITE / 'data' / 'stats.json').read_text())['asOf']
+        return max(strings['schema.guide']['@graph'][0]['dateModified'], PAGES_UPDATED)
+    return max(json.loads((SITE / 'data' / 'stats.json').read_text())['asOf'], PAGES_UPDATED)
 
 
 def sitemap(codes):

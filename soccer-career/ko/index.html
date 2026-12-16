@@ -46,7 +46,7 @@
 <style>@font-face{font-family:"YT Lab Sans KO";font-weight:45 920;font-display:swap;src:url(../img/fonts/ytlab-sans-ko.woff2) format("woff2")}html:root{--sans:"YT Lab Sans KO",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}</style>
 <link rel="preload" as="font" type="font/woff2" href="../img/fonts/head-ko.woff2" crossorigin>
 <style>@font-face{font-family:"YT Lab Head";font-display:swap;src:url(../img/fonts/head-ko.woff2) format("woff2")}</style>
-<link rel="stylesheet" href="../site.css?v=9">
+<link rel="stylesheet" href="../site.css?v=10">
 <link rel="preload" as="image" href="../img/home/pano.webp" fetchpriority="high">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -107,7 +107,8 @@
       ],
       "gamePlatform": [
         "iOS",
-        "Android"
+        "Android",
+        "Web browser"
       ],
       "operatingSystem": "iOS 15.0 이상, Android 7.0 이상",
       "inLanguage": "ko",
@@ -225,7 +226,7 @@
   ]
 }</script>
 </head>
-<body class="home">
+<body class="home" data-close="닫기">
 <main>
   <section class="life">
     <div class="strip" tabindex="0" aria-label="열일곱 살부터 은퇴까지">
@@ -239,8 +240,7 @@
             <div class="wrap">
               <h1>축구선수 키우기 <span class="second">열일곱 살부터 은퇴까지, 한 선수의 인생</span></h1>
               <p class="lede">벤치에서 자리를 만들고, 이적하고, 대표팀에 뽑히고, 언제 그만둘지까지 직접 정하는 무료 축구 커리어 게임입니다.</p>
-              <div class="get" id="get"><a href="https://apps.apple.com/kr/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-ko.svg" alt="App Store에서 다운로드" width="169" height="52"></a><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=ko&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-ko" data-store="android"><img src="../img/badges/gp-ko.png" alt="Google Play에서 다운로드" width="175" height="52"></a><a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="22" height="22">디스코드 참여</a></div>
-              <p class="webplay">설치 없이 <a href="../play/">브라우저에서 다섯 시즌 해 보기</a></p>
+              <div class="get" id="get"><a href="https://apps.apple.com/kr/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-ko.svg" alt="App Store에서 다운로드" width="169" height="52"></a><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=ko&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-ko" data-store="android"><img src="../img/badges/gp-ko.png" alt="Google Play에서 다운로드" width="175" height="52"></a><a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="22" height="22">디스코드 참여</a><a class="play-btn" data-play="over" href="../play/?lang=ko&amp;go=1">웹에서 바로 시작</a></div>
             </div>
           </div>
           <img class="pano" src="../img/home/pano.webp" alt="" width="2172" height="724" fetchpriority="high">
@@ -508,6 +508,7 @@
   "take": "{name} 받기",
   "retry": "다른 카드 골라 보기"
 }</script>
-<script src="../home.js?v=1" defer></script>
+<script src="../play.js?v=1" defer></script>
+<script src="../home.js?v=2" defer></script>
 </body>
 </html>

@@ -47,7 +47,7 @@
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
 <link rel="preload" as="font" type="font/woff2" href="../img/fonts/head-ja.woff2" crossorigin>
 <style>@font-face{font-family:"YT Lab Head";font-display:swap;src:url(../img/fonts/head-ja.woff2) format("woff2")}</style>
-<link rel="stylesheet" href="../site.css?v=9">
+<link rel="stylesheet" href="../site.css?v=10">
 <link rel="preload" as="image" href="../img/home/pano.webp" fetchpriority="high">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -107,7 +107,8 @@
       ],
       "gamePlatform": [
         "iOS",
-        "Android"
+        "Android",
+        "Web browser"
       ],
       "operatingSystem": "iOS 15.0以上、Android 7.0以上",
       "inLanguage": "ja",
@@ -225,7 +226,7 @@
   ]
 }</script>
 </head>
-<body class="home">
+<body class="home" data-close="閉じる">
 <main>
   <section class="life">
     <div class="strip" tabindex="0" aria-label="17歳から引退まで">
@@ -239,8 +240,7 @@
             <div class="wrap">
               <h1>サッカー選手育成 <span class="second">17歳から引退まで、一人の選手の人生を</span></h1>
               <p class="lede">ベンチから居場所をつかみ、移籍し、代表に選ばれ、いつ引退するかまで自分で決める。無料のサッカー選手育成ゲームです。</p>
-              <div class="get" id="get"><a href="https://apps.apple.com/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-ja.svg" alt="App Storeからダウンロード" width="142" height="52"></a><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=ja&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-ja" data-store="android"><img src="../img/badges/gp-ja.png" alt="Google Playで手に入れよう" width="175" height="52"></a><a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="22" height="22">Discordに参加</a></div>
-              <p class="webplay">インストールせずに<a href="../play/">ブラウザで5シーズン遊んでみる</a></p>
+              <div class="get" id="get"><a href="https://apps.apple.com/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-ja.svg" alt="App Storeからダウンロード" width="142" height="52"></a><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=ja&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-ja" data-store="android"><img src="../img/badges/gp-ja.png" alt="Google Playで手に入れよう" width="175" height="52"></a><a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="22" height="22">Discordに参加</a><a class="play-btn" data-play="over" href="../play/?lang=ja&amp;go=1">ブラウザですぐに始める</a></div>
             </div>
           </div>
           <img class="pano" src="../img/home/pano.webp" alt="" width="2172" height="724" fetchpriority="high">
@@ -508,6 +508,7 @@
   "take": "{name}を選ぶ",
   "retry": "別のカードを選ぶ"
 }</script>
-<script src="../home.js?v=1" defer></script>
+<script src="../play.js?v=1" defer></script>
+<script src="../home.js?v=2" defer></script>
 </body>
 </html>

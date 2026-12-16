@@ -44,7 +44,7 @@
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
 <link rel="preload" as="font" type="font/woff2" href="../../img/fonts/head-fr.woff2" crossorigin>
 <style>@font-face{font-family:"YT Lab Head";font-display:swap;src:url(../../img/fonts/head-fr.woff2) format("woff2")}</style>
-<link rel="stylesheet" href="../../site.css?v=9">
+<link rel="stylesheet" href="../../site.css?v=10">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -97,7 +97,7 @@
   ]
 }</script>
 </head>
-<body class="doc">
+<body class="doc" data-close="Fermer">
 <div class="band">
   <header class="bar"><div class="wrap">
     <a class="brand" href="/soccer-career/fr/"><img src="../../img/icon-192.webp" alt="" width="34" height="34">Simulateur Carrière Football</a>
@@ -135,6 +135,7 @@
 
     <section id="start" aria-labelledby="start-h">
       <div class="wrap prose">
+        <img class="plate" src="../../img/home/academy.webp" alt="" width="780" height="360" loading="lazy">
         <h2 id="start-h">1. Les débuts : tirages d'attributs et première ligue</h2>
         <p>Une nouvelle carrière commence par défaut à dix-sept ans au centre de formation. Chaque tirage initial redéfinit l'OVR, la répartition des attributs, le potentiel caché et le profil de progression. Vous avez 5 tirages gratuits ; chaque publicité ou ticket de relance en ajoute 10.</p>
         <div class="table-scroll">
@@ -170,6 +171,7 @@
 
     <section id="growth" aria-labelledby="growth-h">
       <div class="wrap prose">
+        <img class="plate" src="../../img/home/training.webp" alt="" width="780" height="360" loading="lazy">
         <h2 id="growth-h">2. Comment se construit la progression mensuelle</h2>
         <p>Une saison va d'août à mai : dix mois et 38 matchs. Vous cumulez des points de progression chaque mois ; dès que le seuil est atteint, un attribut augmente de 1. Les points viennent de l'entraînement de base et des performances du mois.</p>
         <div class="table-scroll">
@@ -204,12 +206,12 @@
           <table class="table">
             <thead><tr><th scope="col">Profil</th><th scope="col">Probabilité</th><th scope="col">Âge du sommet</th><th scope="col">Vitesse de progression</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Éclosion précoce</th><td>20%</td><td>2 ans plus tôt</td><td>1.2×</td></tr>
-              <tr><th scope="row">Progression régulière</th><td>30%</td><td>Par défaut</td><td>1×</td></tr>
-              <tr><th scope="row">Éclosion tardive</th><td>20%</td><td>3 ans plus tard</td><td>0.85×</td></tr>
-              <tr><th scope="row">Progression en dents de scie</th><td>10%</td><td>Par défaut</td><td>De 0,5 à 1,5×, selon l'année</td></tr>
-              <tr><th scope="row">Prodige</th><td>10%</td><td>Par défaut</td><td>1×</td></tr>
-              <tr><th scope="row">Infatigable</th><td>10%</td><td>Par défaut</td><td>1×</td></tr>
+              <tr><th scope="row">Éclosion précoce<small>Progresse vite et atteint son meilleur niveau tôt</small></th><td>20%</td><td>2 ans plus tôt</td><td>1.2×</td></tr>
+              <tr><th scope="row">Progression régulière<small>Suit une progression régulière</small></th><td>30%</td><td>Par défaut</td><td>1×</td></tr>
+              <tr><th scope="row">Éclosion tardive<small>Progresse lentement au début et atteint son meilleur niveau plus tard</small></th><td>20%</td><td>3 ans plus tard</td><td>0.85×</td></tr>
+              <tr><th scope="row">Progression en dents de scie<small>La progression varie selon les années</small></th><td>10%</td><td>Par défaut</td><td>De 0,5 à 1,5×, selon l'année</td></tr>
+              <tr><th scope="row">Prodige<small>Atteint des sommets, mais son pic dure peu</small></th><td>10%</td><td>Par défaut</td><td>1×</td></tr>
+              <tr><th scope="row">Infatigable<small>Un sommet un peu plus bas, mais une longue carrière</small></th><td>10%</td><td>Par défaut</td><td>1×</td></tr>
             </tbody>
           </table>
         </div>
@@ -221,6 +223,7 @@
 
     <section id="cards" aria-labelledby="cards-h">
       <div class="wrap prose">
+        <img class="plate" src="../../img/home/final.webp" alt="" width="780" height="360" loading="lazy">
         <h2 id="cards-h">3. Bien choisir ses cartes de croissance</h2>
         <p>Les cartes apparaissent au début de la carrière, puis toutes les deux saisons. Choisissez-en une parmi trois de même rareté et de familles différentes. Chaque carte peut être retirée gratuitement une fois. La première est forcément Épique ; ensuite, une nouvelle rareté est tirée à chaque tour. La sélection de cartes change complètement toutes les 2 semaines ; les conseils ci-dessous sont donc classés par type de carte plutôt que par nom. <a href="/soccer-career/fr/#cards">Essayez sur la page de présentation.</a></p>
         <ul class="plain">
@@ -235,6 +238,7 @@
 
     <section id="minutes" aria-labelledby="minutes-h">
       <div class="wrap prose">
+        <img class="plate" src="../../img/home/pitch.webp" alt="" width="780" height="360" loading="lazy">
         <h2 id="minutes-h">4. Temps de jeu et confiance de l'entraîneur</h2>
         <p>Votre part de temps de jeu dépend de l'écart entre vos performances et le niveau adverse, de votre affinité avec l'entraîneur et de sa confiance. Cette part détermine votre rôle.</p>
         <div class="table-scroll">
@@ -266,6 +270,7 @@
 
     <section id="transfer" aria-labelledby="transfer-h">
       <div class="wrap prose">
+        <img class="plate" src="../../img/home/office.webp" alt="" width="780" height="360" loading="lazy">
         <h2 id="transfer-h">5. Transferts et prolongations</h2>
         <p>Le mercato ouvre en été, après la saison. Les clubs évaluent votre âge, votre réputation, les quotas d'étrangers et votre rôle prévu. Un club ne fait pas d'offre s'il pense vous laisser sur le banc. La réputation dépend de l'OVR, des apparitions, du prestige du club et de la ligue, de l'âge et de la note de carrière.</p>
         <h3>Demander un transfert</h3>
@@ -305,6 +310,7 @@
 
     <section id="awards" aria-labelledby="awards-h">
       <div class="wrap prose">
+        <img class="plate" src="../../img/home/hall.webp" alt="" width="780" height="360" loading="lazy">
         <h2 id="awards-h">6. De Joueur du mois à Joueur mondial de l'année</h2>
         <h3>Récompenses mensuelles</h3>
         <p>Pour être éligible, il faut au moins une apparition en équipe première dans le mois et au plus un match manqué. Les points mensuels sont de 3 par but, 2 par passe décisive, 3 par MOM et 2 par match sans encaisser pour les Défenseurs et les Gardiens. Les buts et passes décisives des Attaquants, Ailiers et Milieux donnent un bonus.</p>
@@ -342,6 +348,7 @@
 
     <section id="national" aria-labelledby="national-h">
       <div class="wrap prose">
+        <img class="plate" src="../../img/home/national.webp" alt="" width="780" height="360" loading="lazy">
         <h2 id="national-h">7. Équipe nationale</h2>
         <p>Les joueurs de l'équipe première âgés d'au moins dix-huit ans peuvent être convoqués en sélection A. La probabilité retient le plus faible de deux résultats : l'un fondé sur la réputation, l'autre sur les capacités par rapport à la force de la sélection. Elle est plafonnée à 93 %. Elle baisse entre 31 et 33 ans, puis davantage dès 34 ans. Les tournois ont lieu les années paires : le mondial les années divisibles par 4, les continentaux les autres. Une convocation ne garantit pas la qualification ; les éliminations en qualifications restent aussi dans votre bilan.</p>
       </div>
@@ -349,6 +356,7 @@
 
     <section id="retire" aria-labelledby="retire-h">
       <div class="wrap prose">
+        <img class="plate" src="../../img/home/tunnel.webp" alt="" width="780" height="360" loading="lazy">
         <h2 id="retire-h">8. Retraite et bilan de carrière</h2>
         <div class="table-scroll">
           <table class="table">
@@ -413,5 +421,6 @@
     else c.add('past');
   })();
 </script>
+<script src="../../play.js?v=1" defer></script>
 </body>
 </html>

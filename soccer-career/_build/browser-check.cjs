@@ -60,6 +60,18 @@ const topics = ['', 'guide/', 'goalkeeper/', 'awards/', 'positions/', 'offline/'
         await page.waitForTimeout(150);
         await page.screenshot({path: path.join(process.env.QA_SCREENSHOTS, `${code}-${topic.replace('/', '') || 'home'}-${width}.png`), fullPage: true});
       }
+      // The trial opens in its language and closes back to the page.
+      if ((topic === 'web/' || !topic) && (width === 390 || width === 1280)) {
+        const link = page.locator('[data-play]:visible').first();
+        assert.match(await link.getAttribute('href'), new RegExp(`play/\\?lang=${code === 'zh-hant' ? 'zh_Hant' : code}&go=1$`));
+        await link.click();
+        assert.equal(await page.locator('iframe').count(), 1, `${code}/${topic} ${width}: no game`);
+        if (await page.locator('.shut').count()) {
+          await page.locator('.shut').click();
+          await page.waitForTimeout(150);
+          assert.equal(await page.locator('iframe').count(), 0);
+        }
+      }
       if (topic) continue;
       // Free kick: an answer, its effect, and back again.
       for (const choice of [0, 1]) {

@@ -13,7 +13,7 @@ Develop a youth football player from age seventeen through retirement.
 Choose Growth Cards to shape the player's development and career; the whole card set changes every two weeks.
 Progress through matches, transfers, contract renewals and national-team opportunities.
 Retired players become the squad of your club in the Weekly League, a separate online mode with promotion and relegation.
-A free browser trial covers the first five seasons of the same game.
+It can be played in a web browser right now, with nothing to install and no sign-up: the first five seasons of the same game are free at https://ytlab.site/soccer-career/en/web/ (한국어: 설치 없이 바로 하는 축구선수 키우기 웹게임 https://ytlab.site/soccer-career/ko/web/).
 Career simulation works offline; rankings, purchases, wallet and device transfers require a network connection.
 
 Platforms: iPhone and iPad (iOS 15 or later), Android 7.0 or later. Free to download, with optional in-app purchases.
@@ -22,28 +22,45 @@ Platforms: iPhone and iPad (iOS 15 or later), Android 7.0 or later. Free to down
 - [Google Play](https://play.google.com/store/apps/details?id=site.ytlab.soccer_career): Android download.
 - [English press kit](https://ytlab.site/press/football-career/): Fact sheet, screenshots and logo.
 - [한국어 landing](https://ytlab.site/soccer-career/ko/): Game introduction.
+- [한국어 browser version](https://ytlab.site/soccer-career/ko/web/): Play in the browser, nothing to install.
 - [한국어 guide](https://ytlab.site/soccer-career/ko/guide/): Growth, matches, transfers and awards.
+- [한국어 골키퍼 커리어](https://ytlab.site/soccer-career/ko/goalkeeper/)
+- [한국어 세계 올해의 선수 조건](https://ytlab.site/soccer-career/ko/awards/)
+- [한국어 포지션 비교](https://ytlab.site/soccer-career/ko/positions/)
+- [한국어 인터넷 없이 되는 것](https://ytlab.site/soccer-career/ko/offline/)
 - [English landing](https://ytlab.site/soccer-career/en/): Game introduction.
+- [English browser version](https://ytlab.site/soccer-career/en/web/): Play in the browser, nothing to install.
 - [English guide](https://ytlab.site/soccer-career/en/guide/): Growth, matches, transfers and awards.
 - [日本語 landing](https://ytlab.site/soccer-career/ja/): Game introduction.
+- [日本語 browser version](https://ytlab.site/soccer-career/ja/web/): Play in the browser, nothing to install.
 - [日本語 guide](https://ytlab.site/soccer-career/ja/guide/): Growth, matches, transfers and awards.
 - [简体中文 landing](https://ytlab.site/soccer-career/zh/): Game introduction.
+- [简体中文 browser version](https://ytlab.site/soccer-career/zh/web/): Play in the browser, nothing to install.
 - [简体中文 guide](https://ytlab.site/soccer-career/zh/guide/): Growth, matches, transfers and awards.
 - [繁體中文 landing](https://ytlab.site/soccer-career/zh-hant/): Game introduction.
+- [繁體中文 browser version](https://ytlab.site/soccer-career/zh-hant/web/): Play in the browser, nothing to install.
 - [繁體中文 guide](https://ytlab.site/soccer-career/zh-hant/guide/): Growth, matches, transfers and awards.
 - [Español landing](https://ytlab.site/soccer-career/es/): Game introduction.
+- [Español browser version](https://ytlab.site/soccer-career/es/web/): Play in the browser, nothing to install.
 - [Español guide](https://ytlab.site/soccer-career/es/guide/): Growth, matches, transfers and awards.
 - [Português landing](https://ytlab.site/soccer-career/pt/): Game introduction.
+- [Português browser version](https://ytlab.site/soccer-career/pt/web/): Play in the browser, nothing to install.
 - [Português guide](https://ytlab.site/soccer-career/pt/guide/): Growth, matches, transfers and awards.
 - [Français landing](https://ytlab.site/soccer-career/fr/): Game introduction.
+- [Français browser version](https://ytlab.site/soccer-career/fr/web/): Play in the browser, nothing to install.
 - [Français guide](https://ytlab.site/soccer-career/fr/guide/): Growth, matches, transfers and awards.
 - [Deutsch landing](https://ytlab.site/soccer-career/de/): Game introduction.
+- [Deutsch browser version](https://ytlab.site/soccer-career/de/web/): Play in the browser, nothing to install.
 - [Deutsch guide](https://ytlab.site/soccer-career/de/guide/): Growth, matches, transfers and awards.
 - [Italiano landing](https://ytlab.site/soccer-career/it/): Game introduction.
+- [Italiano browser version](https://ytlab.site/soccer-career/it/web/): Play in the browser, nothing to install.
 - [Italiano guide](https://ytlab.site/soccer-career/it/guide/): Growth, matches, transfers and awards.
 - [Indonesia landing](https://ytlab.site/soccer-career/id/): Game introduction.
+- [Indonesia browser version](https://ytlab.site/soccer-career/id/web/): Play in the browser, nothing to install.
 - [Indonesia guide](https://ytlab.site/soccer-career/id/guide/): Growth, matches, transfers and awards.
 - [Türkçe landing](https://ytlab.site/soccer-career/tr/): Game introduction.
+- [Türkçe browser version](https://ytlab.site/soccer-career/tr/web/): Play in the browser, nothing to install.
 - [Türkçe guide](https://ytlab.site/soccer-career/tr/guide/): Growth, matches, transfers and awards.
 - [العربية landing](https://ytlab.site/soccer-career/ar/): Game introduction.
+- [العربية browser version](https://ytlab.site/soccer-career/ar/web/): Play in the browser, nothing to install.
 - [العربية guide](https://ytlab.site/soccer-career/ar/guide/): Growth, matches, transfers and awards.

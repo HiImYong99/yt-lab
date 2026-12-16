@@ -29,11 +29,11 @@
 <meta name="twitter:image" content="{{og_image}}">
 {{font_head}}
 {{head_face}}
-<link rel="stylesheet" href="{{assets}}site.css?v=9">
+<link rel="stylesheet" href="{{assets}}site.css?v=10">
 <link rel="preload" as="image" href="{{assets}}img/home/pano.webp" fetchpriority="high">
 <script type="application/ld+json">{{json_ld}}</script>
 </head>
-<body class="home">
+<body class="home" data-close="{{close}}">
 <main>
   <section class="life">
     <div class="strip" tabindex="0" aria-label="{{home.life.label}}">
@@ -47,8 +47,7 @@
             <div class="wrap">
               <h1>{{page.h1.002}}</h1>
               <p class="lede">{{home.lede}}</p>
-              <div class="get" id="get">{{store_row}}</div>
-              <p class="webplay">{{home.play}}</p>
+              <div class="get" id="get">{{store_row}}{{play_link}}</div>
             </div>
           </div>
           <img class="pano" src="{{assets}}img/home/pano.webp" alt="" width="2172" height="724" fetchpriority="high">
@@ -147,6 +146,7 @@
 
 {{footer}}
 <script id="home-data" type="application/json">{{home_data}}</script>
-<script src="{{assets}}home.js?v=1" defer></script>
+<script src="{{assets}}play.js?v=1" defer></script>
+<script src="{{assets}}home.js?v=2" defer></script>
 </body>
 </html>

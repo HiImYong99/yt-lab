@@ -1,51 +1,69 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <meta name="robots" content="noindex">
-  <meta name="description" content="Play the first five seasons of Football Career Sim in your browser.">
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="/soccer-career/play/">
-
-  <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  
-
-  <!-- iOS meta tags & icons -->
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="Football Career">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>Football Career Sim - web trial</title>
-  <link rel="manifest" href="manifest.json">
+<!-- The trial's shell, copied over Flutter's own index.html by play.sh. Search
+     engines index /soccer-career/<code>/web/, which opens this in place. -->
+<base href="/soccer-career/play/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="description" content="Play the first five seasons of Football Career Sim in your browser.">
+<meta name="theme-color" content="#527090">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="icons/Icon-192.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+<title>Football Career Sim</title>
+<style>
+html, body { height: 100%; margin: 0; background: #121216; }
+#boot { position: fixed; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; background: #437E3F url("../img/home/pano.webp") 0 46% / auto 150% no-repeat; color: #fff; font: 700 17px/1.5 Pretendard, system-ui, sans-serif; text-align: center; }
+#boot .kid { display: block; width: auto; height: 30vh; margin: 0 auto; }
+#boot .say { padding: 18px 24px max(34px, env(safe-area-inset-bottom)); background: #437E3F; border-top: 4px solid #fff; }
+#boot .ball { display: block; width: 100%; max-width: 260px; height: 12px; margin: 12px auto 0; border-radius: 3px; background: #2C5A2A; overflow: hidden; }
+#boot .ball i { display: block; width: 25%; height: 100%; background: #FFC530; animation: run 1.2s steps(12) infinite; }
+@keyframes run { from { transform: translateX(-100%); } to { transform: translateX(400%); } }
+@media (prefers-reduced-motion: reduce) { #boot .ball i { width: 100%; animation: none; } }
+</style>
 </head>
-<body style="background:#0C1830">
-  <div id="boot" style="position:fixed;inset:0;display:grid;place-items:center;background:#0C1830;color:#9FB0C8;font:600 16px system-ui,sans-serif">Loading…</div>
-  <script>addEventListener("flutter-first-frame",function(){var b=document.getElementById("boot");if(b)b.remove()})</script>
-
-  <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
-
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
-  -->
-  <script src="flutter_bootstrap.js" async></script>
+<body>
+<div id="boot" role="status"><img class="kid" src="../img/home/life1.webp" alt=""><div class="say"><span id="say">Loading the game</span><span class="ball"><i></i></span></div></div>
+<script>
+(function () {
+  var say = {
+    ko: ['축구선수 키우기', '게임을 불러오고 있습니다'], en: ['Football Career Sim', 'Loading the game'],
+    ja: ['サッカー選手育成', 'ゲームを読み込んでいます'], zh: ['绿茵人生', '正在加载游戏'], 'zh-hant': ['綠茵人生', '正在載入遊戲'],
+    es: ['Simulador Carrera Fútbol', 'Cargando el juego'], pt: ['Simulador de Carreira Futebol', 'Carregando o jogo'],
+    fr: ['Simulateur Carrière Football', 'Chargement du jeu'], de: ['Fußball Karriere Simulator', 'Spiel wird geladen'],
+    it: ['Simulatore Carriera Calcio', 'Caricamento del gioco'], id: ['Simulator Karier Sepak Bola', 'Memuat permainan'],
+    tr: ['Futbol Kariyer Simülatörü', 'Oyun yükleniyor'], ar: ['محاكي مسيرة لاعب كرة قدم', 'جارٍ تحميل اللعبة']
+  };
+  var query = new URLSearchParams(location.search), code = query.get('lang');
+  if (!code) {
+    code = (navigator.languages || [navigator.language || 'en']).map(function (l) {
+      l = l.toLowerCase();
+      return /^zh-(tw|hk|mo|hant)/.test(l) ? 'zh-hant' : l.split('-')[0];
+    }).find(function (c) { return say[c]; }) || 'en';
+  }
+  if (code === 'zh_Hant') code = 'zh-hant';
+  var words = say[code] || say.en;
+  document.documentElement.lang = code === 'zh-hant' ? 'zh-Hant' : code;
+  if (code === 'ar') document.getElementById('boot').dir = 'rtl';
+  document.title = words[0];
+  document.getElementById('say').textContent = words[1];
+  // The app reads the same address, so it starts in the language shown here.
+  query.set('lang', code === 'zh-hant' ? 'zh_Hant' : code);
+  history.replaceState(null, '', location.pathname + '?' + query);
+  var link = document.createElement('link');
+  link.rel = 'preload'; link.as = 'fetch'; link.crossOrigin = 'anonymous';
+  link.href = 'l10n/' + (code === 'zh-hant' ? 'zh_Hant' : code) + '.json';
+  document.head.appendChild(link);
+  addEventListener('flutter-first-frame', function () {
+    // Creation opens a moment after the first frame when the page asked for it.
+    setTimeout(function () { var b = document.getElementById('boot'); if (b) b.remove(); }, query.get('go') ? 500 : 0);
+  });
+})();
+</script>
+<script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

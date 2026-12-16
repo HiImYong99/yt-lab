@@ -28,10 +28,10 @@
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
 {{head_face}}
-<link rel="stylesheet" href="{{assets}}site.css?v=9">
+<link rel="stylesheet" href="{{assets}}site.css?v=10">
 <script type="application/ld+json">{{json_ld}}</script>
 </head>
-<body class="doc">
+<body class="doc" data-close="{{close}}">
 <div class="band">
   <header class="bar"><div class="wrap">
     <a class="brand" href="{{intro_path}}"><img src="{{assets}}img/icon-192.webp" alt="" width="34" height="34">{{page.li.077}}</a>
@@ -69,6 +69,7 @@
 
     <section id="start" aria-labelledby="start-h">
       <div class="wrap prose">
+        {{scene_start}}
         <h2 id="start-h">{{guide.h2.104}}</h2>
         <p>{{guide.p.124}}</p>
         <div class="table-scroll">
@@ -104,6 +105,7 @@
 
     <section id="growth" aria-labelledby="growth-h">
       <div class="wrap prose">
+        {{scene_growth}}
         <h2 id="growth-h">{{guide.h2.105}}</h2>
         <p>{{guide.p.128}}</p>
         <div class="table-scroll">
@@ -138,12 +140,12 @@
           <table class="table">
             <thead><tr><th scope="col">{{guide.th.180}}</th><th scope="col">{{guide.th.152}}</th><th scope="col">{{guide.th.181}}</th><th scope="col">{{guide.th.182}}</th></tr></thead>
             <tbody>
-              <tr><th scope="row">{{guide.th.183}}</th><td>{{guide.td.253}}</td><td>{{guide.td.254}}</td><td>{{guide.td.255}}</td></tr>
-              <tr><th scope="row">{{guide.th.184}}</th><td>{{guide.td.256}}</td><td>{{guide.td.257}}</td><td>{{guide.td.258}}</td></tr>
-              <tr><th scope="row">{{guide.th.185}}</th><td>{{guide.td.253}}</td><td>{{guide.td.259}}</td><td>{{guide.td.260}}</td></tr>
-              <tr><th scope="row">{{guide.th.186}}</th><td>{{guide.td.261}}</td><td>{{guide.td.257}}</td><td>{{guide.td.262}}</td></tr>
-              <tr><th scope="row">{{guide.th.gt.genius}}</th><td>{{guide.td.261}}</td><td>{{guide.td.257}}</td><td>{{guide.td.258}}</td></tr>
-              <tr><th scope="row">{{guide.th.gt.iron}}</th><td>{{guide.td.261}}</td><td>{{guide.td.257}}</td><td>{{guide.td.258}}</td></tr>
+              <tr><th scope="row">{{guide.th.183}}<small>{{type.early}}</small></th><td>{{guide.td.253}}</td><td>{{guide.td.254}}</td><td>{{guide.td.255}}</td></tr>
+              <tr><th scope="row">{{guide.th.184}}<small>{{type.steady}}</small></th><td>{{guide.td.256}}</td><td>{{guide.td.257}}</td><td>{{guide.td.258}}</td></tr>
+              <tr><th scope="row">{{guide.th.185}}<small>{{type.late}}</small></th><td>{{guide.td.253}}</td><td>{{guide.td.259}}</td><td>{{guide.td.260}}</td></tr>
+              <tr><th scope="row">{{guide.th.186}}<small>{{type.volatile}}</small></th><td>{{guide.td.261}}</td><td>{{guide.td.257}}</td><td>{{guide.td.262}}</td></tr>
+              <tr><th scope="row">{{guide.th.gt.genius}}<small>{{type.prodigy}}</small></th><td>{{guide.td.261}}</td><td>{{guide.td.257}}</td><td>{{guide.td.258}}</td></tr>
+              <tr><th scope="row">{{guide.th.gt.iron}}<small>{{type.evergreen}}</small></th><td>{{guide.td.261}}</td><td>{{guide.td.257}}</td><td>{{guide.td.258}}</td></tr>
             </tbody>
           </table>
         </div>
@@ -155,6 +157,7 @@
 
     <section id="cards" aria-labelledby="cards-h">
       <div class="wrap prose">
+        {{scene_cards}}
         <h2 id="cards-h">{{guide.h2.106}}</h2>
         <p>{{guide.p.133}}</p>
         <ul class="plain">
@@ -169,6 +172,7 @@
 
     <section id="minutes" aria-labelledby="minutes-h">
       <div class="wrap prose">
+        {{scene_minutes}}
         <h2 id="minutes-h">{{guide.h2.107}}</h2>
         <p>{{guide.p.134}}</p>
         <div class="table-scroll">
@@ -200,6 +204,7 @@
 
     <section id="transfer" aria-labelledby="transfer-h">
       <div class="wrap prose">
+        {{scene_transfer}}
         <h2 id="transfer-h">{{guide.h2.108}}</h2>
         <p>{{guide.p.136}}</p>
         <h3>{{guide.h3.115}}</h3>
@@ -239,6 +244,7 @@
 
     <section id="awards" aria-labelledby="awards-h">
       <div class="wrap prose">
+        {{scene_awards}}
         <h2 id="awards-h">{{guide.h2.109}}</h2>
         <h3>{{guide.h3.117}}</h3>
         <p>{{guide.p.141}}</p>
@@ -276,6 +282,7 @@
 
     <section id="national" aria-labelledby="national-h">
       <div class="wrap prose">
+        {{scene_national}}
         <h2 id="national-h">{{guide.h2.110}}</h2>
         <p>{{guide.p.146}}</p>
       </div>
@@ -283,6 +290,7 @@
 
     <section id="retire" aria-labelledby="retire-h">
       <div class="wrap prose">
+        {{scene_retire}}
         <h2 id="retire-h">{{guide.h2.111}}</h2>
         <div class="table-scroll">
           <table class="table">
@@ -306,5 +314,6 @@
 </main>
 
 {{footer}}
+<script src="{{assets}}play.js?v=1" defer></script>
 </body>
 </html>

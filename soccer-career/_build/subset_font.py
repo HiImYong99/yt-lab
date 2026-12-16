@@ -18,6 +18,7 @@ URL = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/preten
 
 strings = json.loads((BUILD / 'i18n/ko.json').read_text())
 page = ''.join(v for k, v in strings.items() if isinstance(v, str) and k.startswith(('page.', 'home.', 'demo.', 'shared.', 'topics.nav.', 'topics.more', 'switcher.')))
+page += strings['web.play']
 page += ''.join(json.loads((BUILD / 'app_terms.json').read_text())['ko'].values())
 cards = (SITE / 'data/cards-ko.json').read_text()
 latin = ''.join(chr(c) for c in range(0x20, 0x7f)) + '·…–—−→’‘“”×%+'

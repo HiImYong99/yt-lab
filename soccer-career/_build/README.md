@@ -94,13 +94,21 @@ python3 soccer-career/_build/indexnow.py   # IndexNow + Naver, after the push is
 ## Browser trial (`/soccer-career/play/`)
 
 A Flutter web build of the app with `WEB_TRIAL=true` (first five seasons,
-no purchases/ads/server, store buttons at the end). Rebuild from any app
-checkout that contains `lib/web_trial.dart`, then rebuild the pages:
+no purchases/ads/server, store buttons at the end). `/<code>/web/` opens it in
+place and every page's yellow button opens it over the page (`play.js`), with
+`?lang=<code>&go=1`: that language, straight into creation. Rebuild it from a
+worktree of its own at the tag the stores serve, then rebuild the pages:
 
 ```sh
-soccer-career/_build/play.sh ~/worktrees/soccer-career/<lane>
+PYTHON=<venv with fonttools and Pillow> soccer-career/_build/play.sh ~/worktrees/soccer-career/web-trial
 python3 soccer-career/_build/build.py && python3 soccer-career/_build/check.py
 ```
+
+`trial_slim.py` keeps the first download near 6 MB (15 MB without it): the
+words of one language instead of twelve (`play/l10n/<code>.json`, written from
+the app's own tables), fonts cut to the characters used, pictures as WebP, no
+music. It edits the app checkout while it builds and puts the files back.
+`play.html` is the loading screen.
 
 ## Traditional Chinese
 

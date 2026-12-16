@@ -28,11 +28,11 @@
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
 {{head_face}}
-<link rel="stylesheet" href="{{assets}}site.css?v=9">
+<link rel="stylesheet" href="{{assets}}site.css?v=10">
 <script type="application/ld+json">{{json_ld}}</script>
 </head>
-<body class="doc">
-<div class="band">
+<body class="doc" data-close="{{close}}">
+<div class="band{{band_class}}">
   <header class="bar"><div class="wrap">
     <a class="brand" href="{{intro_path}}"><img src="{{assets}}img/icon-192.webp" alt="" width="34" height="34">{{page.li.077}}</a>
     <nav aria-label="{{page.attr.088}}"><a href="{{guide_path}}">{{page.a.086}}</a><a class="wide" href="{{intro_path}}web/">{{topics.nav.web}}</a><a href="#languages">{{endonym}}</a></nav>
@@ -41,8 +41,8 @@
     <ol class="crumbs"><li><a href="{{intro_path}}">{{home}}</a></li><li>{{h1}}</li></ol>
     <h1>{{h1}}</h1>
     <p class="lede">{{lede}}</p>
-    {{play}}
   </div>
+  {{play}}
   <img class="kid" src="{{assets}}img/home/{{kid}}.webp" alt="" width="{{kid_w}}" height="{{kid_h}}">
 </div>
 
@@ -54,5 +54,6 @@
 </article></main>
 
 {{footer}}
+<script src="{{assets}}play.js?v=1" defer></script>
 </body>
 </html>
