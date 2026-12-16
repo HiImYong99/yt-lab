@@ -24,7 +24,7 @@
 <link rel="alternate" hreflang="zh-HK" href="https://ytlab.site/soccer-career/zh-hant/guide/">
 <link rel="alternate" hreflang="x-default" href="https://ytlab.site/soccer-career/en/guide/">
 <meta name="apple-itunes-app" content="app-id=6807107830">
-<meta name="theme-color" content="#0C1830">
+<meta name="theme-color" content="#527090">
 <link rel="icon" href="../../img/icon-192.webp" type="image/webp">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="YT Lab">
@@ -42,7 +42,9 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
-<link rel="stylesheet" href="../../site.css?v=8">
+<link rel="preload" as="font" type="font/woff2" href="../../img/fonts/head-en.woff2" crossorigin>
+<style>@font-face{font-family:"YT Lab Head";font-display:swap;src:url(../../img/fonts/head-en.woff2) format("woff2")}</style>
+<link rel="stylesheet" href="../../site.css?v=9">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -95,42 +97,40 @@
   ]
 }</script>
 </head>
-<body>
-<header class="top">
+<body class="doc">
+<div class="band">
+  <header class="bar"><div class="wrap">
+    <a class="brand" href="/soccer-career/en/"><img src="../../img/icon-192.webp" alt="" width="34" height="34">Football Career Sim: Be a Pro</a>
+    <nav aria-label="Pages"><a href="/soccer-career/en/guide/" aria-current="page">Guide</a><a class="wide" href="/soccer-career/en/web/">Play on the web</a><a href="#languages">English</a></nav>
+  </div></header>
   <div class="wrap">
-    <a class="brand" href="/soccer-career/en/"><img src="../../img/icon-192.webp" alt="" width="32" height="32">Football Career Sim: Be a Pro</a>
-    <nav aria-label="Pages">
-      <a href="/soccer-career/en/">Overview</a>
-      <a href="/soccer-career/en/guide/" aria-current="page">Guide</a>
-    </nav>
+    <ol class="crumbs" aria-label="Breadcrumb">
+      <li><a href="/">YT Lab</a></li>
+      <li><a href="/soccer-career/en/">Football Career Sim: Be a Pro</a></li>
+      <li>Guide</li>
+    </ol>
+    <h1>Football Career Sim: Be a Pro guide</h1>
+    <p class="lede">Growth Cards, first-team promotion, playing time, transfers, contracts, award criteria and retirement assessments. This guide explains the rules the game actually uses.</p>
   </div>
-</header>
+  <img class="kid" src="../../img/home/life3.webp" alt="" width="159" height="218">
+</div>
 
 <main>
   <article>
-    <div class="wrap prose">
-      <ol class="crumbs" aria-label="Breadcrumb">
-        <li><a href="/">YT Lab</a></li>
-        <li><a href="/soccer-career/en/">Football Career Sim: Be a Pro</a></li>
-        <li>Guide</li>
-      </ol>
-      <div class="hero" style="display:block;padding-bottom:40px">
-        <h1>Football Career Sim: Be a Pro guide</h1>
-        <p class="lede">Growth Cards, first-team promotion, playing time, transfers, contracts, award criteria and retirement assessments. This guide explains the rules the game actually uses.</p>
-        <p class="updated">Based on app version 2.7.7, December 13, 2026. Written by YT Lab, the developer of Football Career Sim: Be a Pro.</p>
-        <nav class="toc" aria-label="Contents">
-          <ol>
-            <li><a href="#start">Getting started: stat rolls and your first league</a></li>
-            <li><a href="#growth">How monthly growth adds up</a></li>
-            <li><a href="#cards">Choosing Growth Cards</a></li>
-            <li><a href="#minutes">Playing time and Manager Trust</a></li>
-            <li><a href="#transfer">Transfers and new contracts</a></li>
-            <li><a href="#awards">From Player of the Month to World Player of the Year</a></li>
-            <li><a href="#national">National Team</a></li>
-            <li><a href="#retire">Retirement and career assessment</a></li>
-          </ol>
-        </nav>
-      </div>
+    <div class="wrap prose intro">
+      <p class="updated">Based on app version 2.7.7, December 13, 2026. Written by YT Lab, the developer of Football Career Sim: Be a Pro.</p>
+      <nav class="toc" aria-label="Contents">
+        <ol>
+          <li><a href="#start">Getting started: stat rolls and your first league</a></li>
+          <li><a href="#growth">How monthly growth adds up</a></li>
+          <li><a href="#cards">Choosing Growth Cards</a></li>
+          <li><a href="#minutes">Playing time and Manager Trust</a></li>
+          <li><a href="#transfer">Transfers and new contracts</a></li>
+          <li><a href="#awards">From Player of the Month to World Player of the Year</a></li>
+          <li><a href="#national">National Team</a></li>
+          <li><a href="#retire">Retirement and career assessment</a></li>
+        </ol>
+      </nav>
     </div>
 
     <section id="start" aria-labelledby="start-h">
@@ -222,7 +222,7 @@
     <section id="cards" aria-labelledby="cards-h">
       <div class="wrap prose">
         <h2 id="cards-h">3. Choosing Growth Cards</h2>
-        <p>Growth Cards appear at the start of your career and every two seasons after that. Pick one of three cards of the same rarity, each from a different family. You can reroll each card once for free. Your first pick is guaranteed Epic; later rounds roll a new rarity each time. The card lineup is replaced as a whole every two weeks, so the tips below are organized by type of card instead of card name. <a href="/soccer-career/en/#demo">Try a pick on the overview page.</a></p>
+        <p>Growth Cards appear at the start of your career and every two seasons after that. Pick one of three cards of the same rarity, each from a different family. You can reroll each card once for free. Your first pick is guaranteed Epic; later rounds roll a new rarity each time. The card lineup is replaced as a whole every two weeks, so the tips below are organized by type of card instead of card name. <a href="/soccer-career/en/#cards">Try a pick on the overview page.</a></p>
         <ul class="plain">
           <li><strong>Rerolling won’t upgrade a card’s rarity.</strong> It changes the effect within the same rarity.</li>
           <li><strong>Ceiling boosts make the lasting difference.</strong> Automatic growth will eventually fill a stat to its ceiling, so a stat-only boost mostly gets you there sooner. Development simulations that ran the same player thousands of times also found that raising ceilings pushed career peaks higher. Cards can raise ceilings to 95, and above 85 each raise is halved.</li>
@@ -371,13 +371,13 @@
   </article>
 </main>
 
-<nav class="wrap topics-nav"><h2>Explore more</h2><ul><li><a href="../">Overview</a></li><li><a href="../goalkeeper/">Goalkeeper career</a></li><li><a href="../awards/">World Player of the Year requirements</a></li><li><a href="../positions/">Compare positions</a></li><li><a href="../offline/">Offline play</a></li><li><a href="../web/">Play on the web</a></li></ul></nav>
+<nav class="topics-nav"><h2>Explore more</h2><ul><li><a href="../">Overview</a></li><li><a href="../goalkeeper/">Goalkeeper career</a></li><li><a href="../awards/">World Player of the Year requirements</a></li><li><a href="../positions/">Compare positions</a></li><li><a href="../offline/">Offline play</a></li><li><a href="../web/">Play on the web</a></li></ul></nav>
 <footer>
   <div class="wrap">
     <p>Football Career Sim: Be a Pro is made and run by <a href="/">YT Lab</a>.</p>
     <p><a href="/football-career-privacy/en/">Privacy Policy</a>, contact <a href="mailto:contact@ytlab.site">contact@ytlab.site</a></p>
   </div>
-  <nav class="wrap languages" aria-label="Language"><a href="/soccer-career/ko/guide/" lang="ko" dir="auto" data-lang="ko">한국어</a>
+  <nav class="wrap languages" id="languages" aria-label="Language"><a href="/soccer-career/ko/guide/" lang="ko" dir="auto" data-lang="ko">한국어</a>
 <a href="/soccer-career/en/guide/" lang="en" dir="auto" data-lang="en" aria-current="true">English</a>
 <a href="/soccer-career/ja/guide/" lang="ja" dir="auto" data-lang="ja">日本語</a>
 <a href="/soccer-career/zh/guide/" lang="zh-Hans" dir="auto" data-lang="zh">简体中文</a>
@@ -398,11 +398,19 @@
 <div class="dock dock-ios"><a href="https://apps.apple.com/app/id6807107830"><img src="../../img/badges/appstore-en.svg" alt="Download on the App Store" width="156" height="52"></a></div>
 <div class="dock dock-android"><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=en&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dguide-en"><img src="../../img/badges/gp-en.png" alt="Get it on Google Play" width="175" height="52"></a></div>
 <script>
+  // Phones get one bottom button for their own store. No redirect: the page
+  // stays what a search engine indexed. The main page shows it once its own
+  // badges have scrolled away.
   (function () {
     var ua = navigator.userAgent || '';
     var c = document.documentElement.classList;
     if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document)) c.add('is-ios');
     else if (/Android/i.test(ua)) c.add('is-android');
+    var row = document.getElementById('get');
+    if (row && window.IntersectionObserver) new IntersectionObserver(function (e) {
+      c.toggle('past', !e[0].isIntersecting && e[0].boundingClientRect.top < 0);
+    }).observe(row);
+    else c.add('past');
   })();
 </script>
 </body>

@@ -29,14 +29,13 @@ LANGUAGES = {
     'tr': ('tr', 'tr', 'tr_TR', 'Türkçe'),
     'ar': ('ar', 'ar', 'ar_AR', 'العربية'),
 }
-INK = {'common': '#CDD1DB', 'rare': '#8DBAFF', 'epic': '#CEADFF', 'unique': '#FFC530', 'legend': '#FF7A7A'}
 TOKEN = re.compile(r'{{\s*([\w.]+)\s*}}')
 SM = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 XHTML = 'http://www.w3.org/1999/xhtml'
 TOPICS = ('goalkeeper', 'awards', 'positions', 'offline', 'web')
 RELEASED = '2026-09-21'
 # Bump when the main page's copy changes; feeds JSON-LD and the sitemap.
-LANDING_UPDATED = '2026-12-13'
+LANDING_UPDATED = '2026-12-16'
 ORG_PROFILES = ['https://www.instagram.com/soccer.career.global/']
 APP_PROFILES = ['https://namu.wiki/w/%EC%B6%95%EA%B5%AC%EC%84%A0%EC%88%98%20%ED%82%A4%EC%9A%B0%EA%B8%B0']
 PRETENDARD = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css'
@@ -100,27 +99,134 @@ def switcher(code, codes, guide, label):
         current = ' aria-current="true"' if code == other else ''
         links.append(f'<a href="{page_path(other, guide)}" lang="{LANGUAGES[other][0]}" '
                      f'dir="auto" data-lang="{other}"{current}>{LANGUAGES[other][3]}</a>')
-    return (f'<nav class="wrap languages" aria-label="{escape(label, quote=True)}">' + '\n'.join(links) + '</nav>\n'
+    return (f'<nav class="wrap languages" id="languages" aria-label="{escape(label, quote=True)}">' + '\n'.join(links) + '</nav>\n'
             '<script>document.querySelectorAll(".languages [data-lang]").forEach(function (a) {\n'
             '  a.addEventListener("click", function () { try { localStorage.setItem("sc-lang", a.dataset.lang); } catch (e) {} });\n'
             '});</script>')
 
 
-def initial_hand(data, strings, assets):
+# The free kick on the main page is the game's own event e1 with its base odds
+# (soccer-career content/scenes/00_core.yaml): weight, trust, goals, assists, scene.
+KICK = (((4.6, 8, 1, 0, 'goal'), (1.8, 1, 0, 0, 'ready'), (3.6, -7, 0, 0, 'miss')),
+        ((3.0, 7, 0, 1, 'goal'), (5.4, 2, 0, 0, 'ready'), (1.6, -5, 0, 0, 'miss')))
+# Where each demo card plays out, and which age of the player steps in.
+CARD_SCENES = {'awakening': ('pitch', 3), 'livingLegend': ('final', 6), 'timeless': ('medical', 5)}
+LIFE_SIZES = {1: (100, 192), 2: (136, 202), 3: (159, 218), 4: (107, 228), 5: (123, 237), 6: (132, 304), 7: (149, 257)}
+ELEVEN = (16, 5, 6, 3, 9, 7, 11, 10, 4, 1, 13)
+PRIZES = ('leagueTitle', 'cupTitle', 'nationalTitle', 'topScorer', 'goldenGlove', 'youngPlayer', 'teamOfSeason', 'prize_world')
+KIDS = {'guide': 'life3', 'goalkeeper': 'p16', 'awards': 'life6', 'positions': 'life5', 'offline': 'life2', 'web': 'life1'}
+
+
+def app_terms(code):
+    """Words taken from the game itself (tool/site_shots_test.dart in soccer-career)."""
+    return json.loads((BUILD / 'app_terms.json').read_text())[code]
+
+
+def card_summary(card):
+    return re.sub(r'\s*·\s*', '، ' if re.search('[\u0600-\u06ff]', card['summary']) else ', ', card['summary'])
+
+
+def hand_html(data, assets):
     cards = []
     for ident in data['firstHand']:
         card = data['cards'][ident]
-        ink = INK[card['rarity']]
-        aria = strings['demo.reroll_aria'].replace('{name}', card['name'])
+        scene, life = CARD_SCENES[card['family']]
+        w, h = LIFE_SIZES[life]
         cards.append(
-            '<li class="demo-card"><button class="pick" type="button" aria-pressed="false">'
-            f'<span class="emblem" style="--ink:{ink}"><span class="glyph" '
-            f'style="--glyph:url(/soccer-career/img/cards/{card["family"]}.webp)"></span></span>'
-            f'<span class="txt"><span class="nm">{escape(card["name"])}</span>'
-            f'<span class="sm">{escape(card["summary"])}</span></span></button>'
-            f'<button class="reroll" type="button" aria-label="{escape(aria, quote=True)}" '
-            f'title="{escape(data["ui"]["gc.reroll"], quote=True)}"></button></li>')
-    return '\n              '.join(cards)
+            f'        <li><button class="gc" type="button" aria-pressed="false" data-id="{ident}">'
+            f'<span class="sc" style="background-image:url({assets}img/home/{scene}.webp)">'
+            f'<img class="pl" src="{assets}img/home/life{life}.webp" alt="" width="{w}" height="{h}" loading="lazy">'
+            f'<span class="tile"><img src="{assets}img/cards/{card["family"]}.webp" alt="" width="52" height="52" loading="lazy"></span></span>'
+            f'<span class="tx"><b>{escape(card["name"])}</b><span>{escape(card_summary(card))}</span></span></button></li>')
+    return '\n'.join(cards)
+
+
+def home_data(data, strings, terms):
+    """What home.js needs to play the free kick and the card pick."""
+    cards = {}
+    for ident in data['firstHand']:
+        card = data['cards'][ident]
+        seasons = card['seasons']
+        cards[ident] = {
+            'name': card['name'], 'summary': card_summary(card), 'ovr': card['ovr'],
+            'lines': [[line['label'], line['from'], line['to']] for line in card['lines']],
+            'held': '' if card['lines'] else (strings['demo.held_seasons'].replace('{0}', str(seasons)) if seasons
+                                              else strings['demo.held_condition'])}
+    return {
+        'kick': {'choices': [{'label': terms[f'ev.e1.c{c}.label'], 'outcomes': [
+                    {'w': w, 'trust': trust, 'goals': goals, 'assists': assists, 'scene': scene,
+                     'title': terms[f'ev.e1.c{c}.o{o}.title'], 'text': terms[f'ev.e1.c{c}.o{o}.blurb']}
+                    for o, (w, trust, goals, assists, scene) in enumerate(KICK[c])]} for c in (0, 1)],
+                 'my': strings['home.kick.my'], 'again': strings['home.kick.again'], 'go': strings['home.kick.go'],
+                 'trust': terms['s.outcomecard.1'], 'goals': terms['s.race.goals'], 'assists': terms['s.race.assists']},
+        'cards': cards, 'take': strings['home.cards.take'], 'retry': strings['home.cards.again']}
+
+
+def ui_image(code, kind, assets, alt):
+    width, height = webp_size(SITE / f'img/ui/{code}/{kind}.webp')
+    return (f'<img src="{assets}img/ui/{code}/{kind}.webp" alt="{escape(alt, quote=True)}" '
+            f'width="{width}" height="{height}" loading="lazy">')
+
+
+def webp_size(path):
+    data = path.read_bytes()
+    if data[12:16] == b'VP8 ':
+        return tuple(v & 0x3fff for v in struct.unpack('<HH', data[26:30]))
+    if data[12:16] == b'VP8L':
+        bits = int.from_bytes(data[21:25], 'little')
+        return (bits & 0x3fff) + 1, (bits >> 14 & 0x3fff) + 1
+    if data[12:16] == b'VP8X':
+        return int.from_bytes(data[24:27], 'little') + 1, int.from_bytes(data[27:30], 'little') + 1
+    raise ValueError(f'Not a WebP: {path}')
+
+
+def faq_items(strings, code):
+    """Question and answer pairs, on the page and in its FAQPage data."""
+    pairs = [(strings['home.about.q'], strings['page.p.026'])]
+    pairs += [(strings[f'page.dt.{n:03}'], strings[f'page.dd.{n + 7:03}']) for n in range(62, 69)]
+    pairs = [(q, localize_paths(a, code)) for q, a in pairs]
+    return pairs + [(escape(q['name']), escape(q['acceptedAnswer']['text'])) for q in extra_intro_faqs(strings)]
+
+
+def store_row(code, assets, strings, guide=False):
+    app, play = store_links(code, guide)
+    return (f'<a href="{escape(app, quote=True)}" data-store="ios">{badge(code, "app", assets, strings)}</a>'
+            f'<a href="{escape(play, quote=True)}" data-store="android">{badge(code, "play", assets, strings)}</a>'
+            f'<a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="{assets}img/discord.svg" alt="" '
+            f'width="22" height="22">{escape(strings["shared.discord.087"])}</a>')
+
+
+DOCK_SCRIPT = '''<script>
+  // Phones get one bottom button for their own store. No redirect: the page
+  // stays what a search engine indexed. The main page shows it once its own
+  // badges have scrolled away.
+  (function () {
+    var ua = navigator.userAgent || '';
+    var c = document.documentElement.classList;
+    if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document)) c.add('is-ios');
+    else if (/Android/i.test(ua)) c.add('is-android');
+    var row = document.getElementById('get');
+    if (row && window.IntersectionObserver) new IntersectionObserver(function (e) {
+      c.toggle('past', !e[0].isIntersecting && e[0].boundingClientRect.top < 0);
+    }).observe(row);
+    else c.add('past');
+  })();
+</script>'''
+
+
+def footer(code, codes, strings, assets, current, lines):
+    app, play = store_links(code, current == 'guide')
+    return f'''{topics_nav(strings, current)}
+<footer>
+  <div class="wrap">
+''' + '\n'.join(f'    <p>{line}</p>' for line in lines) + f'''
+  </div>
+  {switcher(code, codes, True if current == 'guide' else current or False, strings['switcher.label'])}
+</footer>
+
+<div class="dock dock-ios"><a href="{escape(app, quote=True)}">{badge(code, 'app', assets, strings)}</a></div>
+<div class="dock dock-android"><a href="{escape(play, quote=True)}">{badge(code, 'play', assets, strings)}</a></div>
+''' + DOCK_SCRIPT
 
 
 def localize_paths(value, code):
@@ -143,14 +249,6 @@ def plain(value):
 
 def store_shots(code):
     return json.loads((SITE / 'data/shots.json').read_text())[code]
-
-
-def shots_html(code, assets):
-    base = f'{assets}img/shots/{code}/'
-    return '\n        '.join(
-        f'<figure><img src="{base}{s["file"]}.webp" srcset="{base}{s["file"]}-300.webp 300w, {base}{s["file"]}.webp 600w" '
-        f'sizes="(max-width: 420px) 62vw, 240px" alt="{escape(s["alt"], quote=True)}" width="600" height="1304" loading="lazy"></figure>'
-        for s in store_shots(code))
 
 
 def json_ld(strings, code, guide, image):
@@ -177,9 +275,8 @@ def json_ld(strings, code, guide, image):
                 node['screenshot'] = [f'{ORIGIN}/soccer-career/img/shots/{code}/{s["file"]}.webp' for s in store_shots(code)]
             elif node.get('@type') == 'Organization':
                 node['sameAs'] = list(dict.fromkeys(node.get('sameAs', []) + ORG_PROFILES))
-        faqs = [{'@type': 'Question', 'name': plain(strings[f'page.dt.{n:03}']),
-                 'acceptedAnswer': {'@type': 'Answer', 'text': plain(localize_paths(strings[f'page.dd.{n+7:03}'], code))}}
-                for n in range(62, 69)] + extra_intro_faqs(strings)
+        faqs = [{'@type': 'Question', 'name': plain(q), 'acceptedAnswer': {'@type': 'Answer', 'text': plain(a)}}
+                for q, a in faq_items(strings, code)]
         schema['@graph'] = [node for node in schema['@graph'] if node.get('@type') != 'FAQPage']
         schema['@graph'].append({'@type': 'FAQPage', 'mainEntity': faqs})
     def visit(value):
@@ -252,7 +349,7 @@ def topics_nav(strings, current):
         # All pages are one level below the language directory except the main page.
         prefix = '' if current is None else '../'
         links.append(f'<li><a href="{prefix}{slug}/">{escape(strings["topics.nav." + slug])}</a></li>')
-    return '<nav class="wrap topics-nav"><h2>' + escape(strings['topics.more']) + '</h2><ul>' + ''.join(links) + '</ul></nav>'
+    return '<nav class="topics-nav"><h2>' + escape(strings['topics.more']) + '</h2><ul>' + ''.join(links) + '</ul></nav>'
 
 
 def render_topic(code, codes, strings, slug, stats):
@@ -293,8 +390,9 @@ def render_topic(code, codes, strings, slug, stats):
         {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': name, 'item': link} for i, (name, link) in enumerate([('YT Lab', ORIGIN + '/'), (text['topics.home'], ORIGIN + page_path(code)), (text[slug + '.h1'], url)], 1)]},
         {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': plain(q), 'acceptedAnswer': {'@type': 'Answer', 'text': plain(a)}} for q, a in faqs]},
         {'@type': 'Article', 'headline': plain(text[slug + '.h1']), 'inLanguage': LANGUAGES[code][0], 'dateModified': stats['asOf'], 'author': {'@id': ORIGIN + '/#org'}, 'publisher': {'@id': ORIGIN + '/#org'}}]}
-    app, play = store_links(code)
-    values = dict(lang=LANGUAGES[code][0], dir='rtl' if code == 'ar' else 'ltr', assets='../../', intro_path=page_path(code), guide_path=page_path(code, True), canonical=url, og_locale=LANGUAGES[code][2], og_image=ORIGIN + '/soccer-career/img/og-podium.jpg', og_width='1280', og_height='720', title=escape(text[slug + '.title']), desc=escape(text[slug + '.desc'], quote=True), h1=escape(text[slug + '.h1']), lede=text[slug + '.lede'], byline=text['topics.byline'], home=escape(text['topics.home']), sections=''.join(sections), faq_heading=escape(text['topics.faq']), faq=''.join('<h3>' + q + '</h3><p>' + a + '</p>' for q, a in faqs), cta=escape(text['topics.cta']), app_store=escape(app, quote=True), google_play=escape(play, quote=True), app_badge=badge(code, 'app', '../../', strings), play_badge=badge(code, 'play', '../../', strings), json_ld=script_json(graph), switcher=switcher(code, codes, slug, strings['switcher.label']), hreflang='\n'.join(f'<link rel="alternate" hreflang="{lang}" href="{link}">' for lang, link in alternates(codes, slug).items()), play=('<p class="play-cta"><a class="play-btn" href="../../play/">' + escape(text[slug + '.play']) + '</a><span>' + escape(text[slug + '.play.note']) + '</span></p>') if slug + '.play' in text else '', topics_nav=topics_nav(text, slug))
+    kid = KIDS[slug]
+    kid_w, kid_h = LIFE_SIZES[int(kid[4:])] if kid.startswith('life') else (126, 176)
+    values = dict(lang=LANGUAGES[code][0], dir='rtl' if code == 'ar' else 'ltr', endonym=LANGUAGES[code][3], head_face=head_face(code, '../../'), store_row=store_row(code, '../../', strings), kid=kid, kid_w=str(kid_w), kid_h=str(kid_h), footer=footer(code, codes, strings, '../../', slug, [text['page.p.051'], text['guide.p.150']]), assets='../../', intro_path=page_path(code), guide_path=page_path(code, True), canonical=url, og_locale=LANGUAGES[code][2], og_image=ORIGIN + '/soccer-career/img/og-podium.jpg', og_width='1280', og_height='720', title=escape(text[slug + '.title']), desc=escape(text[slug + '.desc'], quote=True), h1=escape(text[slug + '.h1']), lede=text[slug + '.lede'], byline=text['topics.byline'], home=escape(text['topics.home']), sections=''.join(sections), faq_heading=escape(text['topics.faq']), faq=''.join('<h3>' + q + '</h3><p>' + a + '</p>' for q, a in faqs), cta=escape(text['topics.cta']), json_ld=script_json(graph), hreflang='\n'.join(f'<link rel="alternate" hreflang="{lang}" href="{link}">' for lang, link in alternates(codes, slug).items()), play=('<p class="play-cta"><a class="play-btn" href="../../play/">' + escape(text[slug + '.play']) + '</a><span>' + escape(text[slug + '.play.note']) + '</span></p>') if slug + '.play' in text else '')
     for k, v in text.items():
         if k not in values:
             values[k] = v
@@ -316,42 +414,57 @@ def font_head(code, assets):
             f'<noscript><link rel="stylesheet" href="{PRETENDARD}"></noscript>')
 
 
+def head_face(code, assets):
+    url = f'{assets}img/fonts/head-{code}.woff2'
+    return (f'<link rel="preload" as="font" type="font/woff2" href="{url}" crossorigin>\n'
+            f'<style>@font-face{{font-family:"YT Lab Head";font-display:swap;src:url({url}) format("woff2")}}</style>')
+
+
 def render_page(code, codes, strings, guide=False):
     assets = '../../' if guide else '../'
     og = 'og-guide.jpg' if guide and code == 'ko' else 'og-podium.jpg'
     image = ORIGIN + '/soccer-career/img/' + og
-    app, play = store_links(code, guide)
+    current = 'guide' if guide else None
     values = {k: localize_paths(v, code) for k, v in strings.items() if isinstance(v, str)}
-    values.update(lang=LANGUAGES[code][0], dir='rtl' if code == 'ar' else 'ltr',
+    lines = ([values['page.p.051'], values['guide.p.150']] if guide else
+             [values['page.p.051'] + ' ' + values['page.p.029'],
+              values['page.p.052'] + ' · <a href="/press/football-career/" lang="en">Press kit</a>', values['page.p.053']])
+    values.update(lang=LANGUAGES[code][0], dir='rtl' if code == 'ar' else 'ltr', endonym=LANGUAGES[code][3],
                   canonical=ORIGIN + page_path(code, guide), assets=assets,
                   intro_path=page_path(code), guide_path=page_path(code, True),
-                  privacy_path='/football-career-privacy/' + ('' if code == 'ko' else 'en/'),
                   og_locale=LANGUAGES[code][2], og_image=image,
                   og_width='1200' if og == 'og-guide.jpg' else '1280',
                   og_height='630' if og == 'og-guide.jpg' else '720',
-                  app_store=escape(app, quote=True), google_play=escape(play, quote=True),
-                  app_badge=badge(code, 'app', assets, strings),
-                  play_badge=badge(code, 'play', assets, strings),
+                  head_face=head_face(code, assets),
+                  store_row=store_row(code, assets, strings, guide),
                   json_ld=json_ld(strings, code, guide, image),
-                  topics_nav=topics_nav(strings, 'guide' if guide else None),
-                  switcher=switcher(code, codes, guide, strings['switcher.label']),
+                  footer=footer(code, codes, strings, assets, current, lines),
                   hreflang='\n'.join(f'<link rel="alternate" hreflang="{lang}" href="{url}">'
                                      for lang, url in alternates(codes, guide).items()))
-    if not guide:
+    if guide:
+        w, h = LIFE_SIZES[int(KIDS['guide'][4:])]
+        values.update(kid=KIDS['guide'], kid_w=str(w), kid_h=str(h))
+    else:
         data = json.loads((SITE / 'data' / f'cards-{code}.json').read_text())
-        player = data['player']
-        player_text = strings['demo.player']
-        for key in ('age', 'position', 'ovr'):
-            player_text = player_text.replace('{' + key + '}', escape(str(player[key])))
-        values.update(intro_extra_faq=''.join('<dt>' + escape(q['name']) + '</dt><dd>' + escape(q['acceptedAnswer']['text']) + '</dd>' for q in extra_intro_faqs(strings)),
-                      font_head=font_head(code, assets),
-                      shots_html=shots_html(code, assets),
-                      cards_url=f'{assets}data/cards-{code}.json',
-                      initial_hand=initial_hand(data, strings, assets),
-                      demo_choose=escape(data['ui']['gc.choose']), demo_one=escape(data['ui']['gc.one']),
-                      demo_select=escape(data['ui']['gc.select']),
-                      demo_grade=escape(data['ui']['gc.' + data['firstRarity']]), demo_player=player_text,
-                      demo_strings=script_json({k.removeprefix('demo.'): v for k, v in strings.items() if k.startswith('demo.')}))
+        terms = app_terms(code)
+        who = strings['home.cards.who']
+        for key, value in (('age', data['player']['age']), ('position', data['player']['position']),
+                           ('grade', data['ui']['gc.' + data['firstRarity']])):
+            who = who.replace('{' + key + '}', str(value))
+        star = strings['home.star']
+        values.update({'term.' + key: escape(terms[name]) for key, name in (
+                          ('tag', 'ev.e1.tag'), ('title', 'ev.e1.title'), ('sit', 'ev.e1.sit'), ('c0', 'ev.e1.c0.label'),
+                          ('c1', 'ev.e1.c1.label'), ('good', 'tone.good'), ('world', 'prize.world'))},
+                      font_head=font_head(code, assets), cards_who=escape(who), cards_ovr=str(data['player']['ovr']),
+                      hand=hand_html(data, assets), demo_select=escape(data['ui']['gc.select']),
+                      offers_img=ui_image(code, 'offers', assets, strings['home.summer.alt']),
+                      retired_img=ui_image(code, 'retired', assets, strings['home.club.alt'].replace('{name}', star)),
+                      eleven=''.join(f'<figure class="f{n}' + (' me' if n == 1 else '') + f'"><img src="{assets}img/home/p{n}.webp" alt="" loading="lazy">'
+                                     + (f'<figcaption>{escape(star)}</figcaption>' if n == 1 else '') + '</figure>' for n in ELEVEN),
+                      prizes=''.join(f'<li><img src="{assets}img/home/t_{name}.webp" alt="" width="96" height="96" loading="lazy">'
+                                     + escape(terms['prize.world' if name == 'prize_world' else 'honour.' + name]) + '</li>' for name in PRIZES),
+                      faq=''.join(f'<div><dt>{q}</dt><dd>{a}</dd></div>' for q, a in faq_items(strings, code)),
+                      home_data=script_json(home_data(data, strings, terms)))
     template = (BUILD / ('guide.html' if guide else 'page.html')).read_text()
     def substitute(match):
         value = values[match[1]]

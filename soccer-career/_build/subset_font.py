@@ -17,7 +17,8 @@ FAMILY = 'YT Lab Sans KO'
 URL = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2/PretendardVariable.woff2'
 
 strings = json.loads((BUILD / 'i18n/ko.json').read_text())
-page = ''.join(v for k, v in strings.items() if isinstance(v, str) and k.startswith(('page.', 'demo.', 'shared.', 'topics.nav.', 'topics.more', 'switcher.')))
+page = ''.join(v for k, v in strings.items() if isinstance(v, str) and k.startswith(('page.', 'home.', 'demo.', 'shared.', 'topics.nav.', 'topics.more', 'switcher.')))
+page += ''.join(json.loads((BUILD / 'app_terms.json').read_text())['ko'].values())
 cards = (SITE / 'data/cards-ko.json').read_text()
 latin = ''.join(chr(c) for c in range(0x20, 0x7f)) + '·…–—−→’‘“”×%+'
 glyphs = ''.join(sorted(set(page + json.dumps(json.loads(cards), ensure_ascii=False) + latin) - set('\n\r\t')))

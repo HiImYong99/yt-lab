@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="zh-HK" href="https://ytlab.site/soccer-career/zh-hant/">
 <link rel="alternate" hreflang="x-default" href="https://ytlab.site/soccer-career/en/">
 <meta name="apple-itunes-app" content="app-id=6807107830">
-<meta name="theme-color" content="#0C1830">
+<meta name="theme-color" content="#527090">
 <link rel="icon" href="../img/icon-192.webp" type="image/webp">
 <link rel="apple-touch-icon" href="/football-career/icon.png">
 <meta property="og:type" content="website">
@@ -45,8 +45,10 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
-<link rel="stylesheet" href="../site.css?v=8">
-<link rel="preload" href="../data/cards-ja.json" as="fetch" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../img/fonts/head-ja.woff2" crossorigin>
+<style>@font-face{font-family:"YT Lab Head";font-display:swap;src:url(../img/fonts/head-ja.woff2) format("woff2")}</style>
+<link rel="stylesheet" href="../site.css?v=9">
+<link rel="preload" as="image" href="../img/home/pano.webp" fetchpriority="high">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -132,7 +134,7 @@
         "@id": "https://ytlab.site/#org"
       },
       "datePublished": "2026-09-21",
-      "dateModified": "2026-12-13"
+      "dateModified": "2026-12-16"
     },
     {
       "@type": "BreadcrumbList",
@@ -154,6 +156,14 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "どんなゲームですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "サッカー選手育成は、YT Labが開発したモバイル向けサッカーキャリアシミュレーションゲームです。17歳のユース選手がトップチームのベンチから居場所をつかみ、移籍を重ね、代表招集を目指します。いつ引退するかも自分次第。2シーズンごとに選ぶ成長カードが、その道のりを変えます。引退した選手たちは、週間リーグで自分のクラブの戦力になります。"
+          }
+        },
         {
           "@type": "Question",
           "name": "無料で遊べますか？",
@@ -215,182 +225,128 @@
   ]
 }</script>
 </head>
-<body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="/soccer-career/ja/"><img src="../img/icon-192.webp" alt="" width="32" height="32">サッカー選手育成: プロキャリアシミュレーション</a>
-    <nav aria-label="ページ">
-      <a href="/soccer-career/ja/" aria-current="page">ゲーム紹介</a>
-      <a href="/soccer-career/ja/guide/">攻略ガイド</a>
-    </nav>
-  </div>
-</header>
-
+<body class="home">
 <main>
-  <div class="wrap">
-    <ol class="crumbs" aria-label="現在のページ">
-      <li><a href="/">YT Lab</a></li>
-      <li>サッカー選手育成: プロキャリアシミュレーション</li>
-    </ol>
-
-    <div class="hero play">
-      <div class="copy">
-        <figure class="podium">
-          <img src="../img/podium.webp" alt="夜のスタジアムで、優勝トロフィーと1位・2位・3位の表彰台に立つドット絵の選手" width="960" height="540" fetchpriority="high">
-          <figcaption>毎週開催されるランキングシーズン。上位のキャリアは殿堂に残ります。</figcaption>
-        </figure>
-        <h1>サッカー選手育成 <span class="second">17歳から引退まで、一人の選手の人生を</span></h1>
-        <p class="lede">サッカー選手育成は、YT Labが開発したモバイル向けサッカーキャリアシミュレーションゲームです。17歳のユース選手がトップチームのベンチから居場所をつかみ、移籍を重ね、代表招集を目指します。いつ引退するかも自分次第。2シーズンごとに選ぶ成長カードが、その道のりを変えます。引退した選手たちは、週間リーグで自分のクラブの戦力になります。</p>
-      </div>
-
-      <div class="demo-wrap">
-        <div class="demo" id="demo" data-cards-url="../data/cards-ja.json" data-assets="../" aria-labelledby="demo-h">
-          <div class="picker">
-            <div class="demo-head">
-              <h2 id="demo-h">次の成長を選ぼう</h2>
-              <span class="demo-who">27歳 ストライカー OVR <b>96</b></span>
+  <section class="life">
+    <div class="strip" tabindex="0" aria-label="17歳から引退まで">
+      <div class="ground">
+        <div class="sky">
+          <div class="head">
+            <header class="bar"><div class="wrap">
+              <a class="brand" href="/soccer-career/ja/"><img src="../img/icon-192.webp" alt="" width="34" height="34">サッカー選手育成: プロキャリアシミュレーション</a>
+              <nav aria-label="ページ"><a href="/soccer-career/ja/guide/">攻略ガイド</a><a class="wide" href="web/">ブラウザで遊ぶ</a><a href="#languages">日本語</a></nav>
+            </div></header>
+            <div class="wrap">
+              <h1>サッカー選手育成 <span class="second">17歳から引退まで、一人の選手の人生を</span></h1>
+              <p class="lede">ベンチから居場所をつかみ、移籍し、代表に選ばれ、いつ引退するかまで自分で決める。無料のサッカー選手育成ゲームです。</p>
+              <div class="get" id="get"><a href="https://apps.apple.com/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-ja.svg" alt="App Storeからダウンロード" width="142" height="52"></a><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=ja&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-ja" data-store="android"><img src="../img/badges/gp-ja.png" alt="Google Playで手に入れよう" width="175" height="52"></a><a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="22" height="22">Discordに参加</a></div>
+              <p class="webplay">インストールせずに<a href="../play/">ブラウザで5シーズン遊んでみる</a></p>
             </div>
-            <p class="demo-meta"><span class="demo-grade">レジェンド</span>3枚から1枚</p>
-            <ul class="demo-cards">
-<li class="demo-card"><button class="pick" type="button" aria-pressed="false"><span class="emblem" style="--ink:#FF7A7A"><span class="glyph" style="--glyph:url(/soccer-career/img/cards/awakening.webp)"></span></span><span class="txt"><span class="nm">天才の覚醒</span><span class="sm">全能力の限界 +5 · 主要3つ +5</span></span></button><button class="reroll" type="button" aria-label="天才の覚醒を引き直す" title="このカードを引き直す"></button></li>
-              <li class="demo-card"><button class="pick" type="button" aria-pressed="false"><span class="emblem" style="--ink:#FF7A7A"><span class="glyph" style="--glyph:url(/soccer-career/img/cards/livingLegend.webp)"></span></span><span class="txt"><span class="nm">生ける伝説</span><span class="sm">評価7.5のシーズンごと: 主要3つ +3·限界 +3 (無制限)</span></span></button><button class="reroll" type="button" aria-label="生ける伝説を引き直す" title="このカードを引き直す"></button></li>
-              <li class="demo-card"><button class="pick" type="button" aria-pressed="false"><span class="emblem" style="--ink:#FF7A7A"><span class="glyph" style="--glyph:url(/soccer-career/img/cards/timeless.webp)"></span></span><span class="txt"><span class="nm">時を止めた者</span><span class="sm">4シーズン加齢なし · 最終出場年齢 +3</span></span></button><button class="reroll" type="button" aria-label="時を止めた者を引き直す" title="このカードを引き直す"></button></li>
-            </ul>
-            <p class="demo-note">各カードは1回ずつ引き直せます。レアリティは変わりません。</p>
-            <button class="demo-confirm" type="button" disabled>カードを選んでください</button>
           </div>
-          <div class="payout" aria-live="polite"></div>
+          <img class="pano" src="../img/home/pano.webp" alt="" width="2172" height="724" fetchpriority="high">
         </div>
-        <p class="demo-foot">アプリの成長カードのルールと計算で作った体験版です。27歳のスターストライカーに、最も珍しいLegendラウンドが訪れた場面を再現しました。アプリのカード構成は2週間ごとに入れ替わるため、体験版に出るカードは現在のアプリのカードと異なる場合があります。体験は毎回、同じ選手から始まります。</p>
+        <ol class="stage">
+          <li><div class="who"><img src="../img/home/life1.webp" alt="" width="100" height="192"></div><div class="cap"><p class="age"><b>17</b>歳</p><h3>ユース</h3><p>開始能力を抽選し、最初のクラブを選びます。</p></div></li>
+          <li><div class="who"><img src="../img/home/life2.webp" alt="" width="136" height="202"></div><div class="cap"><p class="age"><b>19</b>歳までに</p><h3>リザーブ</h3><p>トップチームの実力に近づくか、19歳でリザーブへ。</p></div></li>
+          <li><div class="who"><img src="../img/home/life3.webp" alt="" width="159" height="218"></div><div class="cap"><p class="age"><b>17–22</b>歳</p><h3>トップデビュー</h3><p>デビュー年齢はリーグ次第。出場時間は監督の信頼で決まります。</p></div></li>
+          <li><div class="who"><img src="../img/home/life4.webp" alt="" width="107" height="228"></div><div class="cap"><p class="age">毎年夏</p><h3>移籍</h3><p>オファーを選び、年俸やレギュラー保証、契約解除条項を交渉します。</p></div></li>
+          <li><div class="who"><img src="../img/home/life5.webp" alt="" width="123" height="237"></div><div class="cap"><p class="age"><b>18</b>歳から</p><h3>代表チーム</h3><p>世界大会と大陸大会が2年ごとに交互に開催されます。</p></div></li>
+          <li><div class="who"><img src="../img/home/life6.webp" alt="" width="132" height="304"></div><div class="cap"><p class="age">毎シーズン</p><h3>世界年間最優秀選手</h3><p>その年、世界最高の選手が一人だけ選ばれます。</p></div></li>
+          <li><div class="who"><img src="../img/home/life7.webp" alt="" width="149" height="257"></div><div class="cap"><p class="age"><b>36–41</b>歳</p><h3>引退</h3><p>ウイングは36歳、ゴールキーパーは41歳まで。早めの引退も選べます。</p></div></li>
+        </ol>
       </div>
+    </div>
+  </section>
 
-      <div class="getbox">
-        <div class="get" id="get">
-          <a href="https://apps.apple.com/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-ja.svg" alt="App Storeからダウンロード" width="142" height="52"></a>
-          <a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=ja&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-ja" data-store="android"><img src="../img/badges/gp-ja.png" alt="Google Playで手に入れよう" width="175" height="52"></a>
-          <a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="24" height="24">Discordに参加</a>
+  <section class="kick" id="odds" aria-labelledby="odds-h">
+    <img class="scene on" src="../img/home/kick_ready.webp" alt="" width="1914" height="822" loading="lazy" data-scene="ready">
+    <img class="scene" src="../img/home/kick_goal.webp" alt="" width="1914" height="822" loading="lazy" data-scene="goal">
+    <img class="scene" src="../img/home/kick_miss.webp" alt="" width="1914" height="822" loading="lazy" data-scene="miss">
+    <div class="wrap"><div class="col">
+      <h2 id="odds-h">選ぶ前に確率が見えます</h2>
+      <p class="intro">シーズン中に訪れる場面をひとつ、ゲームからそのまま持ってきました。ゲームでは能力、監督の信頼、コンディション、成長カードがこの確率を動かします。</p>
+      <div class="panel" id="kick" aria-live="polite">
+        <div class="ask">
+          <p class="when">78分</p>
+          <h3>1点ビハインドのフリーキック</h3>
+          <p class="sit">壁を越えて直接狙える距離。逆サイドでは長身のチームメイトが手を上げている。</p>
+          <div class="opts">
+            <button class="opt" type="button" data-c="0"><strong>シュートを打つ</strong><span class="ok"><b>46%</b> 成功</span><span class="odds" aria-hidden="true"><i class="g" style="width:46%"></i><i class="m" style="width:18%"></i><i class="b" style="width:36%"></i></span><small>まずまず18%、失敗36%。フィニッシュとドリブルを使います。</small></button>
+            <button class="opt" type="button" data-c="1"><strong>頭に合わせる</strong><span class="ok"><b>30%</b> 成功</span><span class="odds" aria-hidden="true"><i class="g" style="width:30%"></i><i class="m" style="width:54%"></i><i class="b" style="width:16%"></i></span><small>まずまず54%、失敗16%。パスと空中戦を使います。</small></button>
+          </div>
+          <p class="foot">どちらかを押すと結果が決まります。</p>
         </div>
-        <p class="facts">無料でダウンロードでき、アプリ内課金があります。iPhone・iPad（iOS 15以上）とAndroid 7.0以上に対応しています。</p>
-        <p class="webplay">インストール前に試したい方は、<a href="../play/">ブラウザですぐに始める</a></p>
       </div>
-    </div>
-  </div>
+    </div></div>
+  </section>
 
-  <section id="cards" aria-labelledby="cards-h">
+  <section class="cards" id="cards" aria-labelledby="cards-h">
     <div class="wrap">
-      <div class="prose">
-        <h2 id="cards-h">2シーズンごとに、3枚から1枚</h2>
-        <p>能力はプレーに応じて自動で伸びます。成長カードは、その上に重ねる選択です。開始時と、その後<strong>2シーズンごと</strong>に、同じレアリティで系統の異なる3枚から1枚を獲得。レアリティが高いほど効果も大きく、最初のカードはエピック確定です。カード構成は<strong>2週間ごと</strong>にすべて新しいものへ入れ替わります。</p>
-      </div>
-      <div class="diff">
-        <div><h3>すぐに伸びるカード</h3><p>選んだ瞬間に能力や限界が上がります。何がどれだけ上がるかは、カードに数字で書かれています。</p></div>
-        <div><h3>限界を広げるカード</h3><p>能力ごとに隠れた限界があり、自動成長はそこで止まります。限界を開くカードは、その壁を押し上げます。カードで上げられる限界は95までです。</p></div>
-        <div><h3>条件達成で報われるカード</h3><p>ゴール、MOM、出場試合数、シーズン評価といった条件を満たして初めて、報酬が手に入ります。活躍してこその報酬です。</p></div>
-        <div><h3>何かを得て、何かを失うカード</h3><p>ひとつの能力を大きく上げる代わりに、別の能力を差し出すカードです。得るものがあれば、失うものもあります。</p></div>
-        <div><h3>現役の時間を延ばすカード</h3><p>衰えを遅らせたり、現役を数年延ばしたりするカードです。</p></div>
-        <div><h3>引き直しは無料</h3><p>気に入らないカードは1枚ずつ引き直せます。レアリティはそのまま、残り2枚と系統が重ならないカードに変わります。</p></div>
-      </div>
+      <div class="split"><h2 id="cards-h">2シーズンごとに、3枚から1枚</h2><p>能力はプレーした分だけ自動で伸び、成長カードはその上に重ねる選択です。すぐに上がるカード、隠れた限界を開くカード、ゴールや評価の条件を満たして初めて効くカード、ひとつを差し出してひとつを得るカードがあります。</p></div>
+      <p class="who27"><span>27歳のストライカー・レジェンドラウンド</span><span>OVR <b class="num">96</b></span></p>
+      <ul class="hand" id="hand">
+        <li><button class="gc" type="button" aria-pressed="false" data-id="L08"><span class="sc" style="background-image:url(../img/home/pitch.webp)"><img class="pl" src="../img/home/life3.webp" alt="" width="159" height="218" loading="lazy"><span class="tile"><img src="../img/cards/awakening.webp" alt="" width="52" height="52" loading="lazy"></span></span><span class="tx"><b>天才の覚醒</b><span>全能力の限界 +5, 主要3つ +5</span></span></button></li>
+        <li><button class="gc" type="button" aria-pressed="false" data-id="L06"><span class="sc" style="background-image:url(../img/home/final.webp)"><img class="pl" src="../img/home/life6.webp" alt="" width="132" height="304" loading="lazy"><span class="tile"><img src="../img/cards/livingLegend.webp" alt="" width="52" height="52" loading="lazy"></span></span><span class="tx"><b>生ける伝説</b><span>評価7.5のシーズンごと: 主要3つ +3, 限界 +3 (無制限)</span></span></button></li>
+        <li><button class="gc" type="button" aria-pressed="false" data-id="L07"><span class="sc" style="background-image:url(../img/home/medical.webp)"><img class="pl" src="../img/home/life5.webp" alt="" width="123" height="237" loading="lazy"><span class="tile"><img src="../img/cards/timeless.webp" alt="" width="52" height="52" loading="lazy"></span></span><span class="tx"><b>時を止めた者</b><span>4シーズン加齢なし, 最終出場年齢 +3</span></span></button></li>
+      </ul>
+      <div class="deal" id="deal" aria-live="polite"><p class="msg">3枚のうち1枚だけ選べます。</p><button class="btn" type="button" disabled>カードを選んでください</button></div>
+      <p class="fine">ゲームでは、気に入らないカードを1枚ずつ無料で1回引き直せます。カード構成は2週間ごとにすべて入れ替わるため、今のアプリのカードとは異なる場合があります。</p>
     </div>
   </section>
 
-  <section id="career" aria-labelledby="career-h">
+  <section class="season" id="season" aria-labelledby="season-h">
     <div class="wrap">
-      <h2 id="career-h">ベンチから、世界年間最優秀選手へ</h2>
-      <p class="prose">最初からトップリーグのレギュラーにはなれません。ユースとリザーブを経て、トップチームのベンチから居場所をつかみます。その先に待つのは、毎シーズン世界一を決める世界年間最優秀選手。どこまで届くかは、選んだカードとシーズンごとの記録次第です。</p>
-      <ol class="ruler">
-        <li><div class="age">17<small>歳</small></div><div><h3>ユース</h3><p>基本は17歳のユースから始まります。ユーススタートパックがあれば15歳から、無料の「遅咲き」スタートを選ぶと19歳で大学や下部リーグから、プロ入団を目指して始められます。</p></div></li>
-        <li><div class="age">19<small>歳までに</small></div><div><h3>リザーブ</h3><p>トップチームの実力に近づくか、19歳になるとリザーブへ。昇格はシーズン終了時に決まります。</p></div></li>
-        <li><div class="age">17–22<small>リーグ別のデビュー年齢</small></div><div><h3>トップチームのベンチからレギュラーへ</h3><p>デビュー年齢はリーグごとに異なります。年齢・能力・シーズン評価が基準を超えるとトップチームへ。出場時間は監督の信頼で決まります。</p></div></li>
-        <li><div class="age">夏<small>シーズン終了後</small></div><div><h3>移籍と契約更新</h3><p>移籍を申し出たり、届いたオファーを選んだり。エージェントとともに年俸やレギュラー保証、契約解除条項などを交渉します。</p></div></li>
-        <li><div class="age">18+<small>トップチーム所属</small></div><div><h3>代表チーム</h3><p>18歳以上のトップチーム選手は代表招集の候補になります。世界大会と大陸大会が2年ごとに交互に開催されます。</p></div></li>
-        <li><div class="age">36–41<small>ポジション別</small></div><div><h3>引退後に残るもの</h3><p>標準ではウイングは36歳、ゴールキーパーは41歳までプレーできます。カードやイベントで延長でき、それより前に自分で引退を選ぶこともできます。</p></div></li>
-      </ol>
+      <div>
+        <h2 id="season-h">ひと月ずつ戦い、プレーした分だけ成長</h2>
+        <p>1シーズンは8月から5月までの10か月、38試合。出場、ゴール、アシスト、クリーンシート、評価がその月の成長になります。ひと月ずつ進めても、自動で進めても構いません。</p>
+        <p class="grow"><span class="m">ひと月の成長</span><span class="v">ドリブル 57 → 58 <span class="up">+1</span></span></p>
+        <div class="two"><h2>夏にはプレーするクラブを選びます</h2><p>高い給料を出すクラブと、レギュラーで出られるクラブは同じとは限りません。デビュー年齢、賃金、外国人枠もリーグごとに異なります。</p></div>
+      </div>
+      <figure><div class="ui"><img src="../img/ui/ja/offers.webp" alt="夏の移籍オファーを比べるゲーム画面" width="820" height="1103" loading="lazy"></div><figcaption>2034年夏のオファー。リーグ、クラブ、選手、監督の名前はすべて架空です。</figcaption></figure>
     </div>
   </section>
 
-  <section id="club" aria-labelledby="club-h">
+  <section class="club" id="club" aria-labelledby="club-h">
     <div class="wrap">
-      <div class="prose">
-        <h2 id="club-h">引退した選手たちが、自分のクラブに</h2>
-        <p>引退した選手をコレクションに残すと、週間リーグで自分のクラブの選手として起用できます。自分で育てた選手たちでフォーメーションと戦術を組み、毎週ほかのクラブと対戦。最初の選手を引退させるとクラブを作れて、空いたポジションは初期選手が埋めます。</p>
+      <div class="split"><h2 id="club-h">引退した選手たちが、自分のクラブに</h2><p>キャリアを終えた選手をコレクションに残すと、週間リーグで自分のクラブの選手としてプレーします。最初の選手を引退させるとクラブを作れて、空いたポジションは初期選手が埋めます。</p></div>
+      <div class="field">
+        <div class="card"><img src="../img/ui/ja/retired.webp" alt="佐藤 蓮の引退記録カード" width="708" height="885" loading="lazy"></div>
+        <div class="pitch" aria-hidden="true"><span class="ln l1"></span><span class="ln l2"></span><span class="ln l3"></span><span class="ln l4"></span><span class="ln l5"></span><figure class="f16"><img src="../img/home/p16.webp" alt="" loading="lazy"></figure><figure class="f5"><img src="../img/home/p5.webp" alt="" loading="lazy"></figure><figure class="f6"><img src="../img/home/p6.webp" alt="" loading="lazy"></figure><figure class="f3"><img src="../img/home/p3.webp" alt="" loading="lazy"></figure><figure class="f9"><img src="../img/home/p9.webp" alt="" loading="lazy"></figure><figure class="f7"><img src="../img/home/p7.webp" alt="" loading="lazy"></figure><figure class="f11"><img src="../img/home/p11.webp" alt="" loading="lazy"></figure><figure class="f10"><img src="../img/home/p10.webp" alt="" loading="lazy"></figure><figure class="f4"><img src="../img/home/p4.webp" alt="" loading="lazy"></figure><figure class="f1 me"><img src="../img/home/p1.webp" alt="" loading="lazy"><figcaption>佐藤 蓮</figcaption></figure><figure class="f13"><img src="../img/home/p13.webp" alt="" loading="lazy"></figure></div>
       </div>
-      <div class="diff">
-        <div><h3>1週間が、ひとつのシーズン</h3><p>月曜にスカッドを整え、火曜から金曜はリーグ戦へ。土曜はカップのグループステージ、日曜は決勝トーナメントを戦います。</p></div>
-        <div><h3>昇格と降格で変わるディビジョン</h3><p>その週の成績で昇格・降格が決まります。戦力に合ったディビジョンから、ワールドクラスを目指して勝ち上がりましょう。</p></div>
-        <div><h3>フレンド対戦</h3><p>コードでフレンド申請を送るか、招待リンクでフレンドになり、フォーメーションと戦術を選んで挑戦状をやり取りします。フレンドとの対戦ではダービートロフィーがかかり、負けても無料リベンジで取り返せます。</p></div>
-        <div><h3>デイリーチャレンジ</h3><p>全員が同じ選手でスタートし、短いキャリアを育てて、その日の最高スコアと1週間の累計順位を競います。</p></div>
-      </div>
+      <ol class="week"><li><b>月</b><span>スカッドを整える</span></li><li class="lg"><b>火〜金</b><span>リーグ戦。成績次第で昇格・降格</span></li><li class="cup"><b>土</b><span>カップ戦グループステージ</span></li><li class="cup"><b>日</b><span>カップ戦決勝トーナメント</span></li></ol>
+      <ul class="modes">
+        <li><div class="pair"><img src="../img/home/p5.webp" alt="" width="63" height="88" loading="lazy"><img class="cup" src="../img/home/t_cupTitle.webp" alt="" width="46" height="46" loading="lazy"><img src="../img/home/p9.webp" alt="" width="63" height="88" loading="lazy"></div><div><h3>フレンド対戦</h3><p>コードや招待リンクでフレンドになり、挑戦状を送ります。ダービートロフィーがかかっていて、負けても無料のリベンジ戦があります。</p></div></li>
+        <li><div class="pair"><img src="../img/home/p12.webp" alt="" width="63" height="88" loading="lazy"><img src="../img/home/p12.webp" alt="" width="63" height="88" loading="lazy"></div><div><h3>デイリーチャレンジ</h3><p>全員が同じ選手でスタートし、短いキャリアを育てて、その日の最高スコアと1週間の累計順位を競います。</p></div></li>
+      </ul>
     </div>
   </section>
 
-  <section id="month" aria-labelledby="month-h">
-    <div class="wrap prose">
-      <h2 id="month-h">ひと月ずつ戦い、プレーした分だけ成長</h2>
-      <p>1シーズンは8月から5月までの10か月、38試合。出場、ゴール、アシスト、クリーンシート、MOM、評価がその月の成長につながり、何がどれだけ伸びたかを数値で確認できます。ひと月ずつ進めても、自動で進めても構いません。ノンストップをオンにすれば、引退まで自動で進みます。</p>
-      <p class="tick"><span class="m">ひと月の成長</span><span class="v">ドリブル 57 → 58 <span class="up">+1</span></span></p>
-      <p style="margin-top:20px">活躍した月には月間MVPや月間ベストイレブン、ゴールキーパーなら月間ベストセーブも。隠れた抽選ではなく、記録で決まります。シーズン末には得点王、シーズンベストイレブン、年間最優秀選手、さらに世界年間最優秀選手を狙えます。</p>
-    </div>
+  <section class="hall" id="awards" aria-labelledby="awards-h">
+    <div class="over"><div class="wrap"><div class="txt"><h2 id="awards-h">シーズンの終わりには表彰があります</h2><p>得点王、年間最優秀選手、シーズンベストイレブンが選ばれ、その頂点が世界年間最優秀選手です。</p><p>引退すると、通算成績がすべてのキャリアの中で上位何パーセントかがわかり、上位の記録は殿堂に残ります。</p></div></div></div>
+    <div class="box"><img class="bg" src="../img/home/hall.webp" alt="" width="1200" height="675" loading="lazy"><img class="king" src="../img/home/life6.webp" alt="" width="132" height="304" loading="lazy"></div>
+    <div class="wrap"><ul class="prizes"><li><img src="../img/home/t_leagueTitle.webp" alt="" width="96" height="96" loading="lazy">リーグ優勝</li><li><img src="../img/home/t_cupTitle.webp" alt="" width="96" height="96" loading="lazy">カップ優勝</li><li><img src="../img/home/t_nationalTitle.webp" alt="" width="96" height="96" loading="lazy">国際大会優勝</li><li><img src="../img/home/t_topScorer.webp" alt="" width="96" height="96" loading="lazy">得点王</li><li><img src="../img/home/t_goldenGlove.webp" alt="" width="96" height="96" loading="lazy">最少失点賞</li><li><img src="../img/home/t_youngPlayer.webp" alt="" width="96" height="96" loading="lazy">年間最優秀若手選手</li><li><img src="../img/home/t_teamOfSeason.webp" alt="" width="96" height="96" loading="lazy">シーズンベストイレブン</li><li><img src="../img/home/t_prize_world.webp" alt="" width="96" height="96" loading="lazy">世界年間最優秀選手</li></ul></div>
   </section>
 
-  <section id="screens" aria-labelledby="screens-h">
+  <section class="faq" id="faq" aria-labelledby="faq-h">
     <div class="wrap">
-      <h2 id="screens-h">ゲーム画面</h2>
-      <div class="shots" tabindex="0" aria-label="ゲーム画面6枚。横にスワイプして表示">
-        <figure><img src="../img/shots/ja/01world.webp" srcset="../img/shots/ja/01world-300.webp 300w, ../img/shots/ja/01world.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="世界年間最優秀選手の表彰台: 有望な若手から 世界最高の選手へ" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/ja/02retired.webp" srcset="../img/shots/ja/02retired-300.webp 300w, ../img/shots/ja/02retired.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="引退記録: 自分で築いたキャリア 一枚に刻むサッカー人生" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/ja/03league.webp" srcset="../img/shots/ja/03league-300.webp 300w, ../img/shots/ja/03league.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="今日のリーグ・サンプルデータ: 育てた選手でチームを組み 毎日クラブ対戦" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/ja/04friendly.webp" srcset="../img/shots/ja/04friendly-300.webp 300w, ../img/shots/ja/04friendly.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="親善試合・サンプルデータ: 育てた選手が走る生中継 友達のクラブと対決" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/ja/05hall.webp" srcset="../img/shots/ja/05hall-300.webp 300w, ../img/shots/ja/05hall.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="殿堂・サンプルデータ: 自分だけの選手で挑む 殿堂入り" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/ja/06cards.webp" srcset="../img/shots/ja/06cards-300.webp 300w, ../img/shots/ja/06cards.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="成長カード選択: ひとつの選択で変わる 自分だけの成長カード" width="600" height="1304" loading="lazy"></figure>
-      </div>
-    </div>
-  </section>
-
-  <section id="different" aria-labelledby="different-h">
-    <div class="wrap">
-      <h2 id="different-h">このサッカーゲームならではの体験</h2>
-      <div class="diff">
-        <div><h3>監督ではなく、一人の選手として</h3><p>選手のキャリアには、スカッド画面も戦術ボードも移籍予算もありません。出場時間を決めるのは監督。監督が変われば、求められる選手像も変わります。クラブ作りは、週間リーグで楽しめます。</p></div>
-        <div><h3>確率を隠しません</h3><p>シーズン中の出来事では、選択肢ごとに3つの結果の確率をバーとパーセントで先に表示。能力、監督の信頼、コンディション、成長カードがその数字をどう動かしたかも確認できます。</p></div>
-        <div><h3>リーグが変われば、キャリアも変わる</h3><p>イングランド、スペイン、ドイツ、イタリア、フランスから韓国、日本、南米まで。リーグごとにデビュー年齢、賃金、外国人枠が異なります。リーグ、クラブ、選手、監督の名前はすべて架空です。</p></div>
-        <div><h3>引退しても、記録は残る</h3><p>通算成績と、実力・生産性・積み重ね・受賞・優勝・舞台の6軸評価が残ります。すべてのキャリアの中で上位何パーセントに入るかも確認できます。ランキングに参加中なら、終えたキャリアが週間ランキングに登録され、上位の記録は殿堂に残ります。</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq" aria-labelledby="faq-h">
-    <div class="wrap prose">
       <h2 id="faq-h">よくある質問</h2>
-      <dl class="qa">
-        <dt>無料で遊べますか？</dt>
-        <dd>無料でダウンロードし、最後まで遊べます。成長カードも引き直しも無料です。広告削除、ポジションパック、ユーススタートパック、再建モード、応援パック、ゴールド、リロール券は任意で購入できます。開始能力の抽選確率は、無料・広告・リロール券のどれでも同じです。</dd>
-        <dt>オフラインでも遊べますか？</dt>
-        <dd>キャリアの進行と保存は端末内で行うため、オフラインで遊べます。ランキング、週間リーグ、フレンド対戦、デイリーチャレンジ、ノンストップ、購入、ゴールドの使用、端末間の引き継ぎにはインターネット接続が必要です。</dd>
-        <dt>PCやブラウザで遊べますか？</dt>
-        <dd>iPhone・iPad・Androidのアプリで、引退までプレーできます。PCやスマートフォンのブラウザでは、<a href="web/">ウェブ体験版</a>でアプリと同じゲームの最初の5シーズンを、インストールせずに無料で遊べます。</dd>
-        <dt>どのポジションで遊べますか？</dt>
-        <dd>ゴールキーパー、ディフェンダー、ミッドフィルダー、ウイング、ストライカーです。ゴールキーパーとストライカーは無料で、残り3つはポジションパックで解放します。各ポジションに7つ、計35のプレースタイルがあり、すべて無料です。</dd>
-        <dt>同時にいくつのキャリアを進められますか？</dt>
-        <dd>キャリアスロットは3つ。同時に3人を育てられます。国籍で代表チームが決まり、最初のクラブは国内と海外の候補から選べます。</dd>
-        <dt>実在の選手やクラブは登場しますか？</dt>
-        <dd>登場しません。リーグ、クラブ、選手、監督はすべて架空です。</dd>
-        <dt>ランキングに名前が公開されますか？</dt>
-        <dd>終えたキャリアはランキングに登録されますが、いつでも無効にできます。自分でつけた名前は、ランキングと週間リーグにそのまま公開されます。</dd>
-
-      </dl>
+      <dl><div><dt>どんなゲームですか？</dt><dd>サッカー選手育成は、YT Labが開発したモバイル向けサッカーキャリアシミュレーションゲームです。17歳のユース選手がトップチームのベンチから居場所をつかみ、移籍を重ね、代表招集を目指します。いつ引退するかも自分次第。2シーズンごとに選ぶ成長カードが、その道のりを変えます。引退した選手たちは、週間リーグで自分のクラブの戦力になります。</dd></div><div><dt>無料で遊べますか？</dt><dd>無料でダウンロードし、最後まで遊べます。成長カードも引き直しも無料です。広告削除、ポジションパック、ユーススタートパック、再建モード、応援パック、ゴールド、リロール券は任意で購入できます。開始能力の抽選確率は、無料・広告・リロール券のどれでも同じです。</dd></div><div><dt>オフラインでも遊べますか？</dt><dd>キャリアの進行と保存は端末内で行うため、オフラインで遊べます。ランキング、週間リーグ、フレンド対戦、デイリーチャレンジ、ノンストップ、購入、ゴールドの使用、端末間の引き継ぎにはインターネット接続が必要です。</dd></div><div><dt>PCやブラウザで遊べますか？</dt><dd>iPhone・iPad・Androidのアプリで、引退までプレーできます。PCやスマートフォンのブラウザでは、<a href="web/">ウェブ体験版</a>でアプリと同じゲームの最初の5シーズンを、インストールせずに無料で遊べます。</dd></div><div><dt>どのポジションで遊べますか？</dt><dd>ゴールキーパー、ディフェンダー、ミッドフィルダー、ウイング、ストライカーです。ゴールキーパーとストライカーは無料で、残り3つはポジションパックで解放します。各ポジションに7つ、計35のプレースタイルがあり、すべて無料です。</dd></div><div><dt>同時にいくつのキャリアを進められますか？</dt><dd>キャリアスロットは3つ。同時に3人を育てられます。国籍で代表チームが決まり、最初のクラブは国内と海外の候補から選べます。</dd></div><div><dt>実在の選手やクラブは登場しますか？</dt><dd>登場しません。リーグ、クラブ、選手、監督はすべて架空です。</dd></div><div><dt>ランキングに名前が公開されますか？</dt><dd>終えたキャリアはランキングに登録されますが、いつでも無効にできます。自分でつけた名前は、ランキングと週間リーグにそのまま公開されます。</dd></div></dl>
     </div>
   </section>
 
+  <section class="end" aria-labelledby="end-h">
+    <div class="wrap"><div class="t"><h2 id="end-h">最初の選手を作りましょう</h2><div class="get"><a href="https://apps.apple.com/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-ja.svg" alt="App Storeからダウンロード" width="142" height="52"></a><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=ja&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-ja" data-store="android"><img src="../img/badges/gp-ja.png" alt="Google Playで手に入れよう" width="175" height="52"></a><a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="22" height="22">Discordに参加</a></div><p class="webplay">インストールせずに<a href="../play/">ブラウザで5シーズン遊んでみる</a></p></div><img class="kid" src="../img/home/life1.webp" alt="" width="156" height="300" loading="lazy"></div>
+  </section>
 </main>
 
-<nav class="wrap topics-nav"><h2>もっと詳しく</h2><ul><li><a href="guide/">攻略ガイド</a></li><li><a href="goalkeeper/">ゴールキーパーのキャリア</a></li><li><a href="awards/">世界年間最優秀選手の条件</a></li><li><a href="positions/">ポジション比較</a></li><li><a href="offline/">オフラインプレイ</a></li><li><a href="web/">ブラウザで遊ぶ</a></li></ul></nav>
+<nav class="topics-nav"><h2>もっと詳しく</h2><ul><li><a href="guide/">攻略ガイド</a></li><li><a href="goalkeeper/">ゴールキーパーのキャリア</a></li><li><a href="awards/">世界年間最優秀選手の条件</a></li><li><a href="positions/">ポジション比較</a></li><li><a href="offline/">オフラインプレイ</a></li><li><a href="web/">ブラウザで遊ぶ</a></li></ul></nav>
 <footer>
   <div class="wrap">
-    <p>サッカー選手育成は<a href="/">YT Lab</a>が開発・運営しています。</p>
-    <p><a href="/football-career-privacy/ja/">プライバシーポリシー</a>、お問い合わせ <a href="mailto:contact@ytlab.site">contact@ytlab.site</a>、<a href="https://discord.gg/xaZrNwmdMQ" rel="noopener">Discord</a>、<a href="https://www.instagram.com/soccer.career.kr/" rel="noopener">Instagram</a> · <a href="/press/football-career/" lang="en">Press kit</a></p>
-    <p class="credit">成長カードのアイコンは、game-icons.netのLorc、Delapouite、Skoll、Zeromancer、Carl Olsen、PriorBlue、Caro Asercion、DarkZaitzev、Sbed、HeavenlyDogによる作品です（CC BY 3.0）。</p>
+    <p>サッカー選手育成は<a href="/">YT Lab</a>が開発・運営しています。 無料でダウンロードでき、アプリ内課金があります。iPhone・iPad（iOS 15以上）とAndroid 7.0以上に対応しています。</p>
+    <p><a href="/football-career-privacy/en/">プライバシーポリシー</a>、お問い合わせ <a href="mailto:contact@ytlab.site">contact@ytlab.site</a>、<a href="https://discord.gg/xaZrNwmdMQ" rel="noopener">Discord</a>、<a href="https://www.instagram.com/soccer.career.kr/" rel="noopener">Instagram</a> · <a href="/press/football-career/" lang="en">Press kit</a></p>
+    <p>成長カードのアイコンは、game-icons.netのLorc、Delapouite、Skoll、Zeromancer、Carl Olsen、PriorBlue、Caro Asercion、DarkZaitzev、Sbed、HeavenlyDogによる作品です（CC BY 3.0）。</p>
   </div>
-  <nav class="wrap languages" aria-label="言語"><a href="/soccer-career/ko/" lang="ko" dir="auto" data-lang="ko">한국어</a>
+  <nav class="wrap languages" id="languages" aria-label="言語"><a href="/soccer-career/ko/" lang="ko" dir="auto" data-lang="ko">한국어</a>
 <a href="/soccer-career/en/" lang="en" dir="auto" data-lang="en">English</a>
 <a href="/soccer-career/ja/" lang="ja" dir="auto" data-lang="ja" aria-current="true">日本語</a>
 <a href="/soccer-career/zh/" lang="zh-Hans" dir="auto" data-lang="zh">简体中文</a>
@@ -412,31 +368,146 @@
 <div class="dock dock-android"><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=ja&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-ja"><img src="../img/badges/gp-ja.png" alt="Google Playで手に入れよう" width="175" height="52"></a></div>
 <script>
   // Phones get one bottom button for their own store. No redirect: the page
-  // stays what a search engine indexed.
+  // stays what a search engine indexed. The main page shows it once its own
+  // badges have scrolled away.
   (function () {
     var ua = navigator.userAgent || '';
     var c = document.documentElement.classList;
     if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document)) c.add('is-ios');
     else if (/Android/i.test(ua)) c.add('is-android');
+    var row = document.getElementById('get');
+    if (row && window.IntersectionObserver) new IntersectionObserver(function (e) {
+      c.toggle('past', !e[0].isIntersecting && e[0].boundingClientRect.top < 0);
+    }).observe(row);
+    else c.add('past');
   })();
 </script>
-<script id="demo-strings" type="application/json">{
-  "player": "{age}歳 {position} OVR \u003cb>{ovr}\u003c/b>",
-  "confirm": "このカードを選ぶ",
-  "next": "次のカードを引く",
-  "continue": "アプリで続ける",
-  "held_seasons": "獲得しました。これから{0}シーズン有効です。",
-  "held_condition": "獲得しました。条件を達成すると報酬を受け取れます。",
-  "reroll_aria": "{name}を引き直す",
-  "rerolled_aria": "{name}、引き直し済み",
-  "grades": {
-    "common": "ノーマル",
-    "rare": "レア",
-    "epic": "エピック",
-    "unique": "ユニーク",
-    "legend": "Legend"
-  }
+<script id="home-data" type="application/json">{
+  "kick": {
+    "choices": [
+      {
+        "label": "シュートを打つ",
+        "outcomes": [
+          {
+            "w": 4.6,
+            "trust": 8,
+            "goals": 1,
+            "assists": 0,
+            "scene": "goal",
+            "title": "壁越しの直接FKで同点弾",
+            "text": "アウェー席が沸いた。その映像は一週間流れ続ける。"
+          },
+          {
+            "w": 1.8,
+            "trust": 1,
+            "goals": 0,
+            "assists": 0,
+            "scene": "ready",
+            "title": "GKのセーブに阻まれる",
+            "text": "コーナー。打つ価値はあったと言われた。"
+          },
+          {
+            "w": 3.6,
+            "trust": -7,
+            "goals": 0,
+            "assists": 0,
+            "scene": "miss",
+            "title": "壁に当たり、そのままカウンター",
+            "text": "2点差。ベンチが静まり返る。"
+          }
+        ]
+      },
+      {
+        "label": "頭に合わせる",
+        "outcomes": [
+          {
+            "w": 3.0,
+            "trust": 7,
+            "goals": 0,
+            "assists": 1,
+            "scene": "goal",
+            "title": "頭にぴたりと合わせたキック",
+            "text": "同点。記録はアシストだが、話題になったのは君のキックだった。"
+          },
+          {
+            "w": 5.4,
+            "trust": 2,
+            "goals": 0,
+            "assists": 0,
+            "scene": "ready",
+            "title": "混戦で不発",
+            "text": "競り負けた。流れは引き戻した。"
+          },
+          {
+            "w": 1.6,
+            "trust": -5,
+            "goals": 0,
+            "assists": 0,
+            "scene": "miss",
+            "title": "一人目のDFにカットされる",
+            "text": "最悪の形。チャンスがただ消えた。"
+          }
+        ]
+      }
+    ],
+    "my": "あなたの選択",
+    "again": "もう一度試す",
+    "go": "自分の選手でプレー",
+    "trust": "信頼",
+    "goals": "得点",
+    "assists": "アシスト"
+  },
+  "cards": {
+    "L08": {
+      "name": "天才の覚醒",
+      "summary": "全能力の限界 +5, 主要3つ +5",
+      "ovr": [
+        96,
+        99
+      ],
+      "lines": [
+        [
+          "フィニッシュ",
+          94,
+          99
+        ],
+        [
+          "スピード",
+          94,
+          99
+        ],
+        [
+          "冷静さ",
+          94,
+          99
+        ]
+      ],
+      "held": ""
+    },
+    "L06": {
+      "name": "生ける伝説",
+      "summary": "評価7.5のシーズンごと: 主要3つ +3, 限界 +3 (無制限)",
+      "ovr": [
+        96,
+        96
+      ],
+      "lines": [],
+      "held": "獲得しました。条件を達成すると報酬を受け取れます。"
+    },
+    "L07": {
+      "name": "時を止めた者",
+      "summary": "4シーズン加齢なし, 最終出場年齢 +3",
+      "ovr": [
+        96,
+        96
+      ],
+      "lines": [],
+      "held": "獲得しました。これから4シーズン有効です。"
+    }
+  },
+  "take": "{name}を選ぶ",
+  "retry": "別のカードを選ぶ"
 }</script>
-<script src="../card-demo.js?v=4" defer></script>
+<script src="../home.js?v=1" defer></script>
 </body>
 </html>

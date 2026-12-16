@@ -24,7 +24,7 @@
 <link rel="alternate" hreflang="zh-HK" href="https://ytlab.site/soccer-career/zh-hant/guide/">
 <link rel="alternate" hreflang="x-default" href="https://ytlab.site/soccer-career/en/guide/">
 <meta name="apple-itunes-app" content="app-id=6807107830">
-<meta name="theme-color" content="#0C1830">
+<meta name="theme-color" content="#527090">
 <link rel="icon" href="../../img/icon-192.webp" type="image/webp">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="YT Lab">
@@ -42,7 +42,9 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
-<link rel="stylesheet" href="../../site.css?v=8">
+<link rel="preload" as="font" type="font/woff2" href="../../img/fonts/head-fr.woff2" crossorigin>
+<style>@font-face{font-family:"YT Lab Head";font-display:swap;src:url(../../img/fonts/head-fr.woff2) format("woff2")}</style>
+<link rel="stylesheet" href="../../site.css?v=9">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -95,42 +97,40 @@
   ]
 }</script>
 </head>
-<body>
-<header class="top">
+<body class="doc">
+<div class="band">
+  <header class="bar"><div class="wrap">
+    <a class="brand" href="/soccer-career/fr/"><img src="../../img/icon-192.webp" alt="" width="34" height="34">Simulateur Carrière Football</a>
+    <nav aria-label="Page"><a href="/soccer-career/fr/guide/" aria-current="page">Guide</a><a class="wide" href="/soccer-career/fr/web/">Jouer sur le web</a><a href="#languages">Français</a></nav>
+  </div></header>
   <div class="wrap">
-    <a class="brand" href="/soccer-career/fr/"><img src="../../img/icon-192.webp" alt="" width="32" height="32">Simulateur Carrière Football</a>
-    <nav aria-label="Page">
-      <a href="/soccer-career/fr/">Présentation</a>
-      <a href="/soccer-career/fr/guide/" aria-current="page">Guide</a>
-    </nav>
+    <ol class="crumbs" aria-label="Vous êtes ici">
+      <li><a href="/">YT Lab</a></li>
+      <li><a href="/soccer-career/fr/">Simulateur Carrière Football</a></li>
+      <li>Guide</li>
+    </ol>
+    <h1>Guide de Simulateur Carrière Football</h1>
+    <p class="lede">Cartes de croissance, promotion en équipe première, temps de jeu, transferts, contrats, critères des récompenses et bilan de retraite. Ce guide présente les règles réellement utilisées par le jeu.</p>
   </div>
-</header>
+  <img class="kid" src="../../img/home/life3.webp" alt="" width="159" height="218">
+</div>
 
 <main>
   <article>
-    <div class="wrap prose">
-      <ol class="crumbs" aria-label="Vous êtes ici">
-        <li><a href="/">YT Lab</a></li>
-        <li><a href="/soccer-career/fr/">Simulateur Carrière Football</a></li>
-        <li>Guide</li>
-      </ol>
-      <div class="hero" style="display:block;padding-bottom:40px">
-        <h1>Guide de Simulateur Carrière Football</h1>
-        <p class="lede">Cartes de croissance, promotion en équipe première, temps de jeu, transferts, contrats, critères des récompenses et bilan de retraite. Ce guide présente les règles réellement utilisées par le jeu.</p>
-        <p class="updated">Basé sur la version 2.7.7 de l'application, au 13 décembre 2026. Rédigé par YT Lab, créateur de Simulateur Carrière Football.</p>
-        <nav class="toc" aria-label="Sommaire">
-          <ol>
-            <li><a href="#start">Les débuts : tirages d'attributs et première ligue</a></li>
-            <li><a href="#growth">Comment se construit la progression mensuelle</a></li>
-            <li><a href="#cards">Bien choisir ses cartes de croissance</a></li>
-            <li><a href="#minutes">Temps de jeu et confiance de l'entraîneur</a></li>
-            <li><a href="#transfer">Transferts et prolongations</a></li>
-            <li><a href="#awards">De Joueur du mois à Joueur mondial de l'année</a></li>
-            <li><a href="#national">Équipe nationale</a></li>
-            <li><a href="#retire">Retraite et bilan de carrière</a></li>
-          </ol>
-        </nav>
-      </div>
+    <div class="wrap prose intro">
+      <p class="updated">Basé sur la version 2.7.7 de l'application, au 13 décembre 2026. Rédigé par YT Lab, créateur de Simulateur Carrière Football.</p>
+      <nav class="toc" aria-label="Sommaire">
+        <ol>
+          <li><a href="#start">Les débuts : tirages d'attributs et première ligue</a></li>
+          <li><a href="#growth">Comment se construit la progression mensuelle</a></li>
+          <li><a href="#cards">Bien choisir ses cartes de croissance</a></li>
+          <li><a href="#minutes">Temps de jeu et confiance de l'entraîneur</a></li>
+          <li><a href="#transfer">Transferts et prolongations</a></li>
+          <li><a href="#awards">De Joueur du mois à Joueur mondial de l'année</a></li>
+          <li><a href="#national">Équipe nationale</a></li>
+          <li><a href="#retire">Retraite et bilan de carrière</a></li>
+        </ol>
+      </nav>
     </div>
 
     <section id="start" aria-labelledby="start-h">
@@ -222,7 +222,7 @@
     <section id="cards" aria-labelledby="cards-h">
       <div class="wrap prose">
         <h2 id="cards-h">3. Bien choisir ses cartes de croissance</h2>
-        <p>Les cartes apparaissent au début de la carrière, puis toutes les deux saisons. Choisissez-en une parmi trois de même rareté et de familles différentes. Chaque carte peut être retirée gratuitement une fois. La première est forcément Épique ; ensuite, une nouvelle rareté est tirée à chaque tour. La sélection de cartes change complètement toutes les 2 semaines ; les conseils ci-dessous sont donc classés par type de carte plutôt que par nom. <a href="/soccer-career/fr/#demo">Essayez sur la page de présentation.</a></p>
+        <p>Les cartes apparaissent au début de la carrière, puis toutes les deux saisons. Choisissez-en une parmi trois de même rareté et de familles différentes. Chaque carte peut être retirée gratuitement une fois. La première est forcément Épique ; ensuite, une nouvelle rareté est tirée à chaque tour. La sélection de cartes change complètement toutes les 2 semaines ; les conseils ci-dessous sont donc classés par type de carte plutôt que par nom. <a href="/soccer-career/fr/#cards">Essayez sur la page de présentation.</a></p>
         <ul class="plain">
           <li><strong>Retirer une carte n'améliore pas sa rareté.</strong> Cela change son effet au sein de la même rareté.</li>
           <li><strong>Relever les plafonds fait la différence sur la durée.</strong> La progression automatique finit par remplir un attribut jusqu'à son plafond ; un bonus d'attribut sert surtout à y arriver plus vite. Les simulations de développement, répétées des milliers de fois avec le même joueur, montrent aussi que relever les plafonds augmente le sommet de la carrière. Les cartes peuvent porter les plafonds jusqu'à 95, et au-delà de 85, la hausse est divisée par deux.</li>
@@ -371,13 +371,13 @@
   </article>
 </main>
 
-<nav class="wrap topics-nav"><h2>En savoir plus</h2><ul><li><a href="../">Présentation</a></li><li><a href="../goalkeeper/">Carrière de gardien</a></li><li><a href="../awards/">Conditions du Joueur mondial de l&#x27;année</a></li><li><a href="../positions/">Comparer les postes</a></li><li><a href="../offline/">Jouer hors ligne</a></li><li><a href="../web/">Jouer sur le web</a></li></ul></nav>
+<nav class="topics-nav"><h2>En savoir plus</h2><ul><li><a href="../">Présentation</a></li><li><a href="../goalkeeper/">Carrière de gardien</a></li><li><a href="../awards/">Conditions du Joueur mondial de l&#x27;année</a></li><li><a href="../positions/">Comparer les postes</a></li><li><a href="../offline/">Jouer hors ligne</a></li><li><a href="../web/">Jouer sur le web</a></li></ul></nav>
 <footer>
   <div class="wrap">
     <p>Simulateur Carrière Football est créé et géré par <a href="/">YT Lab</a>.</p>
     <p><a href="/football-career-privacy/en/">Politique de confidentialité</a>, contact : <a href="mailto:contact@ytlab.site">contact@ytlab.site</a></p>
   </div>
-  <nav class="wrap languages" aria-label="Langue"><a href="/soccer-career/ko/guide/" lang="ko" dir="auto" data-lang="ko">한국어</a>
+  <nav class="wrap languages" id="languages" aria-label="Langue"><a href="/soccer-career/ko/guide/" lang="ko" dir="auto" data-lang="ko">한국어</a>
 <a href="/soccer-career/en/guide/" lang="en" dir="auto" data-lang="en">English</a>
 <a href="/soccer-career/ja/guide/" lang="ja" dir="auto" data-lang="ja">日本語</a>
 <a href="/soccer-career/zh/guide/" lang="zh-Hans" dir="auto" data-lang="zh">简体中文</a>
@@ -398,11 +398,19 @@
 <div class="dock dock-ios"><a href="https://apps.apple.com/app/id6807107830"><img src="../../img/badges/appstore-fr.svg" alt="Télécharger dans l&#x27;App Store" width="164" height="52"></a></div>
 <div class="dock dock-android"><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=fr&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dguide-fr"><img src="../../img/badges/gp-fr.png" alt="Disponible sur Google Play" width="175" height="52"></a></div>
 <script>
+  // Phones get one bottom button for their own store. No redirect: the page
+  // stays what a search engine indexed. The main page shows it once its own
+  // badges have scrolled away.
   (function () {
     var ua = navigator.userAgent || '';
     var c = document.documentElement.classList;
     if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document)) c.add('is-ios');
     else if (/Android/i.test(ua)) c.add('is-android');
+    var row = document.getElementById('get');
+    if (row && window.IntersectionObserver) new IntersectionObserver(function (e) {
+      c.toggle('past', !e[0].isIntersecting && e[0].boundingClientRect.top < 0);
+    }).observe(row);
+    else c.add('past');
   })();
 </script>
 </body>

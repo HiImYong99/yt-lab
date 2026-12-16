@@ -35,13 +35,12 @@ class Page(HTMLParser):
         self.script = None
         self.images = []
         self.html = {}
-        self.demo = None
         self.feed(text)
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         hidden = (tag in ('script', 'style') or
-                  bool({'languages', 'topics-nav', 'webplay'} & set(attrs.get('class', '').split())) or
+                  bool({'languages'} & set(attrs.get('class', '').split())) or
                   (bool(self.stack) and self.stack[-1][1]))
         if tag not in ('area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr'):
             self.stack.append((tag, hidden))
@@ -50,7 +49,6 @@ class Page(HTMLParser):
         if tag == 'link' or tag == 'a': self.links.append((tag, attrs))
         if tag == 'img': self.images.append(attrs)
         if 'id' in attrs: self.ids.add(attrs['id'])
-        if attrs.get('id') == 'demo': self.demo = attrs
         for key in ('href', 'src', 'data-cards-url'):
             if key in attrs: self.refs.append(attrs[key])
         if 'style' in attrs:
@@ -75,6 +73,57 @@ class Page(HTMLParser):
 
     def visible_text(self):
         return ' '.join(''.join(self.text).split())
+
+
+class Headings(HTMLParser):
+    """Text set in the heading face: h1 (not its second line), h2, the stage and weekday labels."""
+    def __init__(self, text):
+        super().__init__(convert_charrefs=True)
+        self.depth = 0
+        self.week = False
+        self.second = False
+        self.age = None
+        self.number = False
+        self.out = []
+        self.feed(text)
+
+    def handle_starttag(self, tag, attrs):
+        cls = dict(attrs).get('class') or ''
+        if tag == 'ol': self.week = cls == 'week'
+        if tag == 'p' and self.age is None and cls == 'age': self.age = []
+        if tag == 'b' and self.age is not None: self.number = True  # ages with a number use the body face
+        if tag in ('h1', 'h2') or (tag == 'b' and self.week): self.depth += 1
+        if tag == 'span' and cls == 'second': self.second = True
+
+    def handle_endtag(self, tag):
+        if tag == 'p' and self.age is not None:
+            if not self.number: self.out += self.age
+            self.age = None
+            self.number = False
+        if tag in ('h1', 'h2') or (tag == 'b' and self.week): self.depth -= 1
+        if tag == 'span': self.second = False
+
+    def handle_data(self, data):
+        if self.age is not None: self.age.append(data)
+        if self.depth and not self.second: self.out.append(data)
+
+
+def heading_text(code):
+    text = []
+    for kind in (False, True, *build.TOPICS):
+        text += Headings((ROOT / page_path(code, kind).lstrip('/') / 'index.html').read_text()).out
+    terms = build.app_terms(code)
+    text += [terms[f'ev.e1.c{c}.o{o}.title'] for c in (0, 1) for o in (0, 1, 2)]
+    return ''.join(text)
+
+
+def heading_font(code):
+    """Characters in the heading subset, or None without fonttools (the build needs only Python)."""
+    try:
+        from fontTools.ttLib import TTFont
+    except ImportError:
+        return None
+    return {chr(c) for c in TTFont(SITE / f'img/fonts/head-{code}.woff2').getBestCmap()}
 
 
 def css_urls(text):
@@ -202,25 +251,23 @@ def main():
                 assert app['installUrl'] == list(store_links(code))
                 assert set(store_links(code)) <= set(app['sameAs'])
                 faq = next(e for e in entities if e.get('@type') == 'FAQPage')['mainEntity']
-                assert len(faq) == (10 if code == 'zh-hant' else 7)
+                assert len(faq) == (11 if code == 'zh-hant' else 8)
                 for question in faq:
                     assert question['name'] in page.visible_text()
                     answer = Page(question['acceptedAnswer']['text']).visible_text()
                     assert answer in page.visible_text()
                 data = json.loads((SITE / 'data' / f'cards-{code}.json').read_text())
-                assert page.demo['data-cards-url'] == f'../data/cards-{code}.json'
-                assert_local(page.demo['data-cards-url'], path)
-                assert len(re.findall(r'class="demo-card"', text)) == 3
+                assert len(re.findall(r'class="gc"', text)) == 3
                 visible = page.visible_text()
                 for ident in data['firstHand']:
                     card = data['cards'][ident]
-                    assert card['name'] in visible and card['summary'] in visible
-                for key in ('gc.choose', 'gc.one', 'gc.select', 'gc.' + data['firstRarity']):
-                    assert data['ui'][key] in visible
-                payload = [json.loads(body) for attrs, body in page.scripts if attrs.get('id') == 'demo-strings']
-                assert len(payload) == 1 and payload[0]['confirm']
-                for card in data['cards'].values():
+                    assert card['name'] in visible and build.card_summary(card) in visible
                     assert_local('../img/cards/' + card['family'] + '.webp', path)
+                assert data['ui']['gc.select'] in visible
+                payload = [json.loads(body) for attrs, body in page.scripts if attrs.get('id') == 'home-data']
+                assert len(payload) == 1 and set(payload[0]['cards']) == set(data['firstHand'])
+                for choice in payload[0]['kick']['choices']:
+                    assert abs(sum(o['w'] for o in choice['outcomes']) - 10) < 1e-9 and choice['label'] in visible
             if code == 'en':
                 assert not re.search('[가-힣]', page.visible_text()), f'Untranslated Korean in {path}'
                 assert 'Football Career Sim: Be a Pro' in text
@@ -234,6 +281,14 @@ def main():
                 if before != after:
                     at = next((i for i, pair in enumerate(zip(before, after)) if pair[0] != pair[1]), min(len(before), len(after)))
                     raise AssertionError(f'Korean copy changed at {at}: {before[at:at+100]!r} != {after[at:at+100]!r}')
+    for code in codes:
+        cmap = heading_font(code)
+        if cmap is not None:
+            missing = {c for c in heading_text(code) if not c.isspace() and c.isprintable()} - cmap
+            assert not missing, f'Run head_fonts.py; {code} heading font lacks {sorted(missing)[:10]}'
+        # Another studio's game title (owner, 2026-12-16): never on our pages.
+        for kind in (False, True, *build.TOPICS):
+            assert '벤치에서 발롱' not in (ROOT / page_path(code, kind).lstrip('/') / 'index.html').read_text()
     for code in codes:
         titles = set()
         for kind in (False, True, *build.TOPICS):

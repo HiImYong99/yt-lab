@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="zh-HK" href="https://ytlab.site/soccer-career/zh-hant/">
 <link rel="alternate" hreflang="x-default" href="https://ytlab.site/soccer-career/en/">
 <meta name="apple-itunes-app" content="app-id=6807107830">
-<meta name="theme-color" content="#0C1830">
+<meta name="theme-color" content="#527090">
 <link rel="icon" href="../img/icon-192.webp" type="image/webp">
 <link rel="apple-touch-icon" href="/football-career/icon.png">
 <meta property="og:type" content="website">
@@ -45,8 +45,10 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
-<link rel="stylesheet" href="../site.css?v=8">
-<link rel="preload" href="../data/cards-fr.json" as="fetch" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../img/fonts/head-fr.woff2" crossorigin>
+<style>@font-face{font-family:"YT Lab Head";font-display:swap;src:url(../img/fonts/head-fr.woff2) format("woff2")}</style>
+<link rel="stylesheet" href="../site.css?v=9">
+<link rel="preload" as="image" href="../img/home/pano.webp" fetchpriority="high">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -132,7 +134,7 @@
         "@id": "https://ytlab.site/#org"
       },
       "datePublished": "2026-09-21",
-      "dateModified": "2026-12-13"
+      "dateModified": "2026-12-16"
     },
     {
       "@type": "BreadcrumbList",
@@ -154,6 +156,14 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quel genre de jeu est-ce ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simulateur Carrière Football est un jeu mobile de simulation de carrière de footballeur créé par YT Lab. À dix-sept ans, vous sortez du centre de formation et tentez de gagner votre place depuis le banc de l'équipe première. Transferts, sélection nationale, choix du moment de la retraite : vous tracez votre parcours. Les cartes de croissance choisies toutes les deux saisons changent la donne, et vos joueurs retraités composent ensuite l'effectif de votre club en Ligue hebdo."
+          }
+        },
         {
           "@type": "Question",
           "name": "Le jeu est-il gratuit ?",
@@ -215,182 +225,128 @@
   ]
 }</script>
 </head>
-<body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="/soccer-career/fr/"><img src="../img/icon-192.webp" alt="" width="32" height="32">Simulateur Carrière Football</a>
-    <nav aria-label="Page">
-      <a href="/soccer-career/fr/" aria-current="page">Présentation</a>
-      <a href="/soccer-career/fr/guide/">Guide</a>
-    </nav>
-  </div>
-</header>
-
+<body class="home">
 <main>
-  <div class="wrap">
-    <ol class="crumbs" aria-label="Vous êtes ici">
-      <li><a href="/">YT Lab</a></li>
-      <li>Simulateur Carrière Football</li>
-    </ol>
-
-    <div class="hero play">
-      <div class="copy">
-        <figure class="podium">
-          <img src="../img/podium.webp" alt="Personnages en pixel art sur les trois marches du podium, avec un trophée, dans un stade de nuit" width="960" height="540" fetchpriority="high">
-          <figcaption>Une nouvelle saison de classement chaque semaine. Les meilleures carrières restent au Panthéon.</figcaption>
-        </figure>
-        <h1>Simulateur Carrière Football <span class="second">De vos dix-sept ans à la retraite, toute une vie de joueur</span></h1>
-        <p class="lede">Simulateur Carrière Football est un jeu mobile de simulation de carrière de footballeur créé par YT Lab. À dix-sept ans, vous sortez du centre de formation et tentez de gagner votre place depuis le banc de l'équipe première. Transferts, sélection nationale, choix du moment de la retraite : vous tracez votre parcours. Les cartes de croissance choisies toutes les deux saisons changent la donne, et vos joueurs retraités composent ensuite l'effectif de votre club en Ligue hebdo.</p>
-      </div>
-
-      <div class="demo-wrap">
-        <div class="demo" id="demo" data-cards-url="../data/cards-fr.json" data-assets="../" aria-labelledby="demo-h">
-          <div class="picker">
-            <div class="demo-head">
-              <h2 id="demo-h">Choisissez votre prochaine croissance</h2>
-              <span class="demo-who">Attaquant de 27 ans · OVR <b>96</b></span>
+  <section class="life">
+    <div class="strip" tabindex="0" aria-label="De dix-sept ans à la retraite">
+      <div class="ground">
+        <div class="sky">
+          <div class="head">
+            <header class="bar"><div class="wrap">
+              <a class="brand" href="/soccer-career/fr/"><img src="../img/icon-192.webp" alt="" width="34" height="34">Simulateur Carrière Football</a>
+              <nav aria-label="Page"><a href="/soccer-career/fr/guide/">Guide</a><a class="wide" href="web/">Jouer sur le web</a><a href="#languages">Français</a></nav>
+            </div></header>
+            <div class="wrap">
+              <h1>Simulateur Carrière Football <span class="second">De vos dix-sept ans à la retraite, toute une vie de joueur</span></h1>
+              <p class="lede">Gagnez votre place depuis le banc, changez de club, soyez appelé en sélection et décidez quand raccrocher les crampons. Un jeu de carrière de footballeur gratuit.</p>
+              <div class="get" id="get"><a href="https://apps.apple.com/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-fr.svg" alt="Télécharger dans l&#x27;App Store" width="164" height="52"></a><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=fr&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-fr" data-store="android"><img src="../img/badges/gp-fr.png" alt="Disponible sur Google Play" width="175" height="52"></a><a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="22" height="22">Rejoindre Discord</a></div>
+              <p class="webplay">Sans installation : <a href="../play/">jouez cinq saisons dans votre navigateur</a></p>
             </div>
-            <p class="demo-meta"><span class="demo-grade">Légendaire</span>1 carte sur 3</p>
-            <ul class="demo-cards">
-<li class="demo-card"><button class="pick" type="button" aria-pressed="false"><span class="emblem" style="--ink:#FF7A7A"><span class="glyph" style="--glyph:url(/soccer-career/img/cards/awakening.webp)"></span></span><span class="txt"><span class="nm">Éveil du génie</span><span class="sm">Tous les plafonds +5 · 3 clés +5</span></span></button><button class="reroll" type="button" aria-label="Retirer Éveil du génie" title="Retirer cette carte"></button></li>
-              <li class="demo-card"><button class="pick" type="button" aria-pressed="false"><span class="emblem" style="--ink:#FF7A7A"><span class="glyph" style="--glyph:url(/soccer-career/img/cards/livingLegend.webp)"></span></span><span class="txt"><span class="nm">Légende vivante</span><span class="sm">Chaque saison notée 7.5 : 3 clés +3·plafonds +3 (sans limite)</span></span></button><button class="reroll" type="button" aria-label="Retirer Légende vivante" title="Retirer cette carte"></button></li>
-              <li class="demo-card"><button class="pick" type="button" aria-pressed="false"><span class="emblem" style="--ink:#FF7A7A"><span class="glyph" style="--glyph:url(/soccer-career/img/cards/timeless.webp)"></span></span><span class="txt"><span class="nm">Hors du temps</span><span class="sm">Pas de vieillissement sur 4 saisons · Dernier âge de jeu +3</span></span></button><button class="reroll" type="button" aria-label="Retirer Hors du temps" title="Retirer cette carte"></button></li>
-            </ul>
-            <p class="demo-note">Chaque carte peut être retirée une fois. Sa rareté ne change pas.</p>
-            <button class="demo-confirm" type="button" disabled>Choisissez une carte</button>
           </div>
-          <div class="payout" aria-live="polite"></div>
+          <img class="pano" src="../img/home/pano.webp" alt="" width="2172" height="724" fetchpriority="high">
         </div>
-        <p class="demo-foot">Cette démo est construite avec les règles et les calculs des cartes de croissance de l'application. Elle recrée le moment où un attaquant vedette de 27 ans obtient une sélection Legend, la plus rare. La sélection de cartes de l'application change toutes les 2 semaines : les cartes de la démo peuvent donc différer de celles de l'application actuelle. Chaque essai repart du même joueur.</p>
+        <ol class="stage">
+          <li><div class="who"><img src="../img/home/life1.webp" alt="" width="100" height="192"></div><div class="cap"><p class="age"><b>17</b> ans</p><h3>Centre de formation</h3><p>Tirez vos attributs de départ, puis choisissez votre premier club.</p></div></li>
+          <li><div class="who"><img src="../img/home/life2.webp" alt="" width="136" height="202"></div><div class="cap"><p class="age">Jusqu'à <b>19</b> ans</p><h3>Réserve</h3><p>Vous y montez à 19 ans, ou dès que vous approchez du niveau pro.</p></div></li>
+          <li><div class="who"><img src="../img/home/life3.webp" alt="" width="159" height="218"></div><div class="cap"><p class="age"><b>17–22</b> ans</p><h3>Débuts en pro</h3><p>L'âge dépend de la ligue, le temps de jeu de la confiance de l'entraîneur.</p></div></li>
+          <li><div class="who"><img src="../img/home/life4.webp" alt="" width="107" height="228"></div><div class="cap"><p class="age">Chaque été</p><h3>Transferts</h3><p>Choisissez une offre et négociez salaire, Promesse de titulaire et Clause libératoire.</p></div></li>
+          <li><div class="who"><img src="../img/home/life5.webp" alt="" width="123" height="237"></div><div class="cap"><p class="age">Dès <b>18</b> ans</p><h3>Équipe nationale</h3><p>Le tournoi mondial et les tournois continentaux alternent tous les deux ans.</p></div></li>
+          <li><div class="who"><img src="../img/home/life6.webp" alt="" width="132" height="304"></div><div class="cap"><p class="age">Chaque saison</p><h3>Joueur mondial de l&#x27;année</h3><p>On désigne le meilleur joueur du monde de l'année.</p></div></li>
+          <li><div class="who"><img src="../img/home/life7.webp" alt="" width="149" height="257"></div><div class="cap"><p class="age"><b>36–41</b> ans</p><h3>Retraite</h3><p>Un Ailier joue jusqu'à 36 ans, un Gardien jusqu'à 41. Vous pouvez arrêter avant.</p></div></li>
+        </ol>
       </div>
+    </div>
+  </section>
 
-      <div class="getbox">
-        <div class="get" id="get">
-          <a href="https://apps.apple.com/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-fr.svg" alt="Télécharger dans l&#x27;App Store" width="164" height="52"></a>
-          <a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=fr&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-fr" data-store="android"><img src="../img/badges/gp-fr.png" alt="Disponible sur Google Play" width="175" height="52"></a>
-          <a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="24" height="24">Rejoindre Discord</a>
+  <section class="kick" id="odds" aria-labelledby="odds-h">
+    <img class="scene on" src="../img/home/kick_ready.webp" alt="" width="1914" height="822" loading="lazy" data-scene="ready">
+    <img class="scene" src="../img/home/kick_goal.webp" alt="" width="1914" height="822" loading="lazy" data-scene="goal">
+    <img class="scene" src="../img/home/kick_miss.webp" alt="" width="1914" height="822" loading="lazy" data-scene="miss">
+    <div class="wrap"><div class="col">
+      <h2 id="odds-h">Les probabilités s'affichent avant votre choix</h2>
+      <p class="intro">Cette scène de saison est tirée telle quelle du jeu. Dans l'application, vos attributs, la confiance de l'entraîneur, votre condition et vos cartes de croissance font varier ces probabilités.</p>
+      <div class="panel" id="kick" aria-live="polite">
+        <div class="ask">
+          <p class="when">78e minute</p>
+          <h3>Un coup franc, un but de retard</h3>
+          <p class="sit">Coup franc à portée de tir, par-dessus le mur. À l&#x27;opposé, un grand coéquipier lève la main.</p>
+          <div class="opts">
+            <button class="opt" type="button" data-c="0"><strong>Frapper</strong><span class="ok"><b>46%</b> Bien passé</span><span class="odds" aria-hidden="true"><i class="g" style="width:46%"></i><i class="m" style="width:18%"></i><i class="b" style="width:36%"></i></span><small>Correct 18 %, Mauvais 36 %. Fait appel à la Finition et au Dribble.</small></button>
+            <button class="opt" type="button" data-c="1"><strong>La mettre sur sa tête</strong><span class="ok"><b>30%</b> Bien passé</span><span class="odds" aria-hidden="true"><i class="g" style="width:30%"></i><i class="m" style="width:54%"></i><i class="b" style="width:16%"></i></span><small>Correct 54 %, Mauvais 16 %. Fait appel à la Passe et au Jeu aérien.</small></button>
+          </div>
+          <p class="foot">Choisissez une option pour voir la suite.</p>
         </div>
-        <p class="facts">Téléchargement gratuit, avec achats intégrés. Disponible sur iPhone et iPad sous iOS 15 ou version ultérieure, et sur Android 7.0 ou version ultérieure.</p>
-        <p class="webplay">Envie d’essayer avant d’installer ? <a href="../play/">Jouez directement dans votre navigateur</a></p>
       </div>
-    </div>
-  </div>
+    </div></div>
+  </section>
 
-  <section id="cards" aria-labelledby="cards-h">
+  <section class="cards" id="cards" aria-labelledby="cards-h">
     <div class="wrap">
-      <div class="prose">
-        <h2 id="cards-h">Toutes les deux saisons, une carte sur trois</h2>
-        <p>Vos attributs progressent automatiquement au fil des matchs. Les cartes de croissance ajoutent des choix à cette progression. Au départ, puis <strong>toutes les deux saisons</strong>, trois cartes de même rareté et de familles différentes vous sont proposées : vous en gardez une. Plus la rareté est élevée, plus l'effet est fort. La première carte est forcément Épique. L'ensemble des cartes est renouvelé en bloc toutes les <strong>2 semaines</strong>.</p>
-      </div>
-      <div class="diff">
-        <div><h3>Les cartes à effet immédiat</h3><p>Dès le choix, un attribut ou son plafond augmente. Chaque carte indique en chiffres ce qui augmente et de combien.</p></div>
-        <div><h3>Les cartes qui repoussent vos limites</h3><p>Chaque attribut possède un plafond caché où la progression automatique s'arrête. Les cartes qui ouvrent le plafond le repoussent vers le haut. Les cartes peuvent porter les plafonds jusqu'à 95.</p></div>
-        <div><h3>Les cartes qui récompensent vos performances</h3><p>La récompense n'arrive que si vous remplissez des conditions comme les buts, les MOM, les matchs disputés ou la note de la saison. Elle se gagne sur le terrain.</p></div>
-        <div><h3>Les cartes qui demandent un sacrifice</h3><p>Ces cartes font fortement progresser un attribut, mais en font reculer un autre. Chaque avantage a sa contrepartie.</p></div>
-        <div><h3>Les cartes qui prolongent votre carrière</h3><p>Ces cartes ralentissent le vieillissement ou prolongent votre carrière de quelques années.</p></div>
-        <div><h3>Retirer une carte est gratuit</h3><p>Une carte ne vous convient pas ? Retirez-la individuellement. Sa rareté reste identique et sa nouvelle famille sera différente de celles des deux autres cartes.</p></div>
-      </div>
+      <div class="split"><h2 id="cards-h">Toutes les deux saisons, une carte sur trois</h2><p>Vos attributs progressent d'eux-mêmes au fil des matchs, et les cartes de croissance ajoutent un choix par-dessus. Certaines augmentent un attribut tout de suite, d'autres ouvrent un plafond caché, d'autres ne rapportent que si vous atteignez un objectif de buts ou de note, et d'autres encore prennent à un attribut pour donner à un autre.</p></div>
+      <p class="who27"><span>Attaquant de 27 ans, rareté Légendaire</span><span>OVR <b class="num">96</b></span></p>
+      <ul class="hand" id="hand">
+        <li><button class="gc" type="button" aria-pressed="false" data-id="L08"><span class="sc" style="background-image:url(../img/home/pitch.webp)"><img class="pl" src="../img/home/life3.webp" alt="" width="159" height="218" loading="lazy"><span class="tile"><img src="../img/cards/awakening.webp" alt="" width="52" height="52" loading="lazy"></span></span><span class="tx"><b>Éveil du génie</b><span>Tous les plafonds +5, 3 clés +5</span></span></button></li>
+        <li><button class="gc" type="button" aria-pressed="false" data-id="L06"><span class="sc" style="background-image:url(../img/home/final.webp)"><img class="pl" src="../img/home/life6.webp" alt="" width="132" height="304" loading="lazy"><span class="tile"><img src="../img/cards/livingLegend.webp" alt="" width="52" height="52" loading="lazy"></span></span><span class="tx"><b>Légende vivante</b><span>Chaque saison notée 7.5 : 3 clés +3, plafonds +3 (sans limite)</span></span></button></li>
+        <li><button class="gc" type="button" aria-pressed="false" data-id="L07"><span class="sc" style="background-image:url(../img/home/medical.webp)"><img class="pl" src="../img/home/life5.webp" alt="" width="123" height="237" loading="lazy"><span class="tile"><img src="../img/cards/timeless.webp" alt="" width="52" height="52" loading="lazy"></span></span><span class="tx"><b>Hors du temps</b><span>Pas de vieillissement sur 4 saisons, Dernier âge de jeu +3</span></span></button></li>
+      </ul>
+      <div class="deal" id="deal" aria-live="polite"><p class="msg">Vous ne pouvez en garder qu'une sur les trois.</p><button class="btn" type="button" disabled>Choisissez une carte</button></div>
+      <p class="fine">Dans le jeu, chaque carte qui ne vous plaît pas peut être remplacée une fois par un nouveau tirage, gratuitement. L'ensemble des cartes change toutes les deux semaines : les cartes de l'application peuvent donc différer en ce moment.</p>
     </div>
   </section>
 
-  <section id="career" aria-labelledby="career-h">
+  <section class="season" id="season" aria-labelledby="season-h">
     <div class="wrap">
-      <h2 id="career-h">Du banc au titre de Joueur mondial de l'année</h2>
-      <p class="prose">Vous ne débutez pas titulaire dans l'élite. Vous passez par la formation et la réserve, puis vous gagnez votre place depuis le banc de l'équipe première. Plus loin vous attend le titre de Joueur mondial de l'année, décerné au meilleur de chaque saison. Vos cartes et vos performances décident jusqu'où vous irez.</p>
-      <ol class="ruler">
-        <li><div class="age">17<small>ans</small></div><div><h3>Centre de formation</h3><p>Vous commencez par défaut à dix-sept ans au centre de formation. Avec le pack de départ en formation, vous pouvez débuter dès quinze ans et, si vous choisissez le départ tardif, gratuit, vous commencez à dix-neuf ans à l'université ou dans une ligue inférieure, avec l'objectif de signer chez les pros.</p></div></li>
-        <li><div class="age">19<small>ans au plus tard</small></div><div><h3>Équipe réserve</h3><p>Vous rejoignez la réserve lorsque vous approchez du niveau de l'équipe première ou atteignez dix-neuf ans. La promotion se décide à la fin de la saison.</p></div></li>
-        <li><div class="age">17–22<small>débuts selon la ligue</small></div><div><h3>Du banc de l'équipe première à une place de titulaire</h3><p>L'âge des débuts varie selon la ligue. L'accès à l'équipe première dépend de votre âge, de vos attributs et de votre note de saison. La confiance de l'entraîneur détermine votre temps de jeu.</p></div></li>
-        <li><div class="age">Été<small>après la saison</small></div><div><h3>Transferts et prolongations</h3><p>Demandez un transfert ou choisissez parmi les offres. Avec votre agent, négociez le salaire, la Promesse de titulaire, la Clause libératoire et les autres conditions.</p></div></li>
-        <li><div class="age">18+<small>en équipe première</small></div><div><h3>Équipe nationale</h3><p>Les joueurs de l'équipe première âgés d'au moins dix-huit ans peuvent être convoqués en sélection. Le tournoi mondial et les tournois continentaux se succèdent en alternance tous les deux ans.</p></div></li>
-        <li><div class="age">36–41<small>selon le poste</small></div><div><h3>Ce qui reste après la retraite</h3><p>Par défaut, un Ailier joue jusqu'à 36 ans et un Gardien jusqu'à 41 ans. Les cartes et les événements peuvent prolonger la carrière ; vous pouvez aussi décider de vous arrêter plus tôt.</p></div></li>
-      </ol>
+      <div>
+        <h2 id="season-h">Jouez mois après mois. Progressez sur le terrain.</h2>
+        <p>Une saison dure dix mois, d'août à mai, et compte 38 matchs. Matchs joués, buts, passes décisives, matchs sans encaisser et notes alimentent votre progression du mois. Avancez mois par mois ou laissez la saison défiler toute seule.</p>
+        <p class="grow"><span class="m">Progression du mois</span><span class="v">Dribble 57 → 58 <span class="up">+1</span></span></p>
+        <div class="two"><h2>Chaque été, choisissez où jouer</h2><p>Le club qui paie le mieux n'est pas toujours celui où vous serez titulaire. L'âge des débuts, les salaires et les quotas de joueurs étrangers varient aussi selon la ligue.</p></div>
+      </div>
+      <figure><div class="ui"><img src="../img/ui/fr/offers.webp" alt="Écran du jeu comparant les offres de transfert de l&#x27;été" width="820" height="875" loading="lazy"></div><figcaption>Offres de l'été 2034. Tous les noms de ligues, clubs, joueurs et entraîneurs sont fictifs.</figcaption></figure>
     </div>
   </section>
 
-  <section id="club" aria-labelledby="club-h">
+  <section class="club" id="club" aria-labelledby="club-h">
     <div class="wrap">
-      <div class="prose">
-        <h2 id="club-h">Vos joueurs retraités deviennent votre club</h2>
-        <p>Conservez vos joueurs retraités dans les Archives des carrières pour les retrouver dans l'effectif de votre club en Ligue hebdo. Choisissez votre formation et vos tactiques avec les joueurs que vous avez fait grandir, puis affrontez d'autres clubs chaque semaine. Vous pouvez créer votre club en prenant la retraite de votre premier joueur, et les postes vacants sont comblés par des joueurs de base.</p>
+      <div class="split"><h2 id="club-h">Vos joueurs retraités deviennent votre club</h2><p>Gardez un joueur retraité dans les Archives des carrières et il rejoint votre effectif en Ligue hebdo. La retraite de votre premier joueur vous permet de créer votre club, et des joueurs de base occupent les postes vacants.</p></div>
+      <div class="field">
+        <div class="card"><img src="../img/ui/fr/retired.webp" alt="Bilan de fin de carrière du joueur Lucas Martin" width="708" height="892" loading="lazy"></div>
+        <div class="pitch" aria-hidden="true"><span class="ln l1"></span><span class="ln l2"></span><span class="ln l3"></span><span class="ln l4"></span><span class="ln l5"></span><figure class="f16"><img src="../img/home/p16.webp" alt="" loading="lazy"></figure><figure class="f5"><img src="../img/home/p5.webp" alt="" loading="lazy"></figure><figure class="f6"><img src="../img/home/p6.webp" alt="" loading="lazy"></figure><figure class="f3"><img src="../img/home/p3.webp" alt="" loading="lazy"></figure><figure class="f9"><img src="../img/home/p9.webp" alt="" loading="lazy"></figure><figure class="f7"><img src="../img/home/p7.webp" alt="" loading="lazy"></figure><figure class="f11"><img src="../img/home/p11.webp" alt="" loading="lazy"></figure><figure class="f10"><img src="../img/home/p10.webp" alt="" loading="lazy"></figure><figure class="f4"><img src="../img/home/p4.webp" alt="" loading="lazy"></figure><figure class="f1 me"><img src="../img/home/p1.webp" alt="" loading="lazy"><figcaption>Lucas Martin</figcaption></figure><figure class="f13"><img src="../img/home/p13.webp" alt="" loading="lazy"></figure></div>
       </div>
-      <div class="diff">
-        <div><h3>Une semaine, une saison</h3><p>Préparez votre effectif le lundi, puis disputez le championnat du mardi au vendredi. Le samedi est consacré à la phase de groupes de la coupe, le dimanche aux matchs à élimination directe.</p></div>
-        <div><h3>Des divisions à gravir, une place à défendre</h3><p>Vos résultats de la semaine décident de votre promotion ou de votre relégation. Vous démarrez dans la division qui correspond à la force de votre effectif et vous vous hissez jusqu’à la Classe mondiale.</p></div>
-        <div><h3>Amis</h3><p>Envoyez une demande d'ami avec un code ou devenez amis grâce à un lien d'invitation, choisissez votre formation et vos tactiques, puis échangez des défis. Avec vos amis, le Trophée du derby est en jeu, et en cas de défaite, vous pouvez prendre une revanche gratuite.</p></div>
-        <div><h3>Défi du jour</h3><p>Tout le monde reçoit le même joueur et le fait progresser sur une courte carrière : visez le meilleur score du jour et le classement cumulé de la semaine.</p></div>
-      </div>
+      <ol class="week"><li><b>Lun</b><span>Préparation de l'effectif</span></li><li class="lg"><b>Mar–Ven</b><span>Championnat. Montée ou descente selon vos résultats</span></li><li class="cup"><b>Sam</b><span>Coupe : phase de groupes</span></li><li class="cup"><b>Dim</b><span>Coupe : élimination directe</span></li></ol>
+      <ul class="modes">
+        <li><div class="pair"><img src="../img/home/p5.webp" alt="" width="63" height="88" loading="lazy"><img class="cup" src="../img/home/t_cupTitle.webp" alt="" width="46" height="46" loading="lazy"><img src="../img/home/p9.webp" alt="" width="63" height="88" loading="lazy"></div><div><h3>Amis</h3><p>Ajoutez des amis par code ou lien d'invitation, puis lancez-leur un défi. Le Trophée du derby est en jeu, et après une défaite, la revanche est gratuite.</p></div></li>
+        <li><div class="pair"><img src="../img/home/p12.webp" alt="" width="63" height="88" loading="lazy"><img src="../img/home/p12.webp" alt="" width="63" height="88" loading="lazy"></div><div><h3>Défi du jour</h3><p>Tout le monde reçoit le même joueur et le fait progresser sur une courte carrière : visez le meilleur score du jour et le classement cumulé de la semaine.</p></div></li>
+      </ul>
     </div>
   </section>
 
-  <section id="month" aria-labelledby="month-h">
-    <div class="wrap prose">
-      <h2 id="month-h">Jouez mois après mois. Progressez sur le terrain.</h2>
-      <p>Une saison dure dix mois, d'août à mai, et compte 38 matchs. Apparitions, buts, passes décisives, matchs sans encaisser, MOM et notes alimentent votre progression du mois. Les chiffres montrent précisément ce qui a augmenté. Avancez mois par mois, laissez le temps défiler automatiquement, ou activez Non-stop : la carrière se déroule alors toute seule jusqu'à la retraite.</p>
-      <p class="tick"><span class="m">Progression du mois</span><span class="v">Dribble 57 → 58 <span class="up">+1</span></span></p>
-      <p style="margin-top:20px">Un grand mois peut vous valoir le Joueur du mois, une place dans l'Équipe du mois ou, pour un Gardien, l'Arrêt du mois. Seules vos performances comptent, sans tirage caché. En fin de saison, visez Meilleur buteur, Équipe type de la saison, Joueur de l'année, voire Joueur mondial de l'année.</p>
-    </div>
+  <section class="hall" id="awards" aria-labelledby="awards-h">
+    <div class="over"><div class="wrap"><div class="txt"><h2 id="awards-h">Des récompenses à chaque fin de saison</h2><p>Meilleur buteur, Joueur de l'année et Équipe type de la saison sont désignés. Tout en haut, il y a le Joueur mondial de l'année.</p><p>À la retraite, vous voyez où se situe votre bilan parmi toutes les carrières, en pourcentage, et les meilleurs restent au Panthéon.</p></div></div></div>
+    <div class="box"><img class="bg" src="../img/home/hall.webp" alt="" width="1200" height="675" loading="lazy"><img class="king" src="../img/home/life6.webp" alt="" width="132" height="304" loading="lazy"></div>
+    <div class="wrap"><ul class="prizes"><li><img src="../img/home/t_leagueTitle.webp" alt="" width="96" height="96" loading="lazy">Titre de champion</li><li><img src="../img/home/t_cupTitle.webp" alt="" width="96" height="96" loading="lazy">Coupe</li><li><img src="../img/home/t_nationalTitle.webp" alt="" width="96" height="96" loading="lazy">Titre international</li><li><img src="../img/home/t_topScorer.webp" alt="" width="96" height="96" loading="lazy">Meilleur buteur</li><li><img src="../img/home/t_goldenGlove.webp" alt="" width="96" height="96" loading="lazy">Gant d&#x27;or</li><li><img src="../img/home/t_youngPlayer.webp" alt="" width="96" height="96" loading="lazy">Meilleur espoir de la saison</li><li><img src="../img/home/t_teamOfSeason.webp" alt="" width="96" height="96" loading="lazy">Équipe type de la saison</li><li><img src="../img/home/t_prize_world.webp" alt="" width="96" height="96" loading="lazy">Joueur mondial de l&#x27;année</li></ul></div>
   </section>
 
-  <section id="screens" aria-labelledby="screens-h">
+  <section class="faq" id="faq" aria-labelledby="faq-h">
     <div class="wrap">
-      <h2 id="screens-h">Images du jeu</h2>
-      <div class="shots" tabindex="0" aria-label="Six images du jeu à faire défiler horizontalement">
-        <figure><img src="../img/shots/fr/01world.webp" srcset="../img/shots/fr/01world-300.webp 300w, ../img/shots/fr/01world.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Podium du meilleur joueur mondial: Débutez comme espoir, Devenez le meilleur" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/fr/02retired.webp" srcset="../img/shots/fr/02retired-300.webp 300w, ../img/shots/fr/02retired.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Bilan de retraite: Votre carrière à la retraite, Une vie sur une carte" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/fr/03league.webp" srcset="../img/shots/fr/03league-300.webp 300w, ../img/shots/fr/03league.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Ligue du jour · données d’exemple: Formez une équipe avec vos joueurs, Défis de clubs quotidiens" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/fr/04friendly.webp" srcset="../img/shots/fr/04friendly-300.webp 300w, ../img/shots/fr/04friendly.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Amical · données d’exemple: Vos joueurs, en direct, Battez vos amis" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/fr/05hall.webp" srcset="../img/shots/fr/05hall-300.webp 300w, ../img/shots/fr/05hall.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Panthéon · données d’exemple: Menez votre joueur au, Panthéon du football" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/fr/06cards.webp" srcset="../img/shots/fr/06cards-300.webp 300w, ../img/shots/fr/06cards.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Choix des cartes de progression: Un choix change votre parcours, Vos cartes de progression" width="600" height="1304" loading="lazy"></figure>
-      </div>
-    </div>
-  </section>
-
-  <section id="different" aria-labelledby="different-h">
-    <div class="wrap">
-      <h2 id="different-h">Une autre façon de vivre le football</h2>
-      <div class="diff">
-        <div><h3>Un joueur, pas un entraîneur</h3><p>En carrière de joueur, vous n'avez ni écran d'effectif, ni tableau tactique, ni budget de transferts. L'entraîneur décide de votre temps de jeu, et son remplaçant peut rechercher un autre profil. Pour gérer votre club, rendez-vous en Ligue hebdo.</p></div>
-        <div><h3>Les probabilités sont affichées</h3><p>Lors des situations rencontrées en saison, chaque choix affiche à l'avance les probabilités de ses trois issues, avec des barres et des pourcentages. Vous pouvez aussi voir comment vos attributs, la confiance de l'entraîneur, votre condition et vos cartes de croissance modifient ces chiffres.</p></div>
-        <div><h3>À chaque ligue, sa carrière</h3><p>De l'Angleterre, l'Espagne, l'Allemagne, l'Italie et la France à la Corée, au Japon et à l'Amérique du Sud. Chaque ligue a ses âges de début, salaires et quotas de joueurs étrangers. Tous les noms de ligues, clubs, joueurs et entraîneurs sont fictifs.</p></div>
-        <div><h3>La carrière s'arrête. Les records restent.</h3><p>Vos statistiques de carrière restent, accompagnées d'une évaluation sur six axes : qualité, production, volume, récompenses, titres et scène. Découvrez votre place en pourcentage parmi l'ensemble des carrières. Si vous participez au classement, les carrières terminées rejoignent le classement hebdomadaire et les meilleurs résultats restent au Panthéon.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq" aria-labelledby="faq-h">
-    <div class="wrap prose">
       <h2 id="faq-h">Questions fréquentes</h2>
-      <dl class="qa">
-        <dt>Le jeu est-il gratuit ?</dt>
-        <dd>Vous pouvez télécharger le jeu et aller jusqu'à la retraite gratuitement. Les cartes de croissance et les nouveaux tirages sont aussi gratuits. Les achats facultatifs comprennent le retrait des publicités, le pack de postes, le pack de départ en formation, le mode reconstruction, le pack de soutien, l'or et les tickets de relance. Les tirages d'attributs initiaux ont les mêmes probabilités, qu'ils soient gratuits, obtenus par publicité ou avec un ticket.</dd>
-        <dt>Peut-on jouer sans connexion ?</dt>
-        <dd>Votre carrière progresse et se sauvegarde sur votre appareil : vous pouvez donc jouer hors ligne. Une connexion est nécessaire pour les classements, la Ligue hebdo, les matchs amicaux entre Amis, le Défi du jour, Non-stop, les achats, l'utilisation de l'or et le transfert vers un autre appareil.</dd>
-        <dt>Peut-on jouer sur PC ou dans un navigateur ?</dt>
-        <dd>Jouez jusqu'à la retraite dans l'application sur iPhone, iPad et Android. Sur ordinateur ou dans le navigateur de votre téléphone, la <a href="web/">version d'essai web</a> vous permet de découvrir gratuitement les cinq premières saisons du même jeu, sans installation.</dd>
-        <dt>Quels postes peut-on choisir ?</dt>
-        <dd>Gardien, Défenseur, Milieu, Ailier et Attaquant. Gardien et Attaquant sont gratuits ; le pack de postes débloque les trois autres. Chaque poste propose sept styles de jeu, soit 35 au total, tous gratuits.</dd>
-        <dt>Combien de carrières peut-on mener à la fois ?</dt>
-        <dd>Avec trois emplacements de carrière, faites progresser trois joueurs en parallèle. Votre nationalité détermine votre équipe nationale ; choisissez votre premier club parmi les propositions de votre pays et de l'étranger.</dd>
-        <dt>Y a-t-il de vrais joueurs ou clubs ?</dt>
-        <dd>Non. Toutes les ligues, tous les clubs, joueurs et entraîneurs sont fictifs.</dd>
-        <dt>Mon nom est-il publié au classement ?</dt>
-        <dd>Les carrières terminées entrent au classement, mais vous pouvez désactiver cette option à tout moment. Les noms que vous écrivez vous-même sont publiés tels quels dans le classement et en Ligue hebdo.</dd>
-
-      </dl>
+      <dl><div><dt>Quel genre de jeu est-ce ?</dt><dd>Simulateur Carrière Football est un jeu mobile de simulation de carrière de footballeur créé par YT Lab. À dix-sept ans, vous sortez du centre de formation et tentez de gagner votre place depuis le banc de l'équipe première. Transferts, sélection nationale, choix du moment de la retraite : vous tracez votre parcours. Les cartes de croissance choisies toutes les deux saisons changent la donne, et vos joueurs retraités composent ensuite l'effectif de votre club en Ligue hebdo.</dd></div><div><dt>Le jeu est-il gratuit ?</dt><dd>Vous pouvez télécharger le jeu et aller jusqu'à la retraite gratuitement. Les cartes de croissance et les nouveaux tirages sont aussi gratuits. Les achats facultatifs comprennent le retrait des publicités, le pack de postes, le pack de départ en formation, le mode reconstruction, le pack de soutien, l'or et les tickets de relance. Les tirages d'attributs initiaux ont les mêmes probabilités, qu'ils soient gratuits, obtenus par publicité ou avec un ticket.</dd></div><div><dt>Peut-on jouer sans connexion ?</dt><dd>Votre carrière progresse et se sauvegarde sur votre appareil : vous pouvez donc jouer hors ligne. Une connexion est nécessaire pour les classements, la Ligue hebdo, les matchs amicaux entre Amis, le Défi du jour, Non-stop, les achats, l'utilisation de l'or et le transfert vers un autre appareil.</dd></div><div><dt>Peut-on jouer sur PC ou dans un navigateur ?</dt><dd>Jouez jusqu'à la retraite dans l'application sur iPhone, iPad et Android. Sur ordinateur ou dans le navigateur de votre téléphone, la <a href="web/">version d'essai web</a> vous permet de découvrir gratuitement les cinq premières saisons du même jeu, sans installation.</dd></div><div><dt>Quels postes peut-on choisir ?</dt><dd>Gardien, Défenseur, Milieu, Ailier et Attaquant. Gardien et Attaquant sont gratuits ; le pack de postes débloque les trois autres. Chaque poste propose sept styles de jeu, soit 35 au total, tous gratuits.</dd></div><div><dt>Combien de carrières peut-on mener à la fois ?</dt><dd>Avec trois emplacements de carrière, faites progresser trois joueurs en parallèle. Votre nationalité détermine votre équipe nationale ; choisissez votre premier club parmi les propositions de votre pays et de l'étranger.</dd></div><div><dt>Y a-t-il de vrais joueurs ou clubs ?</dt><dd>Non. Toutes les ligues, tous les clubs, joueurs et entraîneurs sont fictifs.</dd></div><div><dt>Mon nom est-il publié au classement ?</dt><dd>Les carrières terminées entrent au classement, mais vous pouvez désactiver cette option à tout moment. Les noms que vous écrivez vous-même sont publiés tels quels dans le classement et en Ligue hebdo.</dd></div></dl>
     </div>
   </section>
 
+  <section class="end" aria-labelledby="end-h">
+    <div class="wrap"><div class="t"><h2 id="end-h">Créez votre premier joueur</h2><div class="get"><a href="https://apps.apple.com/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-fr.svg" alt="Télécharger dans l&#x27;App Store" width="164" height="52"></a><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=fr&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-fr" data-store="android"><img src="../img/badges/gp-fr.png" alt="Disponible sur Google Play" width="175" height="52"></a><a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="22" height="22">Rejoindre Discord</a></div><p class="webplay">Sans installation : <a href="../play/">jouez cinq saisons dans votre navigateur</a></p></div><img class="kid" src="../img/home/life1.webp" alt="" width="156" height="300" loading="lazy"></div>
+  </section>
 </main>
 
-<nav class="wrap topics-nav"><h2>En savoir plus</h2><ul><li><a href="guide/">Guide</a></li><li><a href="goalkeeper/">Carrière de gardien</a></li><li><a href="awards/">Conditions du Joueur mondial de l&#x27;année</a></li><li><a href="positions/">Comparer les postes</a></li><li><a href="offline/">Jouer hors ligne</a></li><li><a href="web/">Jouer sur le web</a></li></ul></nav>
+<nav class="topics-nav"><h2>En savoir plus</h2><ul><li><a href="guide/">Guide</a></li><li><a href="goalkeeper/">Carrière de gardien</a></li><li><a href="awards/">Conditions du Joueur mondial de l&#x27;année</a></li><li><a href="positions/">Comparer les postes</a></li><li><a href="offline/">Jouer hors ligne</a></li><li><a href="web/">Jouer sur le web</a></li></ul></nav>
 <footer>
   <div class="wrap">
-    <p>Simulateur Carrière Football est créé et géré par <a href="/">YT Lab</a>.</p>
+    <p>Simulateur Carrière Football est créé et géré par <a href="/">YT Lab</a>. Téléchargement gratuit, avec achats intégrés. Disponible sur iPhone et iPad sous iOS 15 ou version ultérieure, et sur Android 7.0 ou version ultérieure.</p>
     <p><a href="/football-career-privacy/en/">Politique de confidentialité</a>, contact : <a href="mailto:contact@ytlab.site">contact@ytlab.site</a>, <a href="https://discord.gg/xaZrNwmdMQ" rel="noopener">Discord</a>, <a href="https://www.instagram.com/soccer.career.kr/" rel="noopener">Instagram</a> · <a href="/press/football-career/" lang="en">Press kit</a></p>
-    <p class="credit">Les icônes des cartes de croissance sont des œuvres de Lorc, Delapouite, Skoll, Zeromancer, Carl Olsen, PriorBlue, Caro Asercion, DarkZaitzev, Sbed et HeavenlyDog sur game-icons.net (CC BY 3.0).</p>
+    <p>Les icônes des cartes de croissance sont des œuvres de Lorc, Delapouite, Skoll, Zeromancer, Carl Olsen, PriorBlue, Caro Asercion, DarkZaitzev, Sbed et HeavenlyDog sur game-icons.net (CC BY 3.0).</p>
   </div>
-  <nav class="wrap languages" aria-label="Langue"><a href="/soccer-career/ko/" lang="ko" dir="auto" data-lang="ko">한국어</a>
+  <nav class="wrap languages" id="languages" aria-label="Langue"><a href="/soccer-career/ko/" lang="ko" dir="auto" data-lang="ko">한국어</a>
 <a href="/soccer-career/en/" lang="en" dir="auto" data-lang="en">English</a>
 <a href="/soccer-career/ja/" lang="ja" dir="auto" data-lang="ja">日本語</a>
 <a href="/soccer-career/zh/" lang="zh-Hans" dir="auto" data-lang="zh">简体中文</a>
@@ -412,31 +368,146 @@
 <div class="dock dock-android"><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=fr&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-fr"><img src="../img/badges/gp-fr.png" alt="Disponible sur Google Play" width="175" height="52"></a></div>
 <script>
   // Phones get one bottom button for their own store. No redirect: the page
-  // stays what a search engine indexed.
+  // stays what a search engine indexed. The main page shows it once its own
+  // badges have scrolled away.
   (function () {
     var ua = navigator.userAgent || '';
     var c = document.documentElement.classList;
     if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document)) c.add('is-ios');
     else if (/Android/i.test(ua)) c.add('is-android');
+    var row = document.getElementById('get');
+    if (row && window.IntersectionObserver) new IntersectionObserver(function (e) {
+      c.toggle('past', !e[0].isIntersecting && e[0].boundingClientRect.top < 0);
+    }).observe(row);
+    else c.add('past');
   })();
 </script>
-<script id="demo-strings" type="application/json">{
-  "player": "{position} de {age} ans · OVR \u003cb>{ovr}\u003c/b>",
-  "confirm": "Choisir cette carte",
-  "next": "Tirer les cartes suivantes",
-  "continue": "Continuer dans l'application",
-  "held_seasons": "Carte obtenue. Active pour les {0} prochaines saisons.",
-  "held_condition": "Carte obtenue. La récompense arrive dès que la condition est remplie.",
-  "reroll_aria": "Retirer {name}",
-  "rerolled_aria": "{name}, déjà retirée",
-  "grades": {
-    "common": "Commune",
-    "rare": "Rare",
-    "epic": "Épique",
-    "unique": "Unique",
-    "legend": "Legend"
-  }
+<script id="home-data" type="application/json">{
+  "kick": {
+    "choices": [
+      {
+        "label": "Frapper",
+        "outcomes": [
+          {
+            "w": 4.6,
+            "trust": 8,
+            "goals": 1,
+            "assists": 0,
+            "scene": "goal",
+            "title": "Coup franc par-dessus le mur, égalisation",
+            "text": "Les visiteurs ont exulté. L'action a circulé toute la semaine suivante."
+          },
+          {
+            "w": 1.8,
+            "trust": 1,
+            "goals": 0,
+            "assists": 0,
+            "scene": "ready",
+            "title": "Parade du gardien",
+            "text": "Corner. On t'a dit que la frappe se tentait."
+          },
+          {
+            "w": 3.6,
+            "trust": -7,
+            "goals": 0,
+            "assists": 0,
+            "scene": "miss",
+            "title": "Dans le mur, puis contre-attaque",
+            "text": "Deux buts de retard. Le banc se tait."
+          }
+        ]
+      },
+      {
+        "label": "La mettre sur sa tête",
+        "outcomes": [
+          {
+            "w": 3.0,
+            "trust": 7,
+            "goals": 0,
+            "assists": 1,
+            "scene": "goal",
+            "title": "Centre déposé sur la tête",
+            "text": "Égalisation. Tu signes la passe décisive, et tout le monde parle de ton centre."
+          },
+          {
+            "w": 5.4,
+            "trust": 2,
+            "goals": 0,
+            "assists": 0,
+            "scene": "ready",
+            "title": "Ballon perdu dans la mêlée",
+            "text": "Duel perdu, mais tu as repris l’initiative."
+          },
+          {
+            "w": 1.6,
+            "trust": -5,
+            "goals": 0,
+            "assists": 0,
+            "scene": "miss",
+            "title": "Coupé par le premier défenseur",
+            "text": "Le premier défenseur a écarté tout danger."
+          }
+        ]
+      }
+    ],
+    "my": "Votre choix",
+    "again": "Essayer encore",
+    "go": "Essayer avec votre joueur",
+    "trust": "Confiance",
+    "goals": "Buts",
+    "assists": "Passes décisives"
+  },
+  "cards": {
+    "L08": {
+      "name": "Éveil du génie",
+      "summary": "Tous les plafonds +5, 3 clés +5",
+      "ovr": [
+        96,
+        99
+      ],
+      "lines": [
+        [
+          "Finition",
+          94,
+          99
+        ],
+        [
+          "Vitesse",
+          94,
+          99
+        ],
+        [
+          "Sang-froid",
+          94,
+          99
+        ]
+      ],
+      "held": ""
+    },
+    "L06": {
+      "name": "Légende vivante",
+      "summary": "Chaque saison notée 7.5 : 3 clés +3, plafonds +3 (sans limite)",
+      "ovr": [
+        96,
+        96
+      ],
+      "lines": [],
+      "held": "Carte obtenue. La récompense arrive dès que la condition est remplie."
+    },
+    "L07": {
+      "name": "Hors du temps",
+      "summary": "Pas de vieillissement sur 4 saisons, Dernier âge de jeu +3",
+      "ovr": [
+        96,
+        96
+      ],
+      "lines": [],
+      "held": "Carte obtenue. Active pour les 4 prochaines saisons."
+    }
+  },
+  "take": "Prendre la carte {name}",
+  "retry": "Choisir une autre carte"
 }</script>
-<script src="../card-demo.js?v=4" defer></script>
+<script src="../home.js?v=1" defer></script>
 </body>
 </html>

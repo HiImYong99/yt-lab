@@ -24,7 +24,7 @@
 <link rel="alternate" hreflang="zh-HK" href="https://ytlab.site/soccer-career/zh-hant/guide/">
 <link rel="alternate" hreflang="x-default" href="https://ytlab.site/soccer-career/en/guide/">
 <meta name="apple-itunes-app" content="app-id=6807107830">
-<meta name="theme-color" content="#0C1830">
+<meta name="theme-color" content="#527090">
 <link rel="icon" href="../../img/icon-192.webp" type="image/webp">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="YT Lab">
@@ -42,7 +42,9 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
-<link rel="stylesheet" href="../../site.css?v=8">
+<link rel="preload" as="font" type="font/woff2" href="../../img/fonts/head-zh.woff2" crossorigin>
+<style>@font-face{font-family:"YT Lab Head";font-display:swap;src:url(../../img/fonts/head-zh.woff2) format("woff2")}</style>
+<link rel="stylesheet" href="../../site.css?v=9">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -95,42 +97,40 @@
   ]
 }</script>
 </head>
-<body>
-<header class="top">
+<body class="doc">
+<div class="band">
+  <header class="bar"><div class="wrap">
+    <a class="brand" href="/soccer-career/zh/"><img src="../../img/icon-192.webp" alt="" width="34" height="34">绿茵人生：足球员养成模拟</a>
+    <nav aria-label="页面"><a href="/soccer-career/zh/guide/" aria-current="page">攻略</a><a class="wide" href="/soccer-career/zh/web/">网页版</a><a href="#languages">简体中文</a></nav>
+  </div></header>
   <div class="wrap">
-    <a class="brand" href="/soccer-career/zh/"><img src="../../img/icon-192.webp" alt="" width="32" height="32">绿茵人生：足球员养成模拟</a>
-    <nav aria-label="页面">
-      <a href="/soccer-career/zh/">游戏介绍</a>
-      <a href="/soccer-career/zh/guide/" aria-current="page">攻略</a>
-    </nav>
+    <ol class="crumbs" aria-label="当前位置">
+      <li><a href="/">YT Lab</a></li>
+      <li><a href="/soccer-career/zh/">绿茵人生：足球员养成模拟</a></li>
+      <li>攻略</li>
+    </ol>
+    <h1>绿茵人生攻略</h1>
+    <p class="lede">从成长卡到一线队晋升、上场时间、转会合同、获奖条件与退役评价，这份攻略整理的是游戏实际采用的规则。</p>
   </div>
-</header>
+  <img class="kid" src="../../img/home/life3.webp" alt="" width="159" height="218">
+</div>
 
 <main>
   <article>
-    <div class="wrap prose">
-      <ol class="crumbs" aria-label="当前位置">
-        <li><a href="/">YT Lab</a></li>
-        <li><a href="/soccer-career/zh/">绿茵人生：足球员养成模拟</a></li>
-        <li>攻略</li>
-      </ol>
-      <div class="hero" style="display:block;padding-bottom:40px">
-        <h1>绿茵人生攻略</h1>
-        <p class="lede">从成长卡到一线队晋升、上场时间、转会合同、获奖条件与退役评价，这份攻略整理的是游戏实际采用的规则。</p>
-        <p class="updated">基于2026年12月13日的应用2.7.7版本，由绿茵人生开发者YT Lab编写。</p>
-        <nav class="toc" aria-label="目录">
-          <ol>
-            <li><a href="#start">开局：初始属性与第一站联赛</a></li>
-            <li><a href="#growth">每月成长如何积累</a></li>
-            <li><a href="#cards">成长卡怎么选</a></li>
-            <li><a href="#minutes">上场时间与主教练信任</a></li>
-            <li><a href="#transfer">转会与续约</a></li>
-            <li><a href="#awards">从月度最佳球员到世界年度最佳球员</a></li>
-            <li><a href="#national">国家队</a></li>
-            <li><a href="#retire">退役与生涯评价</a></li>
-          </ol>
-        </nav>
-      </div>
+    <div class="wrap prose intro">
+      <p class="updated">基于2026年12月13日的应用2.7.7版本，由绿茵人生开发者YT Lab编写。</p>
+      <nav class="toc" aria-label="目录">
+        <ol>
+          <li><a href="#start">开局：初始属性与第一站联赛</a></li>
+          <li><a href="#growth">每月成长如何积累</a></li>
+          <li><a href="#cards">成长卡怎么选</a></li>
+          <li><a href="#minutes">上场时间与主教练信任</a></li>
+          <li><a href="#transfer">转会与续约</a></li>
+          <li><a href="#awards">从月度最佳球员到世界年度最佳球员</a></li>
+          <li><a href="#national">国家队</a></li>
+          <li><a href="#retire">退役与生涯评价</a></li>
+        </ol>
+      </nav>
     </div>
 
     <section id="start" aria-labelledby="start-h">
@@ -222,7 +222,7 @@
     <section id="cards" aria-labelledby="cards-h">
       <div class="wrap prose">
         <h2 id="cards-h">3. 成长卡怎么选</h2>
-        <p>开局和此后每两个赛季都会出现成长卡。同稀有度、不同类别的三张卡中选一张，每张都能免费重抽一次。首张必为史诗，之后每轮重新抽取稀有度。卡牌组合每两周整体更换，因此下方的提示按类型而非卡牌名称整理。<a href="/soccer-career/zh/#demo">前往介绍页体验抽卡。</a></p>
+        <p>开局和此后每两个赛季都会出现成长卡。同稀有度、不同类别的三张卡中选一张，每张都能免费重抽一次。首张必为史诗，之后每轮重新抽取稀有度。卡牌组合每两周整体更换，因此下方的提示按类型而非卡牌名称整理。<a href="/soccer-career/zh/#cards">前往介绍页体验抽卡。</a></p>
         <ul class="plain">
           <li><strong>重抽不会提升稀有度。</strong>它只会更换同稀有度卡牌的效果。</li>
           <li><strong>长远来看，提升上限更重要。</strong>自动成长终会将属性填至上限，单纯加属性主要是让你更早到达。同一球员反复培养数千次的开发模拟也表明，提高上限能抬高生涯巅峰。卡牌最高可将上限提升至95，超过85后每次提升的幅度减半。</li>
@@ -371,13 +371,13 @@
   </article>
 </main>
 
-<nav class="wrap topics-nav"><h2>了解更多</h2><ul><li><a href="../">游戏介绍</a></li><li><a href="../goalkeeper/">守门员生涯</a></li><li><a href="../awards/">世界年度最佳球员获奖条件</a></li><li><a href="../positions/">位置比较</a></li><li><a href="../offline/">离线游玩</a></li><li><a href="../web/">网页版</a></li></ul></nav>
+<nav class="topics-nav"><h2>了解更多</h2><ul><li><a href="../">游戏介绍</a></li><li><a href="../goalkeeper/">守门员生涯</a></li><li><a href="../awards/">世界年度最佳球员获奖条件</a></li><li><a href="../positions/">位置比较</a></li><li><a href="../offline/">离线游玩</a></li><li><a href="../web/">网页版</a></li></ul></nav>
 <footer>
   <div class="wrap">
     <p>绿茵人生由<a href="/">YT Lab</a>开发并运营。</p>
     <p><a href="/football-career-privacy/en/">隐私政策</a>，联系邮箱 <a href="mailto:contact@ytlab.site">contact@ytlab.site</a></p>
   </div>
-  <nav class="wrap languages" aria-label="语言"><a href="/soccer-career/ko/guide/" lang="ko" dir="auto" data-lang="ko">한국어</a>
+  <nav class="wrap languages" id="languages" aria-label="语言"><a href="/soccer-career/ko/guide/" lang="ko" dir="auto" data-lang="ko">한국어</a>
 <a href="/soccer-career/en/guide/" lang="en" dir="auto" data-lang="en">English</a>
 <a href="/soccer-career/ja/guide/" lang="ja" dir="auto" data-lang="ja">日本語</a>
 <a href="/soccer-career/zh/guide/" lang="zh-Hans" dir="auto" data-lang="zh" aria-current="true">简体中文</a>
@@ -398,11 +398,19 @@
 <div class="dock dock-ios"><a href="https://apps.apple.com/app/id6807107830"><img src="../../img/badges/appstore-zh.svg" alt="在App Store下载" width="142" height="52"></a></div>
 <div class="dock dock-android"><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=zh-CN&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dguide-zh"><img src="../../img/badges/gp-zh.png" alt="在Google Play获取" width="175" height="52"></a></div>
 <script>
+  // Phones get one bottom button for their own store. No redirect: the page
+  // stays what a search engine indexed. The main page shows it once its own
+  // badges have scrolled away.
   (function () {
     var ua = navigator.userAgent || '';
     var c = document.documentElement.classList;
     if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document)) c.add('is-ios');
     else if (/Android/i.test(ua)) c.add('is-android');
+    var row = document.getElementById('get');
+    if (row && window.IntersectionObserver) new IntersectionObserver(function (e) {
+      c.toggle('past', !e[0].isIntersecting && e[0].boundingClientRect.top < 0);
+    }).observe(row);
+    else c.add('past');
   })();
 </script>
 </body>

@@ -24,14 +24,21 @@ and the router's last fallback is the first available language; with no
 translations, routers display an empty list without redirecting. Old files
 are not deleted, including previously generated languages no longer enabled.
 
-The initial cards and picker/reward terms come from the app's localized data.
-Page-only demo strings live under `demo.*`. The existing shorter reroll note
-remains page copy (rather than the longer `gc.next`) to preserve Korean text.
-Inline card mask URLs are site-root-relative: CSS custom-property URLs may
-resolve against the stylesheet rather than the HTML document. Other shared
-assets use paths relative to each generated page. Game screenshots are the
-approved store set; rerun `export_shots.py` when that set changes. Non-Korean privacy links use the
-existing English privacy page.
+The main page (redesigned 2026-12-16) is one career from left to right. Its
+new copy lives under `home.*`; older `page.*` keys are still used where the
+words did not change. Words that exist in the game (the free-kick event, award
+names, outcome labels, stat names) are not translated here: they come from
+`app_terms.json`, exported from the app's own strings. The two app captures in
+`img/ui/<code>/` (summer offers, retirement card) come from the same export
+test. The three Growth Cards are the `firstHand` of `data/cards-<code>.json`.
+`home.js` runs the free kick and the card pick from the `#home-data` JSON.
+Pixel scenes and players are in `img/home/`. Other shared assets use paths
+relative to each generated page. `export_shots.py` refreshes the store set that
+JSON-LD lists as screenshots. Non-Korean privacy links use the existing English
+privacy page.
+
+Never write 벤치에서 발롱까지 anywhere: it is another studio's game title
+(owner, 2026-12-16). `check.py` fails on it.
 
 `legacy/` is the untouched Korean source captured before routing was added.
 `check.py` compares both Korean pages against it, excluding only the new
@@ -49,9 +56,17 @@ SITE_URL=http://127.0.0.1:8765 node soccer-career/_build/browser-check.cjs
 ```
 
 Set `PLAYWRIGHT_MODULE` to the module's path if it is not on Node's module
-search path. This checks ko/en mobile and desktop layouts, actual demo
-interaction, RTL payout bars, navigation, routers and JavaScript-free fallback.
+search path, `PW_CHANNEL=chrome` to use the installed Chrome, and
+`QA_SCREENSHOTS=<dir>` to save every page. It opens all languages at phone and
+desktop widths, looks for overflow, and plays the free kick and the card pick.
 The build and standard checker do not require Node or Playwright.
+
+## Heading fonts
+
+Headings use one display face per script (검은고딕, Dela Gothic One, Noto Sans
+Black, Lalezar, Barlow Condensed), cut to the characters the pages use. After
+changing a heading, build, run `_build/head_fonts.py` (needs `fonttools` and
+`brotli`), then `check.py`.
 
 ## Korean font
 

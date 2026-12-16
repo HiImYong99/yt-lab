@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="zh-HK" href="https://ytlab.site/soccer-career/zh-hant/">
 <link rel="alternate" hreflang="x-default" href="https://ytlab.site/soccer-career/en/">
 <meta name="apple-itunes-app" content="app-id=6807107830">
-<meta name="theme-color" content="#0C1830">
+<meta name="theme-color" content="#527090">
 <link rel="icon" href="../img/icon-192.webp" type="image/webp">
 <link rel="apple-touch-icon" href="/football-career/icon.png">
 <meta property="og:type" content="website">
@@ -45,8 +45,10 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
-<link rel="stylesheet" href="../site.css?v=8">
-<link rel="preload" href="../data/cards-id.json" as="fetch" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../img/fonts/head-id.woff2" crossorigin>
+<style>@font-face{font-family:"YT Lab Head";font-display:swap;src:url(../img/fonts/head-id.woff2) format("woff2")}</style>
+<link rel="stylesheet" href="../site.css?v=9">
+<link rel="preload" as="image" href="../img/home/pano.webp" fetchpriority="high">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -132,7 +134,7 @@
         "@id": "https://ytlab.site/#org"
       },
       "datePublished": "2026-09-21",
-      "dateModified": "2026-12-13"
+      "dateModified": "2026-12-16"
     },
     {
       "@type": "BreadcrumbList",
@@ -154,6 +156,14 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Game seperti apa ini?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simulator Karier Sepak Bola adalah game simulasi karier sepak bola untuk ponsel buatan YT Lab. Mulai sebagai pemain akademi berusia tujuh belas tahun, rebut tempat dari bangku cadangan tim utama, pindah klub, raih panggilan timnas, dan tentukan sendiri kapan pensiun. Pilihan kartu pertumbuhan setiap dua musim mengubah jalan kariermu. Setelah pensiun, pemainmu menjadi bagian dari skuad klubmu di Liga Mingguan."
+          }
+        },
         {
           "@type": "Question",
           "name": "Apakah gratis?",
@@ -215,182 +225,128 @@
   ]
 }</script>
 </head>
-<body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="/soccer-career/id/"><img src="../img/icon-192.webp" alt="" width="32" height="32">Simulator Karier Sepak Bola</a>
-    <nav aria-label="Halaman">
-      <a href="/soccer-career/id/" aria-current="page">Tentang game</a>
-      <a href="/soccer-career/id/guide/">Panduan</a>
-    </nav>
-  </div>
-</header>
-
+<body class="home">
 <main>
-  <div class="wrap">
-    <ol class="crumbs" aria-label="Jejak navigasi">
-      <li><a href="/">YT Lab</a></li>
-      <li>Simulator Karier Sepak Bola</li>
-    </ol>
-
-    <div class="hero play">
-      <div class="copy">
-        <figure class="podium">
-          <img src="../img/podium.webp" alt="Karakter pixel art peringkat satu, dua, dan tiga di podium stadion malam hari bersama trofi juara" width="960" height="540" fetchpriority="high">
-          <figcaption>Musim peringkat baru setiap minggu. Karier terbaik diabadikan di Hall of Fame.</figcaption>
-        </figure>
-        <h1>Simulator Karier Sepak Bola <span class="second">Dari usia tujuh belas hingga pensiun, jalani seluruh kariermu</span></h1>
-        <p class="lede">Simulator Karier Sepak Bola adalah game simulasi karier sepak bola untuk ponsel buatan YT Lab. Mulai sebagai pemain akademi berusia tujuh belas tahun, rebut tempat dari bangku cadangan tim utama, pindah klub, raih panggilan timnas, dan tentukan sendiri kapan pensiun. Pilihan kartu pertumbuhan setiap dua musim mengubah jalan kariermu. Setelah pensiun, pemainmu menjadi bagian dari skuad klubmu di Liga Mingguan.</p>
-      </div>
-
-      <div class="demo-wrap">
-        <div class="demo" id="demo" data-cards-url="../data/cards-id.json" data-assets="../" aria-labelledby="demo-h">
-          <div class="picker">
-            <div class="demo-head">
-              <h2 id="demo-h">Pilih pertumbuhan berikutnya</h2>
-              <span class="demo-who">Penyerang usia 27 tahun OVR <b>96</b></span>
+  <section class="life">
+    <div class="strip" tabindex="0" aria-label="Dari usia tujuh belas hingga pensiun">
+      <div class="ground">
+        <div class="sky">
+          <div class="head">
+            <header class="bar"><div class="wrap">
+              <a class="brand" href="/soccer-career/id/"><img src="../img/icon-192.webp" alt="" width="34" height="34">Simulator Karier Sepak Bola</a>
+              <nav aria-label="Halaman"><a href="/soccer-career/id/guide/">Panduan</a><a class="wide" href="web/">Main di web</a><a href="#languages">Indonesia</a></nav>
+            </div></header>
+            <div class="wrap">
+              <h1>Simulator Karier Sepak Bola <span class="second">Dari usia tujuh belas hingga pensiun, jalani seluruh kariermu</span></h1>
+              <p class="lede">Game karier sepak bola gratis tempat kamu merebut posisi dari bangku cadangan, pindah klub, dipanggil timnas, dan memutuskan sendiri kapan pensiun.</p>
+              <div class="get" id="get"><a href="https://apps.apple.com/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-id.svg" alt="Unduh di App Store" width="156" height="52"></a><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=id&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-id" data-store="android"><img src="../img/badges/gp-id.png" alt="Dapatkan di Google Play" width="175" height="52"></a><a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="22" height="22">Gabung Discord</a></div>
+              <p class="webplay">Tanpa menginstal, <a href="../play/">mainkan lima musim di browser</a></p>
             </div>
-            <p class="demo-meta"><span class="demo-grade">Legendaris</span>Pilih 1 dari 3</p>
-            <ul class="demo-cards">
-<li class="demo-card"><button class="pick" type="button" aria-pressed="false"><span class="emblem" style="--ink:#FF7A7A"><span class="glyph" style="--glyph:url(/soccer-career/img/cards/awakening.webp)"></span></span><span class="txt"><span class="nm">Kebangkitan Genius</span><span class="sm">Semua batas atribut +5 · 3 inti +5</span></span></button><button class="reroll" type="button" aria-label="Acak ulang Kebangkitan Genius" title="Acak ulang kartu ini"></button></li>
-              <li class="demo-card"><button class="pick" type="button" aria-pressed="false"><span class="emblem" style="--ink:#FF7A7A"><span class="glyph" style="--glyph:url(/soccer-career/img/cards/livingLegend.webp)"></span></span><span class="txt"><span class="nm">Legenda Hidup</span><span class="sm">Tiap musim dengan rating 7.5: 3 inti +3·batas +3 (tanpa batas)</span></span></button><button class="reroll" type="button" aria-label="Acak ulang Legenda Hidup" title="Acak ulang kartu ini"></button></li>
-              <li class="demo-card"><button class="pick" type="button" aria-pressed="false"><span class="emblem" style="--ink:#FF7A7A"><span class="glyph" style="--glyph:url(/soccer-career/img/cards/timeless.webp)"></span></span><span class="txt"><span class="nm">Tak Lekang Waktu</span><span class="sm">Tidak menua selama 4 musim · Usia bermain terakhir +3</span></span></button><button class="reroll" type="button" aria-label="Acak ulang Tak Lekang Waktu" title="Acak ulang kartu ini"></button></li>
-            </ul>
-            <p class="demo-note">Setiap kartu bisa diacak ulang sekali. Kelangkaannya tetap sama.</p>
-            <button class="demo-confirm" type="button" disabled>Pilih satu kartu</button>
           </div>
-          <div class="payout" aria-live="polite"></div>
+          <img class="pano" src="../img/home/pano.webp" alt="" width="2172" height="724" fetchpriority="high">
         </div>
-        <p class="demo-foot">Percobaan ini dibuat dengan aturan dan perhitungan kartu pertumbuhan di aplikasi. Coba momen ketika Penyerang bintang berusia 27 tahun mendapat putaran paling langka, Legend. Susunan kartu di aplikasi berganti setiap dua minggu, jadi kartu di percobaan ini bisa berbeda dari kartu di aplikasi saat ini. Setiap percobaan dimulai lagi dengan pemain yang sama.</p>
+        <ol class="stage">
+          <li><div class="who"><img src="../img/home/life1.webp" alt="" width="100" height="192"></div><div class="cap"><p class="age">Usia <b>17</b></p><h3>Tim junior</h3><p>Undi atribut awal, lalu pilih klub pertamamu.</p></div></li>
+          <li><div class="who"><img src="../img/home/life2.webp" alt="" width="136" height="202"></div><div class="cap"><p class="age">Sampai usia <b>19</b></p><h3>Tim cadangan</h3><p>Naik saat mendekati level tim utama atau berusia sembilan belas.</p></div></li>
+          <li><div class="who"><img src="../img/home/life3.webp" alt="" width="159" height="218"></div><div class="cap"><p class="age">Usia <b>17–22</b></p><h3>Debut tim utama</h3><p>Usia debut tiap liga berbeda. Menit bermain ditentukan kepercayaan pelatih.</p></div></li>
+          <li><div class="who"><img src="../img/home/life4.webp" alt="" width="107" height="228"></div><div class="cap"><p class="age">Setiap musim panas</p><h3>Transfer</h3><p>Pilih tawaran, lalu tawar gaji, Janji starter, dan Klausul pelepasan.</p></div></li>
+          <li><div class="who"><img src="../img/home/life5.webp" alt="" width="123" height="237"></div><div class="cap"><p class="age">Mulai usia <b>18</b></p><h3>Tim nasional</h3><p>Turnamen Dunia dan turnamen kontinental bergantian setiap dua tahun.</p></div></li>
+          <li><div class="who"><img src="../img/home/life6.webp" alt="" width="132" height="304"></div><div class="cap"><p class="age">Setiap musim</p><h3>Pemain Terbaik Dunia</h3><p>Satu pemain dipilih sebagai yang terbaik di dunia tahun itu.</p></div></li>
+          <li><div class="who"><img src="../img/home/life7.webp" alt="" width="149" height="257"></div><div class="cap"><p class="age">Usia <b>36–41</b></p><h3>Pensiun</h3><p>Sayap hingga 36, Penjaga gawang hingga 41. Bisa juga pensiun lebih awal.</p></div></li>
+        </ol>
       </div>
+    </div>
+  </section>
 
-      <div class="getbox">
-        <div class="get" id="get">
-          <a href="https://apps.apple.com/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-id.svg" alt="Unduh di App Store" width="156" height="52"></a>
-          <a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=id&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-id" data-store="android"><img src="../img/badges/gp-id.png" alt="Dapatkan di Google Play" width="175" height="52"></a>
-          <a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="24" height="24">Gabung Discord</a>
+  <section class="kick" id="odds" aria-labelledby="odds-h">
+    <img class="scene on" src="../img/home/kick_ready.webp" alt="" width="1914" height="822" loading="lazy" data-scene="ready">
+    <img class="scene" src="../img/home/kick_goal.webp" alt="" width="1914" height="822" loading="lazy" data-scene="goal">
+    <img class="scene" src="../img/home/kick_miss.webp" alt="" width="1914" height="822" loading="lazy" data-scene="miss">
+    <div class="wrap"><div class="col">
+      <h2 id="odds-h">Lihat peluang sebelum memilih</h2>
+      <p class="intro">Ini salah satu momen musim yang diambil langsung dari game. Di dalam game, atribut pemain, kepercayaan pelatih, kondisi, dan kartu pertumbuhan menggeser peluang ini.</p>
+      <div class="panel" id="kick" aria-live="polite">
+        <div class="ask">
+          <p class="when">Menit ke-78</p>
+          <h3>Tendangan bebas, tertinggal satu gol</h3>
+          <p class="sit">Jaraknya cukup dekat untuk menembak langsung melewati pagar betis. Di sisi lain, rekan setim jangkung mengangkat tangan.</p>
+          <div class="opts">
+            <button class="opt" type="button" data-c="0"><strong>Tendang sendiri</strong><span class="ok"><b>46%</b> Berjalan baik</span><span class="odds" aria-hidden="true"><i class="g" style="width:46%"></i><i class="m" style="width:18%"></i><i class="b" style="width:36%"></i></span><small>Lumayan 18%, Buruk 36%. Memakai Penyelesaian dan Menggiring.</small></button>
+            <button class="opt" type="button" data-c="1"><strong>Arahkan ke kepalanya</strong><span class="ok"><b>30%</b> Berjalan baik</span><span class="odds" aria-hidden="true"><i class="g" style="width:30%"></i><i class="m" style="width:54%"></i><i class="b" style="width:16%"></i></span><small>Lumayan 54%, Buruk 16%. Memakai Umpan dan Duel udara.</small></button>
+          </div>
+          <p class="foot">Pilih satu, hasilnya langsung ditentukan.</p>
         </div>
-        <p class="facts">Gratis diunduh, dengan pembelian dalam aplikasi. Tersedia untuk iPhone dan iPad dengan iOS 15 ke atas serta Android 7.0 ke atas.</p>
-        <p class="webplay">Ingin mencoba sebelum menginstal? <a href="../play/">Langsung main di browser</a></p>
       </div>
-    </div>
-  </div>
+    </div></div>
+  </section>
 
-  <section id="cards" aria-labelledby="cards-h">
+  <section class="cards" id="cards" aria-labelledby="cards-h">
     <div class="wrap">
-      <div class="prose">
-        <h2 id="cards-h">Dua musim sekali. Tiga kartu. Satu pilihan.</h2>
-        <p>Atribut berkembang otomatis seiring kamu bermain. Kartu pertumbuhan memberi pilihan tambahan. Saat memulai dan <strong>setiap dua musim</strong> setelahnya, pilih satu dari tiga kartu dengan kelangkaan sama dan kelompok efek berbeda. Makin langka, makin kuat efeknya. Pilihan pertamamu dijamin Epik. Susunan kartu diganti seluruhnya dengan set baru <strong>setiap dua minggu</strong>.</p>
-      </div>
-      <div class="diff">
-        <div><h3>Langsung naik</h3><p>Atribut atau batasnya langsung naik begitu kartu dipilih. Apa yang naik dan seberapa banyak tertulis dengan angka di kartu.</p></div>
-        <div><h3>Buka batas kemampuan</h3><p>Setiap atribut punya batas tersembunyi tempat pertumbuhan otomatis berhenti. Kartu pembuka batas mendorong dinding itu ke atas. Kartu bisa menaikkannya hingga 95.</p></div>
-        <div><h3>Raih hadiah lewat performa</h3><p>Hadiah baru masuk setelah syarat seperti gol, MOM, jumlah penampilan, atau rating musim terpenuhi. Hadiahnya harus kamu perjuangkan di lapangan.</p></div>
-        <div><h3>Ada yang didapat, ada yang dikorbankan</h3><p>Kartu ini menaikkan satu atribut dalam jumlah besar, tetapi mengorbankan atribut lain. Ada yang didapat, ada yang dikorbankan.</p></div>
-        <div><h3>Perpanjang waktu di lapangan</h3><p>Kartu ini memperlambat penuaan atau memperpanjang masa aktif karier beberapa tahun.</p></div>
-        <div><h3>Acak ulang gratis</h3><p>Tidak cocok dengan kartunya? Acak ulang satu per satu. Kelangkaannya tetap sama, dan kartu baru berasal dari kelompok efek yang berbeda dari dua kartu lainnya.</p></div>
-      </div>
+      <div class="split"><h2 id="cards-h">Dua musim sekali. Tiga kartu. Satu pilihan.</h2><p>Atribut berkembang otomatis seiring kamu bermain, dan kartu pertumbuhan adalah pilihan tambahan di atasnya. Ada kartu yang langsung menaikkan atribut, ada yang membuka batas tersembunyi, ada yang baru memberi hadiah setelah target gol atau rating tercapai, dan ada yang mengorbankan satu atribut demi atribut lain.</p></div>
+      <p class="who27"><span>Penyerang usia 27 tahun, putaran Legendaris</span><span>OVR <b class="num">96</b></span></p>
+      <ul class="hand" id="hand">
+        <li><button class="gc" type="button" aria-pressed="false" data-id="L08"><span class="sc" style="background-image:url(../img/home/pitch.webp)"><img class="pl" src="../img/home/life3.webp" alt="" width="159" height="218" loading="lazy"><span class="tile"><img src="../img/cards/awakening.webp" alt="" width="52" height="52" loading="lazy"></span></span><span class="tx"><b>Kebangkitan Genius</b><span>Semua batas atribut +5, 3 inti +5</span></span></button></li>
+        <li><button class="gc" type="button" aria-pressed="false" data-id="L06"><span class="sc" style="background-image:url(../img/home/final.webp)"><img class="pl" src="../img/home/life6.webp" alt="" width="132" height="304" loading="lazy"><span class="tile"><img src="../img/cards/livingLegend.webp" alt="" width="52" height="52" loading="lazy"></span></span><span class="tx"><b>Legenda Hidup</b><span>Tiap musim dengan rating 7.5: 3 inti +3, batas +3 (tanpa batas)</span></span></button></li>
+        <li><button class="gc" type="button" aria-pressed="false" data-id="L07"><span class="sc" style="background-image:url(../img/home/medical.webp)"><img class="pl" src="../img/home/life5.webp" alt="" width="123" height="237" loading="lazy"><span class="tile"><img src="../img/cards/timeless.webp" alt="" width="52" height="52" loading="lazy"></span></span><span class="tx"><b>Tak Lekang Waktu</b><span>Tidak menua selama 4 musim, Usia bermain terakhir +3</span></span></button></li>
+      </ul>
+      <div class="deal" id="deal" aria-live="polite"><p class="msg">Kamu hanya bisa mengambil satu dari tiga kartu.</p><button class="btn" type="button" disabled>Pilih satu kartu</button></div>
+      <p class="fine">Di dalam game, kartu yang tidak kamu suka bisa diacak ulang gratis, sekali per kartu. Susunan kartu diganti seluruhnya setiap dua minggu, jadi kartu di aplikasi saat ini bisa berbeda.</p>
     </div>
   </section>
 
-  <section id="career" aria-labelledby="career-h">
+  <section class="season" id="season" aria-labelledby="season-h">
     <div class="wrap">
-      <h2 id="career-h">Dari bangku cadangan menuju Ballon d’Or</h2>
-      <p class="prose">Kamu tidak langsung jadi pemain inti di divisi utama. Lewati tim junior dan tim cadangan, rebut tempat dari bangku tim utama, lalu bidik Pemain Terbaik Dunia yang memilih pemain terbaik setiap musim. Pilihan kartu dan catatan tiap musim menentukan seberapa jauh kamu melangkah.</p>
-      <ol class="ruler">
-        <li><div class="age">17<small>tahun</small></div><div><h3>Tim junior</h3><p>Secara bawaan, kamu mulai di tim junior pada usia tujuh belas. Paket Awal Akademi memungkinkanmu mulai sejak usia lima belas. Jika memilih Mulai terlambat yang gratis, kamu mulai pada usia sembilan belas di universitas atau liga bawah dengan tujuan mendapat kontrak profesional.</p></div></li>
-        <li><div class="age">19<small>paling lambat</small></div><div><h3>Tim cadangan</h3><p>Naik ke tim cadangan saat mendekati level tim utama atau berusia sembilan belas. Promosi ditentukan di akhir musim.</p></div></li>
-        <li><div class="age">17–22<small>debut sesuai liga</small></div><div><h3>Dari bangku tim utama ke pemain inti</h3><p>Usia debut berbeda di tiap liga. Penuhi syarat usia, atribut, dan rating musim untuk masuk tim utama. Kepercayaan pelatih menentukan menit bermain.</p></div></li>
-        <li><div class="age">Musim panas<small>setelah musim berakhir</small></div><div><h3>Transfer dan perpanjangan kontrak</h3><p>Minta transfer atau pilih tawaran, lalu negosiasikan gaji dan klausul seperti Janji starter atau Klausul pelepasan bersama agen.</p></div></li>
-        <li><div class="age">18+<small>di tim utama</small></div><div><h3>Tim nasional</h3><p>Pemain tim utama berusia delapan belas ke atas berpeluang dipanggil tim nasional. Turnamen Dunia dan turnamen kontinental digelar bergantian setiap dua tahun.</p></div></li>
-        <li><div class="age">36–41<small>sesuai posisi</small></div><div><h3>Pensiun dan jejak yang tertinggal</h3><p>Secara bawaan, Sayap bermain hingga usia 36 dan Penjaga gawang hingga 41. Kartu dan peristiwa bisa memperpanjang karier, atau kamu bisa memilih pensiun lebih awal.</p></div></li>
-      </ol>
+      <div>
+        <h2 id="season-h">Main sebulan, lihat perkembanganmu</h2>
+        <p>Satu musim berlangsung sepuluh bulan, dari Agustus sampai Mei, dengan 38 pertandingan. Penampilan, gol dan assist, nirbobol, serta rating dalam sebulan menentukan perkembanganmu bulan itu. Lanjutkan per bulan atau biarkan musim berjalan otomatis.</p>
+        <p class="grow"><span class="m">Perkembangan sebulan</span><span class="v">Menggiring 57 → 58 <span class="up">+1</span></span></p>
+        <div class="two"><h2>Di musim panas, pilih tempatmu bermain</h2><p>Klub dengan gaji tertinggi belum tentu menjadikanmu pemain inti. Usia debut, gaji, dan kuota pemain asing juga berbeda di tiap liga.</p></div>
+      </div>
+      <figure><div class="ui"><img src="../img/ui/id/offers.webp" alt="Layar game yang membandingkan tawaran transfer musim panas" width="820" height="887" loading="lazy"></div><figcaption>Tawaran pada musim panas 2034. Semua nama liga, klub, pemain, dan pelatih adalah fiktif.</figcaption></figure>
     </div>
   </section>
 
-  <section id="club" aria-labelledby="club-h">
+  <section class="club" id="club" aria-labelledby="club-h">
     <div class="wrap">
-      <div class="prose">
-        <h2 id="club-h">Pemainmu pensiun, klubmu terbentuk</h2>
-        <p>Simpan pemain yang pensiun di Koleksi untuk mengisi skuad klubmu di Liga Mingguan. Atur formasi dan taktik dengan pemain yang kamu kembangkan sendiri, lalu hadapi klub lain setiap minggu. Setelah pemain pertamamu pensiun, kamu bisa membuat klub, dan posisi yang kosong diisi pemain bawaan.</p>
+      <div class="split"><h2 id="club-h">Pemainmu pensiun, klubmu terbentuk</h2><p>Simpan pemain yang pensiun di Koleksi, dan ia akan masuk skuadmu di Liga Mingguan. Setelah pemain pertamamu pensiun, kamu bisa membuat klub, dan posisi yang kosong diisi pemain bawaan.</p></div>
+      <div class="field">
+        <div class="card"><img src="../img/ui/id/retired.webp" alt="Kartu catatan pensiun Rizky Pratama" width="708" height="920" loading="lazy"></div>
+        <div class="pitch" aria-hidden="true"><span class="ln l1"></span><span class="ln l2"></span><span class="ln l3"></span><span class="ln l4"></span><span class="ln l5"></span><figure class="f16"><img src="../img/home/p16.webp" alt="" loading="lazy"></figure><figure class="f5"><img src="../img/home/p5.webp" alt="" loading="lazy"></figure><figure class="f6"><img src="../img/home/p6.webp" alt="" loading="lazy"></figure><figure class="f3"><img src="../img/home/p3.webp" alt="" loading="lazy"></figure><figure class="f9"><img src="../img/home/p9.webp" alt="" loading="lazy"></figure><figure class="f7"><img src="../img/home/p7.webp" alt="" loading="lazy"></figure><figure class="f11"><img src="../img/home/p11.webp" alt="" loading="lazy"></figure><figure class="f10"><img src="../img/home/p10.webp" alt="" loading="lazy"></figure><figure class="f4"><img src="../img/home/p4.webp" alt="" loading="lazy"></figure><figure class="f1 me"><img src="../img/home/p1.webp" alt="" loading="lazy"><figcaption>Rizky Pratama</figcaption></figure><figure class="f13"><img src="../img/home/p13.webp" alt="" loading="lazy"></figure></div>
       </div>
-      <div class="diff">
-        <div><h3>Satu minggu, satu musim</h3><p>Siapkan skuad pada hari Senin, lalu jalani liga dari Selasa hingga Jumat. Sabtu untuk fase grup piala, Minggu untuk babak gugur.</p></div>
-        <div><h3>Promosi dan degradasi tiap pekan</h3><p>Hasil setiap pekan menentukan promosi atau degradasi. Mulai dari divisi yang sesuai dengan kekuatan skuadmu dan berjuang hingga Kelas Dunia.</p></div>
-        <div><h3>Duel teman</h3><p>Kirim permintaan teman lewat kode atau berteman lewat tautan undangan, pilih formasi dan taktik, lalu saling kirim tantangan. Bersama teman, Trofi derbi dipertaruhkan. Kalah? Kamu bisa membalasnya lewat Balas dendam gratis.</p></div>
-        <div><h3>Tantangan Harian</h3><p>Semua mendapat pemain yang sama dan mengembangkan karier singkat. Kejar skor tertinggi hari itu dan peringkat kumulatif selama satu minggu.</p></div>
-      </div>
+      <ol class="week"><li><b>Sen</b><span>Siapkan skuad</span></li><li class="lg"><b>Sel–Jum</b><span>Laga liga. Hasilnya menentukan promosi atau degradasi</span></li><li class="cup"><b>Sab</b><span>Fase grup piala</span></li><li class="cup"><b>Min</b><span>Babak gugur piala</span></li></ol>
+      <ul class="modes">
+        <li><div class="pair"><img src="../img/home/p5.webp" alt="" width="63" height="88" loading="lazy"><img class="cup" src="../img/home/t_cupTitle.webp" alt="" width="46" height="46" loading="lazy"><img src="../img/home/p9.webp" alt="" width="63" height="88" loading="lazy"></div><div><h3>Duel teman</h3><p>Berteman lewat kode atau tautan undangan, lalu kirim tantangan. Trofi derbi dipertaruhkan, dan kalau kalah kamu mendapat laga balas dendam gratis.</p></div></li>
+        <li><div class="pair"><img src="../img/home/p12.webp" alt="" width="63" height="88" loading="lazy"><img src="../img/home/p12.webp" alt="" width="63" height="88" loading="lazy"></div><div><h3>Tantangan Harian</h3><p>Semua mendapat pemain yang sama dan mengembangkan karier singkat. Kejar skor tertinggi hari itu dan peringkat kumulatif selama satu minggu.</p></div></li>
+      </ul>
     </div>
   </section>
 
-  <section id="month" aria-labelledby="month-h">
-    <div class="wrap prose">
-      <h2 id="month-h">Main sebulan, lihat perkembanganmu</h2>
-      <p>Satu musim berlangsung sepuluh bulan, dari Agustus sampai Mei, dengan 38 pertandingan. Penampilan, gol, assist, nirbobol, MOM, dan rating menghasilkan perkembangan bulanan. Setiap perubahan atribut ditampilkan dengan angka. Lanjutkan sebulan sekali atau biarkan musim berjalan otomatis. Dengan Nonstop, seluruh karier berjalan sendiri sampai pensiun.</p>
-      <p class="tick"><span class="m">Perkembangan sebulan</span><span class="v">Menggiring 57 → 58 <span class="up">+1</span></span></p>
-      <p style="margin-top:20px">Bulan yang bagus bisa membuahkan Pemain Terbaik Bulanan, Tim Terbaik Bulanan, atau Tepisan Terbaik Bulanan untuk Penjaga gawang. Semuanya ditentukan catatan performa, tanpa undian tersembunyi. Di akhir musim, bidik Pencetak gol terbanyak, Tim terbaik musim ini, Pemain terbaik tahun ini, hingga Pemain Terbaik Dunia.</p>
-    </div>
+  <section class="hall" id="awards" aria-labelledby="awards-h">
+    <div class="over"><div class="wrap"><div class="txt"><h2 id="awards-h">Penghargaan di setiap akhir musim</h2><p>Pencetak gol terbanyak, Pemain terbaik tahun ini, dan Tim terbaik musim ini ditentukan, lalu di puncaknya ada Pemain Terbaik Dunia.</p><p>Saat pensiun, kamu akan tahu catatan kariermu masuk berapa persen teratas dari seluruh karier. Catatan terbaik diabadikan di Hall of Fame.</p></div></div></div>
+    <div class="box"><img class="bg" src="../img/home/hall.webp" alt="" width="1200" height="675" loading="lazy"><img class="king" src="../img/home/life6.webp" alt="" width="132" height="304" loading="lazy"></div>
+    <div class="wrap"><ul class="prizes"><li><img src="../img/home/t_leagueTitle.webp" alt="" width="96" height="96" loading="lazy">Juara liga</li><li><img src="../img/home/t_cupTitle.webp" alt="" width="96" height="96" loading="lazy">Juara piala</li><li><img src="../img/home/t_nationalTitle.webp" alt="" width="96" height="96" loading="lazy">Juara internasional</li><li><img src="../img/home/t_topScorer.webp" alt="" width="96" height="96" loading="lazy">Pencetak gol terbanyak</li><li><img src="../img/home/t_goldenGlove.webp" alt="" width="96" height="96" loading="lazy">Sarung tangan emas</li><li><img src="../img/home/t_youngPlayer.webp" alt="" width="96" height="96" loading="lazy">Pemain muda terbaik musim ini</li><li><img src="../img/home/t_teamOfSeason.webp" alt="" width="96" height="96" loading="lazy">Tim terbaik musim ini</li><li><img src="../img/home/t_prize_world.webp" alt="" width="96" height="96" loading="lazy">Pemain Terbaik Dunia</li></ul></div>
   </section>
 
-  <section id="screens" aria-labelledby="screens-h">
+  <section class="faq" id="faq" aria-labelledby="faq-h">
     <div class="wrap">
-      <h2 id="screens-h">Tampilan game</h2>
-      <div class="shots" tabindex="0" aria-label="Enam tangkapan layar game; geser ke samping untuk melihat">
-        <figure><img src="../img/shots/id/01world.webp" srcset="../img/shots/id/01world-300.webp 300w, ../img/shots/id/01world.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Podium Pemain Terbaik Dunia: Mulai sebagai pemain muda, Jadi yang terbaik di dunia" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/id/02retired.webp" srcset="../img/shots/id/02retired-300.webp 300w, ../img/shots/id/02retired.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Catatan pensiun: Kariermu setelah pensiun, Kisah bola dalam satu kartu" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/id/03league.webp" srcset="../img/shots/id/03league-300.webp 300w, ../img/shots/id/03league.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Liga Hari Ini · data contoh: Susun tim dari pemain binaanmu, Duel klub setiap hari" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/id/04friendly.webp" srcset="../img/shots/id/04friendly-300.webp 300w, ../img/shots/id/04friendly.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Laga persahabatan · data contoh: Pemain binaanmu tampil langsung, Kalahkan klub temanmu" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/id/05hall.webp" srcset="../img/shots/id/05hall-300.webp 300w, ../img/shots/id/05hall.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Hall of Fame · data contoh: Raih prestasi dengan pemainmu, Hall of Fame" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/id/06cards.webp" srcset="../img/shots/id/06cards-300.webp 300w, ../img/shots/id/06cards.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Pilihan kartu pertumbuhan: Satu pilihan mengubah arahmu, Kartu pertumbuhanmu" width="600" height="1304" loading="lazy"></figure>
-      </div>
-    </div>
-  </section>
-
-  <section id="different" aria-labelledby="different-h">
-    <div class="wrap">
-      <h2 id="different-h">Game sepak bola dengan sudut pandang berbeda</h2>
-      <div class="diff">
-        <div><h3>Karier satu pemain</h3><p>Dalam karier pemain, tidak ada layar skuad, papan taktik, atau anggaran transfer. Pelatih menentukan menit bermainmu, dan pergantian pelatih bisa mengubah tipe pemain yang dibutuhkan. Kamu mengelola klub secara terpisah di Liga Mingguan.</p></div>
-        <div><h3>Lihat peluang sebelum memilih</h3><p>Dalam situasi sepanjang musim, setiap pilihan lebih dulu menampilkan peluang tiga hasil lewat batang dan persentase. Kamu juga bisa melihat pengaruh atribut, kepercayaan pelatih, kondisi, dan kartu pertumbuhan terhadap angka tersebut.</p></div>
-        <div><h3>Beda liga, beda perjalanan</h3><p>Dari Inggris, Spanyol, Jerman, Italia, dan Prancis hingga Korea, Jepang, dan Amerika Selatan. Usia debut, gaji, dan kuota pemain asing berbeda di tiap liga. Semua nama liga, klub, pemain, dan pelatih adalah fiktif.</p></div>
-        <div><h3>Pensiun, tetapi rekormu tetap ada</h3><p>Catatan sepanjang kariermu tersimpan bersama penilaian 6 aspek: Kualitas, Produktivitas, Volume, Penghargaan, Trofi, dan Panggung. Lihat persentase posisimu di antara seluruh karier. Jika kamu ikut peringkat, karier yang selesai masuk peringkat mingguan, dan catatan teratas diabadikan di Hall of Fame.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq" aria-labelledby="faq-h">
-    <div class="wrap prose">
       <h2 id="faq-h">Pertanyaan umum</h2>
-      <dl class="qa">
-        <dt>Apakah gratis?</dt>
-        <dd>Gratis diunduh dan dimainkan hingga pensiun. Kartu pertumbuhan dan acak ulangnya juga gratis. Kamu bisa memilih membeli Hapus iklan, Paket posisi, Paket Awal Akademi, Mode pembangunan, Paket pendukung, emas, dan Tiket lempar ulang. Peluang undian atribut awal sama, baik dengan jatah gratis, iklan, maupun Tiket lempar ulang.</dd>
-        <dt>Bisa dimainkan tanpa internet?</dt>
-        <dd>Karier berjalan dan tersimpan di perangkatmu, jadi kamu bisa bermain offline. Peringkat, Liga Mingguan, Duel teman, Tantangan Harian, Nonstop, pembelian, penggunaan emas, dan pemindahan ke perangkat lain membutuhkan koneksi internet.</dd>
-        <dt>Bisa dimainkan di PC atau browser?</dt>
-        <dd>Mainkan karier lengkap hingga pensiun lewat aplikasi di iPhone, iPad, dan Android. Di browser komputer atau ponsel, <a href="web/">versi uji coba web</a> memungkinkanmu memainkan lima musim pertama dari game yang sama secara gratis tanpa menginstal.</dd>
-        <dt>Posisi apa saja yang tersedia?</dt>
-        <dd>Penjaga gawang, Bek, Gelandang, Sayap, dan Penyerang. Penjaga gawang dan Penyerang gratis; tiga posisi lainnya dibuka lewat Paket posisi. Tiap posisi punya tujuh gaya bermain, total 35, semuanya gratis.</dd>
-        <dt>Berapa karier yang bisa dimainkan sekaligus?</dt>
-        <dd>Tiga slot karier memungkinkanmu mengembangkan tiga pemain sekaligus. Kewarganegaraan menentukan timnasmu, sedangkan klub awal bisa kamu pilih dari tawaran dalam dan luar negeri.</dd>
-        <dt>Apakah ada pemain atau klub sungguhan?</dt>
-        <dd>Tidak. Semua liga, klub, pemain, dan pelatih dalam game adalah fiktif.</dd>
-        <dt>Apakah namaku terlihat di peringkat?</dt>
-        <dd>Karier yang selesai masuk peringkat, tetapi kamu bisa menonaktifkannya kapan saja. Nama yang kamu buat sendiri ditampilkan apa adanya di peringkat dan Liga Mingguan.</dd>
-
-      </dl>
+      <dl><div><dt>Game seperti apa ini?</dt><dd>Simulator Karier Sepak Bola adalah game simulasi karier sepak bola untuk ponsel buatan YT Lab. Mulai sebagai pemain akademi berusia tujuh belas tahun, rebut tempat dari bangku cadangan tim utama, pindah klub, raih panggilan timnas, dan tentukan sendiri kapan pensiun. Pilihan kartu pertumbuhan setiap dua musim mengubah jalan kariermu. Setelah pensiun, pemainmu menjadi bagian dari skuad klubmu di Liga Mingguan.</dd></div><div><dt>Apakah gratis?</dt><dd>Gratis diunduh dan dimainkan hingga pensiun. Kartu pertumbuhan dan acak ulangnya juga gratis. Kamu bisa memilih membeli Hapus iklan, Paket posisi, Paket Awal Akademi, Mode pembangunan, Paket pendukung, emas, dan Tiket lempar ulang. Peluang undian atribut awal sama, baik dengan jatah gratis, iklan, maupun Tiket lempar ulang.</dd></div><div><dt>Bisa dimainkan tanpa internet?</dt><dd>Karier berjalan dan tersimpan di perangkatmu, jadi kamu bisa bermain offline. Peringkat, Liga Mingguan, Duel teman, Tantangan Harian, Nonstop, pembelian, penggunaan emas, dan pemindahan ke perangkat lain membutuhkan koneksi internet.</dd></div><div><dt>Bisa dimainkan di PC atau browser?</dt><dd>Mainkan karier lengkap hingga pensiun lewat aplikasi di iPhone, iPad, dan Android. Di browser komputer atau ponsel, <a href="web/">versi uji coba web</a> memungkinkanmu memainkan lima musim pertama dari game yang sama secara gratis tanpa menginstal.</dd></div><div><dt>Posisi apa saja yang tersedia?</dt><dd>Penjaga gawang, Bek, Gelandang, Sayap, dan Penyerang. Penjaga gawang dan Penyerang gratis; tiga posisi lainnya dibuka lewat Paket posisi. Tiap posisi punya tujuh gaya bermain, total 35, semuanya gratis.</dd></div><div><dt>Berapa karier yang bisa dimainkan sekaligus?</dt><dd>Tiga slot karier memungkinkanmu mengembangkan tiga pemain sekaligus. Kewarganegaraan menentukan timnasmu, sedangkan klub awal bisa kamu pilih dari tawaran dalam dan luar negeri.</dd></div><div><dt>Apakah ada pemain atau klub sungguhan?</dt><dd>Tidak. Semua liga, klub, pemain, dan pelatih dalam game adalah fiktif.</dd></div><div><dt>Apakah namaku terlihat di peringkat?</dt><dd>Karier yang selesai masuk peringkat, tetapi kamu bisa menonaktifkannya kapan saja. Nama yang kamu buat sendiri ditampilkan apa adanya di peringkat dan Liga Mingguan.</dd></div></dl>
     </div>
   </section>
 
+  <section class="end" aria-labelledby="end-h">
+    <div class="wrap"><div class="t"><h2 id="end-h">Buat pemain pertamamu</h2><div class="get"><a href="https://apps.apple.com/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-id.svg" alt="Unduh di App Store" width="156" height="52"></a><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=id&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-id" data-store="android"><img src="../img/badges/gp-id.png" alt="Dapatkan di Google Play" width="175" height="52"></a><a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="22" height="22">Gabung Discord</a></div><p class="webplay">Tanpa menginstal, <a href="../play/">mainkan lima musim di browser</a></p></div><img class="kid" src="../img/home/life1.webp" alt="" width="156" height="300" loading="lazy"></div>
+  </section>
 </main>
 
-<nav class="wrap topics-nav"><h2>Pelajari lebih lanjut</h2><ul><li><a href="guide/">Panduan</a></li><li><a href="goalkeeper/">Karier penjaga gawang</a></li><li><a href="awards/">Syarat Pemain Terbaik Dunia</a></li><li><a href="positions/">Bandingkan posisi</a></li><li><a href="offline/">Bermain offline</a></li><li><a href="web/">Main di web</a></li></ul></nav>
+<nav class="topics-nav"><h2>Pelajari lebih lanjut</h2><ul><li><a href="guide/">Panduan</a></li><li><a href="goalkeeper/">Karier penjaga gawang</a></li><li><a href="awards/">Syarat Pemain Terbaik Dunia</a></li><li><a href="positions/">Bandingkan posisi</a></li><li><a href="offline/">Bermain offline</a></li><li><a href="web/">Main di web</a></li></ul></nav>
 <footer>
   <div class="wrap">
-    <p>Simulator Karier Sepak Bola dibuat dan dikelola oleh <a href="/">YT Lab</a>.</p>
+    <p>Simulator Karier Sepak Bola dibuat dan dikelola oleh <a href="/">YT Lab</a>. Gratis diunduh, dengan pembelian dalam aplikasi. Tersedia untuk iPhone dan iPad dengan iOS 15 ke atas serta Android 7.0 ke atas.</p>
     <p><a href="/football-career-privacy/en/">Kebijakan privasi</a>, hubungi <a href="mailto:contact@ytlab.site">contact@ytlab.site</a>, <a href="https://discord.gg/xaZrNwmdMQ" rel="noopener">Discord</a>, <a href="https://www.instagram.com/soccer.career.kr/" rel="noopener">Instagram</a> · <a href="/press/football-career/" lang="en">Press kit</a></p>
-    <p class="credit">Ikon kartu pertumbuhan dibuat oleh Lorc, Delapouite, Skoll, Zeromancer, Carl Olsen, PriorBlue, Caro Asercion, DarkZaitzev, Sbed, dan HeavenlyDog di game-icons.net (CC BY 3.0).</p>
+    <p>Ikon kartu pertumbuhan dibuat oleh Lorc, Delapouite, Skoll, Zeromancer, Carl Olsen, PriorBlue, Caro Asercion, DarkZaitzev, Sbed, dan HeavenlyDog di game-icons.net (CC BY 3.0).</p>
   </div>
-  <nav class="wrap languages" aria-label="Bahasa"><a href="/soccer-career/ko/" lang="ko" dir="auto" data-lang="ko">한국어</a>
+  <nav class="wrap languages" id="languages" aria-label="Bahasa"><a href="/soccer-career/ko/" lang="ko" dir="auto" data-lang="ko">한국어</a>
 <a href="/soccer-career/en/" lang="en" dir="auto" data-lang="en">English</a>
 <a href="/soccer-career/ja/" lang="ja" dir="auto" data-lang="ja">日本語</a>
 <a href="/soccer-career/zh/" lang="zh-Hans" dir="auto" data-lang="zh">简体中文</a>
@@ -412,31 +368,146 @@
 <div class="dock dock-android"><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=id&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-id"><img src="../img/badges/gp-id.png" alt="Dapatkan di Google Play" width="175" height="52"></a></div>
 <script>
   // Phones get one bottom button for their own store. No redirect: the page
-  // stays what a search engine indexed.
+  // stays what a search engine indexed. The main page shows it once its own
+  // badges have scrolled away.
   (function () {
     var ua = navigator.userAgent || '';
     var c = document.documentElement.classList;
     if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document)) c.add('is-ios');
     else if (/Android/i.test(ua)) c.add('is-android');
+    var row = document.getElementById('get');
+    if (row && window.IntersectionObserver) new IntersectionObserver(function (e) {
+      c.toggle('past', !e[0].isIntersecting && e[0].boundingClientRect.top < 0);
+    }).observe(row);
+    else c.add('past');
   })();
 </script>
-<script id="demo-strings" type="application/json">{
-  "player": "{position} usia {age} tahun OVR \u003cb>{ovr}\u003c/b>",
-  "confirm": "Ambil kartu ini",
-  "next": "Ambil kartu berikutnya",
-  "continue": "Lanjutkan di aplikasi",
-  "held_seasons": "Dimiliki. Berlaku selama {0} musim berikutnya.",
-  "held_condition": "Dimiliki. Hadiah diberikan begitu syarat terpenuhi.",
-  "reroll_aria": "Acak ulang {name}",
-  "rerolled_aria": "{name}, sudah diacak",
-  "grades": {
-    "common": "Umum",
-    "rare": "Langka",
-    "epic": "Epik",
-    "unique": "Unik",
-    "legend": "Legend"
-  }
+<script id="home-data" type="application/json">{
+  "kick": {
+    "choices": [
+      {
+        "label": "Tendang sendiri",
+        "outcomes": [
+          {
+            "w": 4.6,
+            "trust": 8,
+            "goals": 1,
+            "assists": 0,
+            "scene": "goal",
+            "title": "Tendangan bebas melewati pagar, gol penyama",
+            "text": "Tribun tamu meledak. Klipnya diputar sepanjang pekan."
+          },
+          {
+            "w": 1.8,
+            "trust": 1,
+            "goals": 0,
+            "assists": 0,
+            "scene": "ready",
+            "title": "Ditepis kiper",
+            "text": "Sepak pojok. Katanya percobaan itu memang layak."
+          },
+          {
+            "w": 3.6,
+            "trust": -7,
+            "goals": 0,
+            "assists": 0,
+            "scene": "miss",
+            "title": "Kena pagar betis, langsung diserang balik",
+            "text": "Tertinggal dua. Bangku cadangan terdiam."
+          }
+        ]
+      },
+      {
+        "label": "Arahkan ke kepalanya",
+        "outcomes": [
+          {
+            "w": 3.0,
+            "trust": 7,
+            "goals": 0,
+            "assists": 1,
+            "scene": "goal",
+            "title": "Umpan tepat ke kepala",
+            "text": "Imbang. Tercatat sebagai assist, tapi semua orang membicarakan umpannya."
+          },
+          {
+            "w": 5.4,
+            "trust": 2,
+            "goals": 0,
+            "assists": 0,
+            "scene": "ready",
+            "title": "Hilang di kemelut",
+            "text": "Kalah duel, tetapi kendali laga direbut kembali."
+          },
+          {
+            "w": 1.6,
+            "trust": -5,
+            "goals": 0,
+            "assists": 0,
+            "scene": "miss",
+            "title": "Terhalang bek pertama",
+            "text": "Versi terburuknya. Peluang itu hilang begitu saja."
+          }
+        ]
+      }
+    ],
+    "my": "Pilihanmu",
+    "again": "Coba lagi",
+    "go": "Main dengan pemainmu sendiri",
+    "trust": "Kepercayaan",
+    "goals": "Gol",
+    "assists": "Asis"
+  },
+  "cards": {
+    "L08": {
+      "name": "Kebangkitan Genius",
+      "summary": "Semua batas atribut +5, 3 inti +5",
+      "ovr": [
+        96,
+        99
+      ],
+      "lines": [
+        [
+          "Penyelesaian",
+          94,
+          99
+        ],
+        [
+          "Kecepatan",
+          94,
+          99
+        ],
+        [
+          "Ketenangan",
+          94,
+          99
+        ]
+      ],
+      "held": ""
+    },
+    "L06": {
+      "name": "Legenda Hidup",
+      "summary": "Tiap musim dengan rating 7.5: 3 inti +3, batas +3 (tanpa batas)",
+      "ovr": [
+        96,
+        96
+      ],
+      "lines": [],
+      "held": "Dimiliki. Hadiah diberikan begitu syarat terpenuhi."
+    },
+    "L07": {
+      "name": "Tak Lekang Waktu",
+      "summary": "Tidak menua selama 4 musim, Usia bermain terakhir +3",
+      "ovr": [
+        96,
+        96
+      ],
+      "lines": [],
+      "held": "Dimiliki. Berlaku selama 4 musim berikutnya."
+    }
+  },
+  "take": "Ambil {name}",
+  "retry": "Coba kartu lain"
 }</script>
-<script src="../card-demo.js?v=4" defer></script>
+<script src="../home.js?v=1" defer></script>
 </body>
 </html>

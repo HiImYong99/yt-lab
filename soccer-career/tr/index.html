@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="zh-HK" href="https://ytlab.site/soccer-career/zh-hant/">
 <link rel="alternate" hreflang="x-default" href="https://ytlab.site/soccer-career/en/">
 <meta name="apple-itunes-app" content="app-id=6807107830">
-<meta name="theme-color" content="#0C1830">
+<meta name="theme-color" content="#527090">
 <link rel="icon" href="../img/icon-192.webp" type="image/webp">
 <link rel="apple-touch-icon" href="/football-career/icon.png">
 <meta property="og:type" content="website">
@@ -45,8 +45,10 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
-<link rel="stylesheet" href="../site.css?v=8">
-<link rel="preload" href="../data/cards-tr.json" as="fetch" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../img/fonts/head-tr.woff2" crossorigin>
+<style>@font-face{font-family:"YT Lab Head";font-display:swap;src:url(../img/fonts/head-tr.woff2) format("woff2")}</style>
+<link rel="stylesheet" href="../site.css?v=9">
+<link rel="preload" as="image" href="../img/home/pano.webp" fetchpriority="high">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -132,7 +134,7 @@
         "@id": "https://ytlab.site/#org"
       },
       "datePublished": "2026-09-21",
-      "dateModified": "2026-12-13"
+      "dateModified": "2026-12-16"
     },
     {
       "@type": "BreadcrumbList",
@@ -154,6 +156,14 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Nasıl bir oyun?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Futbol Kariyer Simülatörü, YT Lab tarafından geliştirilen bir mobil futbol kariyer simülasyonudur. On yedi yaşındaki altyapı oyuncunla A takım kulübesinden çıkıp forma şansı bulur, transfer olur, milli takıma seçilir ve ne zaman emekli olacağına kendin karar verirsin. İki sezonda bir seçtiğin gelişim kartları yolunu değiştirir; emekli oyuncuların ise Haftalık Lig’de kulübünün kadrosunu oluşturur."
+          }
+        },
         {
           "@type": "Question",
           "name": "Ücretsiz mi?",
@@ -215,182 +225,128 @@
   ]
 }</script>
 </head>
-<body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="/soccer-career/tr/"><img src="../img/icon-192.webp" alt="" width="32" height="32">Futbol Kariyer Simülatörü</a>
-    <nav aria-label="Sayfalar">
-      <a href="/soccer-career/tr/" aria-current="page">Tanıtım</a>
-      <a href="/soccer-career/tr/guide/">Rehber</a>
-    </nav>
-  </div>
-</header>
-
+<body class="home">
 <main>
-  <div class="wrap">
-    <ol class="crumbs" aria-label="Gezinti yolu">
-      <li><a href="/">YT Lab</a></li>
-      <li>Futbol Kariyer Simülatörü</li>
-    </ol>
-
-    <div class="hero play">
-      <div class="copy">
-        <figure class="podium">
-          <img src="../img/podium.webp" alt="Gece stadyumunda kupa yanında birincilik, ikincilik ve üçüncülük kürsülerinde piksel futbolcular" width="960" height="540" fetchpriority="high">
-          <figcaption>Her hafta yeni bir sıralama sezonu. En iyi kariyerler Onur Listesi’nde kalır.</figcaption>
-        </figure>
-        <h1>Futbol Kariyer Simülatörü <span class="second">On yedi yaşından emekliliğe, bir futbolcunun hayatı</span></h1>
-        <p class="lede">Futbol Kariyer Simülatörü, YT Lab tarafından geliştirilen bir mobil futbol kariyer simülasyonudur. On yedi yaşındaki altyapı oyuncunla A takım kulübesinden çıkıp forma şansı bulur, transfer olur, milli takıma seçilir ve ne zaman emekli olacağına kendin karar verirsin. İki sezonda bir seçtiğin gelişim kartları yolunu değiştirir; emekli oyuncuların ise Haftalık Lig’de kulübünün kadrosunu oluşturur.</p>
-      </div>
-
-      <div class="demo-wrap">
-        <div class="demo" id="demo" data-cards-url="../data/cards-tr.json" data-assets="../" aria-labelledby="demo-h">
-          <div class="picker">
-            <div class="demo-head">
-              <h2 id="demo-h">Bir sonraki gelişimini seç</h2>
-              <span class="demo-who">27 yaşında Forvet OVR <b>96</b></span>
+  <section class="life">
+    <div class="strip" tabindex="0" aria-label="On yedi yaşından emekliliğe">
+      <div class="ground">
+        <div class="sky">
+          <div class="head">
+            <header class="bar"><div class="wrap">
+              <a class="brand" href="/soccer-career/tr/"><img src="../img/icon-192.webp" alt="" width="34" height="34">Futbol Kariyer Simülatörü</a>
+              <nav aria-label="Sayfalar"><a href="/soccer-career/tr/guide/">Rehber</a><a class="wide" href="web/">Web’de oyna</a><a href="#languages">Türkçe</a></nav>
+            </div></header>
+            <div class="wrap">
+              <h1>Futbol Kariyer Simülatörü <span class="second">On yedi yaşından emekliliğe, bir futbolcunun hayatı</span></h1>
+              <p class="lede">Yedek kulübesinden formayı kap, kulüp değiştir, milli takıma çağrıl ve ne zaman bırakacağına sen karar ver. Ücretsiz bir futbol kariyer oyunu.</p>
+              <div class="get" id="get"><a href="https://apps.apple.com/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-tr.svg" alt="App Store’dan indirin" width="197" height="52"></a><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=tr&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-tr" data-store="android"><img src="../img/badges/gp-tr.png" alt="Google Play’den alın" width="175" height="52"></a><a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="22" height="22">Discord’a katıl</a></div>
+              <p class="webplay">Yüklemeye gerek yok: <a href="../play/">tarayıcında beş sezon oyna</a></p>
             </div>
-            <p class="demo-meta"><span class="demo-grade">Efsanevi</span>3 karttan 1&#x27;ini seç</p>
-            <ul class="demo-cards">
-<li class="demo-card"><button class="pick" type="button" aria-pressed="false"><span class="emblem" style="--ink:#FF7A7A"><span class="glyph" style="--glyph:url(/soccer-career/img/cards/awakening.webp)"></span></span><span class="txt"><span class="nm">Dehanın Uyanışı</span><span class="sm">Tüm özellik tavanları +5 · 3 ana +5</span></span></button><button class="reroll" type="button" aria-label="Dehanın Uyanışı kartını yenile" title="Bu kartı yenile"></button></li>
-              <li class="demo-card"><button class="pick" type="button" aria-pressed="false"><span class="emblem" style="--ink:#FF7A7A"><span class="glyph" style="--glyph:url(/soccer-career/img/cards/livingLegend.webp)"></span></span><span class="txt"><span class="nm">Yaşayan Efsane</span><span class="sm">7.5 puanlı her sezon: 3 ana +3·tavan +3 (sınırsız)</span></span></button><button class="reroll" type="button" aria-label="Yaşayan Efsane kartını yenile" title="Bu kartı yenile"></button></li>
-              <li class="demo-card"><button class="pick" type="button" aria-pressed="false"><span class="emblem" style="--ink:#FF7A7A"><span class="glyph" style="--glyph:url(/soccer-career/img/cards/timeless.webp)"></span></span><span class="txt"><span class="nm">Zamanı Durduran</span><span class="sm">4 sezon yaşlanma yok · Son oynama yaşı +3</span></span></button><button class="reroll" type="button" aria-label="Zamanı Durduran kartını yenile" title="Bu kartı yenile"></button></li>
-            </ul>
-            <p class="demo-note">Her kartı bir kez yenileyebilirsin. Nadirliği değişmez.</p>
-            <button class="demo-confirm" type="button" disabled>Bir kart seç</button>
           </div>
-          <div class="payout" aria-live="polite"></div>
+          <img class="pano" src="../img/home/pano.webp" alt="" width="2172" height="724" fetchpriority="high">
         </div>
-        <p class="demo-foot">Bu deneme, uygulamanın gelişim kartı kuralları ve hesaplamalarıyla hazırlandı. 27 yaşındaki yıldız Forvetin en nadir tur olan Legend ile karşılaştığı anı dene. Uygulamadaki kart seti iki haftada bir yenilendiği için denemede çıkan kartlar şu anki uygulama kartlarından farklı olabilir. Her deneme aynı oyuncuyla yeniden başlar.</p>
+        <ol class="stage">
+          <li><div class="who"><img src="../img/home/life1.webp" alt="" width="100" height="192"></div><div class="cap"><p class="age"><b>17</b> yaş</p><h3>Altyapı</h3><p>Başlangıç özelliklerini zarla belirle, sonra ilk kulübünü seç.</p></div></li>
+          <li><div class="who"><img src="../img/home/life2.webp" alt="" width="136" height="202"></div><div class="cap"><p class="age"><b>19</b> yaşına kadar</p><h3>Rezerv takım</h3><p>A takım seviyesine yaklaşınca ya da 19 yaşına gelince yükselirsin.</p></div></li>
+          <li><div class="who"><img src="../img/home/life3.webp" alt="" width="159" height="218"></div><div class="cap"><p class="age"><b>17–22</b> yaş</p><h3>A takımda ilk maç</h3><p>İlk maç yaşını lig belirler, oynama süreni ise teknik direktörün güveni.</p></div></li>
+          <li><div class="who"><img src="../img/home/life4.webp" alt="" width="107" height="228"></div><div class="cap"><p class="age">Her yaz</p><h3>Transfer</h3><p>Bir teklif seç; maaş, İlk 11 sözü ve Serbest kalma maddesi için pazarlık yap.</p></div></li>
+          <li><div class="who"><img src="../img/home/life5.webp" alt="" width="123" height="237"></div><div class="cap"><p class="age"><b>18</b>+ yaş</p><h3>Milli takım</h3><p>Dünya Turnuvası ile kıta turnuvaları iki yılda bir dönüşümlü oynanır.</p></div></li>
+          <li><div class="who"><img src="../img/home/life6.webp" alt="" width="132" height="304"></div><div class="cap"><p class="age">Her sezon</p><h3>Yılın dünya oyuncusu</h3><p>O yıl dünyanın en iyi oyuncusu seçilir.</p></div></li>
+          <li><div class="who"><img src="../img/home/life7.webp" alt="" width="149" height="257"></div><div class="cap"><p class="age"><b>36–41</b> yaş</p><h3>Emeklilik</h3><p>Kanat oyuncuları 36, Kaleciler 41 yaşına kadar oynar. Erken de bırakabilirsin.</p></div></li>
+        </ol>
       </div>
+    </div>
+  </section>
 
-      <div class="getbox">
-        <div class="get" id="get">
-          <a href="https://apps.apple.com/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-tr.svg" alt="App Store’dan indirin" width="197" height="52"></a>
-          <a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=tr&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-tr" data-store="android"><img src="../img/badges/gp-tr.png" alt="Google Play’den alın" width="175" height="52"></a>
-          <a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="24" height="24">Discord’a katıl</a>
+  <section class="kick" id="odds" aria-labelledby="odds-h">
+    <img class="scene on" src="../img/home/kick_ready.webp" alt="" width="1914" height="822" loading="lazy" data-scene="ready">
+    <img class="scene" src="../img/home/kick_goal.webp" alt="" width="1914" height="822" loading="lazy" data-scene="goal">
+    <img class="scene" src="../img/home/kick_miss.webp" alt="" width="1914" height="822" loading="lazy" data-scene="miss">
+    <div class="wrap"><div class="col">
+      <h2 id="odds-h">Seçmeden önce olasılıkları gör</h2>
+      <p class="intro">Sezon içinde karşına çıkan bir an, oyundan olduğu gibi alındı. Uygulamada özelliklerin, teknik direktörün güveni, kondisyonun ve gelişim kartların bu olasılıkları değiştirir.</p>
+      <div class="panel" id="kick" aria-live="polite">
+        <div class="ask">
+          <p class="when">78. dakika</p>
+          <h3>Bir gol gerideyken frikik</h3>
+          <p class="sit">Barajın üzerinden doğrudan kaleyi görebileceğin bir mesafe. Karşı tarafta uzun boylu bir takım arkadaşın el kaldırıyor.</p>
+          <div class="opts">
+            <button class="opt" type="button" data-c="0"><strong>Kendin vur</strong><span class="ok"><b>46%</b> İyi gitti</span><span class="odds" aria-hidden="true"><i class="g" style="width:46%"></i><i class="m" style="width:18%"></i><i class="b" style="width:36%"></i></span><small>İdare eder %18, Kötü %36. Bitiricilik ve Çalım kullanılır.</small></button>
+            <button class="opt" type="button" data-c="1"><strong>Kafasına gönder</strong><span class="ok"><b>30%</b> İyi gitti</span><span class="odds" aria-hidden="true"><i class="g" style="width:30%"></i><i class="m" style="width:54%"></i><i class="b" style="width:16%"></i></span><small>İdare eder %54, Kötü %16. Pas ve Hava topu kullanılır.</small></button>
+          </div>
+          <p class="foot">Birini seç, ne olacağını gör.</p>
         </div>
-        <p class="facts">İndirmesi ücretsizdir; uygulama içi satın almalar içerir. iOS 15 ve üzeri iPhone ve iPad’lerde, Android 7.0 ve üzeri cihazlarda oynanır.</p>
-        <p class="webplay">Yüklemeden önce denemek istersen <a href="../play/">hemen tarayıcıda başla</a></p>
       </div>
-    </div>
-  </div>
+    </div></div>
+  </section>
 
-  <section id="cards" aria-labelledby="cards-h">
+  <section class="cards" id="cards" aria-labelledby="cards-h">
     <div class="wrap">
-      <div class="prose">
-        <h2 id="cards-h">İki sezonda bir. Üç kart. Tek seçim.</h2>
-        <p>Oynadıkça özelliklerin otomatik gelişir. Gelişim kartları buna kendi seçimini ekler. Başlangıçta ve sonrasında <strong>iki sezonda bir</strong>, aynı nadirlikte ama farklı ailelerden üç kart gelir; birini alırsın. Nadirlik yükseldikçe etkiler güçlenir. İlk seçimin kesinlikle Epik olur. Kart seti <strong>iki haftada bir</strong> baştan sona yeni bir sete geçer.</p>
-      </div>
-      <div class="diff">
-        <div><h3>Anında güçlen</h3><p>Kartı seçtiğin anda özelliklerin ya da tavanların hemen artar. Neyin ne kadar arttığı kartın üzerinde rakamlarla yazar.</p></div>
-        <div><h3>Sınırlarını genişlet</h3><p>Her özelliğin otomatik gelişimin durduğu gizli bir tavanı vardır. Tavanı açan kartlar bu duvarı yukarı iter. Kartlarla tavanı 95’e kadar çıkarabilirsin.</p></div>
-        <div><h3>Ödülünü sahada kazan</h3><p>Ödül; gol, MOM, çıkılan maç sayısı ve sezon maç puanı gibi şartlar karşılanınca verilir. Ödülü sahada hak etmen gerekir.</p></div>
-        <div><h3>Kazanmak için bir şeyden vazgeç</h3><p>Bu kartlar bir özelliği büyük ölçüde artırır, karşılığında başka bir özellikten verirsin. Her kazancın bir bedeli var.</p></div>
-        <div><h3>Sahada daha uzun kal</h3><p>Bu kartlar yaşlanmaya bağlı gerilemeyi yavaşlatır ya da kariyerini birkaç yıl uzatır.</p></div>
-        <div><h3>Kart yenilemek ücretsiz</h3><p>Kart hoşuna gitmediyse tek tek yenileyebilirsin. Nadirliği aynı kalır; yeni kart, diğer iki kartla aynı aileden gelmez.</p></div>
-      </div>
+      <div class="split"><h2 id="cards-h">İki sezonda bir. Üç kart. Tek seçim.</h2><p>Özelliklerin oynadıkça kendiliğinden gelişir; gelişim kartları bunun üstüne yaptığın bir seçimdir. Kimi kart bir özelliği hemen artırır, kimi gizli tavanı açar, kimi ancak gol ya da maç puanı hedefine ulaşınca ödül verir, kimi de bir özellikten alıp başka birine verir.</p></div>
+      <p class="who27"><span>27 yaşında Forvet, nadirlik: Efsanevi</span><span>OVR <b class="num">96</b></span></p>
+      <ul class="hand" id="hand">
+        <li><button class="gc" type="button" aria-pressed="false" data-id="L08"><span class="sc" style="background-image:url(../img/home/pitch.webp)"><img class="pl" src="../img/home/life3.webp" alt="" width="159" height="218" loading="lazy"><span class="tile"><img src="../img/cards/awakening.webp" alt="" width="52" height="52" loading="lazy"></span></span><span class="tx"><b>Dehanın Uyanışı</b><span>Tüm özellik tavanları +5, 3 ana +5</span></span></button></li>
+        <li><button class="gc" type="button" aria-pressed="false" data-id="L06"><span class="sc" style="background-image:url(../img/home/final.webp)"><img class="pl" src="../img/home/life6.webp" alt="" width="132" height="304" loading="lazy"><span class="tile"><img src="../img/cards/livingLegend.webp" alt="" width="52" height="52" loading="lazy"></span></span><span class="tx"><b>Yaşayan Efsane</b><span>7.5 puanlı her sezon: 3 ana +3, tavan +3 (sınırsız)</span></span></button></li>
+        <li><button class="gc" type="button" aria-pressed="false" data-id="L07"><span class="sc" style="background-image:url(../img/home/medical.webp)"><img class="pl" src="../img/home/life5.webp" alt="" width="123" height="237" loading="lazy"><span class="tile"><img src="../img/cards/timeless.webp" alt="" width="52" height="52" loading="lazy"></span></span><span class="tx"><b>Zamanı Durduran</b><span>4 sezon yaşlanma yok, Son oynama yaşı +3</span></span></button></li>
+      </ul>
+      <div class="deal" id="deal" aria-live="polite"><p class="msg">Üç karttan yalnızca birini alabilirsin.</p><button class="btn" type="button" disabled>Bir kart seç</button></div>
+      <p class="fine">Oyunda beğenmediğin her kartı bir kez ücretsiz yenileyebilirsin. Kart seti iki haftada bir baştan sona değiştiği için uygulamadaki kartlar şu an farklı olabilir.</p>
     </div>
   </section>
 
-  <section id="career" aria-labelledby="career-h">
+  <section class="season" id="season" aria-labelledby="season-h">
     <div class="wrap">
-      <h2 id="career-h">Yedek kulübesinden Ballon d’Or’a</h2>
-      <p class="prose">Birinci ligde doğrudan ilk 11’e başlamazsın. Altyapı ve rezerv takımdan geç, A takım kulübesinden yerini kazan ve her sezon dünyanın en iyisine verilen Yılın dünya oyuncusu ödülünü hedefle. Ne kadar ileri gideceğini seçtiğin kartlar ve her sezonki performansın belirler.</p>
-      <ol class="ruler">
-        <li><div class="age">17<small>yaşında</small></div><div><h3>Altyapı</h3><p>Varsayılan olarak on yedi yaşında altyapıda başlarsın. Altyapı Başlangıç Paketi ile on beş yaşında başlayabilirsin; ücretsiz Geç başlangıç yolunu seçersen on dokuz yaşında üniversite ya da alt ligde, profesyonel sözleşmeyi hedefleyerek başlarsın.</p></div></li>
-        <li><div class="age">19<small>yaşına kadar</small></div><div><h3>Rezerv takım</h3><p>A takım seviyesine yaklaştığında veya on dokuz yaşına geldiğinde rezerv takıma yükselirsin. Terfiler sezon sonunda belirlenir.</p></div></li>
-        <li><div class="age">17–22<small>lige göre ilk maç</small></div><div><h3>A takım kulübesinden ilk 11’e</h3><p>İlk maça çıkış yaşı lige göre değişir. Yaş, yetenek ve sezon puanı şartlarını sağladığında A takıma yükselirsin. Oynama süreni teknik direktörün güveni belirler.</p></div></li>
-        <li><div class="age">Yaz<small>sezon bitince</small></div><div><h3>Transfer ve sözleşme yenileme</h3><p>Transfer iste veya gelen tekliflerden birini seç. Menajerinle birlikte maaşını, İlk 11 sözü ve Serbest kalma maddesi gibi sözleşme koşullarını görüş.</p></div></li>
-        <li><div class="age">18+<small>A takımda</small></div><div><h3>Milli takım</h3><p>On sekiz yaş ve üzerindeki A takım oyuncuları milli takıma çağrılabilir. Dünya Turnuvası ve kıta turnuvaları iki yılda bir dönüşümlü düzenlenir.</p></div></li>
-        <li><div class="age">36–41<small>mevkiye göre</small></div><div><h3>Emeklilik ve geride bıraktıkların</h3><p>Varsayılan olarak Kanat oyuncuları 36, Kaleciler 41 yaşına kadar oynar. Kartlar ve olaylar kariyerini uzatabilir; istersen daha erken de emekli olabilirsin.</p></div></li>
-      </ol>
+      <div>
+        <h2 id="season-h">Bir ay oyna, gelişimini gör</h2>
+        <p>Bir sezon ağustostan mayısa kadar on ay ve 38 maç sürer. Maça çıkma, gol, asist, gol yememe ve maç puanları o ayki gelişimine dönüşür. Ay ay ilerleyebilir ya da sezonu otomatik oynatabilirsin.</p>
+        <p class="grow"><span class="m">Aylık gelişim</span><span class="v">Çalım 57 → 58 <span class="up">+1</span></span></p>
+        <div class="two"><h2>Yazın nerede oynayacağını seçersin</h2><p>En yüksek maaşı veren kulüple ilk 11’de oynayabileceğin kulüp her zaman aynı değildir. İlk maça çıkış yaşı, maaşlar ve yabancı oyuncu kotaları da lige göre değişir.</p></div>
+      </div>
+      <figure><div class="ui"><img src="../img/ui/tr/offers.webp" alt="Yaz transfer tekliflerini karşılaştıran oyun ekranı" width="820" height="885" loading="lazy"></div><figcaption>2034 yazında gelen teklifler. Lig, kulüp, oyuncu ve teknik direktör adlarının tamamı kurgusaldır.</figcaption></figure>
     </div>
   </section>
 
-  <section id="club" aria-labelledby="club-h">
+  <section class="club" id="club" aria-labelledby="club-h">
     <div class="wrap">
-      <div class="prose">
-        <h2 id="club-h">Emekli oyuncuların kulübünün kadrosu olur</h2>
-        <p>Emekli oyuncularını Koleksiyon’da sakla, Haftalık Lig’de kulübünün kadrosuna kat. Kendi yetiştirdiğin oyuncularla dizilişini ve taktiklerini belirle, her hafta başka kulüplerle karşılaş. İlk oyuncunu emekli ettiğinde kulübünü kurabilirsin; boş kalan mevkileri hazır oyuncular doldurur.</p>
+      <div class="split"><h2 id="club-h">Emekli oyuncuların kulübünün kadrosu olur</h2><p>Kariyerini bitiren oyuncuyu Koleksiyon’da saklarsan Haftalık Lig’de senin kadronda oynar. İlk oyuncunu emekli ettiğinde kulübünü kurabilirsin; boş kalan mevkileri hazır oyuncular doldurur.</p></div>
+      <div class="field">
+        <div class="card"><img src="../img/ui/tr/retired.webp" alt="Emre Yılmaz adlı oyuncunun emeklilik kaydı kartı" width="708" height="892" loading="lazy"></div>
+        <div class="pitch" aria-hidden="true"><span class="ln l1"></span><span class="ln l2"></span><span class="ln l3"></span><span class="ln l4"></span><span class="ln l5"></span><figure class="f16"><img src="../img/home/p16.webp" alt="" loading="lazy"></figure><figure class="f5"><img src="../img/home/p5.webp" alt="" loading="lazy"></figure><figure class="f6"><img src="../img/home/p6.webp" alt="" loading="lazy"></figure><figure class="f3"><img src="../img/home/p3.webp" alt="" loading="lazy"></figure><figure class="f9"><img src="../img/home/p9.webp" alt="" loading="lazy"></figure><figure class="f7"><img src="../img/home/p7.webp" alt="" loading="lazy"></figure><figure class="f11"><img src="../img/home/p11.webp" alt="" loading="lazy"></figure><figure class="f10"><img src="../img/home/p10.webp" alt="" loading="lazy"></figure><figure class="f4"><img src="../img/home/p4.webp" alt="" loading="lazy"></figure><figure class="f1 me"><img src="../img/home/p1.webp" alt="" loading="lazy"><figcaption>Emre Yılmaz</figcaption></figure><figure class="f13"><img src="../img/home/p13.webp" alt="" loading="lazy"></figure></div>
       </div>
-      <div class="diff">
-        <div><h3>Bir haftaya bir sezon sığar</h3><p>Pazartesi kadronu hazırla, salıdan cumaya lig maçlarını oyna. Cumartesi kupanın grup aşaması, pazar ise eleme maçları var.</p></div>
-        <div><h3>Lig basamaklarını tırman</h3><p>Her haftanın sonuçlarına göre bir üst lige çıkar ya da küme düşersin. Kadronun gücüne uygun divizyondan başla, Dünya Klası’na kadar yüksel.</p></div>
-        <div><h3>Arkadaşlar</h3><p>Kodla arkadaşlık isteği gönder ya da davet bağlantısıyla arkadaş ol, dizilişini ve taktiklerini seçip meydan okuma mektupları gönderip al. Arkadaşlarınla oynadığın maçlarda derbi kupası da ortaya konur. Kaybettin mi? Ücretsiz rövanşta hesabı kapat.</p></div>
-        <div><h3>Günlük Meydan Okuma</h3><p>Herkes aynı oyuncuyla başlar. Onu kısa bir kariyer boyunca geliştir; o günün en yüksek puanı ve haftalık toplam sıralama için yarış.</p></div>
-      </div>
+      <ol class="week"><li><b>Pzt</b><span>Kadro hazırlığı</span></li><li class="lg"><b>Sal–Cum</b><span>Lig maçları. Sonuçlara göre yükselir ya da düşersin</span></li><li class="cup"><b>Cmt</b><span>Kupa grup aşaması</span></li><li class="cup"><b>Paz</b><span>Kupa eleme maçları</span></li></ol>
+      <ul class="modes">
+        <li><div class="pair"><img src="../img/home/p5.webp" alt="" width="63" height="88" loading="lazy"><img class="cup" src="../img/home/t_cupTitle.webp" alt="" width="46" height="46" loading="lazy"><img src="../img/home/p9.webp" alt="" width="63" height="88" loading="lazy"></div><div><h3>Arkadaşlar</h3><p>Kodla ya da davet bağlantısıyla arkadaş ekle ve meydan okuma gönder. Derbi kupası ortaya konur; kaybedersen ücretsiz rövanş hakkın olur.</p></div></li>
+        <li><div class="pair"><img src="../img/home/p12.webp" alt="" width="63" height="88" loading="lazy"><img src="../img/home/p12.webp" alt="" width="63" height="88" loading="lazy"></div><div><h3>Günlük Meydan Okuma</h3><p>Herkes aynı oyuncuyla başlar. Onu kısa bir kariyer boyunca geliştir; o günün en yüksek puanı ve haftalık toplam sıralama için yarış.</p></div></li>
+      </ul>
     </div>
   </section>
 
-  <section id="month" aria-labelledby="month-h">
-    <div class="wrap prose">
-      <h2 id="month-h">Bir ay oyna, gelişimini gör</h2>
-      <p>Bir sezon ağustostan mayısa kadar on ay ve 38 maç sürer. Maça çıkma, gol, asist, gol yememe, MOM ve maç puanları o ayki gelişimine dönüşür. Hangi özelliğinin ne kadar arttığını rakamlarla görürsün. Ay ay ilerle, sezonu otomatik oynat ya da Nonstop’u aç; kariyer emekliliğe kadar kendiliğinden ilerler.</p>
-      <p class="tick"><span class="m">Aylık gelişim</span><span class="v">Çalım 57 → 58 <span class="up">+1</span></span></p>
-      <p style="margin-top:20px">İyi bir ay, Ayın oyuncusu, Ayın takımı veya Kaleciler için Ayın kurtarışı ödülünü getirebilir. Kararı gizli bir çekiliş değil, performansın verir. Sezon sonunda Gol kralı, Sezonun 11'i, Yılın oyuncusu ve hatta Yılın dünya oyuncusu ödülünü hedefleyebilirsin.</p>
-    </div>
+  <section class="hall" id="awards" aria-labelledby="awards-h">
+    <div class="over"><div class="wrap"><div class="txt"><h2 id="awards-h">Her sezon ödüllerle biter</h2><p>Gol kralı, Yılın oyuncusu ve Sezonun 11’i belirlenir. En tepede ise Yılın dünya oyuncusu vardır.</p><p>Emekli olduğunda kariyer toplamlarının tüm kariyerler arasında hangi yüzdelik dilimde olduğunu görürsün; en iyi kayıtlar Onur Listesi’nde kalır.</p></div></div></div>
+    <div class="box"><img class="bg" src="../img/home/hall.webp" alt="" width="1200" height="675" loading="lazy"><img class="king" src="../img/home/life6.webp" alt="" width="132" height="304" loading="lazy"></div>
+    <div class="wrap"><ul class="prizes"><li><img src="../img/home/t_leagueTitle.webp" alt="" width="96" height="96" loading="lazy">Lig şampiyonluğu</li><li><img src="../img/home/t_cupTitle.webp" alt="" width="96" height="96" loading="lazy">Kupa</li><li><img src="../img/home/t_nationalTitle.webp" alt="" width="96" height="96" loading="lazy">Uluslararası şampiyonluk</li><li><img src="../img/home/t_topScorer.webp" alt="" width="96" height="96" loading="lazy">Gol kralı</li><li><img src="../img/home/t_goldenGlove.webp" alt="" width="96" height="96" loading="lazy">Altın eldiven</li><li><img src="../img/home/t_youngPlayer.webp" alt="" width="96" height="96" loading="lazy">Sezonun genç oyuncusu</li><li><img src="../img/home/t_teamOfSeason.webp" alt="" width="96" height="96" loading="lazy">Sezonun 11&#x27;i</li><li><img src="../img/home/t_prize_world.webp" alt="" width="96" height="96" loading="lazy">Yılın dünya oyuncusu</li></ul></div>
   </section>
 
-  <section id="screens" aria-labelledby="screens-h">
+  <section class="faq" id="faq" aria-labelledby="faq-h">
     <div class="wrap">
-      <h2 id="screens-h">Oyundan ekranlar</h2>
-      <div class="shots" tabindex="0" aria-label="Oyundan altı ekran görüntüsü; görmek için yana kaydır">
-        <figure><img src="../img/shots/tr/01world.webp" srcset="../img/shots/tr/01world-300.webp 300w, ../img/shots/tr/01world.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Dünyada Yılın Oyuncusu podyumu: Genç yetenek olarak başla, Dünyanın en iyisi ol" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/tr/02retired.webp" srcset="../img/shots/tr/02retired-300.webp 300w, ../img/shots/tr/02retired.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Emeklilik kaydı: Emeklilikte kariyerin, Bir kartta futbol hayatın" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/tr/03league.webp" srcset="../img/shots/tr/03league-300.webp 300w, ../img/shots/tr/03league.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Günün Ligi · örnek veriler: Yetiştirdiğin oyuncularla kadro kur, Her gün kulüp düellosu" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/tr/04friendly.webp" srcset="../img/shots/tr/04friendly-300.webp 300w, ../img/shots/tr/04friendly.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Hazırlık maçı · örnek veriler: Oyuncuların canlı sahada, Arkadaşlarını yen" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/tr/05hall.webp" srcset="../img/shots/tr/05hall-300.webp 300w, ../img/shots/tr/05hall.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Onur Listesi · örnek veriler: Oyuncunu zirveye taşı, Onur Listesi" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/tr/06cards.webp" srcset="../img/shots/tr/06cards-300.webp 300w, ../img/shots/tr/06cards.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="Gelişim kartı seçimi: Bir seçim yolunu değiştirir, Kendi gelişim kartların" width="600" height="1304" loading="lazy"></figure>
-      </div>
-    </div>
-  </section>
-
-  <section id="different" aria-labelledby="different-h">
-    <div class="wrap">
-      <h2 id="different-h">Futbola farklı bir yerden bak</h2>
-      <div class="diff">
-        <div><h3>Tek bir futbolcunun kariyeri</h3><p>Oyuncu kariyerinde kadro ekranı, taktik tahtası veya transfer bütçesi yok. Oynama süreni teknik direktör verir; teknik direktör değişince aranan oyuncu tipi de değişebilir. Kulübünü ise Haftalık Lig’de yönetirsin.</p></div>
-        <div><h3>Seçmeden önce olasılıkları gör</h3><p>Sezon içinde karşılaştığın durumlarda, her seçeneğin üç olası sonucunu karar vermeden önce çubuklar ve yüzdelerle görürsün. Özelliklerinin, teknik direktörün güveninin, kondisyonunun ve gelişim kartlarının bu olasılıkları nasıl değiştirdiğini de inceleyebilirsin.</p></div>
-        <div><h3>Her ligde başka bir kariyer</h3><p>İngiltere, İspanya, Almanya, İtalya ve Fransa’dan Kore, Japonya ve Güney Amerika’ya uzanan ligler. İlk maça çıkış yaşı, maaşlar ve yabancı oyuncu kotaları lige göre değişir. Lig, kulüp, oyuncu ve teknik direktör adlarının tamamı kurgusaldır.</p></div>
-        <div><h3>Futbolu bırakırsın, rekorların kalır</h3><p>Kariyer toplamların ve altı eksenli değerlendirmen kalır: Kalite, Katkı, Süreklilik, Ödüller, Kupalar ve Sahne. Tüm kariyerler arasında hangi yüzdelik dilimde olduğunu görürsün. Sıralamaya katılıyorsan tamamladığın kariyer haftalık sıralamaya girer; en iyi kayıtlar Onur Listesi’nde kalır.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq" aria-labelledby="faq-h">
-    <div class="wrap prose">
       <h2 id="faq-h">Sık sorulan sorular</h2>
-      <dl class="qa">
-        <dt>Ücretsiz mi?</dt>
-        <dd>Ücretsiz indirip emekliliğe kadar oynayabilirsin. Gelişim kartları ve kart yenilemeleri de ücretsizdir. Reklamları kaldır, Mevki paketi, Altyapı Başlangıç Paketi, Yeniden yapılanma modu, Destekçi paketi, altın ve yeniden zar atma biletleri isteğe bağlı satın almalardır. Başlangıç özellikleri için ücretsiz, reklamlı veya biletli zar atışlarında olasılıklar aynıdır.</dd>
-        <dt>İnternetsiz oynayabilir miyim?</dt>
-        <dd>Kariyerin cihazında ilerler ve kaydedilir; böylece internetsiz oynayabilirsin. Sıralamalar, Haftalık Lig, Arkadaşlar’daki hazırlık maçları, Günlük Meydan Okuma, Nonstop, satın almalar, altın harcama ve cihazlar arası aktarım için internet gerekir.</dd>
-        <dt>PC’de veya tarayıcıda oynayabilir miyim?</dt>
-        <dd>iPhone, iPad ve Android uygulamalarında emekliliğe kadar oynayabilirsin. Bilgisayar veya telefon tarayıcısında ise <a href="web/">web deneme sürümü</a> ile aynı oyunun ilk beş sezonunu yüklemeden, ücretsiz deneyebilirsin.</dd>
-        <dt>Hangi mevkilerde oynayabilirim?</dt>
-        <dd>Kaleci, Defans, Orta saha, Kanat ve Forvet. Kaleci ve Forvet ücretsizdir; diğer üçü Mevki paketi ile açılır. Her mevkide yedi oyun tarzı, toplamda 35 tarz vardır ve hepsi ücretsizdir.</dd>
-        <dt>Aynı anda kaç kariyer oynayabilirim?</dt>
-        <dd>Üç kariyer yuvanla aynı anda üç oyuncu yetiştirebilirsin. Uyruğun milli takımını belirler; başlangıç kulübünü ise yurt içinden ve yurt dışından gelen seçenekler arasından seçersin.</dd>
-        <dt>Gerçek oyuncular veya kulüpler var mı?</dt>
-        <dd>Hayır. Oyundaki tüm ligler, kulüpler, oyuncular ve teknik direktörler kurgusaldır.</dd>
-        <dt>Adım sıralamada görünür mü?</dt>
-        <dd>Tamamlanan kariyerler sıralamaya girer, ancak bunu istediğin zaman kapatabilirsin. Kendi verdiğin adlar Sıralamalar’da ve Haftalık Lig’de olduğu gibi herkese gösterilir.</dd>
-
-      </dl>
+      <dl><div><dt>Nasıl bir oyun?</dt><dd>Futbol Kariyer Simülatörü, YT Lab tarafından geliştirilen bir mobil futbol kariyer simülasyonudur. On yedi yaşındaki altyapı oyuncunla A takım kulübesinden çıkıp forma şansı bulur, transfer olur, milli takıma seçilir ve ne zaman emekli olacağına kendin karar verirsin. İki sezonda bir seçtiğin gelişim kartları yolunu değiştirir; emekli oyuncuların ise Haftalık Lig’de kulübünün kadrosunu oluşturur.</dd></div><div><dt>Ücretsiz mi?</dt><dd>Ücretsiz indirip emekliliğe kadar oynayabilirsin. Gelişim kartları ve kart yenilemeleri de ücretsizdir. Reklamları kaldır, Mevki paketi, Altyapı Başlangıç Paketi, Yeniden yapılanma modu, Destekçi paketi, altın ve yeniden zar atma biletleri isteğe bağlı satın almalardır. Başlangıç özellikleri için ücretsiz, reklamlı veya biletli zar atışlarında olasılıklar aynıdır.</dd></div><div><dt>İnternetsiz oynayabilir miyim?</dt><dd>Kariyerin cihazında ilerler ve kaydedilir; böylece internetsiz oynayabilirsin. Sıralamalar, Haftalık Lig, Arkadaşlar’daki hazırlık maçları, Günlük Meydan Okuma, Nonstop, satın almalar, altın harcama ve cihazlar arası aktarım için internet gerekir.</dd></div><div><dt>PC’de veya tarayıcıda oynayabilir miyim?</dt><dd>iPhone, iPad ve Android uygulamalarında emekliliğe kadar oynayabilirsin. Bilgisayar veya telefon tarayıcısında ise <a href="web/">web deneme sürümü</a> ile aynı oyunun ilk beş sezonunu yüklemeden, ücretsiz deneyebilirsin.</dd></div><div><dt>Hangi mevkilerde oynayabilirim?</dt><dd>Kaleci, Defans, Orta saha, Kanat ve Forvet. Kaleci ve Forvet ücretsizdir; diğer üçü Mevki paketi ile açılır. Her mevkide yedi oyun tarzı, toplamda 35 tarz vardır ve hepsi ücretsizdir.</dd></div><div><dt>Aynı anda kaç kariyer oynayabilirim?</dt><dd>Üç kariyer yuvanla aynı anda üç oyuncu yetiştirebilirsin. Uyruğun milli takımını belirler; başlangıç kulübünü ise yurt içinden ve yurt dışından gelen seçenekler arasından seçersin.</dd></div><div><dt>Gerçek oyuncular veya kulüpler var mı?</dt><dd>Hayır. Oyundaki tüm ligler, kulüpler, oyuncular ve teknik direktörler kurgusaldır.</dd></div><div><dt>Adım sıralamada görünür mü?</dt><dd>Tamamlanan kariyerler sıralamaya girer, ancak bunu istediğin zaman kapatabilirsin. Kendi verdiğin adlar Sıralamalar’da ve Haftalık Lig’de olduğu gibi herkese gösterilir.</dd></div></dl>
     </div>
   </section>
 
+  <section class="end" aria-labelledby="end-h">
+    <div class="wrap"><div class="t"><h2 id="end-h">İlk oyuncunu oluştur</h2><div class="get"><a href="https://apps.apple.com/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-tr.svg" alt="App Store’dan indirin" width="197" height="52"></a><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=tr&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-tr" data-store="android"><img src="../img/badges/gp-tr.png" alt="Google Play’den alın" width="175" height="52"></a><a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="22" height="22">Discord’a katıl</a></div><p class="webplay">Yüklemeye gerek yok: <a href="../play/">tarayıcında beş sezon oyna</a></p></div><img class="kid" src="../img/home/life1.webp" alt="" width="156" height="300" loading="lazy"></div>
+  </section>
 </main>
 
-<nav class="wrap topics-nav"><h2>Daha fazlasını keşfet</h2><ul><li><a href="guide/">Rehber</a></li><li><a href="goalkeeper/">Kaleci kariyeri</a></li><li><a href="awards/">Yılın dünya oyuncusu şartları</a></li><li><a href="positions/">Mevkileri karşılaştır</a></li><li><a href="offline/">Çevrimdışı oyun</a></li><li><a href="web/">Web’de oyna</a></li></ul></nav>
+<nav class="topics-nav"><h2>Daha fazlasını keşfet</h2><ul><li><a href="guide/">Rehber</a></li><li><a href="goalkeeper/">Kaleci kariyeri</a></li><li><a href="awards/">Yılın dünya oyuncusu şartları</a></li><li><a href="positions/">Mevkileri karşılaştır</a></li><li><a href="offline/">Çevrimdışı oyun</a></li><li><a href="web/">Web’de oyna</a></li></ul></nav>
 <footer>
   <div class="wrap">
-    <p>Futbol Kariyer Simülatörü, <a href="/">YT Lab</a> tarafından geliştirilir ve işletilir.</p>
+    <p>Futbol Kariyer Simülatörü, <a href="/">YT Lab</a> tarafından geliştirilir ve işletilir. İndirmesi ücretsizdir; uygulama içi satın almalar içerir. iOS 15 ve üzeri iPhone ve iPad’lerde, Android 7.0 ve üzeri cihazlarda oynanır.</p>
     <p><a href="/football-career-privacy/en/">Gizlilik politikası</a>, iletişim: <a href="mailto:contact@ytlab.site">contact@ytlab.site</a>, <a href="https://discord.gg/xaZrNwmdMQ" rel="noopener">Discord</a>, <a href="https://www.instagram.com/soccer.career.kr/" rel="noopener">Instagram</a> · <a href="/press/football-career/" lang="en">Press kit</a></p>
-    <p class="credit">Gelişim kartlarının simgeleri game-icons.net’teki Lorc, Delapouite, Skoll, Zeromancer, Carl Olsen, PriorBlue, Caro Asercion, DarkZaitzev, Sbed ve HeavenlyDog çalışmalarından alınmıştır (CC BY 3.0).</p>
+    <p>Gelişim kartlarının simgeleri game-icons.net’teki Lorc, Delapouite, Skoll, Zeromancer, Carl Olsen, PriorBlue, Caro Asercion, DarkZaitzev, Sbed ve HeavenlyDog çalışmalarından alınmıştır (CC BY 3.0).</p>
   </div>
-  <nav class="wrap languages" aria-label="Dil"><a href="/soccer-career/ko/" lang="ko" dir="auto" data-lang="ko">한국어</a>
+  <nav class="wrap languages" id="languages" aria-label="Dil"><a href="/soccer-career/ko/" lang="ko" dir="auto" data-lang="ko">한국어</a>
 <a href="/soccer-career/en/" lang="en" dir="auto" data-lang="en">English</a>
 <a href="/soccer-career/ja/" lang="ja" dir="auto" data-lang="ja">日本語</a>
 <a href="/soccer-career/zh/" lang="zh-Hans" dir="auto" data-lang="zh">简体中文</a>
@@ -412,31 +368,146 @@
 <div class="dock dock-android"><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=tr&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-tr"><img src="../img/badges/gp-tr.png" alt="Google Play’den alın" width="175" height="52"></a></div>
 <script>
   // Phones get one bottom button for their own store. No redirect: the page
-  // stays what a search engine indexed.
+  // stays what a search engine indexed. The main page shows it once its own
+  // badges have scrolled away.
   (function () {
     var ua = navigator.userAgent || '';
     var c = document.documentElement.classList;
     if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document)) c.add('is-ios');
     else if (/Android/i.test(ua)) c.add('is-android');
+    var row = document.getElementById('get');
+    if (row && window.IntersectionObserver) new IntersectionObserver(function (e) {
+      c.toggle('past', !e[0].isIntersecting && e[0].boundingClientRect.top < 0);
+    }).observe(row);
+    else c.add('past');
   })();
 </script>
-<script id="demo-strings" type="application/json">{
-  "player": "{age} yaşında {position} OVR \u003cb>{ovr}\u003c/b>",
-  "confirm": "Bu kartı al",
-  "next": "Sonraki kartları çek",
-  "continue": "Uygulamada devam et",
-  "held_seasons": "Sende. Önümüzdeki {0} sezon boyunca geçerli.",
-  "held_condition": "Sende. Koşulu tamamladığın anda ödülünü alırsın.",
-  "reroll_aria": "{name} kartını yenile",
-  "rerolled_aria": "{name}, yenilendi",
-  "grades": {
-    "common": "Yaygın",
-    "rare": "Nadir",
-    "epic": "Epik",
-    "unique": "Eşsiz",
-    "legend": "Legend"
-  }
+<script id="home-data" type="application/json">{
+  "kick": {
+    "choices": [
+      {
+        "label": "Kendin vur",
+        "outcomes": [
+          {
+            "w": 4.6,
+            "trust": 8,
+            "goals": 1,
+            "assists": 0,
+            "scene": "goal",
+            "title": "Barajın üstünden frikik, beraberlik golü",
+            "text": "Deplasman tribünü coştu. Görüntüler bütün hafta yayımlandı."
+          },
+          {
+            "w": 1.8,
+            "trust": 1,
+            "goals": 0,
+            "assists": 0,
+            "scene": "ready",
+            "title": "Kaleci kurtarışı",
+            "text": "Korner. Denemeye değerdi dediler."
+          },
+          {
+            "w": 3.6,
+            "trust": -7,
+            "goals": 0,
+            "assists": 0,
+            "scene": "miss",
+            "title": "Baraja çarptı, direkt kontratak",
+            "text": "İki gol geridesiniz. Yedek kulübesi sessizleşti."
+          }
+        ]
+      },
+      {
+        "label": "Kafasına gönder",
+        "outcomes": [
+          {
+            "w": 3.0,
+            "trust": 7,
+            "goals": 0,
+            "assists": 1,
+            "scene": "goal",
+            "title": "Kafaya nokta atışı orta",
+            "text": "Beraberlik. Asist olarak yazıldı ama herkes ortayı konuşuyor."
+          },
+          {
+            "w": 5.4,
+            "trust": 2,
+            "goals": 0,
+            "assists": 0,
+            "scene": "ready",
+            "title": "Karambolde kayboldu",
+            "text": "İkili mücadeleyi kaybettin. Takım oyunun kontrolünü geri aldı."
+          },
+          {
+            "w": 1.6,
+            "trust": -5,
+            "goals": 0,
+            "assists": 0,
+            "scene": "miss",
+            "title": "İlk savunmacıya takıldı",
+            "text": "En kötü senaryo. Top ilk savunmacıda kaldı."
+          }
+        ]
+      }
+    ],
+    "my": "Seçimin",
+    "again": "Tekrar dene",
+    "go": "Kendi oyuncunla oyna",
+    "trust": "Güven",
+    "goals": "Goller",
+    "assists": "Asistler"
+  },
+  "cards": {
+    "L08": {
+      "name": "Dehanın Uyanışı",
+      "summary": "Tüm özellik tavanları +5, 3 ana +5",
+      "ovr": [
+        96,
+        99
+      ],
+      "lines": [
+        [
+          "Bitiricilik",
+          94,
+          99
+        ],
+        [
+          "Hız",
+          94,
+          99
+        ],
+        [
+          "Soğukkanlılık",
+          94,
+          99
+        ]
+      ],
+      "held": ""
+    },
+    "L06": {
+      "name": "Yaşayan Efsane",
+      "summary": "7.5 puanlı her sezon: 3 ana +3, tavan +3 (sınırsız)",
+      "ovr": [
+        96,
+        96
+      ],
+      "lines": [],
+      "held": "Sende. Koşulu tamamladığın anda ödülünü alırsın."
+    },
+    "L07": {
+      "name": "Zamanı Durduran",
+      "summary": "4 sezon yaşlanma yok, Son oynama yaşı +3",
+      "ovr": [
+        96,
+        96
+      ],
+      "lines": [],
+      "held": "Sende. Önümüzdeki 4 sezon boyunca geçerli."
+    }
+  },
+  "take": "{name} kartını al",
+  "retry": "Başka bir kart seç"
 }</script>
-<script src="../card-demo.js?v=4" defer></script>
+<script src="../home.js?v=1" defer></script>
 </body>
 </html>

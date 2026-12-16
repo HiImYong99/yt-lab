@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="zh-HK" href="https://ytlab.site/soccer-career/zh-hant/">
 <link rel="alternate" hreflang="x-default" href="https://ytlab.site/soccer-career/en/">
 <meta name="apple-itunes-app" content="app-id=6807107830">
-<meta name="theme-color" content="#0C1830">
+<meta name="theme-color" content="#527090">
 <link rel="icon" href="../img/icon-192.webp" type="image/webp">
 <link rel="apple-touch-icon" href="/football-career/icon.png">
 <meta property="og:type" content="website">
@@ -45,8 +45,10 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
-<link rel="stylesheet" href="../site.css?v=8">
-<link rel="preload" href="../data/cards-zh-hant.json" as="fetch" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../img/fonts/head-zh-hant.woff2" crossorigin>
+<style>@font-face{font-family:"YT Lab Head";font-display:swap;src:url(../img/fonts/head-zh-hant.woff2) format("woff2")}</style>
+<link rel="stylesheet" href="../site.css?v=9">
+<link rel="preload" as="image" href="../img/home/pano.webp" fetchpriority="high">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -132,7 +134,7 @@
         "@id": "https://ytlab.site/#org"
       },
       "datePublished": "2026-09-21",
-      "dateModified": "2026-12-13"
+      "dateModified": "2026-12-16"
     },
     {
       "@type": "BreadcrumbList",
@@ -154,6 +156,14 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "這是一款什麼樣的遊戲？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "綠茵人生是YT Lab打造的一款手機足球生涯模擬遊戲。從17歲的青訓少年起步，在一線隊替補席上爭取機會，轉會、入選國家隊，連何時退役也由你決定。每兩個賽季選擇的成長卡，都可能改變你的道路。退役後，親手培養的球員還會組成你的俱樂部陣容，征戰每週聯賽。"
+          }
+        },
         {
           "@type": "Question",
           "name": "遊戲免費嗎？",
@@ -239,182 +249,128 @@
   ]
 }</script>
 </head>
-<body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="/soccer-career/zh-hant/"><img src="../img/icon-192.webp" alt="" width="32" height="32">綠茵人生：足球員養成模擬</a>
-    <nav aria-label="頁面">
-      <a href="/soccer-career/zh-hant/" aria-current="page">遊戲介紹</a>
-      <a href="/soccer-career/zh-hant/guide/">攻略</a>
-    </nav>
-  </div>
-</header>
-
+<body class="home">
 <main>
-  <div class="wrap">
-    <ol class="crumbs" aria-label="當前位置">
-      <li><a href="/">YT Lab</a></li>
-      <li>綠茵人生：足球員養成模擬</li>
-    </ol>
-
-    <div class="hero play">
-      <div class="copy">
-        <figure class="podium">
-          <img src="../img/podium.webp" alt="夜間球場中，畫素球員站在第一、第二、第三名領獎臺上，旁邊是冠軍獎盃" width="960" height="540" fetchpriority="high">
-          <figcaption>每週開啟新的排名賽季，頂尖生涯將留在名人堂。</figcaption>
-        </figure>
-        <h1>綠茵人生 <span class="second">從17歲到退役，踢出自己的足球人生</span></h1>
-        <p class="lede">綠茵人生是YT Lab打造的一款手機足球生涯模擬遊戲。從17歲的青訓少年起步，在一線隊替補席上爭取機會，轉會、入選國家隊，連何時退役也由你決定。每兩個賽季選擇的成長卡，都可能改變你的道路。退役後，親手培養的球員還會組成你的俱樂部陣容，征戰每週聯賽。</p>
-      </div>
-
-      <div class="demo-wrap">
-        <div class="demo" id="demo" data-cards-url="../data/cards-zh-hant.json" data-assets="../" aria-labelledby="demo-h">
-          <div class="picker">
-            <div class="demo-head">
-              <h2 id="demo-h">選擇你的下一步成長</h2>
-              <span class="demo-who">27歲 前鋒 OVR <b>96</b></span>
+  <section class="life">
+    <div class="strip" tabindex="0" aria-label="從17歲到退役">
+      <div class="ground">
+        <div class="sky">
+          <div class="head">
+            <header class="bar"><div class="wrap">
+              <a class="brand" href="/soccer-career/zh-hant/"><img src="../img/icon-192.webp" alt="" width="34" height="34">綠茵人生：足球員養成模擬</a>
+              <nav aria-label="頁面"><a href="/soccer-career/zh-hant/guide/">攻略</a><a class="wide" href="web/">網頁版</a><a href="#languages">繁體中文</a></nav>
+            </div></header>
+            <div class="wrap">
+              <h1>綠茵人生 <span class="second">從17歲到退役，踢出自己的足球人生</span></h1>
+              <p class="lede">在替補席上爭到位置，轉會，入選國家隊，連什麼時候退役都由自己決定。這是一款免費的足球生涯遊戲。</p>
+              <div class="get" id="get"><a href="https://apps.apple.com/tw/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-zh-hant.svg" alt="在App Store下載" width="142" height="52"></a><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=zh-TW&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-zh-hant" data-store="android"><img src="../img/badges/gp-zh-hant.png" alt="在Google Play獲取" width="134" height="52"></a><a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="22" height="22">加入Discord</a></div>
+              <p class="webplay">無需安裝，<a href="../play/">在瀏覽器裡先玩五個賽季</a></p>
             </div>
-            <p class="demo-meta"><span class="demo-grade">傳奇</span>三選一</p>
-            <ul class="demo-cards">
-<li class="demo-card"><button class="pick" type="button" aria-pressed="false"><span class="emblem" style="--ink:#FF7A7A"><span class="glyph" style="--glyph:url(/soccer-career/img/cards/awakening.webp)"></span></span><span class="txt"><span class="nm">天才覺醒</span><span class="sm">所有能力上限 +5 · 3項核心 +5</span></span></button><button class="reroll" type="button" aria-label="重抽天才覺醒" title="重抽這張卡"></button></li>
-              <li class="demo-card"><button class="pick" type="button" aria-pressed="false"><span class="emblem" style="--ink:#FF7A7A"><span class="glyph" style="--glyph:url(/soccer-career/img/cards/livingLegend.webp)"></span></span><span class="txt"><span class="nm">活著的傳奇</span><span class="sm">每個評分7.5的賽季: 3項核心 +3·上限 +3 (不限次數)</span></span></button><button class="reroll" type="button" aria-label="重抽活著的傳奇" title="重抽這張卡"></button></li>
-              <li class="demo-card"><button class="pick" type="button" aria-pressed="false"><span class="emblem" style="--ink:#FF7A7A"><span class="glyph" style="--glyph:url(/soccer-career/img/cards/timeless.webp)"></span></span><span class="txt"><span class="nm">時光停駐</span><span class="sm">4賽季不衰老 · 最後出場年齡 +3</span></span></button><button class="reroll" type="button" aria-label="重抽時光停駐" title="重抽這張卡"></button></li>
-            </ul>
-            <p class="demo-note">每張卡都能重抽一次，稀有度不變。</p>
-            <button class="demo-confirm" type="button" disabled>請選擇一張卡</button>
           </div>
-          <div class="payout" aria-live="polite"></div>
+          <img class="pano" src="../img/home/pano.webp" alt="" width="2172" height="724" fetchpriority="high">
         </div>
-        <p class="demo-foot">這是用應用的成長卡規則與計算製作的體驗，重現了27歲明星前鋒迎來最稀有的Legend輪次的時刻。應用中的卡牌組合每兩週整體更換一次，因此體驗裡出現的卡牌可能與當前應用中的卡牌不同。每次體驗都會從同一名球員重新開始。</p>
+        <ol class="stage">
+          <li><div class="who"><img src="../img/home/life1.webp" alt="" width="100" height="192"></div><div class="cap"><p class="age"><b>17</b>歲</p><h3>青訓隊</h3><p>先抽初始屬性，再選第一家俱樂部。</p></div></li>
+          <li><div class="who"><img src="../img/home/life2.webp" alt="" width="136" height="202"></div><div class="cap"><p class="age"><b>19</b>歲前</p><h3>預備隊</h3><p>實力接近一線隊或年滿19歲，就會升入預備隊。</p></div></li>
+          <li><div class="who"><img src="../img/home/life3.webp" alt="" width="159" height="218"></div><div class="cap"><p class="age"><b>17–22</b>歲</p><h3>一線隊首秀</h3><p>首秀年齡因聯賽而異，上場時間由主教練信任決定。</p></div></li>
+          <li><div class="who"><img src="../img/home/life4.webp" alt="" width="107" height="228"></div><div class="cap"><p class="age">每年夏天</p><h3>轉會</h3><p>挑選報價，再談年薪、主力保證和解約金條款。</p></div></li>
+          <li><div class="who"><img src="../img/home/life5.webp" alt="" width="123" height="237"></div><div class="cap"><p class="age"><b>18</b>歲起</p><h3>國家隊</h3><p>世界大賽與洲際大賽每兩年交替舉行。</p></div></li>
+          <li><div class="who"><img src="../img/home/life6.webp" alt="" width="132" height="304"></div><div class="cap"><p class="age">每個賽季</p><h3>世界年度最佳球員</h3><p>選出當年世界上最出色的一名球員。</p></div></li>
+          <li><div class="who"><img src="../img/home/life7.webp" alt="" width="149" height="257"></div><div class="cap"><p class="age"><b>36–41</b>歲</p><h3>退役</h3><p>邊鋒踢到36歲，守門員踢到41歲，也可以提前退役。</p></div></li>
+        </ol>
       </div>
+    </div>
+  </section>
 
-      <div class="getbox">
-        <div class="get" id="get">
-          <a href="https://apps.apple.com/tw/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-zh-hant.svg" alt="在App Store下載" width="142" height="52"></a>
-          <a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=zh-TW&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-zh-hant" data-store="android"><img src="../img/badges/gp-zh-hant.png" alt="在Google Play獲取" width="134" height="52"></a>
-          <a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="24" height="24">加入Discord</a>
+  <section class="kick" id="odds" aria-labelledby="odds-h">
+    <img class="scene on" src="../img/home/kick_ready.webp" alt="" width="1914" height="822" loading="lazy" data-scene="ready">
+    <img class="scene" src="../img/home/kick_goal.webp" alt="" width="1914" height="822" loading="lazy" data-scene="goal">
+    <img class="scene" src="../img/home/kick_miss.webp" alt="" width="1914" height="822" loading="lazy" data-scene="miss">
+    <div class="wrap"><div class="col">
+      <h2 id="odds-h">做選擇前，先看到機率</h2>
+      <p class="intro">這是賽季中會遇到的一個場景，原樣取自遊戲。在遊戲裡，球員屬性、主教練信任、狀態和成長卡都會改變這些機率。</p>
+      <div class="panel" id="kick" aria-live="polite">
+        <div class="ask">
+          <p class="when">第78分鐘</p>
+          <h3>落後一球時的任意球</h3>
+          <p class="sit">距離剛好可以直接越過人牆。另一側，一名高個隊友舉起了手。</p>
+          <div class="opts">
+            <button class="opt" type="button" data-c="0"><strong>自己射門</strong><span class="ok"><b>46%</b> 很順利</span><span class="odds" aria-hidden="true"><i class="g" style="width:46%"></i><i class="m" style="width:18%"></i><i class="b" style="width:36%"></i></span><small>還行18%，很糟36%。依靠射術和盤帶。</small></button>
+            <button class="opt" type="button" data-c="1"><strong>起球找隊友</strong><span class="ok"><b>30%</b> 很順利</span><span class="odds" aria-hidden="true"><i class="g" style="width:30%"></i><i class="m" style="width:54%"></i><i class="b" style="width:16%"></i></span><small>還行54%，很糟16%。依靠傳球和爭頂。</small></button>
+          </div>
+          <p class="foot">選一項，結果就此揭曉。</p>
         </div>
-        <p class="facts">免費下載，含App 內購買。支援iPhone、iPad（iOS 15及以上）和Android 7.0及以上裝置。</p>
-        <p class="webplay">想先體驗再安裝？<a href="../play/">直接在瀏覽器中開始</a></p>
       </div>
-    </div>
-  </div>
+    </div></div>
+  </section>
 
-  <section id="cards" aria-labelledby="cards-h">
+  <section class="cards" id="cards" aria-labelledby="cards-h">
     <div class="wrap">
-      <div class="prose">
-        <h2 id="cards-h">每兩個賽季，三選一</h2>
-        <p>屬性會隨著上場比賽自動成長，成長卡則讓你在此基礎上做出更多選擇。開局以及此後<strong>每兩個賽季</strong>，都會出現三張同稀有度、不同類別的卡，任選一張。稀有度越高，效果越強；首張卡必為史詩。卡牌組合會<strong>每兩週</strong>整體換成全新的一批。</p>
-      </div>
-      <div class="diff">
-        <div><h3>立即提升的卡</h3><p>選中後，屬性或上限會立刻提升。具體提升什麼、提升多少，卡牌上都用數字寫明。</p></div>
-        <div><h3>突破上限的卡</h3><p>每項屬性都有隱藏上限，自動成長到這裡就會停下。能開啟上限的卡牌會推高這道上限。卡牌最高可將上限提升至95。</p></div>
-        <div><h3>達成條件才有回報的卡</h3><p>滿足進球、MOM、出場次數、賽季評分等條件，獎勵才會到賬。要在球場上兌現，才能拿到回報。</p></div>
-        <div><h3>有得有失的卡</h3><p>這類卡牌會大幅提升某項屬性，同時讓另一項屬性付出代價。有所得，也有所失。</p></div>
-        <div><h3>延長生涯的卡</h3><p>這類卡牌能延緩衰老，或讓你多踢幾年。</p></div>
-        <div><h3>免費重抽</h3><p>不滿意的卡可以逐張重抽。稀有度保持不變，新卡類別也不會與另外兩張重複。</p></div>
-      </div>
+      <div class="split"><h2 id="cards-h">每兩個賽季，三選一</h2><p>屬性會隨著比賽自動成長，成長卡則是在此之上的選擇。有立即提升的卡、開啟隱藏上限的卡、要達成進球或評分條件才生效的卡，也有捨棄一項換取另一項的卡。</p></div>
+      <p class="who27"><span>27歲前鋒，傳奇輪次</span><span>OVR <b class="num">96</b></span></p>
+      <ul class="hand" id="hand">
+        <li><button class="gc" type="button" aria-pressed="false" data-id="L08"><span class="sc" style="background-image:url(../img/home/pitch.webp)"><img class="pl" src="../img/home/life3.webp" alt="" width="159" height="218" loading="lazy"><span class="tile"><img src="../img/cards/awakening.webp" alt="" width="52" height="52" loading="lazy"></span></span><span class="tx"><b>天才覺醒</b><span>所有能力上限 +5, 3項核心 +5</span></span></button></li>
+        <li><button class="gc" type="button" aria-pressed="false" data-id="L06"><span class="sc" style="background-image:url(../img/home/final.webp)"><img class="pl" src="../img/home/life6.webp" alt="" width="132" height="304" loading="lazy"><span class="tile"><img src="../img/cards/livingLegend.webp" alt="" width="52" height="52" loading="lazy"></span></span><span class="tx"><b>活著的傳奇</b><span>每個評分7.5的賽季: 3項核心 +3, 上限 +3 (不限次數)</span></span></button></li>
+        <li><button class="gc" type="button" aria-pressed="false" data-id="L07"><span class="sc" style="background-image:url(../img/home/medical.webp)"><img class="pl" src="../img/home/life5.webp" alt="" width="123" height="237" loading="lazy"><span class="tile"><img src="../img/cards/timeless.webp" alt="" width="52" height="52" loading="lazy"></span></span><span class="tx"><b>時光停駐</b><span>4賽季不衰老, 最後出場年齡 +3</span></span></button></li>
+      </ul>
+      <div class="deal" id="deal" aria-live="polite"><p class="msg">三張裡只能拿一張。</p><button class="btn" type="button" disabled>請選擇一張卡</button></div>
+      <p class="fine">在遊戲中，不滿意的卡可以逐張免費重抽一次。卡牌組合每兩週整體更換，所以可能與當前應用中的卡不同。</p>
     </div>
   </section>
 
-  <section id="career" aria-labelledby="career-h">
+  <section class="season" id="season" aria-labelledby="season-h">
     <div class="wrap">
-      <h2 id="career-h">從替補席到世界年度最佳球員</h2>
-      <p class="prose">你不會一開始就是頂級聯賽的主力。先從青訓隊、預備隊一路打拼，再從一線隊替補席爭取位置。更遠處，是每賽季評選全球最佳球員的世界年度最佳球員獎。能走多遠，取決於你選的卡和每個賽季的表現。</p>
-      <ol class="ruler">
-        <li><div class="age">17<small>歲</small></div><div><h3>青訓隊</h3><p>預設從17歲的青訓球員起步。擁有青訓起步包，即可從15歲開始；選擇免費的「晚起步」開局，則從19歲在大學或低階別聯賽起步，爭取加盟職業球隊。</p></div></li>
-        <li><div class="age">19<small>歲，最遲晉升年齡</small></div><div><h3>預備隊</h3><p>當實力接近一線隊，或年滿19歲時，就能升入預備隊。晉升在賽季結束時判定。</p></div></li>
-        <li><div class="age">17–22<small>各聯賽首秀年齡</small></div><div><h3>從一線隊替補到主力</h3><p>各聯賽的首秀年齡不同。年齡、屬性和賽季評分達到標準後，即可進入一線隊；上場時間則由主教練信任決定。</p></div></li>
-        <li><div class="age">夏季<small>賽季結束後</small></div><div><h3>轉會與續約</h3><p>主動申請轉會，或挑選收到的報價。與經紀人一起協商年薪、主力保證、解約金條款等合約內容。</p></div></li>
-        <li><div class="age">18+<small>一線隊球員</small></div><div><h3>國家隊</h3><p>18歲及以上的一線隊球員有機會獲得國家隊徵召。世界大賽與洲際大賽每兩年交替舉行。</p></div></li>
-        <li><div class="age">36–41<small>因位置而異</small></div><div><h3>退役之後，留下什麼</h3><p>預設情況下，邊鋒可踢到36歲，守門員可踢到41歲。卡牌和事件可以延長生涯，你也能選擇提前退役。</p></div></li>
-      </ol>
+      <div>
+        <h2 id="season-h">逐月征戰，在比賽中成長</h2>
+        <p>一個賽季從8月到次年5月，共十個月、38場比賽。出場、進球、助攻、零封和評分都會轉化為當月的成長。可以逐月推進，也可以讓它自動進行。</p>
+        <p class="grow"><span class="m">一個月的成長</span><span class="v">盤帶 57 → 58 <span class="up">+1</span></span></p>
+        <div class="two"><h2>每到夏天，選擇去哪裡踢球</h2><p>給錢最多的俱樂部，未必能讓你打上主力。各聯賽的首秀年齡、薪資和外援名額也各不相同。</p></div>
+      </div>
+      <figure><div class="ui"><img src="../img/ui/zh-hant/offers.webp" alt="對比夏季轉會報價的遊戲畫面" width="820" height="735" loading="lazy"></div><figcaption>2034年夏天收到的報價。聯賽、俱樂部、球員和主教練名稱均為虛構。</figcaption></figure>
     </div>
   </section>
 
-  <section id="club" aria-labelledby="club-h">
+  <section class="club" id="club" aria-labelledby="club-h">
     <div class="wrap">
-      <div class="prose">
-        <h2 id="club-h">退役球員，成為你的俱樂部陣容</h2>
-        <p>將退役球員儲存在退役記錄中，就能讓他們加入你的俱樂部陣容，征戰每週聯賽。用親手培養的球員搭配陣型、制定戰術，每週與其他俱樂部較量。讓第一名球員退役後即可建立俱樂部，空缺的位置由預設球員補上。</p>
+      <div class="split"><h2 id="club-h">退役球員，成為你的俱樂部陣容</h2><p>把結束生涯的球員儲存在退役記錄中，他們就會加入你的陣容，征戰每週聯賽。讓第一名球員退役後即可建立俱樂部，空缺的位置由預設球員補上。</p></div>
+      <div class="field">
+        <div class="card"><img src="../img/ui/zh-hant/retired.webp" alt="李浩然的退役記錄卡" width="708" height="884" loading="lazy"></div>
+        <div class="pitch" aria-hidden="true"><span class="ln l1"></span><span class="ln l2"></span><span class="ln l3"></span><span class="ln l4"></span><span class="ln l5"></span><figure class="f16"><img src="../img/home/p16.webp" alt="" loading="lazy"></figure><figure class="f5"><img src="../img/home/p5.webp" alt="" loading="lazy"></figure><figure class="f6"><img src="../img/home/p6.webp" alt="" loading="lazy"></figure><figure class="f3"><img src="../img/home/p3.webp" alt="" loading="lazy"></figure><figure class="f9"><img src="../img/home/p9.webp" alt="" loading="lazy"></figure><figure class="f7"><img src="../img/home/p7.webp" alt="" loading="lazy"></figure><figure class="f11"><img src="../img/home/p11.webp" alt="" loading="lazy"></figure><figure class="f10"><img src="../img/home/p10.webp" alt="" loading="lazy"></figure><figure class="f4"><img src="../img/home/p4.webp" alt="" loading="lazy"></figure><figure class="f1 me"><img src="../img/home/p1.webp" alt="" loading="lazy"><figcaption>李浩然</figcaption></figure><figure class="f13"><img src="../img/home/p13.webp" alt="" loading="lazy"></figure></div>
       </div>
-      <div class="diff">
-        <div><h3>一週，就是一個賽季</h3><p>週一整備陣容，週二至週五征戰聯賽。週六踢盃賽小組賽，週日迎來淘汰賽。</p></div>
-        <div><h3>在升降級中向上攀登</h3><p>每週的戰績決定升級還是降級。從與陣容實力相符的級別起步，一路衝上世界級。</p></div>
-        <div><h3>友誼賽</h3><p>透過代碼傳送好友請求，或用邀請連結成為好友，選好陣型和戰術後互發挑戰書。與好友對戰會爭奪德比獎盃；輸了也可以用免費復仇戰贏回來。</p></div>
-        <div><h3>每日挑戰</h3><p>所有人拿到同一名球員，培養一段短生涯，比拼當天最高分和一週累計排名。</p></div>
-      </div>
+      <ol class="week"><li><b>週一</b><span>整備陣容</span></li><li class="lg"><b>週二至週五</b><span>聯賽，按成績升級或降級</span></li><li class="cup"><b>週六</b><span>盃賽小組賽</span></li><li class="cup"><b>週日</b><span>盃賽淘汰賽</span></li></ol>
+      <ul class="modes">
+        <li><div class="pair"><img src="../img/home/p5.webp" alt="" width="63" height="88" loading="lazy"><img class="cup" src="../img/home/t_cupTitle.webp" alt="" width="46" height="46" loading="lazy"><img src="../img/home/p9.webp" alt="" width="63" height="88" loading="lazy"></div><div><h3>友誼賽</h3><p>透過代碼或邀請連結加好友，向對方發出挑戰書。比賽爭奪德比獎盃，輸了還有免費復仇戰。</p></div></li>
+        <li><div class="pair"><img src="../img/home/p12.webp" alt="" width="63" height="88" loading="lazy"><img src="../img/home/p12.webp" alt="" width="63" height="88" loading="lazy"></div><div><h3>每日挑戰</h3><p>所有人拿到同一名球員，培養一段短生涯，比拼當天最高分和一週累計排名。</p></div></li>
+      </ul>
     </div>
   </section>
 
-  <section id="month" aria-labelledby="month-h">
-    <div class="wrap prose">
-      <h2 id="month-h">逐月征戰，在比賽中成長</h2>
-      <p>一個賽季從8月到次年5月，共十個月、38場比賽。出場、進球、助攻、零封、MOM和評分都會轉化為當月成長，具體提升一目瞭然。你可以逐月推進，也可以讓月份自動流轉；開啟「一路直達」後，會自動進行到退役。</p>
-      <p class="tick"><span class="m">一個月的成長</span><span class="v">盤帶 57 → 58 <span class="up">+1</span></span></p>
-      <p style="margin-top:20px">表現出色的月份，可以收穫月度最佳球員、月度最佳十一人，守門員還可爭取月度最佳撲救。獎項只看表現，沒有隱藏抽籤。賽季末，還能向最佳射手、賽季最佳陣容、年度最佳球員，乃至世界年度最佳球員發起衝擊。</p>
-    </div>
+  <section class="hall" id="awards" aria-labelledby="awards-h">
+    <div class="over"><div class="wrap"><div class="txt"><h2 id="awards-h">賽季結束後頒發獎項</h2><p>最佳射手、年度最佳球員和賽季最佳陣容會在這時揭曉，在它們之上，還有世界年度最佳球員。</p><p>退役時，會顯示你的生涯總數據在所有生涯中位列前百分之幾，頂尖記錄會留在名人堂。</p></div></div></div>
+    <div class="box"><img class="bg" src="../img/home/hall.webp" alt="" width="1200" height="675" loading="lazy"><img class="king" src="../img/home/life6.webp" alt="" width="132" height="304" loading="lazy"></div>
+    <div class="wrap"><ul class="prizes"><li><img src="../img/home/t_leagueTitle.webp" alt="" width="96" height="96" loading="lazy">聯賽冠軍</li><li><img src="../img/home/t_cupTitle.webp" alt="" width="96" height="96" loading="lazy">盃賽冠軍</li><li><img src="../img/home/t_nationalTitle.webp" alt="" width="96" height="96" loading="lazy">國際大賽冠軍</li><li><img src="../img/home/t_topScorer.webp" alt="" width="96" height="96" loading="lazy">最佳射手</li><li><img src="../img/home/t_goldenGlove.webp" alt="" width="96" height="96" loading="lazy">金手套</li><li><img src="../img/home/t_youngPlayer.webp" alt="" width="96" height="96" loading="lazy">賽季最佳新秀</li><li><img src="../img/home/t_teamOfSeason.webp" alt="" width="96" height="96" loading="lazy">賽季最佳陣容</li><li><img src="../img/home/t_prize_world.webp" alt="" width="96" height="96" loading="lazy">世界年度最佳球員</li></ul></div>
   </section>
 
-  <section id="screens" aria-labelledby="screens-h">
+  <section class="faq" id="faq" aria-labelledby="faq-h">
     <div class="wrap">
-      <h2 id="screens-h">遊戲畫面</h2>
-      <div class="shots" tabindex="0" aria-label="六張遊戲截圖，可左右滑動檢視">
-        <figure><img src="../img/shots/zh-hant/01world.webp" srcset="../img/shots/zh-hant/01world-300.webp 300w, ../img/shots/zh-hant/01world.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="世界足球先生領獎臺: 從潛力新星起步 成為世界最佳球員" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/zh-hant/02retired.webp" srcset="../img/shots/zh-hant/02retired-300.webp 300w, ../img/shots/zh-hant/02retired.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="退役記錄: 親手成就的職業生涯 一張卡盡覽足球人生" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/zh-hant/03league.webp" srcset="../img/shots/zh-hant/03league-300.webp 300w, ../img/shots/zh-hant/03league.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="今日聯賽 · 示例數據: 用親手培養的球員組隊 每天開啟俱樂部對戰" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/zh-hant/04friendly.webp" srcset="../img/shots/zh-hant/04friendly-300.webp 300w, ../img/shots/zh-hant/04friendly.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="友誼賽 · 示例數據: 親手培養的球員上場 與好友俱樂部一決高下" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/zh-hant/05hall.webp" srcset="../img/shots/zh-hant/05hall-300.webp 300w, ../img/shots/zh-hant/05hall.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="名人堂 · 示例數據: 帶著你的專屬球員 挑戰名人堂" width="600" height="1304" loading="lazy"></figure>
-        <figure><img src="../img/shots/zh-hant/06cards.webp" srcset="../img/shots/zh-hant/06cards-300.webp 300w, ../img/shots/zh-hant/06cards.webp 600w" sizes="(max-width: 420px) 62vw, 240px" alt="成長卡選擇: 一次選擇改變成長之路 你的專屬成長卡" width="600" height="1304" loading="lazy"></figure>
-      </div>
-    </div>
-  </section>
-
-  <section id="different" aria-labelledby="different-h">
-    <div class="wrap">
-      <h2 id="different-h">這款足球遊戲有什麼不同</h2>
-      <div class="diff">
-        <div><h3>不當主教練，只做一名球員</h3><p>球員生涯中沒有陣容介面、戰術板或轉會預算。上場時間由主教練決定；換了主教練，青睞的球員類型也會改變。想經營自己的俱樂部，可以在每週聯賽中另展身手。</p></div>
-        <div><h3>機率，全部公開</h3><p>賽季中遇到事件時，每個選項的三種結果都會提前顯示機率條和百分比。你還可以檢視屬性、主教練信任、狀態與成長卡分別如何影響這些數字。</p></div>
-        <div><h3>不同聯賽，不同生涯</h3><p>從英格蘭、西班牙、德國、義大利、法國，到韓國、日本、南美。各聯賽的首秀年齡、薪資和外援名額各不相同。所有聯賽、俱樂部、球員和主教練名稱均為虛構。</p></div>
-        <div><h3>退役了，紀錄還在</h3><p>生涯總數據會被保留下來，還有實力、效率、積累、獎項、冠軍、舞臺六個維度的評價，讓你看見自己在所有生涯中位於前百分之幾。如果參與排行榜，完成的生涯會進入周榜，頂尖記錄會留在名人堂。</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq" aria-labelledby="faq-h">
-    <div class="wrap prose">
       <h2 id="faq-h">常見問題</h2>
-      <dl class="qa">
-        <dt>遊戲免費嗎？</dt>
-        <dd>可以免費下載並玩到退役。成長卡和重抽也免費。去廣告、位置包、青訓起步包、重建模式、支援包、金幣和重擲券均可自願購買。初始屬性無論透過免費、廣告還是重擲券抽取，機率都一樣。</dd>
-        <dt>沒有網路也能玩嗎？</dt>
-        <dd>生涯程序和存檔都在裝置上完成，可以離線遊玩。排行榜、每週聯賽、友誼賽、每日挑戰、一路直達、購買、金幣使用和裝置轉移需要聯網。</dd>
-        <dt>能在電腦或網頁上玩嗎？</dt>
-        <dd>在iPhone、iPad和Android應用中，可以一直玩到退役。在電腦或手機瀏覽器中，開啟<a href="web/">網頁試玩版</a>，無需安裝，就能免費體驗與應用相同的遊戲，玩完前五個賽季。</dd>
-        <dt>可以選擇哪些位置？</dt>
-        <dd>守門員、後衛、中場、邊鋒和前鋒。守門員與前鋒免費開放，其餘三個位置透過位置包解鎖。每個位置都有七種踢法，共35種，全部免費。</dd>
-        <dt>能同時進行幾段生涯？</dt>
-        <dd>三個生涯存檔位，讓你同時培養三名球員。國籍決定你的國家隊，起始俱樂部則可從本國和海外的候選球隊中選擇。</dd>
-        <dt>有真實的球員或俱樂部嗎？</dt>
-        <dd>沒有。遊戲中的聯賽、俱樂部、球員和主教練均為虛構。</dd>
-        <dt>我的名字會在排行榜公開嗎？</dt>
-        <dd>完成的生涯會進入排行榜，但你隨時可以關閉。你自己取的名字會原樣公開顯示在排行榜和每週聯賽中。</dd>
-<dt>《綠茵人生》是什麼遊戲？</dt><dd>《綠茵人生》是一款足球員養成模擬遊戲。從17歲的青訓球員開始，透過成長卡、比賽、轉會與續約，培養球員直到退役。</dd><dt>台灣、香港可以下載嗎？</dt><dd>可以。台灣、香港玩家都可以在 App Store 和 Google Play 免費下載，遊戲內含可選購的商品。</dd><dt>可以離線玩嗎？</dt><dd>可以離線推進球員生涯，包括賽季、成長卡與轉會。排行榜、購買、錢包及更換裝置需要網路連線。</dd>
-      </dl>
+      <dl><div><dt>這是一款什麼樣的遊戲？</dt><dd>綠茵人生是YT Lab打造的一款手機足球生涯模擬遊戲。從17歲的青訓少年起步，在一線隊替補席上爭取機會，轉會、入選國家隊，連何時退役也由你決定。每兩個賽季選擇的成長卡，都可能改變你的道路。退役後，親手培養的球員還會組成你的俱樂部陣容，征戰每週聯賽。</dd></div><div><dt>遊戲免費嗎？</dt><dd>可以免費下載並玩到退役。成長卡和重抽也免費。去廣告、位置包、青訓起步包、重建模式、支援包、金幣和重擲券均可自願購買。初始屬性無論透過免費、廣告還是重擲券抽取，機率都一樣。</dd></div><div><dt>沒有網路也能玩嗎？</dt><dd>生涯程序和存檔都在裝置上完成，可以離線遊玩。排行榜、每週聯賽、友誼賽、每日挑戰、一路直達、購買、金幣使用和裝置轉移需要聯網。</dd></div><div><dt>能在電腦或網頁上玩嗎？</dt><dd>在iPhone、iPad和Android應用中，可以一直玩到退役。在電腦或手機瀏覽器中，開啟<a href="web/">網頁試玩版</a>，無需安裝，就能免費體驗與應用相同的遊戲，玩完前五個賽季。</dd></div><div><dt>可以選擇哪些位置？</dt><dd>守門員、後衛、中場、邊鋒和前鋒。守門員與前鋒免費開放，其餘三個位置透過位置包解鎖。每個位置都有七種踢法，共35種，全部免費。</dd></div><div><dt>能同時進行幾段生涯？</dt><dd>三個生涯存檔位，讓你同時培養三名球員。國籍決定你的國家隊，起始俱樂部則可從本國和海外的候選球隊中選擇。</dd></div><div><dt>有真實的球員或俱樂部嗎？</dt><dd>沒有。遊戲中的聯賽、俱樂部、球員和主教練均為虛構。</dd></div><div><dt>我的名字會在排行榜公開嗎？</dt><dd>完成的生涯會進入排行榜，但你隨時可以關閉。你自己取的名字會原樣公開顯示在排行榜和每週聯賽中。</dd></div><div><dt>《綠茵人生》是什麼遊戲？</dt><dd>《綠茵人生》是一款足球員養成模擬遊戲。從17歲的青訓球員開始，透過成長卡、比賽、轉會與續約，培養球員直到退役。</dd></div><div><dt>台灣、香港可以下載嗎？</dt><dd>可以。台灣、香港玩家都可以在 App Store 和 Google Play 免費下載，遊戲內含可選購的商品。</dd></div><div><dt>可以離線玩嗎？</dt><dd>可以離線推進球員生涯，包括賽季、成長卡與轉會。排行榜、購買、錢包及更換裝置需要網路連線。</dd></div></dl>
     </div>
   </section>
 
+  <section class="end" aria-labelledby="end-h">
+    <div class="wrap"><div class="t"><h2 id="end-h">建立你的第一名球員</h2><div class="get"><a href="https://apps.apple.com/tw/app/id6807107830" data-store="ios"><img src="../img/badges/appstore-zh-hant.svg" alt="在App Store下載" width="142" height="52"></a><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=zh-TW&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-zh-hant" data-store="android"><img src="../img/badges/gp-zh-hant.png" alt="在Google Play獲取" width="134" height="52"></a><a class="discord" href="https://discord.gg/xaZrNwmdMQ" rel="noopener"><img src="../img/discord.svg" alt="" width="22" height="22">加入Discord</a></div><p class="webplay">無需安裝，<a href="../play/">在瀏覽器裡先玩五個賽季</a></p></div><img class="kid" src="../img/home/life1.webp" alt="" width="156" height="300" loading="lazy"></div>
+  </section>
 </main>
 
-<nav class="wrap topics-nav"><h2>瞭解更多</h2><ul><li><a href="guide/">攻略</a></li><li><a href="goalkeeper/">守門員生涯</a></li><li><a href="awards/">世界年度最佳球員獲獎條件</a></li><li><a href="positions/">位置比較</a></li><li><a href="offline/">離線遊玩</a></li><li><a href="web/">網頁版</a></li></ul></nav>
+<nav class="topics-nav"><h2>瞭解更多</h2><ul><li><a href="guide/">攻略</a></li><li><a href="goalkeeper/">守門員生涯</a></li><li><a href="awards/">世界年度最佳球員獲獎條件</a></li><li><a href="positions/">位置比較</a></li><li><a href="offline/">離線遊玩</a></li><li><a href="web/">網頁版</a></li></ul></nav>
 <footer>
   <div class="wrap">
-    <p>綠茵人生由<a href="/">YT Lab</a>開發並運營。</p>
+    <p>綠茵人生由<a href="/">YT Lab</a>開發並運營。 免費下載，含App 內購買。支援iPhone、iPad（iOS 15及以上）和Android 7.0及以上裝置。</p>
     <p><a href="/football-career-privacy/en/">隱私政策</a>，聯絡郵箱 <a href="mailto:contact@ytlab.site">contact@ytlab.site</a>，<a href="https://discord.gg/xaZrNwmdMQ" rel="noopener">Discord</a>，<a href="https://www.instagram.com/soccer.career.kr/" rel="noopener">Instagram</a> · <a href="/press/football-career/" lang="en">Press kit</a></p>
-    <p class="credit">成長卡圖示採用game-icons.net上的Lorc、Delapouite、Skoll、Zeromancer、Carl Olsen、PriorBlue、Caro Asercion、DarkZaitzev、Sbed和HeavenlyDog的作品（CC BY 3.0）。</p>
+    <p>成長卡圖示採用game-icons.net上的Lorc、Delapouite、Skoll、Zeromancer、Carl Olsen、PriorBlue、Caro Asercion、DarkZaitzev、Sbed和HeavenlyDog的作品（CC BY 3.0）。</p>
   </div>
-  <nav class="wrap languages" aria-label="語言"><a href="/soccer-career/ko/" lang="ko" dir="auto" data-lang="ko">한국어</a>
+  <nav class="wrap languages" id="languages" aria-label="語言"><a href="/soccer-career/ko/" lang="ko" dir="auto" data-lang="ko">한국어</a>
 <a href="/soccer-career/en/" lang="en" dir="auto" data-lang="en">English</a>
 <a href="/soccer-career/ja/" lang="ja" dir="auto" data-lang="ja">日本語</a>
 <a href="/soccer-career/zh/" lang="zh-Hans" dir="auto" data-lang="zh">简体中文</a>
@@ -436,31 +392,146 @@
 <div class="dock dock-android"><a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career&amp;hl=zh-TW&amp;referrer=utm_source%3Dytlab.site%26utm_medium%3Dweb%26utm_campaign%3Dsoccer-career-zh-hant"><img src="../img/badges/gp-zh-hant.png" alt="在Google Play獲取" width="134" height="52"></a></div>
 <script>
   // Phones get one bottom button for their own store. No redirect: the page
-  // stays what a search engine indexed.
+  // stays what a search engine indexed. The main page shows it once its own
+  // badges have scrolled away.
   (function () {
     var ua = navigator.userAgent || '';
     var c = document.documentElement.classList;
     if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document)) c.add('is-ios');
     else if (/Android/i.test(ua)) c.add('is-android');
+    var row = document.getElementById('get');
+    if (row && window.IntersectionObserver) new IntersectionObserver(function (e) {
+      c.toggle('past', !e[0].isIntersecting && e[0].boundingClientRect.top < 0);
+    }).observe(row);
+    else c.add('past');
   })();
 </script>
-<script id="demo-strings" type="application/json">{
-  "player": "{age}歲 {position} OVR \u003cb>{ovr}\u003c/b>",
-  "confirm": "選擇這張卡",
-  "next": "抽取下一輪卡牌",
-  "continue": "前往應用繼續",
-  "held_seasons": "已持有。接下來{0}個賽季生效。",
-  "held_condition": "已持有。達成條件即可獲得獎勵。",
-  "reroll_aria": "重抽{name}",
-  "rerolled_aria": "{name}，已重抽",
-  "grades": {
-    "common": "普通",
-    "rare": "稀有",
-    "epic": "史詩",
-    "unique": "傳說",
-    "legend": "Legend"
-  }
+<script id="home-data" type="application/json">{
+  "kick": {
+    "choices": [
+      {
+        "label": "自己射門",
+        "outcomes": [
+          {
+            "w": 4.6,
+            "trust": 8,
+            "goals": 1,
+            "assists": 0,
+            "scene": "goal",
+            "title": "直接任意球越過人牆，扳平",
+            "text": "客隊看臺炸開了。這段影片播了一整週。"
+          },
+          {
+            "w": 1.8,
+            "trust": 1,
+            "goals": 0,
+            "assists": 0,
+            "scene": "ready",
+            "title": "被門將撲出",
+            "text": "角球。他們說值得一試。"
+          },
+          {
+            "w": 3.6,
+            "trust": -7,
+            "goals": 0,
+            "assists": 0,
+            "scene": "miss",
+            "title": "打在人牆上，直接被反擊",
+            "text": "兩球落後。替補席安靜了下來。"
+          }
+        ]
+      },
+      {
+        "label": "起球找隊友",
+        "outcomes": [
+          {
+            "w": 3.0,
+            "trust": 7,
+            "goals": 0,
+            "assists": 1,
+            "scene": "goal",
+            "title": "傳中精準找到隊友",
+            "text": "扳平。記的是助攻，但所有人都在說那記傳球。"
+          },
+          {
+            "w": 5.4,
+            "trust": 2,
+            "goals": 0,
+            "assists": 0,
+            "scene": "ready",
+            "title": "混戰中丟了",
+            "text": "沒搶過。至少勢頭回來了。"
+          },
+          {
+            "w": 1.6,
+            "trust": -5,
+            "goals": 0,
+            "assists": 0,
+            "scene": "miss",
+            "title": "被第一個防守球員攔下",
+            "text": "最壞的結果。機會就這麼沒了。"
+          }
+        ]
+      }
+    ],
+    "my": "你的選擇",
+    "again": "再試一次",
+    "go": "用自己的球員來踢",
+    "trust": "信任",
+    "goals": "進球",
+    "assists": "助攻"
+  },
+  "cards": {
+    "L08": {
+      "name": "天才覺醒",
+      "summary": "所有能力上限 +5, 3項核心 +5",
+      "ovr": [
+        96,
+        99
+      ],
+      "lines": [
+        [
+          "射術",
+          94,
+          99
+        ],
+        [
+          "速度",
+          94,
+          99
+        ],
+        [
+          "冷靜",
+          94,
+          99
+        ]
+      ],
+      "held": ""
+    },
+    "L06": {
+      "name": "活著的傳奇",
+      "summary": "每個評分7.5的賽季: 3項核心 +3, 上限 +3 (不限次數)",
+      "ovr": [
+        96,
+        96
+      ],
+      "lines": [],
+      "held": "已持有。達成條件即可獲得獎勵。"
+    },
+    "L07": {
+      "name": "時光停駐",
+      "summary": "4賽季不衰老, 最後出場年齡 +3",
+      "ovr": [
+        96,
+        96
+      ],
+      "lines": [],
+      "held": "已持有。接下來4個賽季生效。"
+    }
+  },
+  "take": "選擇{name}",
+  "retry": "換張卡試試"
 }</script>
-<script src="../card-demo.js?v=4" defer></script>
+<script src="../home.js?v=1" defer></script>
 </body>
 </html>
