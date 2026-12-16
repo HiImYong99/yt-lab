@@ -40,6 +40,11 @@
       "basketball-career": "skip: Nonstop ranking cap; the sibling has no Nonstop mode",
       "baseball-career": "skip: Nonstop ranking cap; the sibling has no Nonstop mode",
       "sack-race": "skip: Nonstop ranking cap; the sibling has no Nonstop mode"
+    },
+    "2026-12-16-next-update-preview": {
+      "basketball-career": "skip: football-only update preview: 쾌속 mode and the title overhaul are football features",
+      "baseball-career": "skip: football-only update preview: 쾌속 mode and the title overhaul are football features",
+      "sack-race": "skip: football-only update preview: 쾌속 mode and the title overhaul are football features"
     }
   }
 }
