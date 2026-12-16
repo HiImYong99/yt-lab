@@ -1437,7 +1437,7 @@
     });
     var saved;
     try { saved = localStorage.getItem("yt_lang"); } catch (e) {}
-    setLang(saved || (navigator.language && navigator.language.startsWith("en") ? "en" : "ko"));
+    setLang(saved || (navigator.language && navigator.language.startsWith("ko") ? "ko" : "en"));
 
     // App detail modal
     var APPS = {

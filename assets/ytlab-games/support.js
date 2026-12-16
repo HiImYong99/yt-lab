@@ -21,8 +21,8 @@ supportForm.addEventListener("submit", async event => {
 
   const message = messageField.value.trim();
   if (message.length < 3) {
-    const korean = document.documentElement.lang === "ko";
-    messageField.setCustomValidity(korean ? "문의 내용을 세 글자 이상 입력해 주세요." : "Enter at least three characters.");
+    const short = { ko: "문의 내용을 세 글자 이상 입력해 주세요.", ja: "お問い合わせ内容を3文字以上ご入力ください。" };
+    messageField.setCustomValidity(short[document.documentElement.lang] ?? "Enter at least three characters.");
     messageField.reportValidity();
     return;
   }

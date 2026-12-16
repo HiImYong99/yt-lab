@@ -56,7 +56,7 @@ try {
 } catch {
   // The browser may block storage.
 }
-const defaultLanguage = navigator.language.startsWith("en") ? "en" : "ko";
+const defaultLanguage = navigator.language.startsWith("ko") ? "ko" : "en";
 setLanguage(savedLanguage === "en" || savedLanguage === "ko" ? savedLanguage : defaultLanguage);
 
 languageSwitch.hidden = false;

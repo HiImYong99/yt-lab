@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ゲームのお問い合わせ | YT Lab</title>
+  <meta name="description" content="YT Labのゲームへのお問い合わせ。内容と返信先のメールアドレスをご入力ください。">
+  <meta name="theme-color" content="#fbfcfe">
+  <link rel="canonical" href="https://ytlab.site/support/ja/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="YT Lab">
+  <meta property="og:title" content="ゲームのお問い合わせ | YT Lab">
+  <meta property="og:description" content="ゲームに関するお問い合わせを受け付けています。メールで返信します。">
+  <meta property="og:url" content="https://ytlab.site/support/ja/">
+  <meta property="og:image" content="https://ytlab.site/og.png?v=20261211b">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="/assets/ytlab-games/site.css?v=88e870720d">
+  <link rel="stylesheet" href="/assets/ytlab-games/pages.css">
+  <script src="/assets/ytlab-games/support.js?v=ee96c62eba" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/"><img src="/icon-192.png" width="34" height="34" alt=""><span>YT Lab</span></a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="/#games">ゲーム</a>
+        <a href="/support/ja/" aria-current="page">お問い合わせ</a>
+              </nav>
+    </div>
+  </header>
+
+  <main class="shell content-page" id="main" tabindex="-1">
+    <div class="support-layout">
+      <div class="support-intro">
+        <a class="back-link" href="/">YT Lab ホーム</a>
+        <h1>ゲームのお問い合わせ</h1>
+        <p class="page-lead">
+          ゲームやスタジオについて、気になることをお送りください。ご入力いただいたメールアドレスに返信します。
+        </p>
+      </div>
+
+      <form class="support-form" id="support-form" method="post" action="https://formsubmit.co/contact@ytlab.site" data-endpoint="https://formsubmit.co/ajax/contact@ytlab.site">
+        <div class="support-fields">
+          <div class="support-field">
+            <label for="inquiry-game">ゲーム</label>
+            <select id="inquiry-game" name="game" required>
+              <option value="" disabled>ゲームを選択してください</option>
+              <option value="football" selected>サッカー選手育成</option>
+              <option value="five-tool">野球選手育成（Five Tool）</option>
+              <option value="rimrise">バスケ選手育成（Rimrise）</option>
+              <option value="sack-race">サッカー監督（Sack Race）</option>
+              <option value="squeeze-play">野球監督（Squeeze Play）</option>
+              <option value="ban-pick">Ban Pick</option>
+              <option value="studio">スタジオ・その他</option>
+            </select>
+          </div>
+          <div class="support-field">
+            <label for="inquiry-type">お問い合わせの種類</label>
+            <select id="inquiry-type" name="type" required>
+              <option value="" disabled selected>種類を選択してください</option>
+              <option value="bug">不具合・エラー</option>
+              <option value="progress">進行状況・セーブ</option>
+              <option value="purchase">購入・お支払い</option>
+              <option value="feedback">ご意見・ご要望</option>
+              <option value="other">その他・業務提携</option>
+            </select>
+          </div>
+        </div>
+        <div class="support-field">
+          <label for="inquiry-email">返信先のメールアドレス</label>
+          <input type="email" id="inquiry-email" name="email" autocomplete="email" required maxlength="254">
+        </div>
+        <div class="support-field">
+          <label for="inquiry-message">お問い合わせ内容</label>
+          <textarea id="inquiry-message" name="message" rows="6" minlength="3" maxlength="3000" required aria-describedby="inquiry-hint"></textarea>
+          <p id="inquiry-hint" class="support-hint">
+            不具合の場合は、ゲームのバージョンと問題が起きた状況をお書きください。
+          </p>
+        </div>
+
+        <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_subject" value="YT Lab 문의 (日本語)">
+        <input type="hidden" name="_template" value="table">
+
+        <button class="button button-primary support-submit" type="submit">
+          <span data-send-label>送信する</span>
+          <span data-send-wait hidden>送信中…</span>
+        </button>
+        <p id="support-success" class="support-status success" role="status" hidden>
+          お問い合わせを受け付けました。ご入力いただいたメールアドレスに返信します。
+        </p>
+        <p id="support-error" class="support-status error" role="alert" hidden>
+          送信が完了したか確認できませんでした。入力内容は残っています。しばらくしてからもう一度お試しください。
+        </p>
+        <p class="support-hint">
+          メールアドレスとお問い合わせ内容は、FormSubmitを通じてYT Labに届き、お問い合わせへの対応に使用します。
+        </p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>© YT Lab</p>
+      <p>運営: YT Lab（와이티랩）· 韓国 忠清北道 清州市</p>
+      <p>contact@ytlab.site</p>
+    </div>
+  </footer>
+</body>
+</html>

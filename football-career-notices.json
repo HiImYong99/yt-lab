@@ -117,7 +117,67 @@
     "body": "안녕하세요.\n「축구선수 키우기」가 비슷한 장르의 다른 게임을 보고 만든 게임이 아니냐는 이야기가 있어 말씀드립니다.\n\n- 2026년 9월 1일에 출시했습니다. 플레이스토어 앱 정보의 '출시일'에서 확인하실 수 있습니다.\n- 시즌을 한 달씩 넘기며 성장하고, 두 시즌마다 성장 카드를 고르고, 은퇴한 선수들이 내 클럽이 되어 주간 리그에서 다른 구단주와 겨루는 방식으로 만들어 왔습니다.\n\n요즘 선수 육성 게임이 여럿 나오고 있습니다. 게임마다 재미가 다르니 편하게 즐겨 주세요. 앞으로도 업데이트로 보답하겠습니다.",
     "important": false,
     "category": "notice",
-    "summary": "「축구선수 키우기」는 2026년 9월 1일에 출시했습니다."
+    "summary": "「축구선수 키우기」는 2026년 9월 1일에 출시했습니다.",
+    "langs": [
+      "ko"
+    ],
+    "translations": {
+      "en": {
+        "title": "When this game came out",
+        "body": "Hello.\nSome players have asked whether this game was modelled on another game of the same kind, so here are the facts.\n\n- It was released on September 1, 2026. You can check the release date in the app info on Google Play.\n- We built it around growing month by month, picking a Growth Card every two seasons, and retired players forming your own club to face other owners in the Weekly League.\n\nThere are many player career games now, and each is fun in its own way, so please enjoy the ones you like. We will keep improving this one with updates.",
+        "summary": "This game was released on September 1, 2026."
+      },
+      "ja": {
+        "title": "このゲームのリリース時期について",
+        "body": "こんにちは。\n「似たジャンルの別のゲームを見て作ったのでは」というご質問があったため、お知らせします。\n\n- 2026年9月1日にリリースしました。Google Playのアプリ情報にある「リリース日」で確認できます。\n- 1か月ずつ成長し、2シーズンごとに成長カードを選び、引退した選手が自分のクラブの一員となって週間リーグで他のオーナーと競う、という形で作ってきました。\n\n最近は選手育成ゲームが増えています。面白さはゲームごとに違いますので、気軽に楽しんでください。これからもアップデートで改善していきます。",
+        "summary": "このゲームは2026年9月1日にリリースしました。"
+      },
+      "zh": {
+        "title": "关于本游戏的上线时间",
+        "body": "你好。\n有玩家问，本游戏是不是看了同类游戏后制作的，在此说明。\n\n- 本游戏于2026年9月1日上线，可在 Google Play 的应用信息中查看发布日期。\n- 我们一直围绕这些玩法制作：逐月成长，每两个赛季选择一张成长卡，退役球员组成你的俱乐部，在周联赛中与其他老板较量。\n\n现在球员养成游戏越来越多，每款都有自己的乐趣，请随意享受。我们会继续通过更新把游戏做得更好。",
+        "summary": "本游戏于2026年9月1日上线。"
+      },
+      "es": {
+        "title": "Cuándo salió este juego",
+        "body": "Hola.\nAlgunos jugadores nos han preguntado si este juego se hizo a partir de otro del mismo género, así que aquí van los datos.\n\n- Salió el 1 de septiembre de 2026. Puedes comprobar la fecha en la información de la app en Google Play.\n- Lo hemos creado en torno a crecer mes a mes, elegir una carta de crecimiento cada dos temporadas y formar tu club con jugadores retirados para competir con otros dueños en la liga semanal.\n\nAhora hay muchos juegos de carrera de jugador y cada uno divierte a su manera, así que disfruta de los que te gusten. Seguiremos mejorando este con actualizaciones.",
+        "summary": "Este juego salió el 1 de septiembre de 2026."
+      },
+      "pt": {
+        "title": "Quando este jogo foi lançado",
+        "body": "Olá.\nAlguns jogadores perguntaram se este jogo foi feito a partir de outro do mesmo gênero, então aqui estão os fatos.\n\n- Ele foi lançado em 1º de setembro de 2026. Você pode conferir a data nas informações do app no Google Play.\n- Criamos o jogo em torno de crescer mês a mês, escolher uma carta de crescimento a cada duas temporadas e formar seu clube com jogadores aposentados para enfrentar outros donos na liga semanal.\n\nHoje há muitos jogos de carreira de jogador, e cada um diverte do seu jeito, então aproveite os que você gostar. Vamos continuar melhorando este com atualizações.",
+        "summary": "Este jogo foi lançado em 1º de setembro de 2026."
+      },
+      "fr": {
+        "title": "Quand ce jeu est sorti",
+        "body": "Bonjour.\nDes joueurs nous ont demandé si ce jeu avait été fait à partir d’un autre jeu du même genre. Voici les faits.\n\n- Il est sorti le 1er septembre 2026. La date est visible dans les informations de l’app sur Google Play.\n- Nous l’avons construit autour d’une progression mois par mois, d’une carte de progression toutes les deux saisons et d’un club formé de tes joueurs retraités, qui affronte d’autres propriétaires dans la ligue hebdomadaire.\n\nIl existe aujourd’hui beaucoup de jeux de carrière, chacun avec son plaisir : profite de ceux qui te plaisent. Nous continuerons d’améliorer celui-ci avec des mises à jour.",
+        "summary": "Ce jeu est sorti le 1er septembre 2026."
+      },
+      "de": {
+        "title": "Seit wann es dieses Spiel gibt",
+        "body": "Hallo.\nEinige haben gefragt, ob dieses Spiel nach dem Vorbild eines anderen Spiels der gleichen Art entstanden ist. Hier sind die Fakten.\n\n- Es ist am 1. September 2026 erschienen. Das Datum steht in den App-Infos bei Google Play.\n- Wir haben es um diese Ideen gebaut: Monat für Monat wachsen, alle zwei Saisons eine Entwicklungskarte wählen und mit zurückgetretenen Spielern den eigenen Klub in der Wochenliga gegen andere Besitzer führen.\n\nInzwischen gibt es viele Spielerkarriere-Spiele, und jedes macht auf seine Art Spaß. Genieß die, die dir gefallen. Wir verbessern dieses hier weiter mit Updates.",
+        "summary": "Dieses Spiel ist am 1. September 2026 erschienen."
+      },
+      "it": {
+        "title": "Quando è uscito questo gioco",
+        "body": "Ciao.\nAlcuni giocatori ci hanno chiesto se questo gioco sia nato da un altro dello stesso genere, quindi ecco i fatti.\n\n- È uscito il 1º settembre 2026. Puoi controllare la data nelle informazioni dell’app su Google Play.\n- Lo abbiamo costruito sulla crescita mese per mese, su una carta crescita da scegliere ogni due stagioni e su un club formato dai tuoi giocatori ritirati, che sfida altri proprietari nella lega settimanale.\n\nOggi ci sono molti giochi di carriera e ognuno diverte a modo suo: goditi quelli che ti piacciono. Continueremo a migliorare questo con gli aggiornamenti.",
+        "summary": "Questo gioco è uscito il 1º settembre 2026."
+      },
+      "id": {
+        "title": "Kapan game ini dirilis",
+        "body": "Halo.\nAda pemain yang bertanya apakah game ini dibuat berdasarkan game lain yang sejenis, jadi berikut faktanya.\n\n- Game ini dirilis pada 1 September 2026. Tanggalnya bisa dilihat di info aplikasi di Google Play.\n- Kami membuatnya dengan inti bertumbuh bulan demi bulan, memilih kartu perkembangan setiap dua musim, dan membentuk klub dari pemain yang sudah pensiun untuk melawan pemilik lain di liga mingguan.\n\nSekarang ada banyak game karier pemain, dan masing-masing seru dengan caranya sendiri, jadi nikmati yang kamu suka. Kami akan terus memperbaiki game ini lewat pembaruan.",
+        "summary": "Game ini dirilis pada 1 September 2026."
+      },
+      "tr": {
+        "title": "Bu oyun ne zaman çıktı",
+        "body": "Merhaba.\nBazı oyuncular bu oyunun aynı türden başka bir oyundan yola çıkılarak yapılıp yapılmadığını sordu; bilgiler şöyle.\n\n- Oyun 1 Eylül 2026’da çıktı. Tarihi Google Play’deki uygulama bilgilerinden görebilirsin.\n- Oyunu ay ay gelişmek, iki sezonda bir gelişim kartı seçmek ve emekli oyunculardan kurduğun kulüple haftalık ligde diğer sahiplerle yarışmak üzerine kurduk.\n\nArtık birçok oyuncu kariyeri oyunu var ve her biri kendi tarzında keyifli; hoşuna gidenlerin tadını çıkar. Bu oyunu güncellemelerle geliştirmeye devam edeceğiz.",
+        "summary": "Bu oyun 1 Eylül 2026’da çıktı."
+      },
+      "ar": {
+        "title": "متى صدرت هذه اللعبة",
+        "body": "مرحبًا.\nسألنا بعض اللاعبين إن كانت هذه اللعبة مبنية على لعبة أخرى من النوع نفسه، وهذه هي الحقائق.\n\n- صدرت اللعبة في 1 سبتمبر 2026، ويمكنك التحقق من التاريخ في معلومات التطبيق على Google Play.\n- بنيناها على النمو شهرًا بعد شهر، واختيار بطاقة تطوير كل موسمين، وتكوين ناديك من اللاعبين المعتزلين لمنافسة المالكين الآخرين في الدوري الأسبوعي.\n\nهناك الآن ألعاب كثيرة عن مسيرة اللاعب، ولكل منها متعتها، فاستمتع بما يعجبك. وسنواصل تحسين هذه اللعبة عبر التحديثات.",
+        "summary": "صدرت هذه اللعبة في 1 سبتمبر 2026."
+      }
+    }
   },
   {
     "id": "2026-12-14-daily-rules",
@@ -143,7 +203,7 @@
       },
       "ja": {
         "title": "デイリーチャレンジが6シーズンに短縮、曜日ごとにルールが変わります",
-        "body": "1回が長くて最後まで進めない方が多く、何度も挑戦するほど順位で有利になっていました。そこで12月15日(火)0時(韓国時間)から、デイリーチャレンジを次のように変更します。\n- 1回の長さ: 8シーズン → 6シーズン\n- ランク挑戦: 1日5回 → 3回。広告で最大2回追加できるのはそのままです。\n- 今日のルール: 「今日のボーナス」の代わりに、曜日ごとのルールが適用されます。月 ベンチからスタート · 火 勝負どころは2回 · 水 毎年監督交代 · 木 毎季成長カード · 金 移籍市場クローズ · 土 大陸カップ開幕 · 日 猛トレーニング\n- 同点の場合: 得点＋アシスト(GK・DFは無失点試合)が多い方が上位、それも同じなら先に提出した方が上位です。\n- 順位報酬と週間報酬はそのままです。\n新しいデイリーチャレンジにはバージョン2.7.7以上が必要です。以前のバージョンではこの日から表示されなくなるため、ストアでアップデートしてください。",
+        "body": "1回が長くて最後まで進めない方が多く、何度も挑戦するほど順位で有利になっていました。そこで12月15日(火)0時(日本時間)から、デイリーチャレンジを次のように変更します。\n- 1回の長さ: 8シーズン → 6シーズン\n- ランク挑戦: 1日5回 → 3回。広告で最大2回追加できるのはそのままです。\n- 今日のルール: 「今日のボーナス」の代わりに、曜日ごとのルールが適用されます。月 ベンチからスタート · 火 勝負どころは2回 · 水 毎年監督交代 · 木 毎季成長カード · 金 移籍市場クローズ · 土 大陸カップ開幕 · 日 猛トレーニング\n- 同点の場合: 得点＋アシスト(GK・DFは無失点試合)が多い方が上位、それも同じなら先に提出した方が上位です。\n- 順位報酬と週間報酬はそのままです。\n新しいデイリーチャレンジにはバージョン2.7.7以上が必要です。以前のバージョンではこの日から表示されなくなるため、ストアでアップデートしてください。",
         "summary": "12月15日(火)0時から、デイリーチャレンジは1回6シーズンになり、曜日ごとに違う「今日のルール」が適用されます。バージョン2.7.7以上で参加できます。"
       },
       "zh": {
@@ -281,6 +341,72 @@
         "body": "Season 10 legacy ranking is final. 4,842 players took part.\n\n## Podium\n- #1 **김2노** (player 웨슬리 폰치스), 3,151 pts: 900 gold, 10 tickets\n- #2 **IM QUIT THISGAME** (player TOUCH THE SKY), 3,132 pts: 450 gold, 6 tickets, Top 10% card\n- #3 **연어** (player 훔멜츠), 3,116 pts: 270 gold, 5 tickets, Podium Regular badge\n\n## Rank rewards\n- #4–10: 200 gold, 5 tickets\n- Top 10% (#11–485): 80 gold, 2 tickets\n- Top 30% (#486–1453): 1 ticket\n\n> Rewards are waiting in your gift box.",
         "summary": "#2 IM QUIT THISGAME · #3 연어",
         "content": "Season 10 legacy ranking is final. 4,842 players took part.\n\n## Podium\n- #1 **김2노** (player 웨슬리 폰치스), 3,151 pts: 900 gold, 10 tickets\n- #2 **IM QUIT THISGAME** (player TOUCH THE SKY), 3,132 pts: 450 gold, 6 tickets, Top 10% card\n- #3 **연어** (player 훔멜츠), 3,116 pts: 270 gold, 5 tickets, Podium Regular badge\n\n## Rank rewards\n- #4–10: 200 gold, 5 tickets\n- Top 10% (#11–485): 80 gold, 2 tickets\n- Top 30% (#486–1453): 1 ticket\n\n> Rewards are waiting in your gift box."
+      },
+      "ja": {
+        "title": "シーズン10 レガシー1位は김2노",
+        "body": "シーズン10のレガシーランキングが確定しました。4,842人が参加しました。\n\n## 表彰台\n- 1位 **김2노**（選手 웨슬리 폰치스） 3,151点：ゴールド900、リロールチケット10枚\n- 2位 **IM QUIT THISGAME**（選手 TOUCH THE SKY） 3,132点：ゴールド450、リロールチケット6枚、エリートエディション\n- 3位 **연어**（選手 훔멜츠） 3,116点：ゴールド270、リロールチケット5枚、表彰台の常連\n\n## 順位報酬\n- 4〜10位：ゴールド200、リロールチケット5枚\n- 上位10%（11〜485位）：ゴールド80、リロールチケット2枚\n- 上位30%（486〜1,453位）：リロールチケット1枚\n\n> 報酬はギフトボックスで受け取れます。",
+        "summary": "2位 IM QUIT THISGAME · 3位 연어",
+        "content": "シーズン10のレガシーランキングが確定しました。4,842人が参加しました。\n\n## 表彰台\n- 1位 **김2노**（選手 웨슬리 폰치스） 3,151点：ゴールド900、リロールチケット10枚\n- 2位 **IM QUIT THISGAME**（選手 TOUCH THE SKY） 3,132点：ゴールド450、リロールチケット6枚、エリートエディション\n- 3位 **연어**（選手 훔멜츠） 3,116点：ゴールド270、リロールチケット5枚、表彰台の常連\n\n## 順位報酬\n- 4〜10位：ゴールド200、リロールチケット5枚\n- 上位10%（11〜485位）：ゴールド80、リロールチケット2枚\n- 上位30%（486〜1,453位）：リロールチケット1枚\n\n> 報酬はギフトボックスで受け取れます。"
+      },
+      "zh": {
+        "title": "第10赛季传奇分第1名：김2노",
+        "body": "第10赛季传奇分排名已确定，共有4,842人参加。\n\n## 领奖台\n- 第1名 **김2노**（球员 웨슬리 폰치스） 3,151分：金币900、重掷券10张\n- 第2名 **IM QUIT THISGAME**（球员 TOUCH THE SKY） 3,132分：金币450、重掷券6张、精英版\n- 第3名 **연어**（球员 훔멜츠） 3,116分：金币270、重掷券5张、领奖台常客\n\n## 排名奖励\n- 第4~10名：金币200、重掷券5张\n- 前10%（第11~485名）：金币80、重掷券2张\n- 前30%（第486~1,453名）：重掷券1张\n\n> 奖励可在礼物箱领取。",
+        "summary": "第2名 IM QUIT THISGAME · 第3名 연어",
+        "content": "第10赛季传奇分排名已确定，共有4,842人参加。\n\n## 领奖台\n- 第1名 **김2노**（球员 웨슬리 폰치스） 3,151分：金币900、重掷券10张\n- 第2名 **IM QUIT THISGAME**（球员 TOUCH THE SKY） 3,132分：金币450、重掷券6张、精英版\n- 第3名 **연어**（球员 훔멜츠） 3,116分：金币270、重掷券5张、领奖台常客\n\n## 排名奖励\n- 第4~10名：金币200、重掷券5张\n- 前10%（第11~485名）：金币80、重掷券2张\n- 前30%（第486~1,453名）：重掷券1张\n\n> 奖励可在礼物箱领取。"
+      },
+      "es": {
+        "title": "Temporada 10: 김2노, n.º 1 en legado",
+        "body": "La clasificación de legado de la temporada 10 ya es definitiva. Participaron 4.842 jugadores.\n\n## Podio\n- 1.º **김2노** (Jugador 웨슬리 폰치스) 3.151 pts: 900 de oro, 10 tiques\n- 2.º **IM QUIT THISGAME** (Jugador TOUCH THE SKY) 3.132 pts: 450 de oro, 6 tiques, Edición élite\n- 3.º **연어** (Jugador 훔멜츠) 3.116 pts: 270 de oro, 5 tiques, Habitual del podio\n\n## Recompensas por puesto\n- 4.º–10.º: 200 de oro, 5 tiques\n- Top 10% (11.º–485.º): 80 de oro, 2 tiques\n- Top 30% (486.º–1.453.º): 1 tique\n\n> Las recompensas te esperan en la caja de regalos.",
+        "summary": "2.º IM QUIT THISGAME · 3.º 연어",
+        "content": "La clasificación de legado de la temporada 10 ya es definitiva. Participaron 4.842 jugadores.\n\n## Podio\n- 1.º **김2노** (Jugador 웨슬리 폰치스) 3.151 pts: 900 de oro, 10 tiques\n- 2.º **IM QUIT THISGAME** (Jugador TOUCH THE SKY) 3.132 pts: 450 de oro, 6 tiques, Edición élite\n- 3.º **연어** (Jugador 훔멜츠) 3.116 pts: 270 de oro, 5 tiques, Habitual del podio\n\n## Recompensas por puesto\n- 4.º–10.º: 200 de oro, 5 tiques\n- Top 10% (11.º–485.º): 80 de oro, 2 tiques\n- Top 30% (486.º–1.453.º): 1 tique\n\n> Las recompensas te esperan en la caja de regalos."
+      },
+      "pt": {
+        "title": "Temporada 10: 김2노 é o 1º em legado",
+        "body": "O ranking de legado da temporada 10 foi definido. 4.842 jogadores participaram.\n\n## Pódio\n- 1º **김2노** (Jogador 웨슬리 폰치스) 3.151 pts: 900 de ouro, 10 bilhetes\n- 2º **IM QUIT THISGAME** (Jogador TOUCH THE SKY) 3.132 pts: 450 de ouro, 6 bilhetes, Edição elite\n- 3º **연어** (Jogador 훔멜츠) 3.116 pts: 270 de ouro, 5 bilhetes, Presença no pódio\n\n## Recompensas por posição\n- 4º–10º: 200 de ouro, 5 bilhetes\n- Top 10% (11º–485º): 80 de ouro, 2 bilhetes\n- Top 30% (486º–1.453º): 1 bilhete\n\n> As recompensas estão na caixa de presentes.",
+        "summary": "2º IM QUIT THISGAME · 3º 연어",
+        "content": "O ranking de legado da temporada 10 foi definido. 4.842 jogadores participaram.\n\n## Pódio\n- 1º **김2노** (Jogador 웨슬리 폰치스) 3.151 pts: 900 de ouro, 10 bilhetes\n- 2º **IM QUIT THISGAME** (Jogador TOUCH THE SKY) 3.132 pts: 450 de ouro, 6 bilhetes, Edição elite\n- 3º **연어** (Jogador 훔멜츠) 3.116 pts: 270 de ouro, 5 bilhetes, Presença no pódio\n\n## Recompensas por posição\n- 4º–10º: 200 de ouro, 5 bilhetes\n- Top 10% (11º–485º): 80 de ouro, 2 bilhetes\n- Top 30% (486º–1.453º): 1 bilhete\n\n> As recompensas estão na caixa de presentes."
+      },
+      "fr": {
+        "title": "Saison 10 : 김2노, n° 1 en héritage",
+        "body": "Le classement d’héritage de la saison 10 est définitif. 4 842 joueurs y ont participé.\n\n## Podium\n- 1. **김2노** (Joueur 웨슬리 폰치스) 3 151 pts : 900 d’or, 10 tickets\n- 2. **IM QUIT THISGAME** (Joueur TOUCH THE SKY) 3 132 pts : 450 d’or, 6 tickets, Édition élite\n- 3. **연어** (Joueur 훔멜츠) 3 116 pts : 270 d’or, 5 tickets, Habitué du podium\n\n## Récompenses de classement\n- 4e–10e : 200 d’or, 5 tickets\n- Top 10 % (11e–485e) : 80 d’or, 2 tickets\n- Top 30 % (486e–1 453e) : 1 ticket\n\n> Les récompenses t’attendent dans la boîte à cadeaux.",
+        "summary": "2. IM QUIT THISGAME · 3. 연어",
+        "content": "Le classement d’héritage de la saison 10 est définitif. 4 842 joueurs y ont participé.\n\n## Podium\n- 1. **김2노** (Joueur 웨슬리 폰치스) 3 151 pts : 900 d’or, 10 tickets\n- 2. **IM QUIT THISGAME** (Joueur TOUCH THE SKY) 3 132 pts : 450 d’or, 6 tickets, Édition élite\n- 3. **연어** (Joueur 훔멜츠) 3 116 pts : 270 d’or, 5 tickets, Habitué du podium\n\n## Récompenses de classement\n- 4e–10e : 200 d’or, 5 tickets\n- Top 10 % (11e–485e) : 80 d’or, 2 tickets\n- Top 30 % (486e–1 453e) : 1 ticket\n\n> Les récompenses t’attendent dans la boîte à cadeaux."
+      },
+      "de": {
+        "title": "Saison 10: 김2노 ist Nummer 1 im Vermächtnis",
+        "body": "Die Vermächtnis-Rangliste der Saison 10 steht fest. 4.842 Spieler haben teilgenommen.\n\n## Podium\n- 1. **김2노** (Spieler 웨슬리 폰치스) 3.151 Pkt.: 900 Gold, 10 Tickets\n- 2. **IM QUIT THISGAME** (Spieler TOUCH THE SKY) 3.132 Pkt.: 450 Gold, 6 Tickets, Elite-Edition\n- 3. **연어** (Spieler 훔멜츠) 3.116 Pkt.: 270 Gold, 5 Tickets, Podiumsstammgast\n\n## Platzierungsbelohnungen\n- Platz 4–10: 200 Gold, 5 Tickets\n- Top 10 % (Platz 11–485): 80 Gold, 2 Tickets\n- Top 30 % (Platz 486–1.453): 1 Ticket\n\n> Die Belohnungen liegen in deiner Geschenkbox.",
+        "summary": "2. IM QUIT THISGAME · 3. 연어",
+        "content": "Die Vermächtnis-Rangliste der Saison 10 steht fest. 4.842 Spieler haben teilgenommen.\n\n## Podium\n- 1. **김2노** (Spieler 웨슬리 폰치스) 3.151 Pkt.: 900 Gold, 10 Tickets\n- 2. **IM QUIT THISGAME** (Spieler TOUCH THE SKY) 3.132 Pkt.: 450 Gold, 6 Tickets, Elite-Edition\n- 3. **연어** (Spieler 훔멜츠) 3.116 Pkt.: 270 Gold, 5 Tickets, Podiumsstammgast\n\n## Platzierungsbelohnungen\n- Platz 4–10: 200 Gold, 5 Tickets\n- Top 10 % (Platz 11–485): 80 Gold, 2 Tickets\n- Top 30 % (Platz 486–1.453): 1 Ticket\n\n> Die Belohnungen liegen in deiner Geschenkbox."
+      },
+      "it": {
+        "title": "Stagione 10: 김2노 primo per eredità",
+        "body": "La classifica eredità della stagione 10 è definitiva. Hanno partecipato 4.842 giocatori.\n\n## Podio\n- 1° **김2노** (Giocatore 웨슬리 폰치스) 3.151 pt: 900 oro, 10 biglietti\n- 2° **IM QUIT THISGAME** (Giocatore TOUCH THE SKY) 3.132 pt: 450 oro, 6 biglietti, Edizione élite\n- 3° **연어** (Giocatore 훔멜츠) 3.116 pt: 270 oro, 5 biglietti, Abitué del podio\n\n## Premi per posizione\n- 4°–10°: 200 oro, 5 biglietti\n- Top 10% (11°–485°): 80 oro, 2 biglietti\n- Top 30% (486°–1.453°): 1 biglietto\n\n> Le ricompense ti aspettano nella scatola regali.",
+        "summary": "2° IM QUIT THISGAME · 3° 연어",
+        "content": "La classifica eredità della stagione 10 è definitiva. Hanno partecipato 4.842 giocatori.\n\n## Podio\n- 1° **김2노** (Giocatore 웨슬리 폰치스) 3.151 pt: 900 oro, 10 biglietti\n- 2° **IM QUIT THISGAME** (Giocatore TOUCH THE SKY) 3.132 pt: 450 oro, 6 biglietti, Edizione élite\n- 3° **연어** (Giocatore 훔멜츠) 3.116 pt: 270 oro, 5 biglietti, Abitué del podio\n\n## Premi per posizione\n- 4°–10°: 200 oro, 5 biglietti\n- Top 10% (11°–485°): 80 oro, 2 biglietti\n- Top 30% (486°–1.453°): 1 biglietto\n\n> Le ricompense ti aspettano nella scatola regali."
+      },
+      "id": {
+        "title": "Musim 10: 김2노 peringkat 1 legasi",
+        "body": "Peringkat legasi musim 10 sudah final. 4.842 pemain ikut serta.\n\n## Podium\n- #1 **김2노** (Pemain 웨슬리 폰치스) 3.151 poin: 900 emas, 10 tiket\n- #2 **IM QUIT THISGAME** (Pemain TOUCH THE SKY) 3.132 poin: 450 emas, 6 tiket, Edisi Elite\n- #3 **연어** (Pemain 훔멜츠) 3.116 poin: 270 emas, 5 tiket, Langganan Podium\n\n## Hadiah peringkat\n- Peringkat 4–10: 200 emas, 5 tiket\n- 10% teratas (peringkat 11–485): 80 emas, 2 tiket\n- 30% teratas (peringkat 486–1.453): 1 tiket\n\n> Hadiah menunggu di kotak hadiah.",
+        "summary": "#2 IM QUIT THISGAME · #3 연어",
+        "content": "Peringkat legasi musim 10 sudah final. 4.842 pemain ikut serta.\n\n## Podium\n- #1 **김2노** (Pemain 웨슬리 폰치스) 3.151 poin: 900 emas, 10 tiket\n- #2 **IM QUIT THISGAME** (Pemain TOUCH THE SKY) 3.132 poin: 450 emas, 6 tiket, Edisi Elite\n- #3 **연어** (Pemain 훔멜츠) 3.116 poin: 270 emas, 5 tiket, Langganan Podium\n\n## Hadiah peringkat\n- Peringkat 4–10: 200 emas, 5 tiket\n- 10% teratas (peringkat 11–485): 80 emas, 2 tiket\n- 30% teratas (peringkat 486–1.453): 1 tiket\n\n> Hadiah menunggu di kotak hadiah."
+      },
+      "tr": {
+        "title": "Sezon 10: miras birincisi 김2노",
+        "body": "10. sezonun miras sıralaması kesinleşti. 4.842 oyuncu katıldı.\n\n## Podyum\n- 1. **김2노** (Oyuncu 웨슬리 폰치스) 3.151 puan: 900 altın, 10 bilet\n- 2. **IM QUIT THISGAME** (Oyuncu TOUCH THE SKY) 3.132 puan: 450 altın, 6 bilet, Elit Sürüm\n- 3. **연어** (Oyuncu 훔멜츠) 3.116 puan: 270 altın, 5 bilet, Podyum Müdavimi\n\n## Sıralama ödülleri\n- 4.–10.: 200 altın, 5 bilet\n- İlk %10 (11.–485.): 80 altın, 2 bilet\n- İlk %30 (486.–1.453.): 1 bilet\n\n> Ödüller hediye kutunda seni bekliyor.",
+        "summary": "2. IM QUIT THISGAME · 3. 연어",
+        "content": "10. sezonun miras sıralaması kesinleşti. 4.842 oyuncu katıldı.\n\n## Podyum\n- 1. **김2노** (Oyuncu 웨슬리 폰치스) 3.151 puan: 900 altın, 10 bilet\n- 2. **IM QUIT THISGAME** (Oyuncu TOUCH THE SKY) 3.132 puan: 450 altın, 6 bilet, Elit Sürüm\n- 3. **연어** (Oyuncu 훔멜츠) 3.116 puan: 270 altın, 5 bilet, Podyum Müdavimi\n\n## Sıralama ödülleri\n- 4.–10.: 200 altın, 5 bilet\n- İlk %10 (11.–485.): 80 altın, 2 bilet\n- İlk %30 (486.–1.453.): 1 bilet\n\n> Ödüller hediye kutunda seni bekliyor."
+      },
+      "ar": {
+        "title": "الموسم 10: 김2노 الأول في الإرث",
+        "body": "حُسم ترتيب الإرث للموسم 10. شارك 4,842 لاعبًا.\n\n## منصة التتويج\n- 1. **김2노** (اللاعب 웨슬리 폰치스) 3,151 نقطة: 900 ذهب، 10 تذاكر\n- 2. **IM QUIT THISGAME** (اللاعب TOUCH THE SKY) 3,132 نقطة: 450 ذهب، 6 تذاكر، إصدار النخبة\n- 3. **연어** (اللاعب 훔멜츠) 3,116 نقطة: 270 ذهب، 5 تذاكر، دائم التتويج\n\n## مكافآت الترتيب\n- المراكز 4–10: 200 ذهب، 5 تذاكر\n- أفضل 10% (المراكز 11–485): 80 ذهب، 2 تذاكر\n- أفضل 30% (المراكز 486–1,453): تذكرة واحدة\n\n> المكافآت بانتظارك في صندوق الهدايا.",
+        "summary": "2. IM QUIT THISGAME · 3. 연어",
+        "content": "حُسم ترتيب الإرث للموسم 10. شارك 4,842 لاعبًا.\n\n## منصة التتويج\n- 1. **김2노** (اللاعب 웨슬리 폰치스) 3,151 نقطة: 900 ذهب، 10 تذاكر\n- 2. **IM QUIT THISGAME** (اللاعب TOUCH THE SKY) 3,132 نقطة: 450 ذهب، 6 تذاكر، إصدار النخبة\n- 3. **연어** (اللاعب 훔멜츠) 3,116 نقطة: 270 ذهب، 5 تذاكر، دائم التتويج\n\n## مكافآت الترتيب\n- المراكز 4–10: 200 ذهب، 5 تذاكر\n- أفضل 10% (المراكز 11–485): 80 ذهب، 2 تذاكر\n- أفضل 30% (المراكز 486–1,453): تذكرة واحدة\n\n> المكافآت بانتظارك في صندوق الهدايا."
+      },
+      "zh_Hant": {
+        "title": "第10賽季傳奇分第1名：김2노",
+        "body": "第10賽季傳奇分排名已確定，共有4,842人參加。\n\n## 領獎臺\n- 第1名 **김2노**（球員 웨슬리 폰치스） 3,151分：金幣900、重擲券10張\n- 第2名 **IM QUIT THISGAME**（球員 TOUCH THE SKY） 3,132分：金幣450、重擲券6張、精英版\n- 第3名 **연어**（球員 훔멜츠） 3,116分：金幣270、重擲券5張、領獎臺常客\n\n## 排名獎勵\n- 第4~10名：金幣200、重擲券5張\n- 前10%（第11~485名）：金幣80、重擲券2張\n- 前30%（第486~1,453名）：重擲券1張\n\n> 獎勵可在禮物箱領取。",
+        "summary": "第2名 IM QUIT THISGAME · 第3名 연어",
+        "content": "第10賽季傳奇分排名已確定，共有4,842人參加。\n\n## 領獎臺\n- 第1名 **김2노**（球員 웨슬리 폰치스） 3,151分：金幣900、重擲券10張\n- 第2名 **IM QUIT THISGAME**（球員 TOUCH THE SKY） 3,132分：金幣450、重擲券6張、精英版\n- 第3名 **연어**（球員 훔멜츠） 3,116分：金幣270、重擲券5張、領獎臺常客\n\n## 排名獎勵\n- 第4~10名：金幣200、重擲券5張\n- 前10%（第11~485名）：金幣80、重擲券2張\n- 前30%（第486~1,453名）：重擲券1張\n\n> 獎勵可在禮物箱領取。"
       }
     }
   },
@@ -309,7 +435,7 @@
       },
       "ja": {
         "title": "クリスマスイベント開始 — 初回ログインプレゼント",
-        "body": "- クリスマスイベントが始まりました。期間：12月14日（月）〜12月27日（日）、韓国時間\n- イベント期間中に初めてログインすると、500ゴールドとリロール20枚をプレゼントボックスにお届けします。\n- 14日間、ログインした日ごとにその日のログインプレゼントを受け取れます。12月25日（金）は雪の結晶ウイングとクリスマスカード。当日を逃しても、イベント期間中にログインすれば受け取れます。\n- イベントショップと引退報酬はイベント画面で確認できます。イベント画面はバージョン2.7.6以上で正しく表示されます。\n- 12月28日からは新年イベントが続きます。",
+        "body": "- クリスマスイベントが始まりました。期間：12月14日（月）〜12月27日（日）、日本時間\n- イベント期間中に初めてログインすると、500ゴールドとリロール20枚をプレゼントボックスにお届けします。\n- 14日間、ログインした日ごとにその日のログインプレゼントを受け取れます。12月25日（金）は雪の結晶ウイングとクリスマスカード。当日を逃しても、イベント期間中にログインすれば受け取れます。\n- イベントショップと引退報酬はイベント画面で確認できます。イベント画面はバージョン2.7.6以上で正しく表示されます。\n- 12月28日からは新年イベントが続きます。",
         "summary": "12月27日までクリスマスイベント開催。初回ログインで500ゴールドとリロール20枚、12月25日には雪の結晶ウイングとクリスマスカードをプレゼント。"
       },
       "zh": {
@@ -475,6 +601,72 @@
         "body": "This week's Gold Cup goes to **금융FC**, who beat 점민 2–0 in the final: their first Gold Cup.\n\n## Gold Cup\n- Winner **금융FC** (owner 초이): 5,000 funds, title 'Gold Cup Champion', Gold Cup crest\n- Runner-up **점민**: 2,500 funds\n\n## Silver Cup\n- Winner **꼼틀 FC** (owner 꼼틀보이): 2,500 funds, Silver Cup Badge\n- Runner-up **Talla** (owner pp124): 1,250 funds\n\n97 Bronze Cups were played too: each winner got 1,250 funds and each runner-up 625.\n\n> Rewards are waiting in your gift box.",
         "summary": "Final 2–0 vs 점민 · Silver Cup: 꼼틀 FC",
         "content": "This week's Gold Cup goes to **금융FC**, who beat 점민 2–0 in the final: their first Gold Cup.\n\n## Gold Cup\n- Winner **금융FC** (owner 초이): 5,000 funds, title 'Gold Cup Champion', Gold Cup crest\n- Runner-up **점민**: 2,500 funds\n\n## Silver Cup\n- Winner **꼼틀 FC** (owner 꼼틀보이): 2,500 funds, Silver Cup Badge\n- Runner-up **Talla** (owner pp124): 1,250 funds\n\n97 Bronze Cups were played too: each winner got 1,250 funds and each runner-up 625.\n\n> Rewards are waiting in your gift box."
+      },
+      "ja": {
+        "title": "シーズン10 ゴールドカップ優勝は금융FC",
+        "body": "今週のゴールドカップは**금융FC**が優勝！ 決勝で점민に2–0で勝ちました。ゴールドカップは初優勝です。\n\n## ゴールドカップ\n- 優勝 **금융FC**（초이）：資金5,000、称号（ゴールドカップ王者）、ゴールドカップのエンブレム\n- 準優勝 **점민**：資金2,500\n\n## シルバーカップ\n- 優勝 **꼼틀 FC**（꼼틀보이）：資金2,500、シルバーカップバッジ\n- 準優勝 **Talla**（pp124）：資金1,250\n\nブロンズカップは97大会が行われました。各大会の優勝クラブに資金1,250、準優勝クラブに625が支給されました。\n\n> 報酬はギフトボックスで受け取れます。",
+        "summary": "決勝 2–0 점민 · シルバーカップ：꼼틀 FC",
+        "content": "今週のゴールドカップは**금융FC**が優勝！ 決勝で점민に2–0で勝ちました。ゴールドカップは初優勝です。\n\n## ゴールドカップ\n- 優勝 **금융FC**（초이）：資金5,000、称号（ゴールドカップ王者）、ゴールドカップのエンブレム\n- 準優勝 **점민**：資金2,500\n\n## シルバーカップ\n- 優勝 **꼼틀 FC**（꼼틀보이）：資金2,500、シルバーカップバッジ\n- 準優勝 **Talla**（pp124）：資金1,250\n\nブロンズカップは97大会が行われました。各大会の優勝クラブに資金1,250、準優勝クラブに625が支給されました。\n\n> 報酬はギフトボックスで受け取れます。"
+      },
+      "zh": {
+        "title": "第10赛季金杯冠军：금융FC",
+        "body": "本周金杯由**금융FC**夺冠！决赛以2–0战胜점민。这是其首个金杯冠军。\n\n## 金杯\n- 冠军 **금융FC**（초이）：资金5,000、称号（金杯冠军）、金杯队徽\n- 亚军 **점민**：资金2,500\n\n## 银杯\n- 冠军 **꼼틀 FC**（꼼틀보이）：资金2,500、银杯徽章\n- 亚军 **Talla**（pp124）：资金1,250\n\n铜杯共进行了97项赛事。每项赛事的冠军俱乐部获得资金1,250，亚军俱乐部获得625。\n\n> 奖励可在礼物箱领取。",
+        "summary": "决赛 2–0 점민 · 银杯：꼼틀 FC",
+        "content": "本周金杯由**금융FC**夺冠！决赛以2–0战胜점민。这是其首个金杯冠军。\n\n## 金杯\n- 冠军 **금융FC**（초이）：资金5,000、称号（金杯冠军）、金杯队徽\n- 亚军 **점민**：资金2,500\n\n## 银杯\n- 冠军 **꼼틀 FC**（꼼틀보이）：资金2,500、银杯徽章\n- 亚军 **Talla**（pp124）：资金1,250\n\n铜杯共进行了97项赛事。每项赛事的冠军俱乐部获得资金1,250，亚军俱乐部获得625。\n\n> 奖励可在礼物箱领取。"
+      },
+      "es": {
+        "title": "Temporada 10: 금융FC gana la Copa de Oro",
+        "body": "**금융FC** gana la Copa de Oro de esta semana: venció a 점민 por 2–0 en la final. Es su primera Copa de Oro.\n\n## Copa de Oro\n- Campeón **금융FC** (초이): 5.000 de fondos, Título (Campeón de la Copa de Oro), Escudo de la Copa de Oro\n- Subcampeón **점민**: 2.500 de fondos\n\n## Copa de Plata\n- Campeón **꼼틀 FC** (꼼틀보이): 2.500 de fondos, Insignia de la Copa de Plata\n- Subcampeón **Talla** (pp124): 1.250 de fondos\n\nTambién se jugaron 97 Copas de Bronce: cada campeón recibió 1.250 de fondos y cada subcampeón 625.\n\n> Las recompensas te esperan en la caja de regalos.",
+        "summary": "Final 2–0 점민 · Copa de Plata: 꼼틀 FC",
+        "content": "**금융FC** gana la Copa de Oro de esta semana: venció a 점민 por 2–0 en la final. Es su primera Copa de Oro.\n\n## Copa de Oro\n- Campeón **금융FC** (초이): 5.000 de fondos, Título (Campeón de la Copa de Oro), Escudo de la Copa de Oro\n- Subcampeón **점민**: 2.500 de fondos\n\n## Copa de Plata\n- Campeón **꼼틀 FC** (꼼틀보이): 2.500 de fondos, Insignia de la Copa de Plata\n- Subcampeón **Talla** (pp124): 1.250 de fondos\n\nTambién se jugaron 97 Copas de Bronce: cada campeón recibió 1.250 de fondos y cada subcampeón 625.\n\n> Las recompensas te esperan en la caja de regalos."
+      },
+      "pt": {
+        "title": "Temporada 10: 금융FC vence a Copa de Ouro",
+        "body": "**금융FC** vence a Copa de Ouro desta semana: bateu 점민 por 2–0 na final. É a primeira Copa de Ouro do clube.\n\n## Copa de Ouro\n- Campeão **금융FC** (초이): 5.000 de fundos, Título (Campeão da Copa de Ouro), Escudo da Copa de Ouro\n- Vice-campeão **점민**: 2.500 de fundos\n\n## Copa de Prata\n- Campeão **꼼틀 FC** (꼼틀보이): 2.500 de fundos, Insígnia da Copa de Prata\n- Vice-campeão **Talla** (pp124): 1.250 de fundos\n\nTambém foram disputadas 97 Copas de Bronze: cada campeão recebeu 1.250 de fundos e cada vice 625.\n\n> As recompensas estão na caixa de presentes.",
+        "summary": "Final 2–0 점민 · Copa de Prata: 꼼틀 FC",
+        "content": "**금융FC** vence a Copa de Ouro desta semana: bateu 점민 por 2–0 na final. É a primeira Copa de Ouro do clube.\n\n## Copa de Ouro\n- Campeão **금융FC** (초이): 5.000 de fundos, Título (Campeão da Copa de Ouro), Escudo da Copa de Ouro\n- Vice-campeão **점민**: 2.500 de fundos\n\n## Copa de Prata\n- Campeão **꼼틀 FC** (꼼틀보이): 2.500 de fundos, Insígnia da Copa de Prata\n- Vice-campeão **Talla** (pp124): 1.250 de fundos\n\nTambém foram disputadas 97 Copas de Bronze: cada campeão recebeu 1.250 de fundos e cada vice 625.\n\n> As recompensas estão na caixa de presentes."
+      },
+      "fr": {
+        "title": "Saison 10 : 금융FC remporte la Coupe d’or",
+        "body": "**금융FC** remporte la Coupe d’or de la semaine en battant 점민 2–0 en finale. C’est sa première Coupe d’or.\n\n## Coupe d’or\n- Vainqueur **금융FC** (초이) : 5 000 de fonds, Titre (Champion de la Coupe Or), Écusson de la Coupe d’or\n- Finaliste **점민** : 2 500 de fonds\n\n## Coupe d’argent\n- Vainqueur **꼼틀 FC** (꼼틀보이) : 2 500 de fonds, Badge de la Coupe Argent\n- Finaliste **Talla** (pp124) : 1 250 de fonds\n\n97 Coupes de bronze ont aussi été jouées : chaque vainqueur a reçu 1 250 de fonds et chaque finaliste 625.\n\n> Les récompenses t’attendent dans la boîte à cadeaux.",
+        "summary": "Finale 2–0 점민 · Coupe d’argent : 꼼틀 FC",
+        "content": "**금융FC** remporte la Coupe d’or de la semaine en battant 점민 2–0 en finale. C’est sa première Coupe d’or.\n\n## Coupe d’or\n- Vainqueur **금융FC** (초이) : 5 000 de fonds, Titre (Champion de la Coupe Or), Écusson de la Coupe d’or\n- Finaliste **점민** : 2 500 de fonds\n\n## Coupe d’argent\n- Vainqueur **꼼틀 FC** (꼼틀보이) : 2 500 de fonds, Badge de la Coupe Argent\n- Finaliste **Talla** (pp124) : 1 250 de fonds\n\n97 Coupes de bronze ont aussi été jouées : chaque vainqueur a reçu 1 250 de fonds et chaque finaliste 625.\n\n> Les récompenses t’attendent dans la boîte à cadeaux."
+      },
+      "de": {
+        "title": "Saison 10: 금융FC gewinnt den Goldpokal",
+        "body": "**금융FC** gewinnt den Goldpokal dieser Woche: 2–0 im Finale gegen 점민. Es ist der erste Goldpokal des Klubs.\n\n## Goldpokal\n- Sieger **금융FC** (초이): 5.000 Budget, Titel (Goldpokal-Champion), Goldpokal-Wappen\n- Finalist **점민**: 2.500 Budget\n\n## Silberpokal\n- Sieger **꼼틀 FC** (꼼틀보이): 2.500 Budget, Silberpokal-Abzeichen\n- Finalist **Talla** (pp124): 1.250 Budget\n\nAußerdem wurden 97 Bronzepokale gespielt: Jeder Sieger bekam 1.250 Budget, jeder Finalist 625.\n\n> Die Belohnungen liegen in deiner Geschenkbox.",
+        "summary": "Finale 2–0 점민 · Silberpokal: 꼼틀 FC",
+        "content": "**금융FC** gewinnt den Goldpokal dieser Woche: 2–0 im Finale gegen 점민. Es ist der erste Goldpokal des Klubs.\n\n## Goldpokal\n- Sieger **금융FC** (초이): 5.000 Budget, Titel (Goldpokal-Champion), Goldpokal-Wappen\n- Finalist **점민**: 2.500 Budget\n\n## Silberpokal\n- Sieger **꼼틀 FC** (꼼틀보이): 2.500 Budget, Silberpokal-Abzeichen\n- Finalist **Talla** (pp124): 1.250 Budget\n\nAußerdem wurden 97 Bronzepokale gespielt: Jeder Sieger bekam 1.250 Budget, jeder Finalist 625.\n\n> Die Belohnungen liegen in deiner Geschenkbox."
+      },
+      "it": {
+        "title": "Stagione 10: 금융FC vince la Coppa d’Oro",
+        "body": "**금융FC** vince la Coppa d’Oro di questa settimana: 2–0 in finale contro 점민. È la sua prima Coppa d’Oro.\n\n## Coppa d’Oro\n- Campione **금융FC** (초이): 5.000 di fondi, Titolo (Campione della Coppa Oro), Stemma della Coppa d’Oro\n- Finalista **점민**: 2.500 di fondi\n\n## Coppa d’Argento\n- Campione **꼼틀 FC** (꼼틀보이): 2.500 di fondi, Distintivo della Coppa Argento\n- Finalista **Talla** (pp124): 1.250 di fondi\n\nSi sono giocate anche 97 Coppe di Bronzo: ogni campione ha ricevuto 1.250 di fondi e ogni finalista 625.\n\n> Le ricompense ti aspettano nella scatola regali.",
+        "summary": "Finale 2–0 점민 · Coppa d’Argento: 꼼틀 FC",
+        "content": "**금융FC** vince la Coppa d’Oro di questa settimana: 2–0 in finale contro 점민. È la sua prima Coppa d’Oro.\n\n## Coppa d’Oro\n- Campione **금융FC** (초이): 5.000 di fondi, Titolo (Campione della Coppa Oro), Stemma della Coppa d’Oro\n- Finalista **점민**: 2.500 di fondi\n\n## Coppa d’Argento\n- Campione **꼼틀 FC** (꼼틀보이): 2.500 di fondi, Distintivo della Coppa Argento\n- Finalista **Talla** (pp124): 1.250 di fondi\n\nSi sono giocate anche 97 Coppe di Bronzo: ogni campione ha ricevuto 1.250 di fondi e ogni finalista 625.\n\n> Le ricompense ti aspettano nella scatola regali."
+      },
+      "id": {
+        "title": "Musim 10: 금융FC juara Piala Emas",
+        "body": "**금융FC** menjuarai Piala Emas pekan ini setelah mengalahkan 점민 2–0 di final. Ini Piala Emas pertama mereka.\n\n## Piala Emas\n- Juara **금융FC** (초이): dana 5.000, Gelar (Juara Piala Emas), Lambang Piala Emas\n- Runner-up **점민**: dana 2.500\n\n## Piala Perak\n- Juara **꼼틀 FC** (꼼틀보이): dana 2.500, Lencana Piala Perak\n- Runner-up **Talla** (pp124): dana 1.250\n\nAda juga 97 Piala Perunggu: tiap juara mendapat dana 1.250 dan tiap runner-up 625.\n\n> Hadiah menunggu di kotak hadiah.",
+        "summary": "Final 2–0 점민 · Piala Perak: 꼼틀 FC",
+        "content": "**금융FC** menjuarai Piala Emas pekan ini setelah mengalahkan 점민 2–0 di final. Ini Piala Emas pertama mereka.\n\n## Piala Emas\n- Juara **금융FC** (초이): dana 5.000, Gelar (Juara Piala Emas), Lambang Piala Emas\n- Runner-up **점민**: dana 2.500\n\n## Piala Perak\n- Juara **꼼틀 FC** (꼼틀보이): dana 2.500, Lencana Piala Perak\n- Runner-up **Talla** (pp124): dana 1.250\n\nAda juga 97 Piala Perunggu: tiap juara mendapat dana 1.250 dan tiap runner-up 625.\n\n> Hadiah menunggu di kotak hadiah."
+      },
+      "tr": {
+        "title": "Sezon 10: Altın Kupa şampiyonu 금융FC",
+        "body": "Bu haftanın Altın Kupa şampiyonu **금융FC**! Finalde 점민 karşısında 2–0 kazandı. Bu kupadaki ilk şampiyonluğu.\n\n## Altın Kupa\n- Şampiyon **금융FC** (초이): 5.000 bütçe, Unvan (Altın Kupa Şampiyonu), Altın Kupa arması\n- Finalist **점민**: 2.500 bütçe\n\n## Gümüş Kupa\n- Şampiyon **꼼틀 FC** (꼼틀보이): 2.500 bütçe, Gümüş Kupa Rozeti\n- Finalist **Talla** (pp124): 1.250 bütçe\n\nAyrıca 97 Bronz Kupa oynandı: her şampiyon 1.250, her finalist 625 bütçe aldı.\n\n> Ödüller hediye kutunda seni bekliyor.",
+        "summary": "Final 2–0 점민 · Gümüş Kupa: 꼼틀 FC",
+        "content": "Bu haftanın Altın Kupa şampiyonu **금융FC**! Finalde 점민 karşısında 2–0 kazandı. Bu kupadaki ilk şampiyonluğu.\n\n## Altın Kupa\n- Şampiyon **금융FC** (초이): 5.000 bütçe, Unvan (Altın Kupa Şampiyonu), Altın Kupa arması\n- Finalist **점민**: 2.500 bütçe\n\n## Gümüş Kupa\n- Şampiyon **꼼틀 FC** (꼼틀보이): 2.500 bütçe, Gümüş Kupa Rozeti\n- Finalist **Talla** (pp124): 1.250 bütçe\n\nAyrıca 97 Bronz Kupa oynandı: her şampiyon 1.250, her finalist 625 bütçe aldı.\n\n> Ödüller hediye kutunda seni bekliyor."
+      },
+      "ar": {
+        "title": "الموسم 10: 금융FC بطل الكأس الذهبية",
+        "body": "**금융FC** بطل الكأس الذهبية هذا الأسبوع بعد الفوز على 점민 بنتيجة 2–0 في النهائي. هذا أول لقب له في البطولة.\n\n## الكأس الذهبية\n- البطل **금융FC** (초이): 5,000 من الأموال، لقب (بطل الكأس الذهبية)، شعار الكأس الذهبية\n- الوصيف **점민**: 2,500 من الأموال\n\n## الكأس الفضية\n- البطل **꼼틀 FC** (꼼틀보이): 2,500 من الأموال، شارة الكأس الفضية\n- الوصيف **Talla** (pp124): 1,250 من الأموال\n\nأُقيمت أيضًا 97 بطولة للكأس البرونزية: نال كل بطل 1,250 من الأموال وكل وصيف 625.\n\n> المكافآت بانتظارك في صندوق الهدايا.",
+        "summary": "النهائي 2–0 점민 · الكأس الفضية: 꼼틀 FC",
+        "content": "**금융FC** بطل الكأس الذهبية هذا الأسبوع بعد الفوز على 점민 بنتيجة 2–0 في النهائي. هذا أول لقب له في البطولة.\n\n## الكأس الذهبية\n- البطل **금융FC** (초이): 5,000 من الأموال، لقب (بطل الكأس الذهبية)، شعار الكأس الذهبية\n- الوصيف **점민**: 2,500 من الأموال\n\n## الكأس الفضية\n- البطل **꼼틀 FC** (꼼틀보이): 2,500 من الأموال، شارة الكأس الفضية\n- الوصيف **Talla** (pp124): 1,250 من الأموال\n\nأُقيمت أيضًا 97 بطولة للكأس البرونزية: نال كل بطل 1,250 من الأموال وكل وصيف 625.\n\n> المكافآت بانتظارك في صندوق الهدايا."
+      },
+      "zh_Hant": {
+        "title": "第10賽季金盃冠軍：금융FC",
+        "body": "本週金盃由**금융FC**奪冠！決賽以2–0戰勝점민。這是其首個金盃冠軍。\n\n## 金盃\n- 冠軍 **금융FC**（초이）：資金5,000、稱號（金盃冠軍）、金盃隊徽\n- 亞軍 **점민**：資金2,500\n\n## 銀盃\n- 冠軍 **꼼틀 FC**（꼼틀보이）：資金2,500、銀盃徽章\n- 亞軍 **Talla**（pp124）：資金1,250\n\n銅杯共進行了97項賽事。每項賽事的冠軍俱樂部獲得資金1,250，亞軍俱樂部獲得625。\n\n> 獎勵可在禮物箱領取。",
+        "summary": "決賽 2–0 점민 · 銀盃：꼼틀 FC",
+        "content": "本週金盃由**금융FC**奪冠！決賽以2–0戰勝점민。這是其首個金盃冠軍。\n\n## 金盃\n- 冠軍 **금융FC**（초이）：資金5,000、稱號（金盃冠軍）、金盃隊徽\n- 亞軍 **점민**：資金2,500\n\n## 銀盃\n- 冠軍 **꼼틀 FC**（꼼틀보이）：資金2,500、銀盃徽章\n- 亞軍 **Talla**（pp124）：資金1,250\n\n銅杯共進行了97項賽事。每項賽事的冠軍俱樂部獲得資金1,250，亞軍俱樂部獲得625。\n\n> 獎勵可在禮物箱領取。"
       }
     }
   },
@@ -603,7 +795,7 @@
       },
       "ja": {
         "title": "出席ボード シーズン2 — 冬合宿キャラクターをもらおう",
-        "body": "- 出席ボード シーズン2が始まりました。シーズン1の進み具合に関係なく、全員1マス目から埋め直します。シーズン1で受け取った報酬はそのまま残ります。\n- 期間:12月8日(火)〜1月11日(月)、韓国時間\n- 7日目 冬合宿ルーキー+100ゴールド・14日目 冬合宿エディションカード・21日目「優秀皆勤」称号+300ゴールド・28日目 冬合宿キャプテン\n- 1日休んでも、次の出席で次のマスから続きます。期間内に28回出席すればすべて受け取れます。\n- 冬合宿キャラクター2種と冬合宿エディションカードはシーズン2限定で、バージョン2.7.3以降で受け取れます。それより前のバージョンでは同じマスで別の報酬になります。",
+        "body": "- 出席ボード シーズン2が始まりました。シーズン1の進み具合に関係なく、全員1マス目から埋め直します。シーズン1で受け取った報酬はそのまま残ります。\n- 期間:12月8日(火)〜1月11日(月)、日本時間\n- 7日目 冬合宿ルーキー+100ゴールド・14日目 冬合宿エディションカード・21日目「優秀皆勤」称号+300ゴールド・28日目 冬合宿キャプテン\n- 1日休んでも、次の出席で次のマスから続きます。期間内に28回出席すればすべて受け取れます。\n- 冬合宿キャラクター2種と冬合宿エディションカードはシーズン2限定で、バージョン2.7.3以降で受け取れます。それより前のバージョンでは同じマスで別の報酬になります。",
         "summary": "1月11日までに28回出席すると、冬合宿キャラクター2種、冬合宿エディションカード、「優秀皆勤」称号がもらえます。"
       },
       "zh": {
@@ -781,9 +973,9 @@
       },
       "ja": {
         "title": "コンテンツ改善アンケート",
-        "summary": "次のアップデートで、どのコンテンツを最初に改善してほしいですか？12月6日（日）23:59（韓国時間）までに投票すると、ホームのギフトボックスで100ゴールドを受け取れます。",
-        "body": "次のアップデートで最初に手を入れてほしいコンテンツを1つ選んでください。今のコンテンツより新しいモードが待ち遠しいなら「新しいモードがほしい」を選んでください。投票したアカウントには、1時間以内にホームのギフトボックスへ100ゴールドをお届けします。締め切りは12月6日（日）23:59（韓国時間）です。締め切りまでは回答を変更できます。",
-        "content": "次のアップデートで最初に手を入れてほしいコンテンツを1つ選んでください。今のコンテンツより新しいモードが待ち遠しいなら「新しいモードがほしい」を選んでください。投票したアカウントには、1時間以内にホームのギフトボックスへ100ゴールドをお届けします。締め切りは12月6日（日）23:59（韓国時間）です。締め切りまでは回答を変更できます。"
+        "summary": "次のアップデートで、どのコンテンツを最初に改善してほしいですか？12月6日（日）23:59（日本時間）までに投票すると、ホームのギフトボックスで100ゴールドを受け取れます。",
+        "body": "次のアップデートで最初に手を入れてほしいコンテンツを1つ選んでください。今のコンテンツより新しいモードが待ち遠しいなら「新しいモードがほしい」を選んでください。投票したアカウントには、1時間以内にホームのギフトボックスへ100ゴールドをお届けします。締め切りは12月6日（日）23:59（日本時間）です。締め切りまでは回答を変更できます。",
+        "content": "次のアップデートで最初に手を入れてほしいコンテンツを1つ選んでください。今のコンテンツより新しいモードが待ち遠しいなら「新しいモードがほしい」を選んでください。投票したアカウントには、1時間以内にホームのギフトボックスへ100ゴールドをお届けします。締め切りは12月6日（日）23:59（日本時間）です。締め切りまでは回答を変更できます。"
       },
       "zh": {
         "title": "内容改进投票",
@@ -1215,9 +1407,9 @@
       },
       "ja": {
         "title": "キャリア改善アンケート",
-        "summary": "新しい選手を育てるとき、まずどこを改善してほしいですか？11月28日（土）23:59（韓国時間）までに投票すると、ホームのギフトボックスで100ゴールドを受け取れます。",
-        "body": "新しい選手を育てるとき、もっとも改善してほしいところを1つ選んでください。投票したアカウントには、ホームのギフトボックスに100ゴールドをお届けします。締め切りは11月28日（土）23:59（韓国時間）です。締め切りまでは回答を変更できます。",
-        "content": "新しい選手を育てるとき、もっとも改善してほしいところを1つ選んでください。投票したアカウントには、ホームのギフトボックスに100ゴールドをお届けします。締め切りは11月28日（土）23:59（韓国時間）です。締め切りまでは回答を変更できます。"
+        "summary": "新しい選手を育てるとき、まずどこを改善してほしいですか？11月28日（土）23:59（日本時間）までに投票すると、ホームのギフトボックスで100ゴールドを受け取れます。",
+        "body": "新しい選手を育てるとき、もっとも改善してほしいところを1つ選んでください。投票したアカウントには、ホームのギフトボックスに100ゴールドをお届けします。締め切りは11月28日（土）23:59（日本時間）です。締め切りまでは回答を変更できます。",
+        "content": "新しい選手を育てるとき、もっとも改善してほしいところを1つ選んでください。投票したアカウントには、ホームのギフトボックスに100ゴールドをお届けします。締め切りは11月28日（土）23:59（日本時間）です。締め切りまでは回答を変更できます。"
       },
       "zh": {
         "title": "生涯改进投票",
@@ -1418,7 +1610,7 @@
       },
       "ja": {
         "title": "1万ダウンロード感謝:5日間毎日プレゼント",
-        "body": "- App StoreとGoogle Playでそれぞれ1万ダウンロードを突破しました。遊んでくださってありがとうございます。\n- 11月19日(木)まで毎日0時(韓国時間)にプレゼントボックスへ届きます:リロールチケット5枚・ゴールド100・リロールチケット5枚・ゴールド200・リロールチケット10枚。\n- 受け取るまでプレゼントボックスに残ります。新しくインストールした方も、その日のプレゼントから受け取れます。",
+        "body": "- App StoreとGoogle Playでそれぞれ1万ダウンロードを突破しました。遊んでくださってありがとうございます。\n- 11月19日(木)まで毎日0時(日本時間)にプレゼントボックスへ届きます:リロールチケット5枚・ゴールド100・リロールチケット5枚・ゴールド200・リロールチケット10枚。\n- 受け取るまでプレゼントボックスに残ります。新しくインストールした方も、その日のプレゼントから受け取れます。",
         "summary": "App StoreとGoogle Playでそれぞれ1万ダウンロードを突破しました。11月19日まで毎日プレゼントを贈ります。"
       },
       "zh": {
@@ -1690,7 +1882,7 @@
       },
       "ja": {
         "title": "Instagramイベント:セルフィースター+リロールチケット5枚",
-        "body": "- Instagramで@soccer.career.globalをフォローし、イベント投稿に「FCS」とコメントしてください。\n- DMの受け取りボタンを押すとプレゼントボックスに届きます。アプリ2.6.7以降、ゲームアカウントごとに1回。\n- コメントは11月22日23:59まで、受け取りは11月23日23:59まで(韓国時間)。",
+        "body": "- Instagramで@soccer.career.globalをフォローし、イベント投稿に「FCS」とコメントしてください。\n- DMの受け取りボタンを押すとプレゼントボックスに届きます。アプリ2.6.7以降、ゲームアカウントごとに1回。\n- コメントは11月22日23:59まで、受け取りは11月23日23:59まで(日本時間)。",
         "summary": "参加した方全員にセルフィースターとリロールチケット5枚をプレゼント。11月22日まで。"
       },
       "zh": {
@@ -2268,7 +2460,7 @@
       },
       "ja": {
         "title": "出席ボード シーズン1 — 鉄人エディションカードをもらおう",
-        "body": "- 2.6.6アップデートから出席ボードが開きます。1日1回アプリを開くと1マスずつ埋まり、マスごとにオーナー資金かリロールチケットをお届けします。\n- 期間:11月2日(月)〜12月7日(月)、韓国時間\n- 7日目 鉄人ルーキー+100ゴールド・14日目 鉄人エディションカード・21日目「皆勤」称号+300ゴールド・28日目 鉄人ベテラン\n- 1日休んでも、次の出席で次のマスから続きます。期間内に28回出席すればすべて受け取れます。\n- 鉄人エディションカードと「皆勤」称号はシーズン1限定です。12月8日からシーズン2が始まります。",
+        "body": "- 2.6.6アップデートから出席ボードが開きます。1日1回アプリを開くと1マスずつ埋まり、マスごとにオーナー資金かリロールチケットをお届けします。\n- 期間:11月2日(月)〜12月7日(月)、日本時間\n- 7日目 鉄人ルーキー+100ゴールド・14日目 鉄人エディションカード・21日目「皆勤」称号+300ゴールド・28日目 鉄人ベテラン\n- 1日休んでも、次の出席で次のマスから続きます。期間内に28回出席すればすべて受け取れます。\n- 鉄人エディションカードと「皆勤」称号はシーズン1限定です。12月8日からシーズン2が始まります。",
         "summary": "12月7日までに28回出席すると、鉄人キャラクター2種、鉄人エディションカード、「皆勤」称号がもらえます。"
       },
       "zh": {
@@ -2680,7 +2872,7 @@
       },
       "ja": {
         "title": "改善アンケートに投票してリロールチケット3枚をもらおう",
-        "body": "- 次のアップデートで何から直すかをDiscordの投票で決めます。11月3日(火)23時(韓国時間)まで参加できます。\n- 選択肢:選択シーンが多すぎてプレイが途切れる/ポジション間のバランス/ケガの頻度/成長カードシステム/その他の意見\n- 投票した方全員に、ホーム画面のギフトボックスへリロールチケット3枚をお届けします。\n- 受け取るにはDiscordの#rewardsチャンネルでゲームアカウントを連携してください。コミュニティ報酬を受け取り済みなら追加の操作は不要です。締め切り後も11月6日(金)までに連携すれば受け取れます。",
+        "body": "- 次のアップデートで何から直すかをDiscordの投票で決めます。11月3日(火)23時(日本時間)まで参加できます。\n- 選択肢:選択シーンが多すぎてプレイが途切れる/ポジション間のバランス/ケガの頻度/成長カードシステム/その他の意見\n- 投票した方全員に、ホーム画面のギフトボックスへリロールチケット3枚をお届けします。\n- 受け取るにはDiscordの#rewardsチャンネルでゲームアカウントを連携してください。コミュニティ報酬を受け取り済みなら追加の操作は不要です。締め切り後も11月6日(金)までに連携すれば受け取れます。",
         "summary": "Discordの投票に参加するとリロールチケット3枚。11月3日まで。"
       },
       "zh": {
