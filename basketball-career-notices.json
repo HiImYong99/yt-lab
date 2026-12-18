@@ -1,5 +1,83 @@
 [
   {
+    "id": "2026-12-18-next-update-preview",
+    "date": "2026-12-18",
+    "title": "다음 업데이트 미리보기: 쾌속과 논스톱",
+    "body": "다음 업데이트부터 '커리어 시작'을 누르면 직접 플레이(약 20분), 쾌속(약 5분), 논스톱(약 1시간) 중에 고를 수 있어요.\n\n## 쾌속\n- 성장 카드, 이적, 계약, 은퇴처럼 중요한 것만 직접 고르고, 나머지는 알아서 넘어가요.\n- 시즌마다 결산이 나오고, '다음 시즌'을 눌러야 넘어가요.\n- 랭킹과 기록은 직접 한 커리어와 똑같이 남아요.\n\n## 논스톱\n- 은퇴까지 알아서 뛰어요. 앱을 꺼도 계속돼요.\n- 잠금화면에서 실시간으로 볼 수 있고, 알림은 중요한 순간에만 와요.\n- 횟수 제한 없이 무료예요. 한 번에 한 커리어만 돌릴 수 있어요.\n\n쾌속과 논스톱 커리어는 은퇴 골드가 없어요.\n\n화면과 내용은 업데이트 때 일부 달라질 수 있어요.",
+    "important": false,
+    "category": "update",
+    "summary": "커리어를 5분 안팎으로 끝내는 '쾌속'과 앱을 꺼도 은퇴까지 진행되는 '논스톱'이 다음 업데이트에 들어가요.",
+    "banner": "/notice-art/rules/basketball-career/2026-12-18-next-update-preview-square.png",
+    "hero": "/notice-art/rules/basketball-career/2026-12-18-next-update-preview.png",
+    "translations": {
+      "ko": {
+        "title": "다음 업데이트 미리보기: 쾌속과 논스톱",
+        "summary": "커리어를 5분 안팎으로 끝내는 '쾌속'과 앱을 꺼도 은퇴까지 진행되는 '논스톱'이 다음 업데이트에 들어가요.",
+        "body": "다음 업데이트부터 '커리어 시작'을 누르면 직접 플레이(약 20분), 쾌속(약 5분), 논스톱(약 1시간) 중에 고를 수 있어요.\n\n## 쾌속\n- 성장 카드, 이적, 계약, 은퇴처럼 중요한 것만 직접 고르고, 나머지는 알아서 넘어가요.\n- 시즌마다 결산이 나오고, '다음 시즌'을 눌러야 넘어가요.\n- 랭킹과 기록은 직접 한 커리어와 똑같이 남아요.\n\n## 논스톱\n- 은퇴까지 알아서 뛰어요. 앱을 꺼도 계속돼요.\n- 잠금화면에서 실시간으로 볼 수 있고, 알림은 중요한 순간에만 와요.\n- 횟수 제한 없이 무료예요. 한 번에 한 커리어만 돌릴 수 있어요.\n\n쾌속과 논스톱 커리어는 은퇴 골드가 없어요.\n\n화면과 내용은 업데이트 때 일부 달라질 수 있어요."
+      },
+      "en": {
+        "title": "Next update preview: Quick and Nonstop",
+        "summary": "Quick finishes a career in about five minutes, and Nonstop plays on to retirement even with the app closed. Both are coming in the next update.",
+        "body": "From the next update, tap Start career and choose Play by hand (about 20 min), Quick (about 5 min) or Nonstop (about 1 hour).\n\n## Quick\n- You make the big calls: growth cards, transfers, contracts and retirement. Everything else moves on by itself.\n- Every season ends with its results, and the next one starts when you tap Next season.\n- Quick careers count in rankings and records like any other.\n\n## Nonstop\n- Your player plays on to retirement by himself, even with the app closed.\n- Follow along live on your lock screen. Alerts come only for big moments.\n- It's free with no run limit. Only one career can run at a time.\n\nQuick and Nonstop careers don't earn retirement gold.\n\nScreens and details may change with the update."
+      },
+      "ja": {
+        "title": "次回アップデート予告：「クイック」と「ノンストップ」",
+        "summary": "約5分でキャリアを終えられる「クイック」と、アプリを閉じても引退まで進む「ノンストップ」が次回アップデートで登場します。",
+        "body": "次回アップデートから、「キャリアを始める」を押すと「自分でプレイ」(約20分)、「クイック」(約5分)、「ノンストップ」(約1時間)から選べるようになります。\n\n## クイック\n- 成長カード、移籍、契約、引退などの大事なことだけを自分で選び、それ以外は自動で進みます。\n- シーズンごとに結果が表示され、「次のシーズン」を押すと次へ進みます。\n- ランキングと記録は、自分でプレイしたキャリアと同じように残ります。\n\n## ノンストップ\n- 引退までおまかせで進みます。アプリを閉じても止まりません。\n- ロック画面でリアルタイムに確認でき、通知は大きな出来事のときだけ届きます。\n- 回数制限なしで無料です。進められるキャリアは一度に1つです。\n\n「クイック」と「ノンストップ」のキャリアには引退ゴールドがありません。\n\n画面や内容は、アップデート時に一部変わる場合があります。"
+      },
+      "zh": {
+        "title": "下次更新预告：“快速”与“一路直达”",
+        "summary": "约5分钟完成一段生涯的“快速”，以及关闭应用也会一直进行到退役的“一路直达”，将在下次更新中加入。",
+        "body": "从下次更新起，点击“开始生涯”后，可以在“手动游玩”（约20分钟）、“快速”（约5分钟）、“一路直达”（约1小时）中选择。\n\n## 快速\n- 只有成长卡、转会、合同和退役等大事由你亲自决定，其余部分会自动推进。\n- 每个赛季结束后都会显示成绩，点击“下个赛季”后才会继续。\n- 排名和记录会像手动游玩时一样保留。\n\n## 一路直达\n- 自动进行到退役，关闭应用也会继续。\n- 可以在锁屏实时查看进度，仅在关键时刻发送通知。\n- 免费且不限次数，一次只能进行一段生涯。\n\n“快速”和“一路直达”的生涯在退役时不会获得金币。\n\n画面与内容在更新时可能会有部分调整。"
+      },
+      "es": {
+        "title": "Avance de la próxima actualización: Rápido y Sin parar",
+        "summary": "Llegan Rápido, para terminar una carrera en unos 5 minutos, y Sin parar, que sigue hasta la retirada incluso con la app cerrada.",
+        "body": "Desde la próxima actualización, al tocar Empezar la carrera podrás elegir entre Juego manual (unos 20 min), Rápido (unos 5 min) y Sin parar (alrededor de 1 h).\n\n## Rápido\n- Tú decides lo importante: las cartas de crecimiento, los traspasos, los contratos y la retirada. Todo lo demás avanza solo.\n- Cada temporada termina con sus resultados, y la siguiente empieza cuando tocas Siguiente temporada.\n- Las carreras en Rápido cuentan en la clasificación y en los récords como cualquier otra.\n\n## Sin parar\n- Tu carrera avanza sola hasta la retirada, incluso con la app cerrada.\n- Sigue el progreso en directo en la pantalla de bloqueo. Los avisos llegan solo en los momentos clave.\n- Es gratis y sin límite de partidas. Solo puede haber una carrera en marcha a la vez.\n\nLas carreras en Rápido y Sin parar no dan oro al retirarte.\n\nLas pantallas y los detalles pueden cambiar con la actualización."
+      },
+      "pt": {
+        "title": "Prévia da próxima atualização: Rápido e Sem parar",
+        "summary": "Vêm aí o Rápido, que termina uma carreira em cerca de 5 minutos, e o Sem parar, que segue até a aposentadoria mesmo com o app fechado.",
+        "body": "A partir da próxima atualização, ao tocar em Começar a carreira, você escolhe entre Jogar manualmente (cerca de 20 min), Rápido (cerca de 5 min) e Sem parar (cerca de 1 h).\n\n## Rápido\n- Você decide só o essencial: cartas de evolução, transferências, contratos e aposentadoria. O resto avança sozinho.\n- Cada temporada termina com os resultados, e a próxima só começa quando você toca em Próxima temporada.\n- As carreiras no Rápido contam na classificação e nos recordes como qualquer outra.\n\n## Sem parar\n- A carreira segue sozinha até a aposentadoria, mesmo com o app fechado.\n- Acompanhe ao vivo pela tela de bloqueio. Os alertas chegam só nos momentos importantes.\n- É grátis e sem limite de partidas. Só uma carreira pode rodar por vez.\n\nAs carreiras no Rápido e no Sem parar não dão ouro na aposentadoria.\n\nAs telas e os detalhes podem mudar na atualização."
+      },
+      "fr": {
+        "title": "Aperçu de la prochaine mise à jour : Rapide et Non-stop",
+        "summary": "Rapide boucle une carrière en 5 minutes environ, et Non-stop continue jusqu’à la retraite même avec l’appli fermée.",
+        "body": "Dès la prochaine mise à jour, en touchant Commencer la carrière, tu choisis entre Jeu manuel (env. 20 min), Rapide (env. 5 min) et Non-stop (env. 1 h).\n\n## Rapide\n- Tu gardes les grandes décisions : cartes de progression, transferts, contrats et retraite. Le reste avance tout seul.\n- Chaque saison se termine par ses résultats, et la suivante démarre quand tu touches Saison suivante.\n- Les carrières en mode Rapide comptent au classement et dans les records comme les autres.\n\n## Non-stop\n- Ta carrière avance toute seule jusqu’à la retraite, même avec l’appli fermée.\n- Suis la progression en direct sur l’écran verrouillé. Les alertes n’arrivent qu’aux moments clés.\n- C’est gratuit et sans limite. Une seule carrière peut tourner à la fois.\n\nLes carrières en Rapide et en Non-stop ne rapportent pas d’or de fin de carrière.\n\nLes écrans et les détails peuvent encore changer d’ici la mise à jour."
+      },
+      "de": {
+        "title": "Vorschau aufs nächste Update: Schnell und Nonstop",
+        "summary": "Schnell schließt eine Karriere in etwa fünf Minuten ab, Nonstop läuft auch bei geschlossener App bis zum Karriereende.",
+        "body": "Ab dem nächsten Update tippst du auf Karriere beginnen und wählst zwischen Selbst spielen (ca. 20 Min.), Schnell (ca. 5 Min.) und Nonstop (ca. 1 Std.).\n\n## Schnell\n- Du triffst nur die großen Entscheidungen: Entwicklungskarten, Transfers, Verträge und Karriereende. Alles andere läuft von selbst weiter.\n- Jede Saison endet mit ihren Ergebnissen, und weiter geht es erst, wenn du auf Nächste Saison tippst.\n- Schnell-Karrieren zählen in der Bestenliste und bei den Rekorden wie jede andere.\n\n## Nonstop\n- Deine Karriere läuft von allein bis zum Karriereende, auch bei geschlossener App.\n- Verfolge den Fortschritt live auf dem Sperrbildschirm. Meldungen gibt es nur bei Highlights.\n- Nonstop ist gratis und unbegrenzt. Es kann nur eine Karriere gleichzeitig laufen.\n\nFür Schnell- und Nonstop-Karrieren gibt es kein Gold zum Karriereende.\n\nBildschirme und Details können sich mit dem Update noch ändern."
+      },
+      "it": {
+        "title": "Anteprima del prossimo aggiornamento: Rapido e Non-stop",
+        "summary": "Rapido chiude una carriera in circa 5 minuti, Non-stop va avanti fino al ritiro anche ad app chiusa. Arrivano entrambi con il prossimo aggiornamento.",
+        "body": "Dal prossimo aggiornamento, tocca Inizia la carriera e scegli tra Gioca in prima persona (circa 20 min), Rapido (circa 5 min) e Non-stop (circa 1 ora).\n\n## Rapido\n- Le scelte importanti restano a te: carte crescita, trasferimenti, contratti e ritiro. Il resto va avanti da solo.\n- Ogni stagione si chiude con i suoi risultati, e la successiva parte quando tocchi Prossima stagione.\n- Le carriere in Rapido contano in classifica e nei record come tutte le altre.\n\n## Non-stop\n- La carriera va avanti da sola fino al ritiro, anche ad app chiusa.\n- Segui i progressi in diretta dalla schermata di blocco. Gli avvisi arrivano solo nei momenti chiave.\n- È gratis e senza limiti. Può andare avanti una sola carriera alla volta.\n\nLe carriere in Rapido e Non-stop non danno oro a fine carriera.\n\nSchermate e dettagli potrebbero cambiare con l'aggiornamento."
+      },
+      "id": {
+        "title": "Bocoran update berikutnya: Kilat dan Nonstop",
+        "summary": "Kilat menyelesaikan satu karier dalam sekitar 5 menit, dan Nonstop terus berjalan sampai pensiun meski aplikasi ditutup.",
+        "body": "Mulai update berikutnya, ketuk Mulai karier, lalu pilih Main sendiri (sekitar 20 mnt), Kilat (sekitar 5 mnt), atau Nonstop (sekitar 1 jam).\n\n## Kilat\n- Kamu hanya memilih hal-hal besar: kartu pertumbuhan, transfer, kontrak, dan pensiun. Sisanya berjalan sendiri.\n- Setiap musim ditutup dengan hasilnya, dan musim baru dimulai setelah kamu mengetuk Musim berikutnya.\n- Karier Kilat tetap tercatat di peringkat dan rekor seperti karier lain.\n\n## Nonstop\n- Karier berjalan sendiri sampai pensiun, meski aplikasi ditutup.\n- Pantau langsung dari layar kunci. Notifikasi hanya muncul di momen penting.\n- Gratis tanpa batas. Hanya satu karier yang bisa berjalan pada satu waktu.\n\nKarier Kilat dan Nonstop tidak mendapat emas pensiun.\n\nTampilan dan detail bisa sedikit berubah saat update."
+      },
+      "tr": {
+        "title": "Sonraki güncellemeye ilk bakış: Hızlı ve Nonstop",
+        "summary": "Hızlı bir kariyeri yaklaşık 5 dakikada bitirir, Nonstop ise uygulama kapalıyken bile emekliliğe kadar sürer. İkisi de sonraki güncellemeyle geliyor.",
+        "body": "Sonraki güncellemeden itibaren Kariyere başla düğmesine dokununca Kendin oyna (yaklaşık 20 dk), Hızlı (yaklaşık 5 dk) ve Nonstop (yaklaşık 1 sa) arasından seçim yapabilirsin.\n\n## Hızlı\n- Yalnızca büyük kararları sen verirsin: gelişim kartları, transferler, sözleşmeler ve emeklilik. Gerisi kendiliğinden ilerler.\n- Her sezon sonuçlarıyla kapanır; yeni sezon, Sonraki sezon düğmesine dokunduğunda başlar.\n- Hızlı kariyerler sıralamada ve rekorlarda diğerleri gibi sayılır.\n\n## Nonstop\n- Kariyerin, uygulama kapalıyken bile emekliliğe kadar kendi kendine ilerler.\n- Kilit ekranından canlı takip edebilirsin. Bildirimler yalnızca önemli anlarda gelir.\n- Ücretsiz ve sınırsız. Aynı anda yalnızca bir kariyer ilerleyebilir.\n\nHızlı ve Nonstop kariyerler emeklilikte altın kazandırmaz.\n\nEkranlar ve ayrıntılar güncellemede kısmen değişebilir."
+      },
+      "ar": {
+        "title": "لمحة عن التحديث القادم: «سريع» و«بلا توقف»",
+        "summary": "ينهي وضع «سريع» المسيرة في نحو 5 دقائق، ويستمر وضع «بلا توقف» حتى الاعتزال ولو أغلقت التطبيق. كلاهما يصل في التحديث القادم.",
+        "body": "ابتداءً من التحديث القادم، عند الضغط على «ابدأ المسيرة» يمكنك الاختيار بين «لعب يدوي» (نحو 20 دقيقة) و«سريع» (نحو 5 دقائق) و«بلا توقف» (نحو ساعة).\n\n## سريع\n- تتخذ بنفسك القرارات الكبيرة فقط: بطاقات التطور والانتقالات والعقود والاعتزال. وما عدا ذلك يمضي تلقائيًا.\n- ينتهي كل موسم بعرض نتائجه، ولا يبدأ الموسم التالي إلا عند الضغط على «الموسم القادم».\n- تُحتسب مسيرات «سريع» في الترتيب والأرقام القياسية مثل أي مسيرة أخرى.\n\n## بلا توقف\n- تتقدم مسيرتك تلقائيًا حتى الاعتزال، حتى لو أغلقت التطبيق.\n- تابع التقدم مباشرة من شاشة القفل. تصلك التنبيهات في اللحظات المهمة فقط.\n- مجاني ومن دون حد لعدد المسيرات. يمكن تشغيل مسيرة واحدة فقط في كل مرة.\n\nلا تمنح مسيرات «سريع» و«بلا توقف» ذهبًا عند الاعتزال.\n\nقد تتغير بعض الشاشات والتفاصيل عند صدور التحديث."
+      },
+      "zh_Hant": {
+        "title": "下次更新預告：「快速」與「一路直達」",
+        "summary": "約5分鐘完成一段生涯的「快速」，以及關閉應用程式也會一直進行到退役的「一路直達」，將在下次更新中加入。",
+        "body": "從下次更新起，點選「開始生涯」後，可以在「手動遊玩」（約20分鐘）、「快速」（約5分鐘）、「一路直達」（約1小時）中選擇。\n\n## 快速\n- 只有成長卡、轉會、合約和退役等大事由你親自決定，其餘部分會自動推進。\n- 每個賽季結束後都會顯示成績，點選「下個賽季」後才會繼續。\n- 排名和記錄會像手動遊玩時一樣保留。\n\n## 一路直達\n- 自動進行到退役，關閉應用程式也會繼續。\n- 可以在鎖定畫面即時查看進度，只在關鍵時刻傳送通知。\n- 免費且不限次數，一次只能進行一段生涯。\n\n「快速」和「一路直達」的生涯在退役時不會獲得金幣。\n\n畫面與內容在更新時可能會有部分調整。"
+      }
+    }
+  },
+  {
     "id": "result-season-1796601600000",
     "date": "2026-12-14",
     "title": "시즌 10 레거시 1위, Al",
