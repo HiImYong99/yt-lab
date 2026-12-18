@@ -47,9 +47,9 @@
       "sack-race": "skip: football-only update preview: 쾌속 mode and the title overhaul are football features"
     },
     "2026-12-18-mode-poll": {
-      "basketball-career": "skip: skip: poll asks about 쾌속/논스톱, which no sibling has live (basketball only on TF 2.9.6; baseball and sack-race lack them)",
-      "baseball-career": "skip: skip: poll asks about 쾌속/논스톱, which no sibling has live (basketball only on TF 2.9.6; baseball and sack-race lack them)",
-      "sack-race": "skip: skip: poll asks about 쾌속/논스톱, which no sibling has live (basketball only on TF 2.9.6; baseball and sack-race lack them)"
+      "basketball-career": "skip: 쾌속/논스톱 ship in 2.9.6, which is not on the stores yet (2.9.5 live 12-18); post its own poll a few days after 2.9.6 goes live",
+      "baseball-career": "mirrored",
+      "sack-race": "skip: no 쾌속/논스톱 in 축구감독"
     }
   }
 }
