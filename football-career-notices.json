@@ -1,5 +1,194 @@
 [
   {
+    "id": "2026-12-18-mode-poll",
+    "date": "2026-12-18",
+    "title": "모드 투표: 요즘 어떤 모드로 하세요?",
+    "body": "커리어를 시작할 때 직접 플레이, 쾌속, 논스톱 중에서 모드를 고를 수 있게 됐어요. 요즘 가장 많이 하는 모드 하나를 골라 주세요. 셋 다 손이 잘 안 간다면 '전부 별로예요'를 골라 주세요. 결과는 모드를 다듬을 때 참고할게요.\n\n투표에 참여한 계정에는 1시간 안에 홈 선물함으로 100골드를 보내 드려요. 투표는 12월 20일(일) 밤 11시 59분(한국 시간)까지예요. 마감 전에는 선택을 바꿀 수 있어요.",
+    "important": true,
+    "popup": {
+      "until": "2026-12-20",
+      "art": [
+        "/notice-art/polls/2026-12-18-mode-poll-square.png"
+      ]
+    },
+    "category": "event",
+    "period": {
+      "start": "2026-12-18T00:00:00+09:00",
+      "end": "2026-12-20T23:59:59.999+09:00"
+    },
+    "summary": "직접 플레이, 쾌속, 논스톱 중 요즘 가장 많이 하는 모드를 골라 주세요. 12월 20일(일) 밤 11시 59분(한국 시간)까지 투표하면 홈 선물함에서 100골드를 받을 수 있어요.",
+    "banner": "/notice-art/polls/2026-12-18-mode-poll-square.png",
+    "hero": "/notice-art/polls/2026-12-18-mode-poll-ko.png",
+    "poll": {
+      "question": {
+        "ko": "요즘 어떤 모드로 가장 많이 하세요?",
+        "en": "Which mode do you play most these days?",
+        "ja": "最近いちばん遊んでいるモードはどれですか？",
+        "zh": "你最近最常玩哪个模式？",
+        "es": "¿Qué modo juegas más últimamente?",
+        "pt": "Qual modo você mais joga ultimamente?",
+        "fr": "Dans quel mode jouez-vous le plus en ce moment ?",
+        "de": "Welchen Modus spielst du gerade am meisten?",
+        "it": "Quale modalità giochi di più in questo periodo?",
+        "id": "Mode apa yang paling sering kamu mainkan akhir-akhir ini?",
+        "tr": "Son zamanlarda en çok hangi modu oynuyorsun?",
+        "ar": "ما الوضع الذي تلعبه أكثر هذه الأيام؟"
+      },
+      "options": [
+        {
+          "id": "manual",
+          "label": {
+            "ko": "직접 플레이",
+            "en": "Play by hand",
+            "ja": "自分でプレイ",
+            "zh": "手动游玩",
+            "es": "Juego manual",
+            "pt": "Jogar manualmente",
+            "fr": "Jeu manuel",
+            "de": "Selbst spielen",
+            "it": "Gioca in prima persona",
+            "id": "Main sendiri",
+            "tr": "Kendin oyna",
+            "ar": "لعب يدوي"
+          }
+        },
+        {
+          "id": "quick",
+          "label": {
+            "ko": "쾌속",
+            "en": "Quick",
+            "ja": "クイック",
+            "zh": "快速",
+            "es": "Rápido",
+            "pt": "Rápido",
+            "fr": "Rapide",
+            "de": "Schnell",
+            "it": "Rapido",
+            "id": "Kilat",
+            "tr": "Hızlı",
+            "ar": "سريع"
+          }
+        },
+        {
+          "id": "nonstop",
+          "label": {
+            "ko": "논스톱",
+            "en": "Nonstop",
+            "ja": "ノンストップ",
+            "zh": "一路直达",
+            "es": "Sin parar",
+            "pt": "Sem parar",
+            "fr": "Non-stop",
+            "de": "Nonstop",
+            "it": "Non-stop",
+            "id": "Nonstop",
+            "tr": "Nonstop",
+            "ar": "بلا توقف"
+          }
+        },
+        {
+          "id": "none",
+          "label": {
+            "ko": "전부 별로예요",
+            "en": "Not a fan of any",
+            "ja": "どれもイマイチ",
+            "zh": "都不太喜欢",
+            "es": "Ninguno me convence",
+            "pt": "Nenhum me agrada",
+            "fr": "Aucun ne me plaît",
+            "de": "Keiner überzeugt mich",
+            "it": "Nessuna mi convince",
+            "id": "Semuanya kurang seru",
+            "tr": "Hiçbiri bana göre değil",
+            "ar": "لا يعجبني أيٌّ منها"
+          }
+        }
+      ],
+      "until": "2026-12-21T00:00:00+09:00",
+      "rewardGold": 100
+    },
+    "translations": {
+      "ko": {
+        "title": "모드 투표: 요즘 어떤 모드로 하세요?",
+        "summary": "직접 플레이, 쾌속, 논스톱 중 요즘 가장 많이 하는 모드를 골라 주세요. 12월 20일(일) 밤 11시 59분(한국 시간)까지 투표하면 홈 선물함에서 100골드를 받을 수 있어요.",
+        "body": "커리어를 시작할 때 직접 플레이, 쾌속, 논스톱 중에서 모드를 고를 수 있게 됐어요. 요즘 가장 많이 하는 모드 하나를 골라 주세요. 셋 다 손이 잘 안 간다면 '전부 별로예요'를 골라 주세요. 결과는 모드를 다듬을 때 참고할게요.\n\n투표에 참여한 계정에는 1시간 안에 홈 선물함으로 100골드를 보내 드려요. 투표는 12월 20일(일) 밤 11시 59분(한국 시간)까지예요. 마감 전에는 선택을 바꿀 수 있어요.",
+        "hero": "/notice-art/polls/2026-12-18-mode-poll-ko.png"
+      },
+      "en": {
+        "title": "Mode poll: which mode do you play most?",
+        "summary": "Play by hand, Quick or Nonstop: tell us which mode you play most these days. Vote by Sunday, December 20 at 11:59 p.m. KST to get 100 gold in your Home gift box.",
+        "body": "You can now start a career in one of three modes: Play by hand, Quick or Nonstop. Pick the one you play most these days. If none of them really works for you, pick “Not a fan of any” instead. We’ll keep the results in mind as we fine-tune the modes.\n\nEach account that votes gets 100 gold in the Home gift box within an hour. Voting closes on Sunday, December 20 at 11:59 p.m. KST. You can change your vote until then.",
+        "hero": "/notice-art/polls/2026-12-18-mode-poll-en.png"
+      },
+      "ja": {
+        "title": "モード投票：最近いちばん遊んでいるモードは？",
+        "summary": "自分でプレイ、クイック、ノンストップのうち、最近いちばん遊んでいるモードを選んでください。12月20日（日）23:59（韓国時間）までに投票すると、ホームのギフトボックスで100ゴールドを受け取れます。",
+        "body": "キャリアを始めるときに、自分でプレイ・クイック・ノンストップの3つからモードを選べるようになりました。最近いちばん遊んでいるモードを1つ選んでください。どれもあまり合わないと感じたら「どれもイマイチ」を選んでください。結果はモードを調整するときの参考にします。\n\n投票したアカウントには、1時間以内にホームのギフトボックスへ100ゴールドをお届けします。締め切りは12月20日（日）23:59（韓国時間）です。締め切りまでは回答を変更できます。",
+        "hero": "/notice-art/polls/2026-12-18-mode-poll-ja.png"
+      },
+      "zh": {
+        "title": "模式投票：你最近最常玩哪个模式？",
+        "summary": "手动游玩、快速、一路直达，你最近最常玩哪个？在12月20日（周日）23:59（韩国时间）前投票，即可在主页礼物箱领取100金币。",
+        "body": "现在开始生涯时，可以从手动游玩、快速、一路直达三种模式中选择。请选出你最近最常玩的一个。如果三个都不太合你胃口，请选择“都不太喜欢”。投票结果会作为我们调整模式的参考。\n\n我们会在1小时内向每个投票账号的主页礼物箱发放100金币。投票于12月20日（周日）23:59（韩国时间）截止，截止前可以更改选择。",
+        "hero": "/notice-art/polls/2026-12-18-mode-poll-zh.png"
+      },
+      "es": {
+        "title": "Encuesta de modos: ¿qué modo juegas más?",
+        "summary": "Juego manual, Rápido o Sin parar: dinos qué modo juegas más últimamente. Vota hasta el domingo 20 de diciembre a las 23:59 (hora de Corea) y recibe 100 de oro en el buzón de regalos de Inicio.",
+        "body": "Ahora puedes empezar una carrera en uno de tres modos: Juego manual, Rápido o Sin parar. Elige el que más juegas últimamente. Si ninguno termina de gustarte, elige «Ninguno me convence». Tendremos en cuenta los resultados al ajustar los modos.\n\nCada cuenta que vote recibirá 100 de oro en el buzón de regalos de Inicio en un plazo máximo de una hora. La votación cierra el domingo 20 de diciembre a las 23:59 (hora de Corea). Puedes cambiar tu voto hasta entonces.",
+        "hero": "/notice-art/polls/2026-12-18-mode-poll-es.png"
+      },
+      "pt": {
+        "title": "Votação de modos: qual você mais joga?",
+        "summary": "Jogar manualmente, Rápido ou Sem parar: conte qual modo você mais joga ultimamente. Vote até domingo, 20 de dezembro, às 23h59 (horário da Coreia) e receba 100 de ouro na caixa de presentes da tela inicial.",
+        "body": "Agora você pode começar uma carreira em um de três modos: Jogar manualmente, Rápido ou Sem parar. Escolha o que você mais joga ultimamente. Se nenhum deles te agrada de verdade, escolha “Nenhum me agrada”. Vamos levar o resultado em conta ao ajustar os modos.\n\nCada conta que votar receberá 100 de ouro na caixa de presentes da tela inicial em até uma hora. A votação termina no domingo, 20 de dezembro, às 23h59 (horário da Coreia). Você pode mudar seu voto até lá.",
+        "hero": "/notice-art/polls/2026-12-18-mode-poll-pt.png"
+      },
+      "fr": {
+        "title": "Sondage sur les modes : dans quel mode jouez-vous le plus ?",
+        "summary": "Jeu manuel, Rapide ou Non-stop : dites-nous dans quel mode vous jouez le plus en ce moment. Votez au plus tard le dimanche 20 décembre à 23 h 59 (heure coréenne) pour recevoir 100 pièces d’or dans la boîte de cadeaux de l’accueil.",
+        "body": "Vous pouvez désormais lancer une carrière dans l’un des trois modes suivants : Jeu manuel, Rapide ou Non-stop. Choisissez celui dans lequel vous jouez le plus en ce moment. Si aucun ne vous convainc vraiment, choisissez « Aucun ne me plaît ». Nous tiendrons compte des résultats pour ajuster les modes.\n\nChaque compte qui vote recevra 100 pièces d’or dans la boîte de cadeaux de l’accueil dans l’heure qui suit le vote. Le vote se termine le dimanche 20 décembre à 23 h 59 (heure coréenne). Vous pouvez modifier votre choix jusqu’à la clôture.",
+        "hero": "/notice-art/polls/2026-12-18-mode-poll-fr.png"
+      },
+      "de": {
+        "title": "Modus-Umfrage: Was spielst du am meisten?",
+        "summary": "Selbst spielen, Schnell oder Nonstop: Sag uns, welchen Modus du gerade am meisten spielst. Stimme bis Sonntag, 20. Dezember, um 23:59 Uhr (koreanische Zeit) ab und erhalte 100 Gold im Geschenkfach auf der Startseite.",
+        "body": "Du kannst eine Karriere jetzt in drei Modi starten: Selbst spielen, Schnell oder Nonstop. Wähle den Modus, den du gerade am meisten spielst. Wenn dich keiner so richtig überzeugt, wähle „Keiner überzeugt mich“. Die Ergebnisse helfen uns, die Modi weiter abzustimmen.\n\nJedes Konto, das abstimmt, erhält innerhalb einer Stunde 100 Gold im Geschenkfach auf der Startseite. Die Abstimmung endet am Sonntag, 20. Dezember, um 23:59 Uhr (koreanische Zeit). Bis dahin kannst du deine Stimme ändern.",
+        "hero": "/notice-art/polls/2026-12-18-mode-poll-de.png"
+      },
+      "it": {
+        "title": "Sondaggio modalità: quale giochi di più?",
+        "summary": "Gioca in prima persona, Rapido o Non-stop: dicci quale modalità giochi di più in questo periodo. Vota entro domenica 20 dicembre alle 23:59 (ora coreana) e ricevi 100 monete d’oro nella casella regali della schermata Home.",
+        "body": "Ora puoi iniziare una carriera in tre modalità: Gioca in prima persona, Rapido o Non-stop. Scegli quella che giochi di più in questo periodo. Se nessuna ti convince davvero, scegli «Nessuna mi convince». Terremo conto dei risultati per perfezionare le modalità.\n\nOgni account che vota riceverà 100 monete d’oro nella casella regali della schermata Home entro un’ora. Il sondaggio chiude domenica 20 dicembre alle 23:59 (ora coreana). Fino ad allora puoi cambiare il tuo voto.",
+        "hero": "/notice-art/polls/2026-12-18-mode-poll-it.png"
+      },
+      "id": {
+        "title": "Jajak pendapat mode: mana yang paling sering kamu mainkan?",
+        "summary": "Main sendiri, Kilat, atau Nonstop: beri tahu kami mode yang paling sering kamu mainkan akhir-akhir ini. Berikan suaramu paling lambat Minggu, 20 Desember pukul 23.59 (waktu Korea) untuk mendapatkan 100 emas di kotak hadiah pada layar utama.",
+        "body": "Sekarang kamu bisa memulai karier dengan salah satu dari tiga mode: Main sendiri, Kilat, atau Nonstop. Pilih mode yang paling sering kamu mainkan akhir-akhir ini. Kalau ketiganya kurang cocok buatmu, pilih “Semuanya kurang seru”. Hasilnya akan jadi bahan pertimbangan kami saat menyempurnakan mode.\n\nSetiap akun yang memilih akan mendapat 100 emas di kotak hadiah pada layar utama dalam satu jam. Jajak pendapat ditutup pada Minggu, 20 Desember pukul 23.59 (waktu Korea). Kamu bisa mengubah pilihan sebelum ditutup.",
+        "hero": "/notice-art/polls/2026-12-18-mode-poll-id.png"
+      },
+      "tr": {
+        "title": "Mod anketi: En çok hangisini oynuyorsun?",
+        "summary": "Kendin oyna, Hızlı veya Nonstop: Son zamanlarda en çok hangi modu oynadığını bize söyle. 20 Aralık Pazar 23.59’a (Kore saati) kadar oy ver, ana ekrandaki hediye kutundan 100 altın al.",
+        "body": "Artık kariyere üç moddan biriyle başlayabilirsin: Kendin oyna, Hızlı veya Nonstop. Son zamanlarda en çok oynadığın modu seç. Hiçbiri sana pek uymuyorsa “Hiçbiri bana göre değil” seçeneğini işaretle. Sonuçları modları geliştirirken göz önünde bulunduracağız.\n\nOy veren her hesabın ana ekranındaki hediye kutusuna bir saat içinde 100 altın göndereceğiz. Oylama 20 Aralık Pazar 23.59’da (Kore saati) sona erer. O zamana kadar seçimini değiştirebilirsin.",
+        "hero": "/notice-art/polls/2026-12-18-mode-poll-tr.png"
+      },
+      "ar": {
+        "title": "تصويت على الأوضاع: أي وضع تلعبه أكثر؟",
+        "summary": "لعب يدوي أو سريع أو بلا توقف: أخبرنا بالوضع الذي تلعبه أكثر هذه الأيام. صوّت حتى الأحد 20 ديسمبر الساعة 23:59 بتوقيت كوريا لتحصل على 100 ذهب في صندوق الهدايا على الشاشة الرئيسية.",
+        "body": "يمكنك الآن بدء مسيرتك بأحد ثلاثة أوضاع: لعب يدوي أو سريع أو بلا توقف. اختر الوضع الذي تلعبه أكثر هذه الأيام. إذا لم يعجبك أي منها حقًا، فاختر «لا يعجبني أيٌّ منها». سنأخذ النتائج في الحسبان عند تحسين الأوضاع.\n\nسنرسل خلال ساعة 100 ذهب إلى صندوق الهدايا على الشاشة الرئيسية لكل حساب يصوّت. ينتهي التصويت يوم الأحد 20 ديسمبر الساعة 23:59 بتوقيت كوريا. يمكنك تغيير اختيارك حتى موعد الإغلاق.",
+        "hero": "/notice-art/polls/2026-12-18-mode-poll-ar.png"
+      },
+      "zh_Hant": {
+        "title": "模式投票：你最近最常玩哪個模式？",
+        "summary": "手動遊玩、快速、一路直達，你最近最常玩哪個？在12月20日（週日）23:59（韓國時間）前投票，即可在主頁禮物箱領取100金幣。",
+        "body": "現在開始生涯時，可以從手動遊玩、快速、一路直達三種模式中選擇。請選出你最近最常玩的一個。如果三個都不太合你胃口，請選擇「都不太喜歡」。投票結果會作為我們調整模式的參考。\n\n我們會在1小時內向每個投票帳號的主頁禮物箱發放100金幣。投票於12月20日（週日）23:59（韓國時間）截止，截止前可以更改選擇。",
+        "hero": "/notice-art/polls/2026-12-18-mode-poll-zh_Hant.png"
+      }
+    }
+  },
+  {
     "id": "2026-12-16-next-update-preview",
     "date": "2026-12-16",
     "title": "다음 업데이트 미리보기: 5분 커리어 '쾌속'과 칭호 개편",
