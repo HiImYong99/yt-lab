@@ -55,6 +55,11 @@
       "basketball-career": "skip: football-only: preview of the football weekly league rework",
       "baseball-career": "skip: football-only: preview of the football weekly league rework",
       "sack-race": "skip: football-only: preview of the football weekly league rework"
+    },
+    "2026-12-19-free-formations": {
+      "basketball-career": "skip: football weekly league only: the siblings sell no formations",
+      "baseball-career": "skip: football weekly league only: the siblings sell no formations",
+      "sack-race": "skip: football weekly league only: the siblings sell no formations"
     }
   }
 }
