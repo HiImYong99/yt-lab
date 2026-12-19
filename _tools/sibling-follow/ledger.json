@@ -50,6 +50,11 @@
       "basketball-career": "skip: 쾌속/논스톱 ship in 2.9.6, which is not on the stores yet (2.9.5 live 12-18); post its own poll a few days after 2.9.6 goes live",
       "baseball-career": "mirrored",
       "sack-race": "skip: no 쾌속/논스톱 in 축구감독"
+    },
+    "2026-12-19-weekly-league-preview": {
+      "basketball-career": "skip: football-only: preview of the football weekly league rework",
+      "baseball-career": "skip: football-only: preview of the football weekly league rework",
+      "sack-race": "skip: football-only: preview of the football weekly league rework"
     }
   }
 }
