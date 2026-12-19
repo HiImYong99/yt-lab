@@ -60,6 +60,11 @@
       "basketball-career": "skip: football weekly league only: the siblings sell no formations",
       "baseball-career": "skip: football weekly league only: the siblings sell no formations",
       "sack-race": "skip: football weekly league only: the siblings sell no formations"
+    },
+    "2026-12-19-weekly-league-opening": {
+      "basketball-career": "skip: football weekly league only",
+      "baseball-career": "skip: football weekly league only",
+      "sack-race": "skip: football weekly league only"
     }
   }
 }
