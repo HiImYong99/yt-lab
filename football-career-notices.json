@@ -1,5 +1,172 @@
 [
   {
+    "id": "result-cup-2026-12-14",
+    "date": "2026-12-20",
+    "title": "시즌 11 골드 컵 우승, 손흥민",
+    "body": "이번 주 골드 컵 우승은 **손흥민**! 결승에서 あかさたはら에 1 : 0 (연장)으로 연장 끝에 이겼어요. 골드 컵 통산 2번째 우승이에요.\n\n## 골드 컵\n- 우승 **손흥민** (구단주 김2노) — 자금 5,000, 칭호 '더블'\n- 준우승 **あかさたはら** (구단주 えな) — 자금 2,500\n\n## 실버 컵\n- 우승 **김천상무** (구단주 이재호그는감히전설이라고할수있다) — 자금 2,500, 실버 컵 배지\n- 준우승 **고양 오리온즈** (구단주 대장) — 자금 1,250\n\n브론즈 컵은 141개 대회가 열렸어요. 각 대회 우승 클럽에는 자금 1,250, 준우승 클럽에는 625가 지급됐어요.\n\n> 보상은 선물함에서 받을 수 있어요.",
+    "important": false,
+    "category": "result",
+    "summary": "결승 1 : 0 (연장) あかさたはら · 실버 컵 우승 김천상무",
+    "content": "이번 주 골드 컵 우승은 **손흥민**! 결승에서 あかさたはら에 1 : 0 (연장)으로 연장 끝에 이겼어요. 골드 컵 통산 2번째 우승이에요.\n\n## 골드 컵\n- 우승 **손흥민** (구단주 김2노) — 자금 5,000, 칭호 '더블'\n- 준우승 **あかさたはら** (구단주 えな) — 자금 2,500\n\n## 실버 컵\n- 우승 **김천상무** (구단주 이재호그는감히전설이라고할수있다) — 자금 2,500, 실버 컵 배지\n- 준우승 **고양 오리온즈** (구단주 대장) — 자금 1,250\n\n브론즈 컵은 141개 대회가 열렸어요. 각 대회 우승 클럽에는 자금 1,250, 준우승 클럽에는 625가 지급됐어요.\n\n> 보상은 선물함에서 받을 수 있어요.",
+    "banner": "/notice-art/results/cup-2026-12-14.png",
+    "hero": "/notice-art/results/cup-2026-12-14-hero.png",
+    "heroRatio": 1.432,
+    "result": {
+      "kind": "cup",
+      "season": 11,
+      "week": "2026-12-14",
+      "bronzeCups": 141,
+      "bronzePay": [
+        1250,
+        625
+      ],
+      "groups": [
+        {
+          "tier": "gold",
+          "score": [
+            1,
+            0
+          ],
+          "extraTime": true,
+          "pens": null,
+          "places": [
+            {
+              "place": 1,
+              "club": "손흥민",
+              "owner": "김2노",
+              "avatar": "diamondVip",
+              "funds": 5000,
+              "items": [
+                "title.league.double"
+              ],
+              "wins": 2
+            },
+            {
+              "place": 2,
+              "club": "あかさたはら",
+              "owner": "えな",
+              "avatar": "pixel_09",
+              "funds": 2500,
+              "items": [],
+              "wins": 0
+            }
+          ]
+        },
+        {
+          "tier": "silver",
+          "score": [
+            2,
+            1
+          ],
+          "extraTime": false,
+          "pens": null,
+          "places": [
+            {
+              "place": 1,
+              "club": "김천상무",
+              "owner": "이재호그는감히전설이라고할수있다",
+              "avatar": "pr_char_crown",
+              "funds": 2500,
+              "items": [
+                "silverCupBadge"
+              ],
+              "wins": 1
+            },
+            {
+              "place": 2,
+              "club": "고양 오리온즈",
+              "owner": "대장",
+              "avatar": "retroCaptain",
+              "funds": 1250,
+              "items": [],
+              "wins": 0
+            }
+          ]
+        }
+      ]
+    },
+    "translations": {
+      "ko": {
+        "title": "시즌 11 골드 컵 우승, 손흥민",
+        "body": "이번 주 골드 컵 우승은 **손흥민**! 결승에서 あかさたはら에 1 : 0 (연장)으로 연장 끝에 이겼어요. 골드 컵 통산 2번째 우승이에요.\n\n## 골드 컵\n- 우승 **손흥민** (구단주 김2노) — 자금 5,000, 칭호 '더블'\n- 준우승 **あかさたはら** (구단주 えな) — 자금 2,500\n\n## 실버 컵\n- 우승 **김천상무** (구단주 이재호그는감히전설이라고할수있다) — 자금 2,500, 실버 컵 배지\n- 준우승 **고양 오리온즈** (구단주 대장) — 자금 1,250\n\n브론즈 컵은 141개 대회가 열렸어요. 각 대회 우승 클럽에는 자금 1,250, 준우승 클럽에는 625가 지급됐어요.\n\n> 보상은 선물함에서 받을 수 있어요.",
+        "summary": "결승 1 : 0 (연장) あかさたはら · 실버 컵 우승 김천상무",
+        "content": "이번 주 골드 컵 우승은 **손흥민**! 결승에서 あかさたはら에 1 : 0 (연장)으로 연장 끝에 이겼어요. 골드 컵 통산 2번째 우승이에요.\n\n## 골드 컵\n- 우승 **손흥민** (구단주 김2노) — 자금 5,000, 칭호 '더블'\n- 준우승 **あかさたはら** (구단주 えな) — 자금 2,500\n\n## 실버 컵\n- 우승 **김천상무** (구단주 이재호그는감히전설이라고할수있다) — 자금 2,500, 실버 컵 배지\n- 준우승 **고양 오리온즈** (구단주 대장) — 자금 1,250\n\n브론즈 컵은 141개 대회가 열렸어요. 각 대회 우승 클럽에는 자금 1,250, 준우승 클럽에는 625가 지급됐어요.\n\n> 보상은 선물함에서 받을 수 있어요."
+      },
+      "en": {
+        "title": "Season 11 Gold Cup won by 손흥민",
+        "body": "This week's Gold Cup goes to **손흥민**, who beat あかさたはら 1–0 after extra time in the final: Gold Cup title number 2.\n\n## Gold Cup\n- Winner **손흥민** (owner 김2노): 5,000 funds, title 'The Double'\n- Runner-up **あかさたはら** (owner えな): 2,500 funds\n\n## Silver Cup\n- Winner **김천상무** (owner 이재호그는감히전설이라고할수있다): 2,500 funds, Silver Cup Badge\n- Runner-up **고양 오리온즈** (owner 대장): 1,250 funds\n\n141 Bronze Cups were played too: each winner got 1,250 funds and each runner-up 625.\n\n> Rewards are waiting in your gift box.",
+        "summary": "Final 1–0 after extra time vs あかさたはら · Silver Cup: 김천상무",
+        "content": "This week's Gold Cup goes to **손흥민**, who beat あかさたはら 1–0 after extra time in the final: Gold Cup title number 2.\n\n## Gold Cup\n- Winner **손흥민** (owner 김2노): 5,000 funds, title 'The Double'\n- Runner-up **あかさたはら** (owner えな): 2,500 funds\n\n## Silver Cup\n- Winner **김천상무** (owner 이재호그는감히전설이라고할수있다): 2,500 funds, Silver Cup Badge\n- Runner-up **고양 오리온즈** (owner 대장): 1,250 funds\n\n141 Bronze Cups were played too: each winner got 1,250 funds and each runner-up 625.\n\n> Rewards are waiting in your gift box."
+      },
+      "ja": {
+        "title": "シーズン11 ゴールドカップ優勝は손흥민",
+        "body": "今週のゴールドカップは**손흥민**が優勝！ 決勝であかさたはらに1–0（延長）で勝ちました。ゴールドカップは通算2回目の優勝です。\n\n## ゴールドカップ\n- 優勝 **손흥민**（김2노）：資金5,000、称号（ダブル）\n- 準優勝 **あかさたはら**（えな）：資金2,500\n\n## シルバーカップ\n- 優勝 **김천상무**（이재호그는감히전설이라고할수있다）：資金2,500、シルバーカップバッジ\n- 準優勝 **고양 오리온즈**（대장）：資金1,250\n\nブロンズカップは141大会が行われました。各大会の優勝クラブに資金1,250、準優勝クラブに625が支給されました。\n\n> 報酬はギフトボックスで受け取れます。",
+        "summary": "決勝 1–0（延長） あかさたはら · シルバーカップ：김천상무",
+        "content": "今週のゴールドカップは**손흥민**が優勝！ 決勝であかさたはらに1–0（延長）で勝ちました。ゴールドカップは通算2回目の優勝です。\n\n## ゴールドカップ\n- 優勝 **손흥민**（김2노）：資金5,000、称号（ダブル）\n- 準優勝 **あかさたはら**（えな）：資金2,500\n\n## シルバーカップ\n- 優勝 **김천상무**（이재호그는감히전설이라고할수있다）：資金2,500、シルバーカップバッジ\n- 準優勝 **고양 오리온즈**（대장）：資金1,250\n\nブロンズカップは141大会が行われました。各大会の優勝クラブに資金1,250、準優勝クラブに625が支給されました。\n\n> 報酬はギフトボックスで受け取れます。"
+      },
+      "zh": {
+        "title": "第11赛季金杯冠军：손흥민",
+        "body": "本周金杯由**손흥민**夺冠！决赛以1–0（加时）战胜あかさたはら。这是其第2个金杯冠军。\n\n## 金杯\n- 冠军 **손흥민**（김2노）：资金5,000、称号（双冠王）\n- 亚军 **あかさたはら**（えな）：资金2,500\n\n## 银杯\n- 冠军 **김천상무**（이재호그는감히전설이라고할수있다）：资金2,500、银杯徽章\n- 亚军 **고양 오리온즈**（대장）：资金1,250\n\n铜杯共进行了141项赛事。每项赛事的冠军俱乐部获得资金1,250，亚军俱乐部获得625。\n\n> 奖励可在礼物箱领取。",
+        "summary": "决赛 1–0（加时） あかさたはら · 银杯：김천상무",
+        "content": "本周金杯由**손흥민**夺冠！决赛以1–0（加时）战胜あかさたはら。这是其第2个金杯冠军。\n\n## 金杯\n- 冠军 **손흥민**（김2노）：资金5,000、称号（双冠王）\n- 亚军 **あかさたはら**（えな）：资金2,500\n\n## 银杯\n- 冠军 **김천상무**（이재호그는감히전설이라고할수있다）：资金2,500、银杯徽章\n- 亚军 **고양 오리온즈**（대장）：资金1,250\n\n铜杯共进行了141项赛事。每项赛事的冠军俱乐部获得资金1,250，亚军俱乐部获得625。\n\n> 奖励可在礼物箱领取。"
+      },
+      "es": {
+        "title": "Temporada 11: 손흥민 gana la Copa de Oro",
+        "body": "**손흥민** gana la Copa de Oro de esta semana: venció a あかさたはら por 1–0 (prórroga) en la final. Es su Copa de Oro número 2.\n\n## Copa de Oro\n- Campeón **손흥민** (김2노): 5.000 de fondos, Título (El Doblete)\n- Subcampeón **あかさたはら** (えな): 2.500 de fondos\n\n## Copa de Plata\n- Campeón **김천상무** (이재호그는감히전설이라고할수있다): 2.500 de fondos, Insignia de la Copa de Plata\n- Subcampeón **고양 오리온즈** (대장): 1.250 de fondos\n\nTambién se jugaron 141 Copas de Bronce: cada campeón recibió 1.250 de fondos y cada subcampeón 625.\n\n> Las recompensas te esperan en la caja de regalos.",
+        "summary": "Final 1–0 (prórroga) あかさたはら · Copa de Plata: 김천상무",
+        "content": "**손흥민** gana la Copa de Oro de esta semana: venció a あかさたはら por 1–0 (prórroga) en la final. Es su Copa de Oro número 2.\n\n## Copa de Oro\n- Campeón **손흥민** (김2노): 5.000 de fondos, Título (El Doblete)\n- Subcampeón **あかさたはら** (えな): 2.500 de fondos\n\n## Copa de Plata\n- Campeón **김천상무** (이재호그는감히전설이라고할수있다): 2.500 de fondos, Insignia de la Copa de Plata\n- Subcampeón **고양 오리온즈** (대장): 1.250 de fondos\n\nTambién se jugaron 141 Copas de Bronce: cada campeón recibió 1.250 de fondos y cada subcampeón 625.\n\n> Las recompensas te esperan en la caja de regalos."
+      },
+      "pt": {
+        "title": "Temporada 11: 손흥민 vence a Copa de Ouro",
+        "body": "**손흥민** vence a Copa de Ouro desta semana: bateu あかさたはら por 1–0 (prorrogação) na final. É a Copa de Ouro número 2 do clube.\n\n## Copa de Ouro\n- Campeão **손흥민** (김2노): 5.000 de fundos, Título (A Dobradinha)\n- Vice-campeão **あかさたはら** (えな): 2.500 de fundos\n\n## Copa de Prata\n- Campeão **김천상무** (이재호그는감히전설이라고할수있다): 2.500 de fundos, Insígnia da Copa de Prata\n- Vice-campeão **고양 오리온즈** (대장): 1.250 de fundos\n\nTambém foram disputadas 141 Copas de Bronze: cada campeão recebeu 1.250 de fundos e cada vice 625.\n\n> As recompensas estão na caixa de presentes.",
+        "summary": "Final 1–0 (prorrogação) あかさたはら · Copa de Prata: 김천상무",
+        "content": "**손흥민** vence a Copa de Ouro desta semana: bateu あかさたはら por 1–0 (prorrogação) na final. É a Copa de Ouro número 2 do clube.\n\n## Copa de Ouro\n- Campeão **손흥민** (김2노): 5.000 de fundos, Título (A Dobradinha)\n- Vice-campeão **あかさたはら** (えな): 2.500 de fundos\n\n## Copa de Prata\n- Campeão **김천상무** (이재호그는감히전설이라고할수있다): 2.500 de fundos, Insígnia da Copa de Prata\n- Vice-campeão **고양 오리온즈** (대장): 1.250 de fundos\n\nTambém foram disputadas 141 Copas de Bronze: cada campeão recebeu 1.250 de fundos e cada vice 625.\n\n> As recompensas estão na caixa de presentes."
+      },
+      "fr": {
+        "title": "Saison 11 : 손흥민 remporte la Coupe d’or",
+        "body": "**손흥민** remporte la Coupe d’or de la semaine en battant あかさたはら 1–0 (prolongation) en finale. C’est sa Coupe d’or numéro 2.\n\n## Coupe d’or\n- Vainqueur **손흥민** (김2노) : 5 000 de fonds, Titre (Le Doublé)\n- Finaliste **あかさたはら** (えな) : 2 500 de fonds\n\n## Coupe d’argent\n- Vainqueur **김천상무** (이재호그는감히전설이라고할수있다) : 2 500 de fonds, Badge de la Coupe Argent\n- Finaliste **고양 오리온즈** (대장) : 1 250 de fonds\n\n141 Coupes de bronze ont aussi été jouées : chaque vainqueur a reçu 1 250 de fonds et chaque finaliste 625.\n\n> Les récompenses t’attendent dans la boîte à cadeaux.",
+        "summary": "Finale 1–0 (prolongation) あかさたはら · Coupe d’argent : 김천상무",
+        "content": "**손흥민** remporte la Coupe d’or de la semaine en battant あかさたはら 1–0 (prolongation) en finale. C’est sa Coupe d’or numéro 2.\n\n## Coupe d’or\n- Vainqueur **손흥민** (김2노) : 5 000 de fonds, Titre (Le Doublé)\n- Finaliste **あかさたはら** (えな) : 2 500 de fonds\n\n## Coupe d’argent\n- Vainqueur **김천상무** (이재호그는감히전설이라고할수있다) : 2 500 de fonds, Badge de la Coupe Argent\n- Finaliste **고양 오리온즈** (대장) : 1 250 de fonds\n\n141 Coupes de bronze ont aussi été jouées : chaque vainqueur a reçu 1 250 de fonds et chaque finaliste 625.\n\n> Les récompenses t’attendent dans la boîte à cadeaux."
+      },
+      "de": {
+        "title": "Saison 11: 손흥민 gewinnt den Goldpokal",
+        "body": "**손흥민** gewinnt den Goldpokal dieser Woche: 1–0 (Verlängerung) im Finale gegen あかさたはら. Es ist Goldpokal Nummer 2 für den Klub.\n\n## Goldpokal\n- Sieger **손흥민** (김2노): 5.000 Budget, Titel (Das Double)\n- Finalist **あかさたはら** (えな): 2.500 Budget\n\n## Silberpokal\n- Sieger **김천상무** (이재호그는감히전설이라고할수있다): 2.500 Budget, Silberpokal-Abzeichen\n- Finalist **고양 오리온즈** (대장): 1.250 Budget\n\nAußerdem wurden 141 Bronzepokale gespielt: Jeder Sieger bekam 1.250 Budget, jeder Finalist 625.\n\n> Die Belohnungen liegen in deiner Geschenkbox.",
+        "summary": "Finale 1–0 (Verlängerung) あかさたはら · Silberpokal: 김천상무",
+        "content": "**손흥민** gewinnt den Goldpokal dieser Woche: 1–0 (Verlängerung) im Finale gegen あかさたはら. Es ist Goldpokal Nummer 2 für den Klub.\n\n## Goldpokal\n- Sieger **손흥민** (김2노): 5.000 Budget, Titel (Das Double)\n- Finalist **あかさたはら** (えな): 2.500 Budget\n\n## Silberpokal\n- Sieger **김천상무** (이재호그는감히전설이라고할수있다): 2.500 Budget, Silberpokal-Abzeichen\n- Finalist **고양 오리온즈** (대장): 1.250 Budget\n\nAußerdem wurden 141 Bronzepokale gespielt: Jeder Sieger bekam 1.250 Budget, jeder Finalist 625.\n\n> Die Belohnungen liegen in deiner Geschenkbox."
+      },
+      "it": {
+        "title": "Stagione 11: 손흥민 vince la Coppa d’Oro",
+        "body": "**손흥민** vince la Coppa d’Oro di questa settimana: 1–0 (supplementari) in finale contro あかさたはら. È la sua Coppa d’Oro numero 2.\n\n## Coppa d’Oro\n- Campione **손흥민** (김2노): 5.000 di fondi, Titolo (La Doppietta)\n- Finalista **あかさたはら** (えな): 2.500 di fondi\n\n## Coppa d’Argento\n- Campione **김천상무** (이재호그는감히전설이라고할수있다): 2.500 di fondi, Distintivo della Coppa Argento\n- Finalista **고양 오리온즈** (대장): 1.250 di fondi\n\nSi sono giocate anche 141 Coppe di Bronzo: ogni campione ha ricevuto 1.250 di fondi e ogni finalista 625.\n\n> Le ricompense ti aspettano nella scatola regali.",
+        "summary": "Finale 1–0 (supplementari) あかさたはら · Coppa d’Argento: 김천상무",
+        "content": "**손흥민** vince la Coppa d’Oro di questa settimana: 1–0 (supplementari) in finale contro あかさたはら. È la sua Coppa d’Oro numero 2.\n\n## Coppa d’Oro\n- Campione **손흥민** (김2노): 5.000 di fondi, Titolo (La Doppietta)\n- Finalista **あかさたはら** (えな): 2.500 di fondi\n\n## Coppa d’Argento\n- Campione **김천상무** (이재호그는감히전설이라고할수있다): 2.500 di fondi, Distintivo della Coppa Argento\n- Finalista **고양 오리온즈** (대장): 1.250 di fondi\n\nSi sono giocate anche 141 Coppe di Bronzo: ogni campione ha ricevuto 1.250 di fondi e ogni finalista 625.\n\n> Le ricompense ti aspettano nella scatola regali."
+      },
+      "id": {
+        "title": "Musim 11: 손흥민 juara Piala Emas",
+        "body": "**손흥민** menjuarai Piala Emas pekan ini setelah mengalahkan あかさたはら 1–0 (perpanjangan waktu) di final. Ini Piala Emas ke-2 mereka.\n\n## Piala Emas\n- Juara **손흥민** (김2노): dana 5.000, Gelar (Gelar Ganda)\n- Runner-up **あかさたはら** (えな): dana 2.500\n\n## Piala Perak\n- Juara **김천상무** (이재호그는감히전설이라고할수있다): dana 2.500, Lencana Piala Perak\n- Runner-up **고양 오리온즈** (대장): dana 1.250\n\nAda juga 141 Piala Perunggu: tiap juara mendapat dana 1.250 dan tiap runner-up 625.\n\n> Hadiah menunggu di kotak hadiah.",
+        "summary": "Final 1–0 (perpanjangan waktu) あかさたはら · Piala Perak: 김천상무",
+        "content": "**손흥민** menjuarai Piala Emas pekan ini setelah mengalahkan あかさたはら 1–0 (perpanjangan waktu) di final. Ini Piala Emas ke-2 mereka.\n\n## Piala Emas\n- Juara **손흥민** (김2노): dana 5.000, Gelar (Gelar Ganda)\n- Runner-up **あかさたはら** (えな): dana 2.500\n\n## Piala Perak\n- Juara **김천상무** (이재호그는감히전설이라고할수있다): dana 2.500, Lencana Piala Perak\n- Runner-up **고양 오리온즈** (대장): dana 1.250\n\nAda juga 141 Piala Perunggu: tiap juara mendapat dana 1.250 dan tiap runner-up 625.\n\n> Hadiah menunggu di kotak hadiah."
+      },
+      "tr": {
+        "title": "Sezon 11: Altın Kupa şampiyonu 손흥민",
+        "body": "Bu haftanın Altın Kupa şampiyonu **손흥민**! Finalde あかさたはら karşısında 1–0 (uzatma) kazandı. Bu kupadaki 2. şampiyonluğu.\n\n## Altın Kupa\n- Şampiyon **손흥민** (김2노): 5.000 bütçe, Unvan (Duble)\n- Finalist **あかさたはら** (えな): 2.500 bütçe\n\n## Gümüş Kupa\n- Şampiyon **김천상무** (이재호그는감히전설이라고할수있다): 2.500 bütçe, Gümüş Kupa Rozeti\n- Finalist **고양 오리온즈** (대장): 1.250 bütçe\n\nAyrıca 141 Bronz Kupa oynandı: her şampiyon 1.250, her finalist 625 bütçe aldı.\n\n> Ödüller hediye kutunda seni bekliyor.",
+        "summary": "Final 1–0 (uzatma) あかさたはら · Gümüş Kupa: 김천상무",
+        "content": "Bu haftanın Altın Kupa şampiyonu **손흥민**! Finalde あかさたはら karşısında 1–0 (uzatma) kazandı. Bu kupadaki 2. şampiyonluğu.\n\n## Altın Kupa\n- Şampiyon **손흥민** (김2노): 5.000 bütçe, Unvan (Duble)\n- Finalist **あかさたはら** (えな): 2.500 bütçe\n\n## Gümüş Kupa\n- Şampiyon **김천상무** (이재호그는감히전설이라고할수있다): 2.500 bütçe, Gümüş Kupa Rozeti\n- Finalist **고양 오리온즈** (대장): 1.250 bütçe\n\nAyrıca 141 Bronz Kupa oynandı: her şampiyon 1.250, her finalist 625 bütçe aldı.\n\n> Ödüller hediye kutunda seni bekliyor."
+      },
+      "ar": {
+        "title": "الموسم 11: 손흥민 بطل الكأس الذهبية",
+        "body": "**손흥민** بطل الكأس الذهبية هذا الأسبوع بعد الفوز على あかさたはら بنتيجة 1–0 (وقت إضافي) في النهائي. هذا لقبه رقم 2 في البطولة.\n\n## الكأس الذهبية\n- البطل **손흥민** (김2노): 5,000 من الأموال، لقب (الثنائية)\n- الوصيف **あかさたはら** (えな): 2,500 من الأموال\n\n## الكأس الفضية\n- البطل **김천상무** (이재호그는감히전설이라고할수있다): 2,500 من الأموال، شارة الكأس الفضية\n- الوصيف **고양 오리온즈** (대장): 1,250 من الأموال\n\nأُقيمت أيضًا 141 بطولة للكأس البرونزية: نال كل بطل 1,250 من الأموال وكل وصيف 625.\n\n> المكافآت بانتظارك في صندوق الهدايا.",
+        "summary": "النهائي 1–0 (وقت إضافي) あかさたはら · الكأس الفضية: 김천상무",
+        "content": "**손흥민** بطل الكأس الذهبية هذا الأسبوع بعد الفوز على あかさたはら بنتيجة 1–0 (وقت إضافي) في النهائي. هذا لقبه رقم 2 في البطولة.\n\n## الكأس الذهبية\n- البطل **손흥민** (김2노): 5,000 من الأموال، لقب (الثنائية)\n- الوصيف **あかさたはら** (えな): 2,500 من الأموال\n\n## الكأس الفضية\n- البطل **김천상무** (이재호그는감히전설이라고할수있다): 2,500 من الأموال، شارة الكأس الفضية\n- الوصيف **고양 오리온즈** (대장): 1,250 من الأموال\n\nأُقيمت أيضًا 141 بطولة للكأس البرونزية: نال كل بطل 1,250 من الأموال وكل وصيف 625.\n\n> المكافآت بانتظارك في صندوق الهدايا."
+      },
+      "zh_Hant": {
+        "title": "第11賽季金盃冠軍：손흥민",
+        "body": "本週金盃由**손흥민**奪冠！決賽以1–0（加時）戰勝あかさたはら。這是其第2個金盃冠軍。\n\n## 金盃\n- 冠軍 **손흥민**（김2노）：資金5,000、稱號（雙冠王）\n- 亞軍 **あかさたはら**（えな）：資金2,500\n\n## 銀盃\n- 冠軍 **김천상무**（이재호그는감히전설이라고할수있다）：資金2,500、銀盃徽章\n- 亞軍 **고양 오리온즈**（대장）：資金1,250\n\n銅盃共進行了141項賽事。每項賽事的冠軍俱樂部獲得資金1,250，亞軍俱樂部獲得625。\n\n> 獎勵可在禮物箱領取。",
+        "summary": "決賽 1–0（加時） あかさたはら · 銀盃：김천상무",
+        "content": "本週金盃由**손흥민**奪冠！決賽以1–0（加時）戰勝あかさたはら。這是其第2個金盃冠軍。\n\n## 金盃\n- 冠軍 **손흥민**（김2노）：資金5,000、稱號（雙冠王）\n- 亞軍 **あかさたはら**（えな）：資金2,500\n\n## 銀盃\n- 冠軍 **김천상무**（이재호그는감히전설이라고할수있다）：資金2,500、銀盃徽章\n- 亞軍 **고양 오리온즈**（대장）：資金1,250\n\n銅盃共進行了141項賽事。每項賽事的冠軍俱樂部獲得資金1,250，亞軍俱樂部獲得625。\n\n> 獎勵可在禮物箱領取。"
+      }
+    }
+  },
+  {
     "id": "2026-12-19-weekly-league-opening",
     "date": "2026-12-19",
     "title": "새 주간리그가 12월 21일(월) 오전 10시에 열려요",
@@ -1058,174 +1225,6 @@
         "tr": "Etkinliği aç",
         "id": "Buka event",
         "ar": "فتح الفعالية"
-      }
-    }
-  },
-  {
-    "id": "result-cup-2026-12-07",
-    "date": "2026-12-13",
-    "title": "시즌 10 골드 컵 우승, 금융FC",
-    "body": "이번 주 골드 컵 우승은 **금융FC**! 결승에서 점민에 2 : 0으로 이겼어요. 첫 골드 컵 우승이에요.\n\n## 골드 컵\n- 우승 **금융FC** (구단주 초이) — 자금 5,000, 칭호 '골드 컵 챔피언', 골드 컵 엠블럼\n- 준우승 **점민** — 자금 2,500\n\n## 실버 컵\n- 우승 **꼼틀 FC** (구단주 꼼틀보이) — 자금 2,500, 실버 컵 배지\n- 준우승 **Talla** (구단주 pp124) — 자금 1,250\n\n브론즈 컵은 97개 대회가 열렸어요. 각 대회 우승 클럽에는 자금 1,250, 준우승 클럽에는 625가 지급됐어요.\n\n> 보상은 선물함에서 받을 수 있어요.",
-    "important": false,
-    "category": "result",
-    "summary": "결승 2 : 0 점민 · 실버 컵 우승 꼼틀 FC",
-    "content": "이번 주 골드 컵 우승은 **금융FC**! 결승에서 점민에 2 : 0으로 이겼어요. 첫 골드 컵 우승이에요.\n\n## 골드 컵\n- 우승 **금융FC** (구단주 초이) — 자금 5,000, 칭호 '골드 컵 챔피언', 골드 컵 엠블럼\n- 준우승 **점민** — 자금 2,500\n\n## 실버 컵\n- 우승 **꼼틀 FC** (구단주 꼼틀보이) — 자금 2,500, 실버 컵 배지\n- 준우승 **Talla** (구단주 pp124) — 자금 1,250\n\n브론즈 컵은 97개 대회가 열렸어요. 각 대회 우승 클럽에는 자금 1,250, 준우승 클럽에는 625가 지급됐어요.\n\n> 보상은 선물함에서 받을 수 있어요.",
-    "banner": "/notice-art/results/cup-2026-12-07.png",
-    "hero": "/notice-art/results/cup-2026-12-07-hero.png",
-    "heroRatio": 1.432,
-    "result": {
-      "kind": "cup",
-      "season": 10,
-      "week": "2026-12-07",
-      "bronzeCups": 97,
-      "bronzePay": [
-        1250,
-        625
-      ],
-      "groups": [
-        {
-          "tier": "gold",
-          "score": [
-            2,
-            0
-          ],
-          "extraTime": false,
-          "pens": null,
-          "places": [
-            {
-              "place": 1,
-              "club": "금융FC",
-              "owner": "초이",
-              "avatar": "pr_char_crown",
-              "funds": 5000,
-              "items": [
-                "title.league.goldCupChampion",
-                "crest.41"
-              ],
-              "wins": 1
-            },
-            {
-              "place": 2,
-              "club": "점민",
-              "owner": "점민",
-              "avatar": "freestyler",
-              "funds": 2500,
-              "items": [],
-              "wins": 0
-            }
-          ]
-        },
-        {
-          "tier": "silver",
-          "score": [
-            2,
-            1
-          ],
-          "extraTime": false,
-          "pens": null,
-          "places": [
-            {
-              "place": 1,
-              "club": "꼼틀 FC",
-              "owner": "꼼틀보이",
-              "avatar": "pixel_01",
-              "funds": 2500,
-              "items": [
-                "silverCupBadge"
-              ],
-              "wins": 1
-            },
-            {
-              "place": 2,
-              "club": "Talla",
-              "owner": "pp124",
-              "avatar": "pixel_13",
-              "funds": 1250,
-              "items": [],
-              "wins": 0
-            }
-          ]
-        }
-      ]
-    },
-    "translations": {
-      "ko": {
-        "title": "시즌 10 골드 컵 우승, 금융FC",
-        "body": "이번 주 골드 컵 우승은 **금융FC**! 결승에서 점민에 2 : 0으로 이겼어요. 첫 골드 컵 우승이에요.\n\n## 골드 컵\n- 우승 **금융FC** (구단주 초이) — 자금 5,000, 칭호 '골드 컵 챔피언', 골드 컵 엠블럼\n- 준우승 **점민** — 자금 2,500\n\n## 실버 컵\n- 우승 **꼼틀 FC** (구단주 꼼틀보이) — 자금 2,500, 실버 컵 배지\n- 준우승 **Talla** (구단주 pp124) — 자금 1,250\n\n브론즈 컵은 97개 대회가 열렸어요. 각 대회 우승 클럽에는 자금 1,250, 준우승 클럽에는 625가 지급됐어요.\n\n> 보상은 선물함에서 받을 수 있어요.",
-        "summary": "결승 2 : 0 점민 · 실버 컵 우승 꼼틀 FC",
-        "content": "이번 주 골드 컵 우승은 **금융FC**! 결승에서 점민에 2 : 0으로 이겼어요. 첫 골드 컵 우승이에요.\n\n## 골드 컵\n- 우승 **금융FC** (구단주 초이) — 자금 5,000, 칭호 '골드 컵 챔피언', 골드 컵 엠블럼\n- 준우승 **점민** — 자금 2,500\n\n## 실버 컵\n- 우승 **꼼틀 FC** (구단주 꼼틀보이) — 자금 2,500, 실버 컵 배지\n- 준우승 **Talla** (구단주 pp124) — 자금 1,250\n\n브론즈 컵은 97개 대회가 열렸어요. 각 대회 우승 클럽에는 자금 1,250, 준우승 클럽에는 625가 지급됐어요.\n\n> 보상은 선물함에서 받을 수 있어요."
-      },
-      "en": {
-        "title": "Season 10 Gold Cup won by 금융FC",
-        "body": "This week's Gold Cup goes to **금융FC**, who beat 점민 2–0 in the final: their first Gold Cup.\n\n## Gold Cup\n- Winner **금융FC** (owner 초이): 5,000 funds, title 'Gold Cup Champion', Gold Cup crest\n- Runner-up **점민**: 2,500 funds\n\n## Silver Cup\n- Winner **꼼틀 FC** (owner 꼼틀보이): 2,500 funds, Silver Cup Badge\n- Runner-up **Talla** (owner pp124): 1,250 funds\n\n97 Bronze Cups were played too: each winner got 1,250 funds and each runner-up 625.\n\n> Rewards are waiting in your gift box.",
-        "summary": "Final 2–0 vs 점민 · Silver Cup: 꼼틀 FC",
-        "content": "This week's Gold Cup goes to **금융FC**, who beat 점민 2–0 in the final: their first Gold Cup.\n\n## Gold Cup\n- Winner **금융FC** (owner 초이): 5,000 funds, title 'Gold Cup Champion', Gold Cup crest\n- Runner-up **점민**: 2,500 funds\n\n## Silver Cup\n- Winner **꼼틀 FC** (owner 꼼틀보이): 2,500 funds, Silver Cup Badge\n- Runner-up **Talla** (owner pp124): 1,250 funds\n\n97 Bronze Cups were played too: each winner got 1,250 funds and each runner-up 625.\n\n> Rewards are waiting in your gift box."
-      },
-      "ja": {
-        "title": "シーズン10 ゴールドカップ優勝は금융FC",
-        "body": "今週のゴールドカップは**금융FC**が優勝！ 決勝で점민に2–0で勝ちました。ゴールドカップは初優勝です。\n\n## ゴールドカップ\n- 優勝 **금융FC**（초이）：資金5,000、称号（ゴールドカップ王者）、ゴールドカップのエンブレム\n- 準優勝 **점민**：資金2,500\n\n## シルバーカップ\n- 優勝 **꼼틀 FC**（꼼틀보이）：資金2,500、シルバーカップバッジ\n- 準優勝 **Talla**（pp124）：資金1,250\n\nブロンズカップは97大会が行われました。各大会の優勝クラブに資金1,250、準優勝クラブに625が支給されました。\n\n> 報酬はギフトボックスで受け取れます。",
-        "summary": "決勝 2–0 점민 · シルバーカップ：꼼틀 FC",
-        "content": "今週のゴールドカップは**금융FC**が優勝！ 決勝で점민に2–0で勝ちました。ゴールドカップは初優勝です。\n\n## ゴールドカップ\n- 優勝 **금융FC**（초이）：資金5,000、称号（ゴールドカップ王者）、ゴールドカップのエンブレム\n- 準優勝 **점민**：資金2,500\n\n## シルバーカップ\n- 優勝 **꼼틀 FC**（꼼틀보이）：資金2,500、シルバーカップバッジ\n- 準優勝 **Talla**（pp124）：資金1,250\n\nブロンズカップは97大会が行われました。各大会の優勝クラブに資金1,250、準優勝クラブに625が支給されました。\n\n> 報酬はギフトボックスで受け取れます。"
-      },
-      "zh": {
-        "title": "第10赛季金杯冠军：금융FC",
-        "body": "本周金杯由**금융FC**夺冠！决赛以2–0战胜점민。这是其首个金杯冠军。\n\n## 金杯\n- 冠军 **금융FC**（초이）：资金5,000、称号（金杯冠军）、金杯队徽\n- 亚军 **점민**：资金2,500\n\n## 银杯\n- 冠军 **꼼틀 FC**（꼼틀보이）：资金2,500、银杯徽章\n- 亚军 **Talla**（pp124）：资金1,250\n\n铜杯共进行了97项赛事。每项赛事的冠军俱乐部获得资金1,250，亚军俱乐部获得625。\n\n> 奖励可在礼物箱领取。",
-        "summary": "决赛 2–0 점민 · 银杯：꼼틀 FC",
-        "content": "本周金杯由**금융FC**夺冠！决赛以2–0战胜점민。这是其首个金杯冠军。\n\n## 金杯\n- 冠军 **금융FC**（초이）：资金5,000、称号（金杯冠军）、金杯队徽\n- 亚军 **점민**：资金2,500\n\n## 银杯\n- 冠军 **꼼틀 FC**（꼼틀보이）：资金2,500、银杯徽章\n- 亚军 **Talla**（pp124）：资金1,250\n\n铜杯共进行了97项赛事。每项赛事的冠军俱乐部获得资金1,250，亚军俱乐部获得625。\n\n> 奖励可在礼物箱领取。"
-      },
-      "es": {
-        "title": "Temporada 10: 금융FC gana la Copa de Oro",
-        "body": "**금융FC** gana la Copa de Oro de esta semana: venció a 점민 por 2–0 en la final. Es su primera Copa de Oro.\n\n## Copa de Oro\n- Campeón **금융FC** (초이): 5.000 de fondos, Título (Campeón de la Copa de Oro), Escudo de la Copa de Oro\n- Subcampeón **점민**: 2.500 de fondos\n\n## Copa de Plata\n- Campeón **꼼틀 FC** (꼼틀보이): 2.500 de fondos, Insignia de la Copa de Plata\n- Subcampeón **Talla** (pp124): 1.250 de fondos\n\nTambién se jugaron 97 Copas de Bronce: cada campeón recibió 1.250 de fondos y cada subcampeón 625.\n\n> Las recompensas te esperan en la caja de regalos.",
-        "summary": "Final 2–0 점민 · Copa de Plata: 꼼틀 FC",
-        "content": "**금융FC** gana la Copa de Oro de esta semana: venció a 점민 por 2–0 en la final. Es su primera Copa de Oro.\n\n## Copa de Oro\n- Campeón **금융FC** (초이): 5.000 de fondos, Título (Campeón de la Copa de Oro), Escudo de la Copa de Oro\n- Subcampeón **점민**: 2.500 de fondos\n\n## Copa de Plata\n- Campeón **꼼틀 FC** (꼼틀보이): 2.500 de fondos, Insignia de la Copa de Plata\n- Subcampeón **Talla** (pp124): 1.250 de fondos\n\nTambién se jugaron 97 Copas de Bronce: cada campeón recibió 1.250 de fondos y cada subcampeón 625.\n\n> Las recompensas te esperan en la caja de regalos."
-      },
-      "pt": {
-        "title": "Temporada 10: 금융FC vence a Copa de Ouro",
-        "body": "**금융FC** vence a Copa de Ouro desta semana: bateu 점민 por 2–0 na final. É a primeira Copa de Ouro do clube.\n\n## Copa de Ouro\n- Campeão **금융FC** (초이): 5.000 de fundos, Título (Campeão da Copa de Ouro), Escudo da Copa de Ouro\n- Vice-campeão **점민**: 2.500 de fundos\n\n## Copa de Prata\n- Campeão **꼼틀 FC** (꼼틀보이): 2.500 de fundos, Insígnia da Copa de Prata\n- Vice-campeão **Talla** (pp124): 1.250 de fundos\n\nTambém foram disputadas 97 Copas de Bronze: cada campeão recebeu 1.250 de fundos e cada vice 625.\n\n> As recompensas estão na caixa de presentes.",
-        "summary": "Final 2–0 점민 · Copa de Prata: 꼼틀 FC",
-        "content": "**금융FC** vence a Copa de Ouro desta semana: bateu 점민 por 2–0 na final. É a primeira Copa de Ouro do clube.\n\n## Copa de Ouro\n- Campeão **금융FC** (초이): 5.000 de fundos, Título (Campeão da Copa de Ouro), Escudo da Copa de Ouro\n- Vice-campeão **점민**: 2.500 de fundos\n\n## Copa de Prata\n- Campeão **꼼틀 FC** (꼼틀보이): 2.500 de fundos, Insígnia da Copa de Prata\n- Vice-campeão **Talla** (pp124): 1.250 de fundos\n\nTambém foram disputadas 97 Copas de Bronze: cada campeão recebeu 1.250 de fundos e cada vice 625.\n\n> As recompensas estão na caixa de presentes."
-      },
-      "fr": {
-        "title": "Saison 10 : 금융FC remporte la Coupe d’or",
-        "body": "**금융FC** remporte la Coupe d’or de la semaine en battant 점민 2–0 en finale. C’est sa première Coupe d’or.\n\n## Coupe d’or\n- Vainqueur **금융FC** (초이) : 5 000 de fonds, Titre (Champion de la Coupe Or), Écusson de la Coupe d’or\n- Finaliste **점민** : 2 500 de fonds\n\n## Coupe d’argent\n- Vainqueur **꼼틀 FC** (꼼틀보이) : 2 500 de fonds, Badge de la Coupe Argent\n- Finaliste **Talla** (pp124) : 1 250 de fonds\n\n97 Coupes de bronze ont aussi été jouées : chaque vainqueur a reçu 1 250 de fonds et chaque finaliste 625.\n\n> Les récompenses t’attendent dans la boîte à cadeaux.",
-        "summary": "Finale 2–0 점민 · Coupe d’argent : 꼼틀 FC",
-        "content": "**금융FC** remporte la Coupe d’or de la semaine en battant 점민 2–0 en finale. C’est sa première Coupe d’or.\n\n## Coupe d’or\n- Vainqueur **금융FC** (초이) : 5 000 de fonds, Titre (Champion de la Coupe Or), Écusson de la Coupe d’or\n- Finaliste **점민** : 2 500 de fonds\n\n## Coupe d’argent\n- Vainqueur **꼼틀 FC** (꼼틀보이) : 2 500 de fonds, Badge de la Coupe Argent\n- Finaliste **Talla** (pp124) : 1 250 de fonds\n\n97 Coupes de bronze ont aussi été jouées : chaque vainqueur a reçu 1 250 de fonds et chaque finaliste 625.\n\n> Les récompenses t’attendent dans la boîte à cadeaux."
-      },
-      "de": {
-        "title": "Saison 10: 금융FC gewinnt den Goldpokal",
-        "body": "**금융FC** gewinnt den Goldpokal dieser Woche: 2–0 im Finale gegen 점민. Es ist der erste Goldpokal des Klubs.\n\n## Goldpokal\n- Sieger **금융FC** (초이): 5.000 Budget, Titel (Goldpokal-Champion), Goldpokal-Wappen\n- Finalist **점민**: 2.500 Budget\n\n## Silberpokal\n- Sieger **꼼틀 FC** (꼼틀보이): 2.500 Budget, Silberpokal-Abzeichen\n- Finalist **Talla** (pp124): 1.250 Budget\n\nAußerdem wurden 97 Bronzepokale gespielt: Jeder Sieger bekam 1.250 Budget, jeder Finalist 625.\n\n> Die Belohnungen liegen in deiner Geschenkbox.",
-        "summary": "Finale 2–0 점민 · Silberpokal: 꼼틀 FC",
-        "content": "**금융FC** gewinnt den Goldpokal dieser Woche: 2–0 im Finale gegen 점민. Es ist der erste Goldpokal des Klubs.\n\n## Goldpokal\n- Sieger **금융FC** (초이): 5.000 Budget, Titel (Goldpokal-Champion), Goldpokal-Wappen\n- Finalist **점민**: 2.500 Budget\n\n## Silberpokal\n- Sieger **꼼틀 FC** (꼼틀보이): 2.500 Budget, Silberpokal-Abzeichen\n- Finalist **Talla** (pp124): 1.250 Budget\n\nAußerdem wurden 97 Bronzepokale gespielt: Jeder Sieger bekam 1.250 Budget, jeder Finalist 625.\n\n> Die Belohnungen liegen in deiner Geschenkbox."
-      },
-      "it": {
-        "title": "Stagione 10: 금융FC vince la Coppa d’Oro",
-        "body": "**금융FC** vince la Coppa d’Oro di questa settimana: 2–0 in finale contro 점민. È la sua prima Coppa d’Oro.\n\n## Coppa d’Oro\n- Campione **금융FC** (초이): 5.000 di fondi, Titolo (Campione della Coppa Oro), Stemma della Coppa d’Oro\n- Finalista **점민**: 2.500 di fondi\n\n## Coppa d’Argento\n- Campione **꼼틀 FC** (꼼틀보이): 2.500 di fondi, Distintivo della Coppa Argento\n- Finalista **Talla** (pp124): 1.250 di fondi\n\nSi sono giocate anche 97 Coppe di Bronzo: ogni campione ha ricevuto 1.250 di fondi e ogni finalista 625.\n\n> Le ricompense ti aspettano nella scatola regali.",
-        "summary": "Finale 2–0 점민 · Coppa d’Argento: 꼼틀 FC",
-        "content": "**금융FC** vince la Coppa d’Oro di questa settimana: 2–0 in finale contro 점민. È la sua prima Coppa d’Oro.\n\n## Coppa d’Oro\n- Campione **금융FC** (초이): 5.000 di fondi, Titolo (Campione della Coppa Oro), Stemma della Coppa d’Oro\n- Finalista **점민**: 2.500 di fondi\n\n## Coppa d’Argento\n- Campione **꼼틀 FC** (꼼틀보이): 2.500 di fondi, Distintivo della Coppa Argento\n- Finalista **Talla** (pp124): 1.250 di fondi\n\nSi sono giocate anche 97 Coppe di Bronzo: ogni campione ha ricevuto 1.250 di fondi e ogni finalista 625.\n\n> Le ricompense ti aspettano nella scatola regali."
-      },
-      "id": {
-        "title": "Musim 10: 금융FC juara Piala Emas",
-        "body": "**금융FC** menjuarai Piala Emas pekan ini setelah mengalahkan 점민 2–0 di final. Ini Piala Emas pertama mereka.\n\n## Piala Emas\n- Juara **금융FC** (초이): dana 5.000, Gelar (Juara Piala Emas), Lambang Piala Emas\n- Runner-up **점민**: dana 2.500\n\n## Piala Perak\n- Juara **꼼틀 FC** (꼼틀보이): dana 2.500, Lencana Piala Perak\n- Runner-up **Talla** (pp124): dana 1.250\n\nAda juga 97 Piala Perunggu: tiap juara mendapat dana 1.250 dan tiap runner-up 625.\n\n> Hadiah menunggu di kotak hadiah.",
-        "summary": "Final 2–0 점민 · Piala Perak: 꼼틀 FC",
-        "content": "**금융FC** menjuarai Piala Emas pekan ini setelah mengalahkan 점민 2–0 di final. Ini Piala Emas pertama mereka.\n\n## Piala Emas\n- Juara **금융FC** (초이): dana 5.000, Gelar (Juara Piala Emas), Lambang Piala Emas\n- Runner-up **점민**: dana 2.500\n\n## Piala Perak\n- Juara **꼼틀 FC** (꼼틀보이): dana 2.500, Lencana Piala Perak\n- Runner-up **Talla** (pp124): dana 1.250\n\nAda juga 97 Piala Perunggu: tiap juara mendapat dana 1.250 dan tiap runner-up 625.\n\n> Hadiah menunggu di kotak hadiah."
-      },
-      "tr": {
-        "title": "Sezon 10: Altın Kupa şampiyonu 금융FC",
-        "body": "Bu haftanın Altın Kupa şampiyonu **금융FC**! Finalde 점민 karşısında 2–0 kazandı. Bu kupadaki ilk şampiyonluğu.\n\n## Altın Kupa\n- Şampiyon **금융FC** (초이): 5.000 bütçe, Unvan (Altın Kupa Şampiyonu), Altın Kupa arması\n- Finalist **점민**: 2.500 bütçe\n\n## Gümüş Kupa\n- Şampiyon **꼼틀 FC** (꼼틀보이): 2.500 bütçe, Gümüş Kupa Rozeti\n- Finalist **Talla** (pp124): 1.250 bütçe\n\nAyrıca 97 Bronz Kupa oynandı: her şampiyon 1.250, her finalist 625 bütçe aldı.\n\n> Ödüller hediye kutunda seni bekliyor.",
-        "summary": "Final 2–0 점민 · Gümüş Kupa: 꼼틀 FC",
-        "content": "Bu haftanın Altın Kupa şampiyonu **금융FC**! Finalde 점민 karşısında 2–0 kazandı. Bu kupadaki ilk şampiyonluğu.\n\n## Altın Kupa\n- Şampiyon **금융FC** (초이): 5.000 bütçe, Unvan (Altın Kupa Şampiyonu), Altın Kupa arması\n- Finalist **점민**: 2.500 bütçe\n\n## Gümüş Kupa\n- Şampiyon **꼼틀 FC** (꼼틀보이): 2.500 bütçe, Gümüş Kupa Rozeti\n- Finalist **Talla** (pp124): 1.250 bütçe\n\nAyrıca 97 Bronz Kupa oynandı: her şampiyon 1.250, her finalist 625 bütçe aldı.\n\n> Ödüller hediye kutunda seni bekliyor."
-      },
-      "ar": {
-        "title": "الموسم 10: 금융FC بطل الكأس الذهبية",
-        "body": "**금융FC** بطل الكأس الذهبية هذا الأسبوع بعد الفوز على 점민 بنتيجة 2–0 في النهائي. هذا أول لقب له في البطولة.\n\n## الكأس الذهبية\n- البطل **금융FC** (초이): 5,000 من الأموال، لقب (بطل الكأس الذهبية)، شعار الكأس الذهبية\n- الوصيف **점민**: 2,500 من الأموال\n\n## الكأس الفضية\n- البطل **꼼틀 FC** (꼼틀보이): 2,500 من الأموال، شارة الكأس الفضية\n- الوصيف **Talla** (pp124): 1,250 من الأموال\n\nأُقيمت أيضًا 97 بطولة للكأس البرونزية: نال كل بطل 1,250 من الأموال وكل وصيف 625.\n\n> المكافآت بانتظارك في صندوق الهدايا.",
-        "summary": "النهائي 2–0 점민 · الكأس الفضية: 꼼틀 FC",
-        "content": "**금융FC** بطل الكأس الذهبية هذا الأسبوع بعد الفوز على 점민 بنتيجة 2–0 في النهائي. هذا أول لقب له في البطولة.\n\n## الكأس الذهبية\n- البطل **금융FC** (초이): 5,000 من الأموال، لقب (بطل الكأس الذهبية)، شعار الكأس الذهبية\n- الوصيف **점민**: 2,500 من الأموال\n\n## الكأس الفضية\n- البطل **꼼틀 FC** (꼼틀보이): 2,500 من الأموال، شارة الكأس الفضية\n- الوصيف **Talla** (pp124): 1,250 من الأموال\n\nأُقيمت أيضًا 97 بطولة للكأس البرونزية: نال كل بطل 1,250 من الأموال وكل وصيف 625.\n\n> المكافآت بانتظارك في صندوق الهدايا."
-      },
-      "zh_Hant": {
-        "title": "第10賽季金盃冠軍：금융FC",
-        "body": "本週金盃由**금융FC**奪冠！決賽以2–0戰勝점민。這是其首個金盃冠軍。\n\n## 金盃\n- 冠軍 **금융FC**（초이）：資金5,000、稱號（金盃冠軍）、金盃隊徽\n- 亞軍 **점민**：資金2,500\n\n## 銀盃\n- 冠軍 **꼼틀 FC**（꼼틀보이）：資金2,500、銀盃徽章\n- 亞軍 **Talla**（pp124）：資金1,250\n\n銅盃共進行了97項賽事。每項賽事的冠軍俱樂部獲得資金1,250，亞軍俱樂部獲得625。\n\n> 獎勵可在禮物箱領取。",
-        "summary": "決賽 2–0 점민 · 銀盃：꼼틀 FC",
-        "content": "本週金盃由**금융FC**奪冠！決賽以2–0戰勝점민。這是其首個金盃冠軍。\n\n## 金盃\n- 冠軍 **금융FC**（초이）：資金5,000、稱號（金盃冠軍）、金盃隊徽\n- 亞軍 **점민**：資金2,500\n\n## 銀盃\n- 冠軍 **꼼틀 FC**（꼼틀보이）：資金2,500、銀盃徽章\n- 亞軍 **Talla**（pp124）：資金1,250\n\n銅盃共進行了97項賽事。每項賽事的冠軍俱樂部獲得資金1,250，亞軍俱樂部獲得625。\n\n> 獎勵可在禮物箱領取。"
       }
     }
   },

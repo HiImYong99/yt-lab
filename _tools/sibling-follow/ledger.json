@@ -16,11 +16,6 @@
       "baseball-career": "skip: football-only opening on 12-14 with an operator push; the baseball Christmas chapter opens 12-21 on its own schedule, so its opening notice goes with that launch",
       "sack-race": "skip: 축구감독 has no Christmas event"
     },
-    "result-cup-2026-12-07": {
-      "basketball-career": "skip: weekend cups are football league only (siblings have no league)",
-      "baseball-career": "skip: weekend cups are football league only (siblings have no league)",
-      "sack-race": "skip: weekend cups are football league only (siblings have no league)"
-    },
     "result-season-1796601600000": {
       "basketball-career": "skip: football season podium from football data; a sibling podium notice needs its own pipeline (port on owner request)",
       "baseball-career": "skip: football season podium from football data; a sibling podium notice needs its own pipeline (port on owner request)",
@@ -65,6 +60,11 @@
       "basketball-career": "skip: football weekly league only",
       "baseball-career": "skip: football weekly league only",
       "sack-race": "skip: football weekly league only"
+    },
+    "result-cup-2026-12-14": {
+      "basketball-career": "skip: weekend cups are football league only (siblings have no league)",
+      "baseball-career": "skip: weekend cups are football league only (siblings have no league)",
+      "sack-race": "skip: weekend cups are football league only (siblings have no league)"
     }
   }
 }
