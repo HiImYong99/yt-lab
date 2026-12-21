@@ -1,5 +1,106 @@
 [
   {
+    "id": "2026-12-21-weekly-first-match",
+    "date": "2026-12-21",
+    "title": "주간리그 한 판 하면 100골드",
+    "body": "새 주간리그에서 한 경기만 끝까지 치르면 100골드를 드려요. 이겨도 져도 똑같이 받아요.\n\n- 기간은 12월 27일(일) 23:59까지이고, 계정당 한 번 받을 수 있어요.\n- 경기를 마치면 100골드가 바로 선물함에 들어와요.\n- 이미 한 경기를 마친 분의 선물함에도 100골드를 넣어 두었어요.\n- 친구 더비는 포함되지 않아요.\n- 앱을 최신 버전으로 업데이트하고, 은퇴한 선수가 1명 이상 있어야 참가할 수 있어요.\n\n이번 주에 한 경기라도 하면 12월 28일(월)에 티어 골드도 따로 받아요.",
+    "important": true,
+    "popup": {
+      "until": "2026-12-27",
+      "art": [
+        "/notice-art/rules/2026-12-21-weekly-first-match-square.png"
+      ]
+    },
+    "category": "event",
+    "period": {
+      "start": "2026-12-21T10:00:00+09:00",
+      "end": "2026-12-27T23:59:59+09:00"
+    },
+    "summary": "이기든 지든 한 경기만 끝내면 선물함으로 드려요. 12월 27일(일)까지, 최신 버전에서 참가할 수 있어요.",
+    "banner": "/notice-art/rules/2026-12-21-weekly-first-match-square.png",
+    "hero": "/notice-art/rules/2026-12-21-weekly-first-match-ko.png",
+    "translations": {
+      "ko": {
+        "title": "주간리그 한 판 하면 100골드",
+        "body": "새 주간리그에서 한 경기만 끝까지 치르면 100골드를 드려요. 이겨도 져도 똑같이 받아요.\n\n- 기간은 12월 27일(일) 23:59까지이고, 계정당 한 번 받을 수 있어요.\n- 경기를 마치면 100골드가 바로 선물함에 들어와요.\n- 이미 한 경기를 마친 분의 선물함에도 100골드를 넣어 두었어요.\n- 친구 더비는 포함되지 않아요.\n- 앱을 최신 버전으로 업데이트하고, 은퇴한 선수가 1명 이상 있어야 참가할 수 있어요.\n\n이번 주에 한 경기라도 하면 12월 28일(월)에 티어 골드도 따로 받아요.",
+        "summary": "이기든 지든 한 경기만 끝내면 선물함으로 드려요. 12월 27일(일)까지, 최신 버전에서 참가할 수 있어요.",
+        "hero": "/notice-art/rules/2026-12-21-weekly-first-match-ko.png"
+      },
+      "en": {
+        "title": "Play one Weekly League match, get 100 gold",
+        "body": "Finish one match in the new Weekly League and get 100 gold. Win or lose, the reward is the same.\n\n- Runs until Sunday, December 27 at 23:59 (KST), once per account.\n- The 100 gold arrives in Gifts as soon as the match ends.\n- Already finished a match? Your 100 gold is waiting in Gifts.\n- Friend derbies do not count.\n- You need the latest version of the app and at least 1 retired player to take part.\n\nPlay at least 1 match this week and you also get the gold for your tier on Monday, December 28.",
+        "summary": "Win or lose, finish one match and 100 gold arrives in Gifts. Until Sunday, December 27 (KST), on the latest version.",
+        "hero": "/notice-art/rules/2026-12-21-weekly-first-match-en.png"
+      },
+      "ja": {
+        "title": "週間リーグ1試合プレイで100ゴールド",
+        "body": "新しい週間リーグで1試合を最後までプレイすると、100ゴールドがもらえます。勝っても負けても同じです。\n\n- 期間は12月27日（日）23:59（韓国時間）まで、1アカウントにつき1回です。\n- 試合が終わると、すぐに100ゴールドがギフトに届きます。\n- すでに1試合を終えた方のギフトにも、100ゴールドをお届けしています。\n- フレンドダービーは対象外です。\n- 参加には最新バージョンへの更新と、引退した選手が1人以上必要です。\n\n今週1試合でもプレイすると、12月28日（月）にティアに応じたゴールドも別に届きます。",
+        "summary": "勝っても負けても、1試合終えるとギフトに100ゴールドが届きます。12月27日（日）まで、最新バージョンで参加できます。",
+        "hero": "/notice-art/rules/2026-12-21-weekly-first-match-ja.png"
+      },
+      "zh": {
+        "title": "踢一场周联赛，领100金币",
+        "body": "在全新周联赛中踢完一场比赛，就能获得100金币。不论输赢，奖励都一样。\n\n- 活动截止到12月27日（周日）23:59（韩国时间），每个账号限领一次。\n- 比赛一结束，100金币就会发到礼物箱。\n- 已经踢完一场的玩家，100金币也已放进礼物箱。\n- 好友德比不计入。\n- 需要把应用更新到最新版本，并且至少有1名退役球员才能参加。\n\n本周只要踢满1场，12月28日（周一）还能另外领取段位金币。",
+        "summary": "不论输赢，踢完一场即可在礼物箱领取100金币。截止到12月27日（周日，韩国时间），需更新到最新版本。",
+        "hero": "/notice-art/rules/2026-12-21-weekly-first-match-zh.png"
+      },
+      "zh_Hant": {
+        "title": "踢一場周聯賽，領100金幣",
+        "body": "在全新周聯賽中踢完一場比賽，就能獲得100金幣。不論輸贏，獎勵都一樣。\n\n- 活動至12月27日（週日）23:59（韓國時間）止，每個帳號限領一次。\n- 比賽一結束，100金幣就會發送至禮物箱。\n- 已經踢完一場的玩家，100金幣也已放進禮物箱。\n- 好友德比不計入。\n- 需要把應用程式更新到最新版本，並且至少有1名退役球員才能參加。\n\n本週只要踢完1場，12月28日（週一）還能另外領取段位金幣。",
+        "summary": "不論輸贏，踢完一場即可在禮物箱領取100金幣。至12月27日（週日，韓國時間）止，需更新到最新版本。",
+        "hero": "/notice-art/rules/2026-12-21-weekly-first-match-zh_Hant.png"
+      },
+      "es": {
+        "title": "Juega un partido de la Liga semanal y llévate 100 de oro",
+        "body": "Termina un partido de la nueva Liga semanal y recibe 100 de oro. Ganes o pierdas, el premio es el mismo.\n\n- Hasta el domingo 27 de diciembre a las 23:59 (KST), una vez por cuenta.\n- Los 100 de oro llegan a Regalos en cuanto termina el partido.\n- ¿Ya terminaste un partido? Tus 100 de oro te esperan en Regalos.\n- Los derbis de amigos no cuentan.\n- Para participar necesitas la última versión de la app y al menos 1 jugador retirado.\n\nSi juegas al menos 1 partido esta semana, el lunes 28 de diciembre también recibes el oro de tu nivel.",
+        "summary": "Ganes o pierdas, termina un partido y recibe 100 de oro en Regalos. Hasta el domingo 27 de diciembre (KST), con la última versión.",
+        "hero": "/notice-art/rules/2026-12-21-weekly-first-match-es.png"
+      },
+      "pt": {
+        "title": "Jogue uma partida da Liga semanal e ganhe 100 de ouro",
+        "body": "Termine uma partida da nova Liga semanal e receba 100 de ouro. Ganhando ou perdendo, o prêmio é o mesmo.\n\n- Até domingo, 27 de dezembro, às 23:59 (KST), uma vez por conta.\n- Os 100 de ouro chegam em Presentes assim que a partida termina.\n- Já terminou uma partida? Seus 100 de ouro estão esperando em Presentes.\n- Clássicos entre amigos não contam.\n- Para participar, você precisa da versão mais recente do app e de pelo menos 1 jogador aposentado.\n\nJogando pelo menos 1 partida nesta semana, você também recebe o ouro do seu nível na segunda, 28 de dezembro.",
+        "summary": "Ganhando ou perdendo, termine uma partida e receba 100 de ouro em Presentes. Até domingo, 27 de dezembro (KST), na versão mais recente.",
+        "hero": "/notice-art/rules/2026-12-21-weekly-first-match-pt.png"
+      },
+      "fr": {
+        "title": "Jouez un match de Ligue hebdo, recevez 100 pièces d’or",
+        "body": "Terminez un match de la nouvelle Ligue hebdo et recevez 100 pièces d’or. Victoire ou défaite, la récompense est la même.\n\n- Jusqu’au dimanche 27 décembre à 23:59 (KST), une fois par compte.\n- Les 100 pièces d’or arrivent dans Cadeaux dès la fin du match.\n- Vous avez déjà terminé un match ? Vos 100 pièces d’or vous attendent dans Cadeaux.\n- Les derbys entre amis ne comptent pas.\n- Il faut la dernière version de l’appli et au moins 1 joueur retraité pour participer.\n\nAvec au moins 1 match joué cette semaine, vous recevrez aussi l’or de votre palier le lundi 28 décembre.",
+        "summary": "Victoire ou défaite, terminez un match et recevez 100 pièces d’or dans Cadeaux. Jusqu’au dimanche 27 décembre (KST), avec la dernière version.",
+        "hero": "/notice-art/rules/2026-12-21-weekly-first-match-fr.png"
+      },
+      "de": {
+        "title": "Ein Spiel in der Wochenliga = 100 Gold",
+        "body": "Beende ein Spiel in der neuen Wochenliga und erhalte 100 Gold. Ob Sieg oder Niederlage, die Belohnung ist gleich.\n\n- Bis Sonntag, 27. Dezember, 23:59 Uhr (KST), einmal pro Konto.\n- Die 100 Gold landen direkt nach dem Spiel in den Geschenken.\n- Schon ein Spiel beendet? Deine 100 Gold liegen bereits in den Geschenken.\n- Freundesderbys zählen nicht.\n- Zum Mitspielen brauchst du die neueste Version der App und mindestens 1 Spieler im Ruhestand.\n\nMit mindestens 1 Spiel in dieser Woche bekommst du am Montag, 28. Dezember, außerdem das Gold für deine Stufe.",
+        "summary": "Sieg oder Niederlage: Beende ein Spiel und erhalte 100 Gold in den Geschenken. Bis Sonntag, 27. Dezember (KST), mit der neuesten Version.",
+        "hero": "/notice-art/rules/2026-12-21-weekly-first-match-de.png"
+      },
+      "it": {
+        "title": "Gioca una partita di Lega settimanale e ricevi 100 monete d’oro",
+        "body": "Finisci una partita della nuova Lega settimanale e ricevi 100 monete d’oro. Vittoria o sconfitta, il premio è lo stesso.\n\n- Fino a domenica 27 dicembre alle 23:59 (KST), una volta per account.\n- Le 100 monete d’oro arrivano nei Regali appena finisce la partita.\n- Hai già finito una partita? Le tue 100 monete d’oro ti aspettano nei Regali.\n- I derby tra amici non contano.\n- Per partecipare servono l’ultima versione dell’app e almeno 1 giocatore ritirato.\n\nCon almeno 1 partita questa settimana, lunedì 28 dicembre ricevi anche l’oro del tuo livello.",
+        "summary": "Vittoria o sconfitta, finisci una partita e ricevi 100 monete d’oro nei Regali. Fino a domenica 27 dicembre (KST), con l’ultima versione.",
+        "hero": "/notice-art/rules/2026-12-21-weekly-first-match-it.png"
+      },
+      "id": {
+        "title": "Main satu laga Liga Mingguan, dapat 100 emas",
+        "body": "Selesaikan satu laga di Liga Mingguan baru dan dapatkan 100 emas. Menang atau kalah, hadiahnya sama.\n\n- Berlaku sampai Minggu, 27 Desember pukul 23.59 (KST), satu kali per akun.\n- 100 emas masuk ke Hadiah begitu laga selesai.\n- Sudah menyelesaikan satu laga? 100 emasmu sudah menunggu di Hadiah.\n- Derbi Teman tidak dihitung.\n- Untuk ikut, kamu perlu versi aplikasi terbaru dan minimal 1 pemain yang sudah pensiun.\n\nDengan minimal 1 laga minggu ini, kamu juga mendapat emas sesuai tiermu pada Senin, 28 Desember.",
+        "summary": "Menang atau kalah, selesaikan satu laga dan 100 emas masuk ke Hadiah. Sampai Minggu, 27 Desember (KST), di versi terbaru.",
+        "hero": "/notice-art/rules/2026-12-21-weekly-first-match-id.png"
+      },
+      "tr": {
+        "title": "Haftalık Lig’de bir maç oyna, 100 altın kazan",
+        "body": "Yeni Haftalık Lig’de bir maçı bitir, 100 altın al. Kazansan da kaybetsen de ödül aynı.\n\n- 27 Aralık Pazar 23:59’a kadar (KST), hesap başına bir kez.\n- 100 altın, maç biter bitmez Hediyeler’e gelir.\n- Bir maçı zaten bitirdiysen 100 altının Hediyeler’de seni bekliyor.\n- Arkadaş derbileri sayılmaz.\n- Katılmak için uygulamanın en son sürümü ve en az 1 emekli oyuncu gerekir.\n\nBu hafta en az 1 maç oynarsan 28 Aralık Pazartesi günü kademenin altınını da ayrıca alırsın.",
+        "summary": "Kazan ya da kaybet, bir maçı bitir, 100 altın Hediyeler’e gelsin. 27 Aralık Pazar gününe kadar (KST), en son sürümde.",
+        "hero": "/notice-art/rules/2026-12-21-weekly-first-match-tr.png"
+      },
+      "ar": {
+        "title": "العب مباراة في الدوري الأسبوعي واحصل على 100 قطعة ذهب",
+        "body": "أنهِ مباراة واحدة في الدوري الأسبوعي الجديد واحصل على 100 قطعة ذهب. المكافأة نفسها سواء فزت أم خسرت.\n\n- حتى الأحد 27 ديسمبر الساعة 23:59 (بتوقيت كوريا)، مرة واحدة لكل حساب.\n- تصل 100 قطعة ذهب إلى الهدايا فور انتهاء المباراة.\n- هل أنهيت مباراة من قبل؟ تنتظرك 100 قطعة ذهب في الهدايا.\n- لا تُحتسب ديربيات الأصدقاء.\n- تحتاج إلى أحدث إصدار من التطبيق ولاعب معتزل واحد على الأقل للمشاركة.\n\nإذا لعبت مباراة واحدة على الأقل هذا الأسبوع، يصلك أيضًا ذهب فئتك يوم الاثنين 28 ديسمبر.",
+        "summary": "سواء فزت أم خسرت، أنهِ مباراة واحدة لتصلك 100 قطعة ذهب في الهدايا. حتى الأحد 27 ديسمبر (بتوقيت كوريا)، على أحدث إصدار.",
+        "hero": "/notice-art/rules/2026-12-21-weekly-first-match-ar.png"
+      }
+    }
+  },
+  {
     "id": "result-season-1797206400000",
     "date": "2026-12-21",
     "title": "시즌 11 레거시 1위, 인천유나이티드",

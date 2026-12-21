@@ -65,6 +65,11 @@
       "basketball-career": "skip: football season podium from football data; baseball/basketball post their own podium via their tool/results_notice/post.py (since 2026-12-14)",
       "baseball-career": "skip: football season podium from football data; baseball/basketball post their own podium via their tool/results_notice/post.py (since 2026-12-14)",
       "sack-race": "skip: football season podium from football data; baseball/basketball post their own podium via their tool/results_notice/post.py (since 2026-12-14)"
+    },
+    "2026-12-21-weekly-first-match": {
+      "basketball-career": "skip: football weekly league only",
+      "baseball-career": "skip: football weekly league only",
+      "sack-race": "skip: football weekly league only"
     }
   }
 }
