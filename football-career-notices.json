@@ -1,5 +1,113 @@
 [
   {
+    "id": "2026-12-22-character-event",
+    "date": "2026-12-22",
+    "title": "댓글 하나면 셀카 스타 + 리롤권 5장",
+    "body": "인스타그램 이벤트의 마감을 없앴어요. 추첨 없이 참여한 분 전원에게 드려요.\n\n셀카 스타 + 리롤권 5장\n- 인스타그램 @soccer.career.kr을 팔로우하고 이벤트 게시물에 '축키'라고 댓글을 남겨 주세요.\n- DM으로 온 받기 버튼을 누르면 선물함으로 도착해요. 아이폰은 링크를 Safari로 열어 주세요.\n\n메가폰 응원단장 + 커뮤니티 선수 카드 + 리롤권 3장 + 구단주 자금 2,000\n- 설정의 '커뮤니티 (Discord)'로 들어와 #rewards-보상 채널의 버튼을 눌러 주세요.\n\n두 보상 모두 게임 계정마다 한 번씩이고, 이미 받은 분은 제외돼요. 아이폰·안드로이드 앱에서 받을 수 있어요.\n\n이 이벤트는 Instagram이 후원·보증·관리하지 않으며 Instagram과 관련이 없습니다.",
+    "important": true,
+    "category": "event",
+    "summary": "인스타 댓글을 남긴 분 전원에게 드려요. 기간 제한도 없어요. 디스코드에 들어오면 메가폰 응원단장도 받을 수 있어요.",
+    "banner": "/notice-art/rules/2026-12-22-character-event-square.png",
+    "hero": "/notice-art/rules/2026-12-22-character-event-ko.png",
+    "cta": {
+      "url": "https://ytlab.site/football-career/instagram/",
+      "label": {
+        "ko": "인스타그램에서 참여하기",
+        "en": "Join on Instagram",
+        "ja": "Instagramで参加する",
+        "zh": "前往Instagram参与",
+        "es": "Participar en Instagram",
+        "pt": "Participar no Instagram",
+        "fr": "Participer sur Instagram",
+        "de": "Auf Instagram mitmachen",
+        "it": "Partecipa su Instagram",
+        "id": "Ikut di Instagram",
+        "tr": "Instagram’da katıl",
+        "ar": "شارك على إنستغرام"
+      }
+    },
+    "translations": {
+      "ko": {
+        "title": "댓글 하나면 셀카 스타 + 리롤권 5장",
+        "body": "인스타그램 이벤트의 마감을 없앴어요. 추첨 없이 참여한 분 전원에게 드려요.\n\n셀카 스타 + 리롤권 5장\n- 인스타그램 @soccer.career.kr을 팔로우하고 이벤트 게시물에 '축키'라고 댓글을 남겨 주세요.\n- DM으로 온 받기 버튼을 누르면 선물함으로 도착해요. 아이폰은 링크를 Safari로 열어 주세요.\n\n메가폰 응원단장 + 커뮤니티 선수 카드 + 리롤권 3장 + 구단주 자금 2,000\n- 설정의 '커뮤니티 (Discord)'로 들어와 #rewards-보상 채널의 버튼을 눌러 주세요.\n\n두 보상 모두 게임 계정마다 한 번씩이고, 이미 받은 분은 제외돼요. 아이폰·안드로이드 앱에서 받을 수 있어요.\n\n이 이벤트는 Instagram이 후원·보증·관리하지 않으며 Instagram과 관련이 없습니다.",
+        "summary": "인스타 댓글을 남긴 분 전원에게 드려요. 기간 제한도 없어요. 디스코드에 들어오면 메가폰 응원단장도 받을 수 있어요.",
+        "hero": "/notice-art/rules/2026-12-22-character-event-ko.png"
+      },
+      "en": {
+        "title": "One comment: Selfie Star + 5 reroll tickets",
+        "body": "The Instagram event no longer has an end date. No raffle: everyone who joins gets the reward.\n\nSelfie Star + 5 reroll tickets\n- Follow @soccer.career.global on Instagram and comment FCS on the event post.\n- Tap Claim in the DM and it lands in your gift box. On iPhone, open the link in Safari.\n\nCheer Captain + Community player card + 3 reroll tickets + 2,000 owner funds\n- Open 'Community (Discord)' in Settings, then tap the button in #rewards.\n\nEach reward can be claimed once per game account, so earlier claims count. Available in the iPhone and Android apps.\n\nThis event is not sponsored, endorsed or administered by, or associated with, Instagram.",
+        "summary": "Everyone who comments on Instagram gets them, with no end date. Join our Discord and get the Cheer Captain too.",
+        "hero": "/notice-art/rules/2026-12-22-character-event-en.png"
+      },
+      "ja": {
+        "title": "コメント1つでセルフィースター＋リロールチケット5枚",
+        "body": "Instagramイベントの締め切りをなくしました。抽選ではなく、参加した方全員にプレゼントします。\n\nセルフィースター＋リロールチケット5枚\n- Instagramで@soccer.career.globalをフォローし、イベント投稿に「FCS」とコメントしてください。\n- DMの「Claim」ボタンを押すとギフトに届きます。iPhoneの方はリンクをSafariで開いてください。\n\nメガホン応援団長＋コミュニティ選手カード＋リロールチケット3枚＋オーナー資金2,000\n- 設定の「コミュニティ (Discord)」から参加し、#rewardsチャンネルのボタンを押してください。\n\nどちらもゲームアカウントごとに1回です。すでに受け取った方は対象外です。iPhone・Androidアプリで受け取れます。\n\n本イベントはInstagramが後援、承認、運営するものではなく、Instagramとは関係ありません。",
+        "summary": "Instagramでコメントした方全員にプレゼント。期間の制限はありません。Discordに参加するとメガホン応援団長ももらえます。",
+        "hero": "/notice-art/rules/2026-12-22-character-event-ja.png"
+      },
+      "zh": {
+        "title": "留言一次，领自拍之星 + 5张重掷券",
+        "body": "Instagram活动已取消截止日期。无需抽奖，所有参与者都能获得奖励。\n\n自拍之星 + 5张重掷券\n- 在Instagram关注@soccer.career.global，并在活动帖子下评论 FCS。\n- 点击私信中的“Claim”按钮，奖励会发送到礼物箱。iPhone用户请用Safari打开链接。\n\n喇叭啦啦队长 + 社区球员卡 + 3张重掷券 + 2,000老板资金\n- 从设置中的“社区 (Discord)”进入，然后点击 #rewards 频道里的按钮。\n\n两项奖励每个游戏账号各限领一次，已领取过的玩家不能重复领取。可在iPhone和Android应用中领取。\n\n本活动并非由Instagram赞助、认可或管理，与Instagram无关。",
+        "summary": "在Instagram留言即可领取，人人有份，没有截止日期。加入Discord还能获得喇叭啦啦队长。",
+        "hero": "/notice-art/rules/2026-12-22-character-event-zh.png"
+      },
+      "zh_Hant": {
+        "title": "留言一次，領自拍之星 + 5張重擲券",
+        "body": "Instagram活動已取消截止日期。不用抽獎，所有參加者都能獲得獎勵。\n\n自拍之星 + 5張重擲券\n- 在Instagram追蹤@soccer.career.global，並在活動貼文下留言 FCS。\n- 點擊私訊中的「Claim」按鈕，獎勵會送到禮物箱。iPhone玩家請用Safari開啟連結。\n\n喇叭啦啦隊長 + 社群球員卡 + 3張重擲券 + 2,000老闆資金\n- 從設定中的「社群 (Discord)」進入，再點擊 #rewards 頻道裡的按鈕。\n\n兩項獎勵每個遊戲帳號各限領一次，已領取過的玩家不能重複領取。可在iPhone和Android應用程式中領取。\n\n本活動並非由Instagram贊助、認可或管理，與Instagram無關。",
+        "summary": "在Instagram留言即可領取，人人有份，沒有截止日期。加入Discord還能獲得喇叭啦啦隊長。",
+        "hero": "/notice-art/rules/2026-12-22-character-event-zh_Hant.png"
+      },
+      "es": {
+        "title": "Un comentario: Estrella Selfie + 5 boletos de repetición",
+        "body": "El evento de Instagram ya no tiene fecha límite. Sin sorteo: todos los que participen reciben el premio.\n\nEstrella Selfie + 5 boletos de repetición\n- Sigue a @soccer.career.global en Instagram y comenta FCS en la publicación del evento.\n- Pulsa Claim en el mensaje directo y llegará a tus Regalos. En iPhone, abre el enlace en Safari.\n\nCapitán de la Grada + carta de jugador Comunidad + 3 boletos de repetición + 2.000 fondos del propietario\n- Entra desde 'Comunidad (Discord)' en Ajustes y pulsa el botón del canal #rewards.\n\nCada premio se puede recibir una vez por cuenta de juego; si ya lo reclamaste antes, no podrás volver a recibirlo. Disponible en las apps de iPhone y Android.\n\nEste evento no está patrocinado, avalado ni administrado por Instagram, ni está asociado a Instagram.",
+        "summary": "Para todos los que comenten en Instagram, sin fecha límite. Únete a Discord y llévate también al Capitán de la Grada.",
+        "hero": "/notice-art/rules/2026-12-22-character-event-es.png"
+      },
+      "pt": {
+        "title": "Um comentário: Estrela da Selfie + 5 bilhetes de nova rolagem",
+        "body": "O evento do Instagram não tem mais data de término. Sem sorteio: todos que participarem recebem o prêmio.\n\nEstrela da Selfie + 5 bilhetes de nova rolagem\n- Siga @soccer.career.global no Instagram e comente FCS na publicação do evento.\n- Toque em Claim na mensagem direta e o prêmio chega aos seus Presentes. No iPhone, abra o link no Safari.\n\nCapitão da Torcida + carta de jogador Comunidade + 3 bilhetes de nova rolagem + 2.000 fundos do proprietário\n- Abra 'Comunidade (Discord)' nos Ajustes e toque no botão do canal #rewards.\n\nCada prêmio pode ser resgatado uma vez por conta de jogo; quem já recebeu não recebe de novo. Disponível nos apps para iPhone e Android.\n\nEste evento não é patrocinado, endossado nem administrado pelo Instagram, nem associado a ele.",
+        "summary": "Para todos que comentarem no Instagram, sem data de término. Entre no Discord e ganhe também o Capitão da Torcida.",
+        "hero": "/notice-art/rules/2026-12-22-character-event-pt.png"
+      },
+      "fr": {
+        "title": "Un commentaire : Star du selfie + 5 tickets de relance",
+        "body": "L’événement Instagram n’a plus de date limite. Pas de tirage au sort : tous les participants reçoivent la récompense.\n\nStar du selfie + 5 tickets de relance\n- Abonnez-vous à @soccer.career.global sur Instagram et commentez FCS sous la publication de l’événement.\n- Touchez Claim dans le message privé : tout arrive dans vos Cadeaux. Sur iPhone, ouvrez le lien dans Safari.\n\nCapitaine des Tribunes + carte de joueur Communauté + 3 tickets de relance + 2 000 fonds du propriétaire\n- Passez par « Communauté (Discord) » dans les Réglages, puis touchez le bouton du salon #rewards.\n\nChaque récompense ne peut être obtenue qu’une fois par compte de jeu ; si vous l’avez déjà reçue, vous ne pouvez pas la réclamer à nouveau. Disponible dans les apps iPhone et Android.\n\nCet événement n’est ni sponsorisé, ni approuvé, ni géré par Instagram, et n’est pas associé à Instagram.",
+        "summary": "Pour tous ceux qui commentent sur Instagram, sans date limite. Rejoignez Discord et recevez aussi le Capitaine des Tribunes.",
+        "hero": "/notice-art/rules/2026-12-22-character-event-fr.png"
+      },
+      "de": {
+        "title": "Ein Kommentar: Selfie-Star + 5 Neuwurf-Tickets",
+        "body": "Das Instagram-Event hat kein Enddatum mehr. Keine Verlosung: Alle, die mitmachen, bekommen die Belohnung.\n\nSelfie-Star + 5 Neuwurf-Tickets\n- Folge @soccer.career.global auf Instagram und kommentiere FCS unter dem Event-Beitrag.\n- Tippe in der DM auf Claim, dann landet alles in deinen Geschenken. Öffne den Link auf dem iPhone in Safari.\n\nFankurven-Kapitän + Spielerkarte Community + 3 Neuwurf-Tickets + 2.000 Besitzerfonds\n- Öffne „Community (Discord)“ in den Einstellungen und tippe im Kanal #rewards auf den Button.\n\nJede Belohnung gibt es einmal pro Spielkonto; wer eine davon schon hat, bekommt sie nicht erneut. Verfügbar in den Apps für iPhone und Android.\n\nDieses Event wird nicht von Instagram gesponsert, unterstützt oder verwaltet und steht in keiner Verbindung zu Instagram.",
+        "summary": "Für alle, die auf Instagram kommentieren, ohne Enddatum. Tritt Discord bei und hol dir auch den Fankurven-Kapitän.",
+        "hero": "/notice-art/rules/2026-12-22-character-event-de.png"
+      },
+      "it": {
+        "title": "Un commento: Star del selfie + 5 biglietti rilancio",
+        "body": "L’evento Instagram non ha più scadenza. Nessuna estrazione: chi partecipa riceve il premio.\n\nStar del selfie + 5 biglietti rilancio\n- Segui @soccer.career.global su Instagram e commenta FCS sul post dell’evento.\n- Tocca Claim nel messaggio diretto e il premio arriverà nei tuoi Regali. Su iPhone, apri il link in Safari.\n\nCapitano della Curva + carta giocatore Community + 3 biglietti rilancio + 2.000 fondi del proprietario\n- Apri 'Community (Discord)' nelle Impostazioni e tocca il pulsante nel canale #rewards.\n\nOgni premio si può riscattare una volta per account di gioco; se lo hai già ricevuto, non puoi riscattarlo di nuovo. Disponibile nelle app per iPhone e Android.\n\nQuesto evento non è sponsorizzato, approvato o amministrato da Instagram, né associato a Instagram.",
+        "summary": "Per tutti quelli che commentano su Instagram, senza scadenza. Unisciti a Discord e ricevi anche il Capitano della Curva.",
+        "hero": "/notice-art/rules/2026-12-22-character-event-it.png"
+      },
+      "id": {
+        "title": "Satu komentar: Bintang Swafoto + 5 tiket acak ulang",
+        "body": "Acara Instagram kini tanpa batas waktu. Tanpa undian: semua peserta mendapat hadiah.\n\nBintang Swafoto + 5 tiket acak ulang\n- Ikuti @soccer.career.global di Instagram dan tulis komentar FCS pada postingan acara.\n- Ketuk Claim di DM agar langsung masuk ke Hadiah. Di iPhone, buka tautannya dengan Safari.\n\nKapten Suporter + kartu pemain Komunitas + 3 tiket acak ulang + 2.000 dana pemilik\n- Masuk lewat 'Komunitas (Discord)' di Pengaturan, lalu ketuk tombol di kanal #rewards.\n\nSetiap hadiah hanya bisa diambil sekali per akun game; yang sudah menerima tidak bisa mengambil lagi. Tersedia di aplikasi iPhone dan Android.\n\nAcara ini tidak disponsori, didukung, atau dikelola oleh Instagram, dan tidak terkait dengan Instagram.",
+        "summary": "Untuk semua yang berkomentar di Instagram, tanpa batas waktu. Gabung Discord dan dapatkan juga Kapten Suporter.",
+        "hero": "/notice-art/rules/2026-12-22-character-event-id.png"
+      },
+      "tr": {
+        "title": "Bir yorum: Selfie Yıldızı + 5 yeniden atış bileti",
+        "body": "Instagram etkinliğinin artık son tarihi yok. Çekiliş yok: katılan herkes ödülü alır.\n\nSelfie Yıldızı + 5 yeniden atış bileti\n- Instagram’da @soccer.career.global hesabını takip et ve etkinlik gönderisine FCS yorumunu yaz.\n- DM’deki Claim düğmesine dokun, ödül Hediyeler’e gelsin. iPhone’da bağlantıyı Safari’de aç.\n\nTribün Kaptanı + Topluluk oyuncu kartı + 3 yeniden atış bileti + 2.000 kulüp sahibi fonu\n- Ayarlar'daki 'Topluluk (Discord)' üzerinden katıl ve #rewards kanalındaki düğmeye dokun.\n\nHer ödül oyun hesabı başına bir kez alınır; daha önce alanlar tekrar alamaz. iPhone ve Android uygulamalarında geçerlidir.\n\nBu etkinlik Instagram tarafından desteklenmez, onaylanmaz veya yönetilmez ve Instagram ile ilişkili değildir.",
+        "summary": "Instagram’da yorum yapan herkese, son tarih yok. Discord’a katıl, Tribün Kaptanı da senin olsun.",
+        "hero": "/notice-art/rules/2026-12-22-character-event-tr.png"
+      },
+      "ar": {
+        "title": "تعليق واحد: نجم السيلفي + 5 تذاكر إعادة رمي",
+        "body": "لم يعد لفعالية إنستغرام موعد انتهاء. لا يوجد سحب: كل من يشارك يحصل على المكافأة.\n\nنجم السيلفي + 5 تذاكر إعادة رمي\n- تابع @soccer.career.global على إنستغرام واكتب FCS في تعليق على منشور الفعالية.\n- اضغط زر Claim في الرسالة الخاصة لتصل المكافأة إلى الهدايا. على iPhone افتح الرابط في Safari.\n\nقائد المشجعين + بطاقة لاعب المجتمع + 3 تذاكر إعادة رمي + 2,000 من أموال المالك\n- ادخل من «المجتمع (Discord)» في الإعدادات، ثم اضغط الزر في قناة #rewards.\n\nيمكن استلام كل مكافأة مرة واحدة لكل حساب لعبة، ومن استلمها سابقًا لا يمكنه استلامها مجددًا. متاحة في تطبيقي iPhone وAndroid.\n\nهذه الفعالية ليست برعاية Instagram أو اعتماده أو إدارته، ولا ترتبط به.",
+        "summary": "لكل من يعلّق على إنستغرام، بدون موعد انتهاء. انضم إلى Discord واحصل على قائد المشجعين أيضًا.",
+        "hero": "/notice-art/rules/2026-12-22-character-event-ar.png"
+      }
+    }
+  },
+  {
     "id": "2026-12-21-weekly-first-match",
     "date": "2026-12-21",
     "title": "주간리그 한 판 하면 100골드",

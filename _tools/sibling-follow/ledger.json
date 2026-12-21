@@ -70,6 +70,11 @@
       "basketball-career": "skip: football weekly league only",
       "baseball-career": "skip: football weekly league only",
       "sack-race": "skip: football weekly league only"
+    },
+    "2026-12-22-character-event": {
+      "basketball-career": "skip: football only: the Instagram comment and Discord join rewards exist only in the football app",
+      "baseball-career": "skip: football only: the Instagram comment and Discord join rewards exist only in the football app",
+      "sack-race": "skip: football only: the Instagram comment and Discord join rewards exist only in the football app"
     }
   }
 }
