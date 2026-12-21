@@ -1,5 +1,166 @@
 [
   {
+    "id": "result-season-1797206400000",
+    "date": "2026-12-21",
+    "title": "시즌 11 레거시 1위, 인천유나이티드",
+    "body": "시즌 11 레거시 랭킹이 확정됐어요. 6,583명이 참가했어요.\n\n## 포디움\n- 1위 **인천유나이티드** (선수 무고사) 3,201점 — 골드 900, 티켓 10, 포디움 스타 캐릭터, 시즌 챔피언 캐릭터\n- 2위 **코코윙즈** (선수 가브리엘 안드라지) 3,196점 — 골드 450, 티켓 6, 포디움 스타 캐릭터\n- 3위 **Lamxue** (선수 웨슬리 노게이라) 3,155점 — 골드 270, 티켓 5, 포디움 스타 캐릭터, 상위 10% 카드\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~659위) — 골드 80, 티켓 2\n- 상위 30% (660~1,975위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요.",
+    "important": false,
+    "category": "result",
+    "summary": "2위 코코윙즈 · 3위 Lamxue",
+    "content": "시즌 11 레거시 랭킹이 확정됐어요. 6,583명이 참가했어요.\n\n## 포디움\n- 1위 **인천유나이티드** (선수 무고사) 3,201점 — 골드 900, 티켓 10, 포디움 스타 캐릭터, 시즌 챔피언 캐릭터\n- 2위 **코코윙즈** (선수 가브리엘 안드라지) 3,196점 — 골드 450, 티켓 6, 포디움 스타 캐릭터\n- 3위 **Lamxue** (선수 웨슬리 노게이라) 3,155점 — 골드 270, 티켓 5, 포디움 스타 캐릭터, 상위 10% 카드\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~659위) — 골드 80, 티켓 2\n- 상위 30% (660~1,975위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요.",
+    "banner": "/notice-art/results/season-1797206400000.png",
+    "hero": "/notice-art/results/season-1797206400000-hero.png",
+    "heroRatio": 1.778,
+    "result": {
+      "kind": "season",
+      "season": 11,
+      "participants": 6583,
+      "bands": [
+        {
+          "kind": "ranks",
+          "from": 4,
+          "to": 10,
+          "gold": 200,
+          "tickets": 5
+        },
+        {
+          "kind": "top10",
+          "from": 11,
+          "to": 659,
+          "gold": 80,
+          "tickets": 2
+        },
+        {
+          "kind": "top30",
+          "from": 660,
+          "to": 1975,
+          "gold": 0,
+          "tickets": 1
+        }
+      ],
+      "places": [
+        {
+          "rank": 1,
+          "name": "인천유나이티드",
+          "career": "무고사",
+          "score": 3201,
+          "avatar": "seasonChampion",
+          "gold": 900,
+          "tickets": 10,
+          "items": [
+            "podiumStar",
+            "seasonChampion"
+          ]
+        },
+        {
+          "rank": 2,
+          "name": "코코윙즈",
+          "career": "가브리엘 안드라지",
+          "score": 3196,
+          "avatar": "legend",
+          "gold": 450,
+          "tickets": 6,
+          "items": [
+            "podiumStar"
+          ]
+        },
+        {
+          "rank": 3,
+          "name": "Lamxue",
+          "career": "웨슬리 노게이라",
+          "score": 3155,
+          "avatar": "ironRookie",
+          "gold": 270,
+          "tickets": 5,
+          "items": [
+            "podiumStar",
+            "topTenCard"
+          ]
+        }
+      ]
+    },
+    "translations": {
+      "ko": {
+        "title": "시즌 11 레거시 1위, 인천유나이티드",
+        "body": "시즌 11 레거시 랭킹이 확정됐어요. 6,583명이 참가했어요.\n\n## 포디움\n- 1위 **인천유나이티드** (선수 무고사) 3,201점 — 골드 900, 티켓 10, 포디움 스타 캐릭터, 시즌 챔피언 캐릭터\n- 2위 **코코윙즈** (선수 가브리엘 안드라지) 3,196점 — 골드 450, 티켓 6, 포디움 스타 캐릭터\n- 3위 **Lamxue** (선수 웨슬리 노게이라) 3,155점 — 골드 270, 티켓 5, 포디움 스타 캐릭터, 상위 10% 카드\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~659위) — 골드 80, 티켓 2\n- 상위 30% (660~1,975위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요.",
+        "summary": "2위 코코윙즈 · 3위 Lamxue",
+        "content": "시즌 11 레거시 랭킹이 확정됐어요. 6,583명이 참가했어요.\n\n## 포디움\n- 1위 **인천유나이티드** (선수 무고사) 3,201점 — 골드 900, 티켓 10, 포디움 스타 캐릭터, 시즌 챔피언 캐릭터\n- 2위 **코코윙즈** (선수 가브리엘 안드라지) 3,196점 — 골드 450, 티켓 6, 포디움 스타 캐릭터\n- 3위 **Lamxue** (선수 웨슬리 노게이라) 3,155점 — 골드 270, 티켓 5, 포디움 스타 캐릭터, 상위 10% 카드\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~659위) — 골드 80, 티켓 2\n- 상위 30% (660~1,975위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요."
+      },
+      "en": {
+        "title": "Season 11 legacy #1: 인천유나이티드",
+        "body": "Season 11 legacy ranking is final. 6,583 players took part.\n\n## Podium\n- #1 **인천유나이티드** (player 무고사), 3,201 pts: 900 gold, 10 tickets, Podium Star character, Season Champion character\n- #2 **코코윙즈** (player 가브리엘 안드라지), 3,196 pts: 450 gold, 6 tickets, Podium Star character\n- #3 **Lamxue** (player 웨슬리 노게이라), 3,155 pts: 270 gold, 5 tickets, Podium Star character, Top 10% card\n\n## Rank rewards\n- #4–10: 200 gold, 5 tickets\n- Top 10% (#11–659): 80 gold, 2 tickets\n- Top 30% (#660–1975): 1 ticket\n\n> Rewards are waiting in your gift box.",
+        "summary": "#2 코코윙즈 · #3 Lamxue",
+        "content": "Season 11 legacy ranking is final. 6,583 players took part.\n\n## Podium\n- #1 **인천유나이티드** (player 무고사), 3,201 pts: 900 gold, 10 tickets, Podium Star character, Season Champion character\n- #2 **코코윙즈** (player 가브리엘 안드라지), 3,196 pts: 450 gold, 6 tickets, Podium Star character\n- #3 **Lamxue** (player 웨슬리 노게이라), 3,155 pts: 270 gold, 5 tickets, Podium Star character, Top 10% card\n\n## Rank rewards\n- #4–10: 200 gold, 5 tickets\n- Top 10% (#11–659): 80 gold, 2 tickets\n- Top 30% (#660–1975): 1 ticket\n\n> Rewards are waiting in your gift box."
+      },
+      "ja": {
+        "title": "シーズン11 レガシー1位は인천유나이티드",
+        "body": "シーズン11のレガシーランキングが確定しました。6,583人が参加しました。\n\n## 表彰台\n- 1位 **인천유나이티드**（選手 무고사） 3,201点：ゴールド900、リロールチケット10枚、表彰台のスター、シーズン王者\n- 2位 **코코윙즈**（選手 가브리엘 안드라지） 3,196点：ゴールド450、リロールチケット6枚、表彰台のスター\n- 3位 **Lamxue**（選手 웨슬리 노게이라） 3,155点：ゴールド270、リロールチケット5枚、表彰台のスター、エリートエディション\n\n## 順位報酬\n- 4〜10位：ゴールド200、リロールチケット5枚\n- 上位10%（11〜659位）：ゴールド80、リロールチケット2枚\n- 上位30%（660〜1,975位）：リロールチケット1枚\n\n> 報酬はギフトボックスで受け取れます。",
+        "summary": "2位 코코윙즈 · 3位 Lamxue",
+        "content": "シーズン11のレガシーランキングが確定しました。6,583人が参加しました。\n\n## 表彰台\n- 1位 **인천유나이티드**（選手 무고사） 3,201点：ゴールド900、リロールチケット10枚、表彰台のスター、シーズン王者\n- 2位 **코코윙즈**（選手 가브리엘 안드라지） 3,196点：ゴールド450、リロールチケット6枚、表彰台のスター\n- 3位 **Lamxue**（選手 웨슬리 노게이라） 3,155点：ゴールド270、リロールチケット5枚、表彰台のスター、エリートエディション\n\n## 順位報酬\n- 4〜10位：ゴールド200、リロールチケット5枚\n- 上位10%（11〜659位）：ゴールド80、リロールチケット2枚\n- 上位30%（660〜1,975位）：リロールチケット1枚\n\n> 報酬はギフトボックスで受け取れます。"
+      },
+      "zh": {
+        "title": "第11赛季传奇分第1名：인천유나이티드",
+        "body": "第11赛季传奇分排名已确定，共有6,583人参加。\n\n## 领奖台\n- 第1名 **인천유나이티드**（球员 무고사） 3,201分：金币900、重掷券10张、领奖台之星、赛季冠军\n- 第2名 **코코윙즈**（球员 가브리엘 안드라지） 3,196分：金币450、重掷券6张、领奖台之星\n- 第3名 **Lamxue**（球员 웨슬리 노게이라） 3,155分：金币270、重掷券5张、领奖台之星、精英版\n\n## 排名奖励\n- 第4~10名：金币200、重掷券5张\n- 前10%（第11~659名）：金币80、重掷券2张\n- 前30%（第660~1,975名）：重掷券1张\n\n> 奖励可在礼物箱领取。",
+        "summary": "第2名 코코윙즈 · 第3名 Lamxue",
+        "content": "第11赛季传奇分排名已确定，共有6,583人参加。\n\n## 领奖台\n- 第1名 **인천유나이티드**（球员 무고사） 3,201分：金币900、重掷券10张、领奖台之星、赛季冠军\n- 第2名 **코코윙즈**（球员 가브리엘 안드라지） 3,196分：金币450、重掷券6张、领奖台之星\n- 第3名 **Lamxue**（球员 웨슬리 노게이라） 3,155分：金币270、重掷券5张、领奖台之星、精英版\n\n## 排名奖励\n- 第4~10名：金币200、重掷券5张\n- 前10%（第11~659名）：金币80、重掷券2张\n- 前30%（第660~1,975名）：重掷券1张\n\n> 奖励可在礼物箱领取。"
+      },
+      "es": {
+        "title": "Temporada 11: 인천유나이티드, n.º 1 en legado",
+        "body": "La clasificación de legado de la temporada 11 ya es definitiva. Participaron 6.583 jugadores.\n\n## Podio\n- 1.º **인천유나이티드** (Jugador 무고사) 3.201 pts: 900 de oro, 10 tiques, Estrella del podio, Campeón de temporada\n- 2.º **코코윙즈** (Jugador 가브리엘 안드라지) 3.196 pts: 450 de oro, 6 tiques, Estrella del podio\n- 3.º **Lamxue** (Jugador 웨슬리 노게이라) 3.155 pts: 270 de oro, 5 tiques, Estrella del podio, Edición élite\n\n## Recompensas por puesto\n- 4.º–10.º: 200 de oro, 5 tiques\n- Top 10% (11.º–659.º): 80 de oro, 2 tiques\n- Top 30% (660.º–1.975.º): 1 tique\n\n> Las recompensas te esperan en la caja de regalos.",
+        "summary": "2.º 코코윙즈 · 3.º Lamxue",
+        "content": "La clasificación de legado de la temporada 11 ya es definitiva. Participaron 6.583 jugadores.\n\n## Podio\n- 1.º **인천유나이티드** (Jugador 무고사) 3.201 pts: 900 de oro, 10 tiques, Estrella del podio, Campeón de temporada\n- 2.º **코코윙즈** (Jugador 가브리엘 안드라지) 3.196 pts: 450 de oro, 6 tiques, Estrella del podio\n- 3.º **Lamxue** (Jugador 웨슬리 노게이라) 3.155 pts: 270 de oro, 5 tiques, Estrella del podio, Edición élite\n\n## Recompensas por puesto\n- 4.º–10.º: 200 de oro, 5 tiques\n- Top 10% (11.º–659.º): 80 de oro, 2 tiques\n- Top 30% (660.º–1.975.º): 1 tique\n\n> Las recompensas te esperan en la caja de regalos."
+      },
+      "pt": {
+        "title": "Temporada 11: 인천유나이티드 é o 1º em legado",
+        "body": "O ranking de legado da temporada 11 foi definido. 6.583 jogadores participaram.\n\n## Pódio\n- 1º **인천유나이티드** (Jogador 무고사) 3.201 pts: 900 de ouro, 10 bilhetes, Estrela do pódio, Campeão da temporada\n- 2º **코코윙즈** (Jogador 가브리엘 안드라지) 3.196 pts: 450 de ouro, 6 bilhetes, Estrela do pódio\n- 3º **Lamxue** (Jogador 웨슬리 노게이라) 3.155 pts: 270 de ouro, 5 bilhetes, Estrela do pódio, Edição elite\n\n## Recompensas por posição\n- 4º–10º: 200 de ouro, 5 bilhetes\n- Top 10% (11º–659º): 80 de ouro, 2 bilhetes\n- Top 30% (660º–1.975º): 1 bilhete\n\n> As recompensas estão na caixa de presentes.",
+        "summary": "2º 코코윙즈 · 3º Lamxue",
+        "content": "O ranking de legado da temporada 11 foi definido. 6.583 jogadores participaram.\n\n## Pódio\n- 1º **인천유나이티드** (Jogador 무고사) 3.201 pts: 900 de ouro, 10 bilhetes, Estrela do pódio, Campeão da temporada\n- 2º **코코윙즈** (Jogador 가브리엘 안드라지) 3.196 pts: 450 de ouro, 6 bilhetes, Estrela do pódio\n- 3º **Lamxue** (Jogador 웨슬리 노게이라) 3.155 pts: 270 de ouro, 5 bilhetes, Estrela do pódio, Edição elite\n\n## Recompensas por posição\n- 4º–10º: 200 de ouro, 5 bilhetes\n- Top 10% (11º–659º): 80 de ouro, 2 bilhetes\n- Top 30% (660º–1.975º): 1 bilhete\n\n> As recompensas estão na caixa de presentes."
+      },
+      "fr": {
+        "title": "Saison 11 : 인천유나이티드, n° 1 en héritage",
+        "body": "Le classement d’héritage de la saison 11 est définitif. 6 583 joueurs y ont participé.\n\n## Podium\n- 1er **인천유나이티드** (Joueur 무고사) 3 201 pts : 900 d’or, 10 tickets, Star du podium, Champion de saison\n- 2e **코코윙즈** (Joueur 가브리엘 안드라지) 3 196 pts : 450 d’or, 6 tickets, Star du podium\n- 3e **Lamxue** (Joueur 웨슬리 노게이라) 3 155 pts : 270 d’or, 5 tickets, Star du podium, Édition élite\n\n## Récompenses de classement\n- 4e–10e : 200 d’or, 5 tickets\n- Top 10 % (11e–659e) : 80 d’or, 2 tickets\n- Top 30 % (660e–1 975e) : 1 ticket\n\n> Les récompenses t’attendent dans la boîte à cadeaux.",
+        "summary": "2e 코코윙즈 · 3e Lamxue",
+        "content": "Le classement d’héritage de la saison 11 est définitif. 6 583 joueurs y ont participé.\n\n## Podium\n- 1er **인천유나이티드** (Joueur 무고사) 3 201 pts : 900 d’or, 10 tickets, Star du podium, Champion de saison\n- 2e **코코윙즈** (Joueur 가브리엘 안드라지) 3 196 pts : 450 d’or, 6 tickets, Star du podium\n- 3e **Lamxue** (Joueur 웨슬리 노게이라) 3 155 pts : 270 d’or, 5 tickets, Star du podium, Édition élite\n\n## Récompenses de classement\n- 4e–10e : 200 d’or, 5 tickets\n- Top 10 % (11e–659e) : 80 d’or, 2 tickets\n- Top 30 % (660e–1 975e) : 1 ticket\n\n> Les récompenses t’attendent dans la boîte à cadeaux."
+      },
+      "de": {
+        "title": "Saison 11: 인천유나이티드 ist Nummer 1 im Vermächtnis",
+        "body": "Die Vermächtnis-Rangliste der Saison 11 steht fest. 6.583 Spieler haben teilgenommen.\n\n## Podium\n- 1. **인천유나이티드** (Spieler 무고사) 3.201 Pkt.: 900 Gold, 10 Tickets, Podiumsstar, Saisonmeister\n- 2. **코코윙즈** (Spieler 가브리엘 안드라지) 3.196 Pkt.: 450 Gold, 6 Tickets, Podiumsstar\n- 3. **Lamxue** (Spieler 웨슬리 노게이라) 3.155 Pkt.: 270 Gold, 5 Tickets, Podiumsstar, Elite-Edition\n\n## Platzierungsbelohnungen\n- Platz 4–10: 200 Gold, 5 Tickets\n- Top 10 % (Platz 11–659): 80 Gold, 2 Tickets\n- Top 30 % (Platz 660–1.975): 1 Ticket\n\n> Die Belohnungen liegen in deiner Geschenkbox.",
+        "summary": "2. 코코윙즈 · 3. Lamxue",
+        "content": "Die Vermächtnis-Rangliste der Saison 11 steht fest. 6.583 Spieler haben teilgenommen.\n\n## Podium\n- 1. **인천유나이티드** (Spieler 무고사) 3.201 Pkt.: 900 Gold, 10 Tickets, Podiumsstar, Saisonmeister\n- 2. **코코윙즈** (Spieler 가브리엘 안드라지) 3.196 Pkt.: 450 Gold, 6 Tickets, Podiumsstar\n- 3. **Lamxue** (Spieler 웨슬리 노게이라) 3.155 Pkt.: 270 Gold, 5 Tickets, Podiumsstar, Elite-Edition\n\n## Platzierungsbelohnungen\n- Platz 4–10: 200 Gold, 5 Tickets\n- Top 10 % (Platz 11–659): 80 Gold, 2 Tickets\n- Top 30 % (Platz 660–1.975): 1 Ticket\n\n> Die Belohnungen liegen in deiner Geschenkbox."
+      },
+      "it": {
+        "title": "Stagione 11: 인천유나이티드 primo per eredità",
+        "body": "La classifica eredità della stagione 11 è definitiva. Hanno partecipato 6.583 giocatori.\n\n## Podio\n- 1° **인천유나이티드** (Giocatore 무고사) 3.201 pt: 900 oro, 10 biglietti, Stella del podio, Campione stagionale\n- 2° **코코윙즈** (Giocatore 가브리엘 안드라지) 3.196 pt: 450 oro, 6 biglietti, Stella del podio\n- 3° **Lamxue** (Giocatore 웨슬리 노게이라) 3.155 pt: 270 oro, 5 biglietti, Stella del podio, Edizione élite\n\n## Premi per posizione\n- 4°–10°: 200 oro, 5 biglietti\n- Top 10% (11°–659°): 80 oro, 2 biglietti\n- Top 30% (660°–1.975°): 1 biglietto\n\n> Le ricompense ti aspettano nella scatola regali.",
+        "summary": "2° 코코윙즈 · 3° Lamxue",
+        "content": "La classifica eredità della stagione 11 è definitiva. Hanno partecipato 6.583 giocatori.\n\n## Podio\n- 1° **인천유나이티드** (Giocatore 무고사) 3.201 pt: 900 oro, 10 biglietti, Stella del podio, Campione stagionale\n- 2° **코코윙즈** (Giocatore 가브리엘 안드라지) 3.196 pt: 450 oro, 6 biglietti, Stella del podio\n- 3° **Lamxue** (Giocatore 웨슬리 노게이라) 3.155 pt: 270 oro, 5 biglietti, Stella del podio, Edizione élite\n\n## Premi per posizione\n- 4°–10°: 200 oro, 5 biglietti\n- Top 10% (11°–659°): 80 oro, 2 biglietti\n- Top 30% (660°–1.975°): 1 biglietto\n\n> Le ricompense ti aspettano nella scatola regali."
+      },
+      "id": {
+        "title": "Musim 11: 인천유나이티드 peringkat 1 legasi",
+        "body": "Peringkat legasi musim 11 sudah final. 6.583 pemain ikut serta.\n\n## Podium\n- #1 **인천유나이티드** (Pemain 무고사) 3.201 poin: 900 emas, 10 tiket, Bintang Podium, Juara Musim\n- #2 **코코윙즈** (Pemain 가브리엘 안드라지) 3.196 poin: 450 emas, 6 tiket, Bintang Podium\n- #3 **Lamxue** (Pemain 웨슬리 노게이라) 3.155 poin: 270 emas, 5 tiket, Bintang Podium, Edisi Elite\n\n## Hadiah peringkat\n- Peringkat 4–10: 200 emas, 5 tiket\n- 10% teratas (peringkat 11–659): 80 emas, 2 tiket\n- 30% teratas (peringkat 660–1.975): 1 tiket\n\n> Hadiah menunggu di kotak hadiah.",
+        "summary": "#2 코코윙즈 · #3 Lamxue",
+        "content": "Peringkat legasi musim 11 sudah final. 6.583 pemain ikut serta.\n\n## Podium\n- #1 **인천유나이티드** (Pemain 무고사) 3.201 poin: 900 emas, 10 tiket, Bintang Podium, Juara Musim\n- #2 **코코윙즈** (Pemain 가브리엘 안드라지) 3.196 poin: 450 emas, 6 tiket, Bintang Podium\n- #3 **Lamxue** (Pemain 웨슬리 노게이라) 3.155 poin: 270 emas, 5 tiket, Bintang Podium, Edisi Elite\n\n## Hadiah peringkat\n- Peringkat 4–10: 200 emas, 5 tiket\n- 10% teratas (peringkat 11–659): 80 emas, 2 tiket\n- 30% teratas (peringkat 660–1.975): 1 tiket\n\n> Hadiah menunggu di kotak hadiah."
+      },
+      "tr": {
+        "title": "Sezon 11: miras birincisi 인천유나이티드",
+        "body": "11. sezonun miras sıralaması kesinleşti. 6.583 oyuncu katıldı.\n\n## Podyum\n- 1. **인천유나이티드** (Oyuncu 무고사) 3.201 puan: 900 altın, 10 bilet, Podyum Yıldızı, Sezon Şampiyonu\n- 2. **코코윙즈** (Oyuncu 가브리엘 안드라지) 3.196 puan: 450 altın, 6 bilet, Podyum Yıldızı\n- 3. **Lamxue** (Oyuncu 웨슬리 노게이라) 3.155 puan: 270 altın, 5 bilet, Podyum Yıldızı, Elit Sürüm\n\n## Sıralama ödülleri\n- 4.–10.: 200 altın, 5 bilet\n- İlk %10 (11.–659.): 80 altın, 2 bilet\n- İlk %30 (660.–1.975.): 1 bilet\n\n> Ödüller hediye kutunda seni bekliyor.",
+        "summary": "2. 코코윙즈 · 3. Lamxue",
+        "content": "11. sezonun miras sıralaması kesinleşti. 6.583 oyuncu katıldı.\n\n## Podyum\n- 1. **인천유나이티드** (Oyuncu 무고사) 3.201 puan: 900 altın, 10 bilet, Podyum Yıldızı, Sezon Şampiyonu\n- 2. **코코윙즈** (Oyuncu 가브리엘 안드라지) 3.196 puan: 450 altın, 6 bilet, Podyum Yıldızı\n- 3. **Lamxue** (Oyuncu 웨슬리 노게이라) 3.155 puan: 270 altın, 5 bilet, Podyum Yıldızı, Elit Sürüm\n\n## Sıralama ödülleri\n- 4.–10.: 200 altın, 5 bilet\n- İlk %10 (11.–659.): 80 altın, 2 bilet\n- İlk %30 (660.–1.975.): 1 bilet\n\n> Ödüller hediye kutunda seni bekliyor."
+      },
+      "ar": {
+        "title": "الموسم 11: 인천유나이티드 الأول في الإرث",
+        "body": "حُسم ترتيب الإرث للموسم 11. شارك 6,583 لاعبًا.\n\n## منصة التتويج\n- 1. **인천유나이티드** (اللاعب 무고사) 3,201 نقطة: 900 ذهب، 10 تذاكر، نجم المنصة، بطل الموسم\n- 2. **코코윙즈** (اللاعب 가브리엘 안드라지) 3,196 نقطة: 450 ذهب، 6 تذاكر، نجم المنصة\n- 3. **Lamxue** (اللاعب 웨슬리 노게이라) 3,155 نقطة: 270 ذهب، 5 تذاكر، نجم المنصة، إصدار النخبة\n\n## مكافآت الترتيب\n- المراكز 4–10: 200 ذهب، 5 تذاكر\n- أفضل 10% (المراكز 11–659): 80 ذهب، 2 تذاكر\n- أفضل 30% (المراكز 660–1,975): تذكرة واحدة\n\n> المكافآت بانتظارك في صندوق الهدايا.",
+        "summary": "2. 코코윙즈 · 3. Lamxue",
+        "content": "حُسم ترتيب الإرث للموسم 11. شارك 6,583 لاعبًا.\n\n## منصة التتويج\n- 1. **인천유나이티드** (اللاعب 무고사) 3,201 نقطة: 900 ذهب، 10 تذاكر، نجم المنصة، بطل الموسم\n- 2. **코코윙즈** (اللاعب 가브리엘 안드라지) 3,196 نقطة: 450 ذهب، 6 تذاكر، نجم المنصة\n- 3. **Lamxue** (اللاعب 웨슬리 노게이라) 3,155 نقطة: 270 ذهب، 5 تذاكر، نجم المنصة، إصدار النخبة\n\n## مكافآت الترتيب\n- المراكز 4–10: 200 ذهب، 5 تذاكر\n- أفضل 10% (المراكز 11–659): 80 ذهب، 2 تذاكر\n- أفضل 30% (المراكز 660–1,975): تذكرة واحدة\n\n> المكافآت بانتظارك في صندوق الهدايا."
+      },
+      "zh_Hant": {
+        "title": "第11賽季傳奇分第1名：인천유나이티드",
+        "body": "第11賽季傳奇分排名已確定，共有6,583人參加。\n\n## 頒獎台\n- 第1名 **인천유나이티드**（球員 무고사） 3,201分：金幣900、重擲券10張、頒獎台之星、賽季冠軍\n- 第2名 **코코윙즈**（球員 가브리엘 안드라지） 3,196分：金幣450、重擲券6張、頒獎台之星\n- 第3名 **Lamxue**（球員 웨슬리 노게이라） 3,155分：金幣270、重擲券5張、頒獎台之星、精英版\n\n## 排名獎勵\n- 第4~10名：金幣200、重擲券5張\n- 前10%（第11~659名）：金幣80、重擲券2張\n- 前30%（第660~1,975名）：重擲券1張\n\n> 獎勵可在禮物箱領取。",
+        "summary": "第2名 코코윙즈 · 第3名 Lamxue",
+        "content": "第11賽季傳奇分排名已確定，共有6,583人參加。\n\n## 頒獎台\n- 第1名 **인천유나이티드**（球員 무고사） 3,201分：金幣900、重擲券10張、頒獎台之星、賽季冠軍\n- 第2名 **코코윙즈**（球員 가브리엘 안드라지） 3,196分：金幣450、重擲券6張、頒獎台之星\n- 第3名 **Lamxue**（球員 웨슬리 노게이라） 3,155分：金幣270、重擲券5張、頒獎台之星、精英版\n\n## 排名獎勵\n- 第4~10名：金幣200、重擲券5張\n- 前10%（第11~659名）：金幣80、重擲券2張\n- 前30%（第660~1,975名）：重擲券1張\n\n> 獎勵可在禮物箱領取。"
+      }
+    }
+  },
+  {
     "id": "result-cup-2026-12-14",
     "date": "2026-12-20",
     "title": "시즌 11 골드 컵 우승, 손흥민",
@@ -976,163 +1137,6 @@
         "title": "التحدي اليومي: 6 مواسم وقاعدة مختلفة لكل يوم من أيام الأسبوع",
         "body": "كثير من اللاعبين لم يكملوا الجولة حتى نهايتها، ومن لعب جولات أكثر كانت له أفضلية واضحة في الترتيب. لذلك يتغير التحدي اليومي ابتداءً من 15 ديسمبر الساعة 00:00 (بتوقيت كوريا):\n- مدة الجولة: من 8 مواسم إلى 6 مواسم\n- محاولات الترتيب: من 5 إلى 3 يوميًا، وما زال بإمكانك الحصول على محاولتين إضافيتين كحد أقصى بالإعلانات.\n- قاعدة اليوم: بدلًا من مكافأة اليوم، لكل يوم من أيام الأسبوع قاعدته. الاثنين: البداية من دكة البدلاء · الثلاثاء: لحظتان حاسمتان · الأربعاء: مدرب جديد كل عام · الخميس: بطاقات تطوير كل موسم · الجمعة: سوق الانتقالات مغلق · السبت: انطلاق الكأس القارية · الأحد: يوم التدريب المكثف\n- عند التعادل: يتقدم صاحب مجموع الأهداف والتمريرات الحاسمة الأعلى (الشباك النظيفة للحراس والمدافعين)، ثم من أرسل نتيجته أولًا.\n- مكافآت الترتيب والمكافآت الأسبوعية كما هي.\nيتطلب التحدي اليومي الجديد الإصدار 2.7.7 أو أحدث. في الإصدارات الأقدم لن يظهر ابتداءً من ذلك اليوم، لذا يرجى التحديث من المتجر.",
         "summary": "ابتداءً من 15 ديسمبر تصبح جولة التحدي اليومي 6 مواسم، ولكل يوم من أيام الأسبوع قاعدته الخاصة. يلزم الإصدار 2.7.7 أو أحدث."
-      }
-    }
-  },
-  {
-    "id": "result-season-1796601600000",
-    "date": "2026-12-14",
-    "title": "시즌 10 레거시 1위, 김2노",
-    "body": "시즌 10 레거시 랭킹이 확정됐어요. 4,842명이 참가했어요.\n\n## 포디움\n- 1위 **김2노** (선수 웨슬리 폰치스) 3,151점 — 골드 900, 티켓 10\n- 2위 **IM QUIT THISGAME** (선수 TOUCH THE SKY) 3,132점 — 골드 450, 티켓 6, 상위 10% 카드\n- 3위 **연어** (선수 훔멜츠) 3,116점 — 골드 270, 티켓 5, 시상대 단골 배지\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~485위) — 골드 80, 티켓 2\n- 상위 30% (486~1,453위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요.",
-    "important": false,
-    "category": "result",
-    "summary": "2위 IM QUIT THISGAME · 3위 연어",
-    "content": "시즌 10 레거시 랭킹이 확정됐어요. 4,842명이 참가했어요.\n\n## 포디움\n- 1위 **김2노** (선수 웨슬리 폰치스) 3,151점 — 골드 900, 티켓 10\n- 2위 **IM QUIT THISGAME** (선수 TOUCH THE SKY) 3,132점 — 골드 450, 티켓 6, 상위 10% 카드\n- 3위 **연어** (선수 훔멜츠) 3,116점 — 골드 270, 티켓 5, 시상대 단골 배지\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~485위) — 골드 80, 티켓 2\n- 상위 30% (486~1,453위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요.",
-    "banner": "/notice-art/results/season-1796601600000.png",
-    "hero": "/notice-art/results/season-1796601600000-hero.png",
-    "heroRatio": 1.778,
-    "result": {
-      "kind": "season",
-      "season": 10,
-      "participants": 4842,
-      "bands": [
-        {
-          "kind": "ranks",
-          "from": 4,
-          "to": 10,
-          "gold": 200,
-          "tickets": 5
-        },
-        {
-          "kind": "top10",
-          "from": 11,
-          "to": 485,
-          "gold": 80,
-          "tickets": 2
-        },
-        {
-          "kind": "top30",
-          "from": 486,
-          "to": 1453,
-          "gold": 0,
-          "tickets": 1
-        }
-      ],
-      "places": [
-        {
-          "rank": 1,
-          "name": "김2노",
-          "career": "웨슬리 폰치스",
-          "score": 3151,
-          "avatar": "diamondVip",
-          "gold": 900,
-          "tickets": 10,
-          "items": []
-        },
-        {
-          "rank": 2,
-          "name": "IM QUIT THISGAME",
-          "career": "TOUCH THE SKY",
-          "score": 3132,
-          "avatar": "seasonChampion",
-          "gold": 450,
-          "tickets": 6,
-          "items": [
-            "topTenCard"
-          ]
-        },
-        {
-          "rank": 3,
-          "name": "연어",
-          "career": "훔멜츠",
-          "score": 3116,
-          "avatar": "pr_char_crown",
-          "gold": 270,
-          "tickets": 5,
-          "items": [
-            "podiumBadge"
-          ]
-        }
-      ]
-    },
-    "translations": {
-      "ko": {
-        "title": "시즌 10 레거시 1위, 김2노",
-        "body": "시즌 10 레거시 랭킹이 확정됐어요. 4,842명이 참가했어요.\n\n## 포디움\n- 1위 **김2노** (선수 웨슬리 폰치스) 3,151점 — 골드 900, 티켓 10\n- 2위 **IM QUIT THISGAME** (선수 TOUCH THE SKY) 3,132점 — 골드 450, 티켓 6, 상위 10% 카드\n- 3위 **연어** (선수 훔멜츠) 3,116점 — 골드 270, 티켓 5, 시상대 단골 배지\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~485위) — 골드 80, 티켓 2\n- 상위 30% (486~1,453위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요.",
-        "summary": "2위 IM QUIT THISGAME · 3위 연어",
-        "content": "시즌 10 레거시 랭킹이 확정됐어요. 4,842명이 참가했어요.\n\n## 포디움\n- 1위 **김2노** (선수 웨슬리 폰치스) 3,151점 — 골드 900, 티켓 10\n- 2위 **IM QUIT THISGAME** (선수 TOUCH THE SKY) 3,132점 — 골드 450, 티켓 6, 상위 10% 카드\n- 3위 **연어** (선수 훔멜츠) 3,116점 — 골드 270, 티켓 5, 시상대 단골 배지\n\n## 순위 보상\n- 4~10위 — 골드 200, 티켓 5\n- 상위 10% (11~485위) — 골드 80, 티켓 2\n- 상위 30% (486~1,453위) — 티켓 1\n\n> 보상은 선물함에서 받을 수 있어요."
-      },
-      "en": {
-        "title": "Season 10 legacy #1: 김2노",
-        "body": "Season 10 legacy ranking is final. 4,842 players took part.\n\n## Podium\n- #1 **김2노** (player 웨슬리 폰치스), 3,151 pts: 900 gold, 10 tickets\n- #2 **IM QUIT THISGAME** (player TOUCH THE SKY), 3,132 pts: 450 gold, 6 tickets, Top 10% card\n- #3 **연어** (player 훔멜츠), 3,116 pts: 270 gold, 5 tickets, Podium Regular badge\n\n## Rank rewards\n- #4–10: 200 gold, 5 tickets\n- Top 10% (#11–485): 80 gold, 2 tickets\n- Top 30% (#486–1453): 1 ticket\n\n> Rewards are waiting in your gift box.",
-        "summary": "#2 IM QUIT THISGAME · #3 연어",
-        "content": "Season 10 legacy ranking is final. 4,842 players took part.\n\n## Podium\n- #1 **김2노** (player 웨슬리 폰치스), 3,151 pts: 900 gold, 10 tickets\n- #2 **IM QUIT THISGAME** (player TOUCH THE SKY), 3,132 pts: 450 gold, 6 tickets, Top 10% card\n- #3 **연어** (player 훔멜츠), 3,116 pts: 270 gold, 5 tickets, Podium Regular badge\n\n## Rank rewards\n- #4–10: 200 gold, 5 tickets\n- Top 10% (#11–485): 80 gold, 2 tickets\n- Top 30% (#486–1453): 1 ticket\n\n> Rewards are waiting in your gift box."
-      },
-      "ja": {
-        "title": "シーズン10 レガシー1位は김2노",
-        "body": "シーズン10のレガシーランキングが確定しました。4,842人が参加しました。\n\n## 表彰台\n- 1位 **김2노**（選手 웨슬리 폰치스） 3,151点：ゴールド900、リロールチケット10枚\n- 2位 **IM QUIT THISGAME**（選手 TOUCH THE SKY） 3,132点：ゴールド450、リロールチケット6枚、エリートエディション\n- 3位 **연어**（選手 훔멜츠） 3,116点：ゴールド270、リロールチケット5枚、表彰台の常連\n\n## 順位報酬\n- 4〜10位：ゴールド200、リロールチケット5枚\n- 上位10%（11〜485位）：ゴールド80、リロールチケット2枚\n- 上位30%（486〜1,453位）：リロールチケット1枚\n\n> 報酬はギフトボックスで受け取れます。",
-        "summary": "2位 IM QUIT THISGAME · 3位 연어",
-        "content": "シーズン10のレガシーランキングが確定しました。4,842人が参加しました。\n\n## 表彰台\n- 1位 **김2노**（選手 웨슬리 폰치스） 3,151点：ゴールド900、リロールチケット10枚\n- 2位 **IM QUIT THISGAME**（選手 TOUCH THE SKY） 3,132点：ゴールド450、リロールチケット6枚、エリートエディション\n- 3位 **연어**（選手 훔멜츠） 3,116点：ゴールド270、リロールチケット5枚、表彰台の常連\n\n## 順位報酬\n- 4〜10位：ゴールド200、リロールチケット5枚\n- 上位10%（11〜485位）：ゴールド80、リロールチケット2枚\n- 上位30%（486〜1,453位）：リロールチケット1枚\n\n> 報酬はギフトボックスで受け取れます。"
-      },
-      "zh": {
-        "title": "第10赛季传奇分第1名：김2노",
-        "body": "第10赛季传奇分排名已确定，共有4,842人参加。\n\n## 领奖台\n- 第1名 **김2노**（球员 웨슬리 폰치스） 3,151分：金币900、重掷券10张\n- 第2名 **IM QUIT THISGAME**（球员 TOUCH THE SKY） 3,132分：金币450、重掷券6张、精英版\n- 第3名 **연어**（球员 훔멜츠） 3,116分：金币270、重掷券5张、领奖台常客\n\n## 排名奖励\n- 第4~10名：金币200、重掷券5张\n- 前10%（第11~485名）：金币80、重掷券2张\n- 前30%（第486~1,453名）：重掷券1张\n\n> 奖励可在礼物箱领取。",
-        "summary": "第2名 IM QUIT THISGAME · 第3名 연어",
-        "content": "第10赛季传奇分排名已确定，共有4,842人参加。\n\n## 领奖台\n- 第1名 **김2노**（球员 웨슬리 폰치스） 3,151分：金币900、重掷券10张\n- 第2名 **IM QUIT THISGAME**（球员 TOUCH THE SKY） 3,132分：金币450、重掷券6张、精英版\n- 第3名 **연어**（球员 훔멜츠） 3,116分：金币270、重掷券5张、领奖台常客\n\n## 排名奖励\n- 第4~10名：金币200、重掷券5张\n- 前10%（第11~485名）：金币80、重掷券2张\n- 前30%（第486~1,453名）：重掷券1张\n\n> 奖励可在礼物箱领取。"
-      },
-      "es": {
-        "title": "Temporada 10: 김2노, n.º 1 en legado",
-        "body": "La clasificación de legado de la temporada 10 ya es definitiva. Participaron 4.842 jugadores.\n\n## Podio\n- 1.º **김2노** (Jugador 웨슬리 폰치스) 3.151 pts: 900 de oro, 10 tiques\n- 2.º **IM QUIT THISGAME** (Jugador TOUCH THE SKY) 3.132 pts: 450 de oro, 6 tiques, Edición élite\n- 3.º **연어** (Jugador 훔멜츠) 3.116 pts: 270 de oro, 5 tiques, Habitual del podio\n\n## Recompensas por puesto\n- 4.º–10.º: 200 de oro, 5 tiques\n- Top 10% (11.º–485.º): 80 de oro, 2 tiques\n- Top 30% (486.º–1.453.º): 1 tique\n\n> Las recompensas te esperan en la caja de regalos.",
-        "summary": "2.º IM QUIT THISGAME · 3.º 연어",
-        "content": "La clasificación de legado de la temporada 10 ya es definitiva. Participaron 4.842 jugadores.\n\n## Podio\n- 1.º **김2노** (Jugador 웨슬리 폰치스) 3.151 pts: 900 de oro, 10 tiques\n- 2.º **IM QUIT THISGAME** (Jugador TOUCH THE SKY) 3.132 pts: 450 de oro, 6 tiques, Edición élite\n- 3.º **연어** (Jugador 훔멜츠) 3.116 pts: 270 de oro, 5 tiques, Habitual del podio\n\n## Recompensas por puesto\n- 4.º–10.º: 200 de oro, 5 tiques\n- Top 10% (11.º–485.º): 80 de oro, 2 tiques\n- Top 30% (486.º–1.453.º): 1 tique\n\n> Las recompensas te esperan en la caja de regalos."
-      },
-      "pt": {
-        "title": "Temporada 10: 김2노 é o 1º em legado",
-        "body": "O ranking de legado da temporada 10 foi definido. 4.842 jogadores participaram.\n\n## Pódio\n- 1º **김2노** (Jogador 웨슬리 폰치스) 3.151 pts: 900 de ouro, 10 bilhetes\n- 2º **IM QUIT THISGAME** (Jogador TOUCH THE SKY) 3.132 pts: 450 de ouro, 6 bilhetes, Edição elite\n- 3º **연어** (Jogador 훔멜츠) 3.116 pts: 270 de ouro, 5 bilhetes, Presença no pódio\n\n## Recompensas por posição\n- 4º–10º: 200 de ouro, 5 bilhetes\n- Top 10% (11º–485º): 80 de ouro, 2 bilhetes\n- Top 30% (486º–1.453º): 1 bilhete\n\n> As recompensas estão na caixa de presentes.",
-        "summary": "2º IM QUIT THISGAME · 3º 연어",
-        "content": "O ranking de legado da temporada 10 foi definido. 4.842 jogadores participaram.\n\n## Pódio\n- 1º **김2노** (Jogador 웨슬리 폰치스) 3.151 pts: 900 de ouro, 10 bilhetes\n- 2º **IM QUIT THISGAME** (Jogador TOUCH THE SKY) 3.132 pts: 450 de ouro, 6 bilhetes, Edição elite\n- 3º **연어** (Jogador 훔멜츠) 3.116 pts: 270 de ouro, 5 bilhetes, Presença no pódio\n\n## Recompensas por posição\n- 4º–10º: 200 de ouro, 5 bilhetes\n- Top 10% (11º–485º): 80 de ouro, 2 bilhetes\n- Top 30% (486º–1.453º): 1 bilhete\n\n> As recompensas estão na caixa de presentes."
-      },
-      "fr": {
-        "title": "Saison 10 : 김2노, n° 1 en héritage",
-        "body": "Le classement d’héritage de la saison 10 est définitif. 4 842 joueurs y ont participé.\n\n## Podium\n- 1er **김2노** (Joueur 웨슬리 폰치스) 3 151 pts : 900 d’or, 10 tickets\n- 2e **IM QUIT THISGAME** (Joueur TOUCH THE SKY) 3 132 pts : 450 d’or, 6 tickets, Édition élite\n- 3e **연어** (Joueur 훔멜츠) 3 116 pts : 270 d’or, 5 tickets, Habitué du podium\n\n## Récompenses de classement\n- 4e–10e : 200 d’or, 5 tickets\n- Top 10 % (11e–485e) : 80 d’or, 2 tickets\n- Top 30 % (486e–1 453e) : 1 ticket\n\n> Les récompenses t’attendent dans la boîte à cadeaux.",
-        "summary": "2e IM QUIT THISGAME · 3e 연어",
-        "content": "Le classement d’héritage de la saison 10 est définitif. 4 842 joueurs y ont participé.\n\n## Podium\n- 1er **김2노** (Joueur 웨슬리 폰치스) 3 151 pts : 900 d’or, 10 tickets\n- 2e **IM QUIT THISGAME** (Joueur TOUCH THE SKY) 3 132 pts : 450 d’or, 6 tickets, Édition élite\n- 3e **연어** (Joueur 훔멜츠) 3 116 pts : 270 d’or, 5 tickets, Habitué du podium\n\n## Récompenses de classement\n- 4e–10e : 200 d’or, 5 tickets\n- Top 10 % (11e–485e) : 80 d’or, 2 tickets\n- Top 30 % (486e–1 453e) : 1 ticket\n\n> Les récompenses t’attendent dans la boîte à cadeaux."
-      },
-      "de": {
-        "title": "Saison 10: 김2노 ist Nummer 1 im Vermächtnis",
-        "body": "Die Vermächtnis-Rangliste der Saison 10 steht fest. 4.842 Spieler haben teilgenommen.\n\n## Podium\n- 1. **김2노** (Spieler 웨슬리 폰치스) 3.151 Pkt.: 900 Gold, 10 Tickets\n- 2. **IM QUIT THISGAME** (Spieler TOUCH THE SKY) 3.132 Pkt.: 450 Gold, 6 Tickets, Elite-Edition\n- 3. **연어** (Spieler 훔멜츠) 3.116 Pkt.: 270 Gold, 5 Tickets, Podiumsstammgast\n\n## Platzierungsbelohnungen\n- Platz 4–10: 200 Gold, 5 Tickets\n- Top 10 % (Platz 11–485): 80 Gold, 2 Tickets\n- Top 30 % (Platz 486–1.453): 1 Ticket\n\n> Die Belohnungen liegen in deiner Geschenkbox.",
-        "summary": "2. IM QUIT THISGAME · 3. 연어",
-        "content": "Die Vermächtnis-Rangliste der Saison 10 steht fest. 4.842 Spieler haben teilgenommen.\n\n## Podium\n- 1. **김2노** (Spieler 웨슬리 폰치스) 3.151 Pkt.: 900 Gold, 10 Tickets\n- 2. **IM QUIT THISGAME** (Spieler TOUCH THE SKY) 3.132 Pkt.: 450 Gold, 6 Tickets, Elite-Edition\n- 3. **연어** (Spieler 훔멜츠) 3.116 Pkt.: 270 Gold, 5 Tickets, Podiumsstammgast\n\n## Platzierungsbelohnungen\n- Platz 4–10: 200 Gold, 5 Tickets\n- Top 10 % (Platz 11–485): 80 Gold, 2 Tickets\n- Top 30 % (Platz 486–1.453): 1 Ticket\n\n> Die Belohnungen liegen in deiner Geschenkbox."
-      },
-      "it": {
-        "title": "Stagione 10: 김2노 primo per eredità",
-        "body": "La classifica eredità della stagione 10 è definitiva. Hanno partecipato 4.842 giocatori.\n\n## Podio\n- 1° **김2노** (Giocatore 웨슬리 폰치스) 3.151 pt: 900 oro, 10 biglietti\n- 2° **IM QUIT THISGAME** (Giocatore TOUCH THE SKY) 3.132 pt: 450 oro, 6 biglietti, Edizione élite\n- 3° **연어** (Giocatore 훔멜츠) 3.116 pt: 270 oro, 5 biglietti, Abitué del podio\n\n## Premi per posizione\n- 4°–10°: 200 oro, 5 biglietti\n- Top 10% (11°–485°): 80 oro, 2 biglietti\n- Top 30% (486°–1.453°): 1 biglietto\n\n> Le ricompense ti aspettano nella scatola regali.",
-        "summary": "2° IM QUIT THISGAME · 3° 연어",
-        "content": "La classifica eredità della stagione 10 è definitiva. Hanno partecipato 4.842 giocatori.\n\n## Podio\n- 1° **김2노** (Giocatore 웨슬리 폰치스) 3.151 pt: 900 oro, 10 biglietti\n- 2° **IM QUIT THISGAME** (Giocatore TOUCH THE SKY) 3.132 pt: 450 oro, 6 biglietti, Edizione élite\n- 3° **연어** (Giocatore 훔멜츠) 3.116 pt: 270 oro, 5 biglietti, Abitué del podio\n\n## Premi per posizione\n- 4°–10°: 200 oro, 5 biglietti\n- Top 10% (11°–485°): 80 oro, 2 biglietti\n- Top 30% (486°–1.453°): 1 biglietto\n\n> Le ricompense ti aspettano nella scatola regali."
-      },
-      "id": {
-        "title": "Musim 10: 김2노 peringkat 1 legasi",
-        "body": "Peringkat legasi musim 10 sudah final. 4.842 pemain ikut serta.\n\n## Podium\n- #1 **김2노** (Pemain 웨슬리 폰치스) 3.151 poin: 900 emas, 10 tiket\n- #2 **IM QUIT THISGAME** (Pemain TOUCH THE SKY) 3.132 poin: 450 emas, 6 tiket, Edisi Elite\n- #3 **연어** (Pemain 훔멜츠) 3.116 poin: 270 emas, 5 tiket, Langganan Podium\n\n## Hadiah peringkat\n- Peringkat 4–10: 200 emas, 5 tiket\n- 10% teratas (peringkat 11–485): 80 emas, 2 tiket\n- 30% teratas (peringkat 486–1.453): 1 tiket\n\n> Hadiah menunggu di kotak hadiah.",
-        "summary": "#2 IM QUIT THISGAME · #3 연어",
-        "content": "Peringkat legasi musim 10 sudah final. 4.842 pemain ikut serta.\n\n## Podium\n- #1 **김2노** (Pemain 웨슬리 폰치스) 3.151 poin: 900 emas, 10 tiket\n- #2 **IM QUIT THISGAME** (Pemain TOUCH THE SKY) 3.132 poin: 450 emas, 6 tiket, Edisi Elite\n- #3 **연어** (Pemain 훔멜츠) 3.116 poin: 270 emas, 5 tiket, Langganan Podium\n\n## Hadiah peringkat\n- Peringkat 4–10: 200 emas, 5 tiket\n- 10% teratas (peringkat 11–485): 80 emas, 2 tiket\n- 30% teratas (peringkat 486–1.453): 1 tiket\n\n> Hadiah menunggu di kotak hadiah."
-      },
-      "tr": {
-        "title": "Sezon 10: miras birincisi 김2노",
-        "body": "10. sezonun miras sıralaması kesinleşti. 4.842 oyuncu katıldı.\n\n## Podyum\n- 1. **김2노** (Oyuncu 웨슬리 폰치스) 3.151 puan: 900 altın, 10 bilet\n- 2. **IM QUIT THISGAME** (Oyuncu TOUCH THE SKY) 3.132 puan: 450 altın, 6 bilet, Elit Sürüm\n- 3. **연어** (Oyuncu 훔멜츠) 3.116 puan: 270 altın, 5 bilet, Podyum Müdavimi\n\n## Sıralama ödülleri\n- 4.–10.: 200 altın, 5 bilet\n- İlk %10 (11.–485.): 80 altın, 2 bilet\n- İlk %30 (486.–1.453.): 1 bilet\n\n> Ödüller hediye kutunda seni bekliyor.",
-        "summary": "2. IM QUIT THISGAME · 3. 연어",
-        "content": "10. sezonun miras sıralaması kesinleşti. 4.842 oyuncu katıldı.\n\n## Podyum\n- 1. **김2노** (Oyuncu 웨슬리 폰치스) 3.151 puan: 900 altın, 10 bilet\n- 2. **IM QUIT THISGAME** (Oyuncu TOUCH THE SKY) 3.132 puan: 450 altın, 6 bilet, Elit Sürüm\n- 3. **연어** (Oyuncu 훔멜츠) 3.116 puan: 270 altın, 5 bilet, Podyum Müdavimi\n\n## Sıralama ödülleri\n- 4.–10.: 200 altın, 5 bilet\n- İlk %10 (11.–485.): 80 altın, 2 bilet\n- İlk %30 (486.–1.453.): 1 bilet\n\n> Ödüller hediye kutunda seni bekliyor."
-      },
-      "ar": {
-        "title": "الموسم 10: 김2노 الأول في الإرث",
-        "body": "حُسم ترتيب الإرث للموسم 10. شارك 4,842 لاعبًا.\n\n## منصة التتويج\n- 1. **김2노** (اللاعب 웨슬리 폰치스) 3,151 نقطة: 900 ذهب، 10 تذاكر\n- 2. **IM QUIT THISGAME** (اللاعب TOUCH THE SKY) 3,132 نقطة: 450 ذهب، 6 تذاكر، إصدار النخبة\n- 3. **연어** (اللاعب 훔멜츠) 3,116 نقطة: 270 ذهب، 5 تذاكر، دائم التتويج\n\n## مكافآت الترتيب\n- المراكز 4–10: 200 ذهب، 5 تذاكر\n- أفضل 10% (المراكز 11–485): 80 ذهب، 2 تذاكر\n- أفضل 30% (المراكز 486–1,453): تذكرة واحدة\n\n> المكافآت بانتظارك في صندوق الهدايا.",
-        "summary": "2. IM QUIT THISGAME · 3. 연어",
-        "content": "حُسم ترتيب الإرث للموسم 10. شارك 4,842 لاعبًا.\n\n## منصة التتويج\n- 1. **김2노** (اللاعب 웨슬리 폰치스) 3,151 نقطة: 900 ذهب، 10 تذاكر\n- 2. **IM QUIT THISGAME** (اللاعب TOUCH THE SKY) 3,132 نقطة: 450 ذهب، 6 تذاكر، إصدار النخبة\n- 3. **연어** (اللاعب 훔멜츠) 3,116 نقطة: 270 ذهب، 5 تذاكر، دائم التتويج\n\n## مكافآت الترتيب\n- المراكز 4–10: 200 ذهب، 5 تذاكر\n- أفضل 10% (المراكز 11–485): 80 ذهب، 2 تذاكر\n- أفضل 30% (المراكز 486–1,453): تذكرة واحدة\n\n> المكافآت بانتظارك في صندوق الهدايا."
-      },
-      "zh_Hant": {
-        "title": "第10賽季傳奇分第1名：김2노",
-        "body": "第10賽季傳奇分排名已確定，共有4,842人參加。\n\n## 頒獎台\n- 第1名 **김2노**（球員 웨슬리 폰치스） 3,151分：金幣900、重擲券10張\n- 第2名 **IM QUIT THISGAME**（球員 TOUCH THE SKY） 3,132分：金幣450、重擲券6張、精英版\n- 第3名 **연어**（球員 훔멜츠） 3,116分：金幣270、重擲券5張、頒獎台常客\n\n## 排名獎勵\n- 第4~10名：金幣200、重擲券5張\n- 前10%（第11~485名）：金幣80、重擲券2張\n- 前30%（第486~1,453名）：重擲券1張\n\n> 獎勵可在禮物箱領取。",
-        "summary": "第2名 IM QUIT THISGAME · 第3名 연어",
-        "content": "第10賽季傳奇分排名已確定，共有4,842人參加。\n\n## 頒獎台\n- 第1名 **김2노**（球員 웨슬리 폰치스） 3,151分：金幣900、重擲券10張\n- 第2名 **IM QUIT THISGAME**（球員 TOUCH THE SKY） 3,132分：金幣450、重擲券6張、精英版\n- 第3名 **연어**（球員 훔멜츠） 3,116分：金幣270、重擲券5張、頒獎台常客\n\n## 排名獎勵\n- 第4~10名：金幣200、重擲券5張\n- 前10%（第11~485名）：金幣80、重擲券2張\n- 前30%（第486~1,453名）：重擲券1張\n\n> 獎勵可在禮物箱領取。"
       }
     }
   },
