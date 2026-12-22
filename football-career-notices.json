@@ -1,5 +1,102 @@
 [
   {
+    "id": "2026-12-28-weekly-play-rewards",
+    "date": "2026-12-22",
+    "title": "주간리그 경기 보상이 새로 생겼어요",
+    "body": "이제 주간리그는 경기 수만 채워도 보상을 드려요. 이겨도 져도 끝까지 치른 경기는 모두 세요.\n\n- 하루 1경기 자금 100, 3경기 리롤권 1장, 5경기 자금 200\n- 한 주 5경기 20골드, 10경기 30골드, 20경기 50골드\n- 경기가 끝나는 순간 바로 들어와요. 따로 받을 필요가 없어요.\n- 하루 경기 수는 00:00, 한 주 경기 수는 월요일 01:00(한국 시간)에 새로 세요.\n- 친구와 하는 경기는 세지 않아요.\n- 앱을 최신 버전으로 업데이트하고, 은퇴한 선수가 1명 이상 있어야 참가할 수 있어요.\n\n경기마다 받던 구단주 경험치와 자금, 월요일 티어 골드는 그대로 드려요.",
+    "important": true,
+    "popup": {
+      "until": "2027-01-03",
+      "art": [
+        "/notice-art/rules/2026-12-28-weekly-play-rewards-square.png"
+      ]
+    },
+    "category": "event",
+    "summary": "이기든 지든 하루 1·3·5경기, 한 주 5·10·20경기를 끝내면 자금, 리롤권, 골드가 바로 들어와요.",
+    "banner": "/notice-art/rules/2026-12-28-weekly-play-rewards-square.png",
+    "hero": "/notice-art/rules/2026-12-28-weekly-play-rewards-ko.png",
+    "translations": {
+      "ko": {
+        "title": "주간리그 경기 보상이 새로 생겼어요",
+        "body": "이제 주간리그는 경기 수만 채워도 보상을 드려요. 이겨도 져도 끝까지 치른 경기는 모두 세요.\n\n- 하루 1경기 자금 100, 3경기 리롤권 1장, 5경기 자금 200\n- 한 주 5경기 20골드, 10경기 30골드, 20경기 50골드\n- 경기가 끝나는 순간 바로 들어와요. 따로 받을 필요가 없어요.\n- 하루 경기 수는 00:00, 한 주 경기 수는 월요일 01:00(한국 시간)에 새로 세요.\n- 친구와 하는 경기는 세지 않아요.\n- 앱을 최신 버전으로 업데이트하고, 은퇴한 선수가 1명 이상 있어야 참가할 수 있어요.\n\n경기마다 받던 구단주 경험치와 자금, 월요일 티어 골드는 그대로 드려요.",
+        "summary": "이기든 지든 하루 1·3·5경기, 한 주 5·10·20경기를 끝내면 자금, 리롤권, 골드가 바로 들어와요.",
+        "hero": "/notice-art/rules/2026-12-28-weekly-play-rewards-ko.png"
+      },
+      "en": {
+        "title": "New: rewards for playing Weekly League matches",
+        "body": "The Weekly League now rewards you just for playing. Every match you finish counts, win or lose.\n\n- Each day: 100 funds for 1 match, a reroll ticket for 3 and 200 funds for 5\n- Each week: 20 gold for 5 matches, 30 gold for 10 and 50 gold for 20\n- Rewards arrive the moment the match ends. There is nothing to claim.\n- The daily count starts over at 00:00 and the weekly count on Monday at 01:00 (KST).\n- Matches against friends do not count.\n- You need the latest version of the app and at least 1 retired player to take part.\n\nThe owner XP and funds from each match and the tier gold on Mondays stay as they are.",
+        "summary": "Win or lose, finish 1, 3 and 5 matches a day and 5, 10 and 20 a week to get funds, a reroll ticket and gold right away.",
+        "hero": "/notice-art/rules/2026-12-28-weekly-play-rewards-en.png"
+      },
+      "ja": {
+        "title": "週間リーグに試合数に応じた報酬が登場",
+        "body": "週間リーグは、試合をこなすだけで報酬がもらえるようになりました。勝っても負けても、最後までプレイした試合はすべてカウントされます。\n\n- 1日：1試合で資金100、3試合で引き直しチケット1枚、5試合で資金200\n- 1週間：5試合で20ゴールド、10試合で30ゴールド、20試合で50ゴールド\n- 試合が終わった瞬間に届きます。受け取り操作は必要ありません。\n- 1日の試合数は毎日0:00、1週間の試合数は毎週月曜1:00（韓国時間）にリセットされます。\n- フレンドとの試合は対象外です。\n- 参加には最新バージョンへの更新と、引退した選手が1人以上必要です。\n\n試合ごとのオーナー経験値と資金、月曜日のティア報酬のゴールドはこれまで通りです。",
+        "summary": "勝っても負けても、1日1・3・5試合、1週間5・10・20試合を終えると、資金、引き直しチケット、ゴールドがすぐ届きます。",
+        "hero": "/notice-art/rules/2026-12-28-weekly-play-rewards-ja.png"
+      },
+      "zh": {
+        "title": "周联赛新增场次奖励",
+        "body": "现在只要在周联赛中踢满场次就有奖励。不论输赢，踢完的比赛都计入。\n\n- 每天：1场得100资金，3场得1张重掷券，5场得200资金\n- 每周：5场得20金币，10场得30金币，20场得50金币\n- 比赛一结束立即到账，无需手动领取。\n- 每日场次在00:00、每周场次在周一01:00（韩国时间）重新计算。\n- 与好友的比赛不计入。\n- 需要把应用更新到最新版本，并且至少有1名退役球员才能参加。\n\n每场比赛的老板经验和资金，以及周一的段位金币照常发放。",
+        "summary": "不论输赢，每天踢完1、3、5场，每周踢完5、10、20场，资金、重掷券和金币立即到账。",
+        "hero": "/notice-art/rules/2026-12-28-weekly-play-rewards-zh.png"
+      },
+      "zh_Hant": {
+        "title": "周聯賽新增場次獎勵",
+        "body": "現在只要在周聯賽中踢滿場次就有獎勵。不論輸贏，踢完的比賽都會計入。\n\n- 每天：1場得100資金，3場得1張重擲券，5場得200資金\n- 每週：5場得20金幣，10場得30金幣，20場得50金幣\n- 比賽一結束立即入帳，不需手動領取。\n- 每日場次在00:00、每週場次在週一01:00（韓國時間）重新計算。\n- 與好友的比賽不計入。\n- 需要把應用程式更新到最新版本，並且至少有1名退休球員才能參加。\n\n每場比賽的老闆經驗和資金，以及週一的段位金幣照常發放。",
+        "summary": "不論輸贏，每天踢完1、3、5場，每週踢完5、10、20場，資金、重擲券和金幣立即入帳。",
+        "hero": "/notice-art/rules/2026-12-28-weekly-play-rewards-zh_Hant.png"
+      },
+      "es": {
+        "title": "Nuevo: premios por jugar la Liga semanal",
+        "body": "La Liga semanal ahora te premia solo por jugar. Cuenta cada partido que termines, ganes o pierdas.\n\n- Cada día: 1 partido, 100 de fondos; 3, un ticket de repetición; 5, 200 de fondos\n- Cada semana: 5 partidos, 20 de oro; 10, 30 de oro; 20, 50 de oro\n- Los premios llegan en cuanto termina el partido. No tienes que reclamar nada.\n- La cuenta diaria se reinicia a las 00:00 y la semanal, el lunes a la 01:00 (KST).\n- Los partidos contra amigos no cuentan.\n- Para participar necesitas la última versión de la app y al menos 1 jugador retirado.\n\nLa EXP de propietario y los fondos que recibes por partido, así como el oro que recibes los lunes según tu nivel, siguen igual.",
+        "summary": "Ganes o pierdas, termina 1, 3 y 5 partidos al día y 5, 10 y 20 a la semana: fondos, un ticket de repetición y oro al instante.",
+        "hero": "/notice-art/rules/2026-12-28-weekly-play-rewards-es.png"
+      },
+      "pt": {
+        "title": "Novo: prêmios por jogar a Liga semanal",
+        "body": "Agora a Liga semanal premia você só por jogar. Toda partida terminada conta, ganhando ou perdendo.\n\n- Por dia: 1 partida, 100 de caixa; 3, um bilhete de rerrolagem; 5, 200 de caixa\n- Por semana: 5 partidas, 20 de ouro; 10, 30 de ouro; 20, 50 de ouro\n- Os prêmios chegam assim que a partida termina. Não é preciso resgatar nada.\n- A contagem diária recomeça às 00:00 e a semanal, na segunda à 01:00 (KST).\n- Partidas contra amigos não contam.\n- Para participar, você precisa da versão mais recente do app e de pelo menos 1 jogador aposentado.\n\nO XP de dono e o caixa de cada partida e o ouro do seu nível às segundas continuam iguais.",
+        "summary": "Ganhando ou perdendo, termine 1, 3 e 5 partidas por dia e 5, 10 e 20 por semana: caixa, um bilhete de rerrolagem e ouro na hora.",
+        "hero": "/notice-art/rules/2026-12-28-weekly-play-rewards-pt.png"
+      },
+      "fr": {
+        "title": "Nouveau : des récompenses pour vos matchs de Ligue hebdo",
+        "body": "La Ligue hebdo vous récompense désormais pour le simple fait de jouer. Chaque match terminé compte, victoire ou défaite.\n\n- Chaque jour : 1 match, 100 de fonds ; 3, un ticket de relance ; 5, 200 de fonds\n- Chaque semaine : 5 matchs, 20 pièces d’or ; 10, 30 pièces d’or ; 20, 50 pièces d’or\n- Les récompenses arrivent dès la fin du match. Rien à réclamer.\n- Le compteur quotidien est remis à zéro à 00:00 et le compteur hebdomadaire le lundi à 01:00 (KST).\n- Les matchs entre amis ne comptent pas.\n- Il faut la dernière version de l’appli et au moins 1 joueur retraité pour participer.\n\nL’XP du propriétaire et les fonds de chaque match, ainsi que l’or de votre palier le lundi, ne changent pas.",
+        "summary": "Victoire ou défaite, terminez 1, 3 et 5 matchs par jour, 5, 10 et 20 par semaine : fonds, ticket de relance et or, tout de suite.",
+        "hero": "/notice-art/rules/2026-12-28-weekly-play-rewards-fr.png"
+      },
+      "de": {
+        "title": "Neu: Belohnungen für absolvierte Wochenliga-Spiele",
+        "body": "Die Wochenliga belohnt dich jetzt schon fürs Spielen. Jedes beendete Spiel zählt, ob Sieg oder Niederlage.\n\n- Pro Tag: 100 Budget für 1 Spiel, ein Neuwurf-Ticket für 3 Spiele, 200 Budget für 5 Spiele\n- Pro Woche: 20 Gold für 5 Spiele, 30 Gold für 10 Spiele, 50 Gold für 20 Spiele\n- Die Belohnung kommt direkt nach dem Spiel. Du musst nichts abholen.\n- Die Tageszählung beginnt um 00:00 Uhr neu, die Wochenzählung montags um 01:00 Uhr (KST).\n- Spiele gegen Freunde zählen nicht.\n- Zum Mitspielen brauchst du die neueste Version der App und mindestens 1 Spieler im Ruhestand.\n\nBesitzer-EP und Budget pro Spiel und das Stufengold am Montag bleiben unverändert.",
+        "summary": "Sieg oder Niederlage: Beende 1, 3 und 5 Spiele am Tag und 5, 10 und 20 pro Woche und erhalte sofort Budget, ein Neuwurf-Ticket und Gold.",
+        "hero": "/notice-art/rules/2026-12-28-weekly-play-rewards-de.png"
+      },
+      "it": {
+        "title": "Novità: premi per le partite di Lega settimanale",
+        "body": "Ora la Lega settimanale ti premia anche solo per giocare. Conta ogni partita finita, vittoria o sconfitta.\n\n- Ogni giorno: 1 partita, 100 fondi; 3, un biglietto rilancio; 5, 200 fondi\n- Ogni settimana: 5 partite, 20 monete d’oro; 10, 30 monete d’oro; 20, 50 monete d’oro\n- I premi arrivano appena finisce la partita. Non devi riscattare nulla.\n- Il conteggio giornaliero si azzera alle 00:00 e quello settimanale il lunedì all’01:00 (KST).\n- Le partite contro gli amici non contano.\n- Per partecipare servono l’ultima versione dell’app e almeno 1 giocatore ritirato.\n\nGli XP proprietario e i fondi che ricevi per ogni partita, così come l’oro che ricevi il lunedì in base al tuo livello, restano invariati.",
+        "summary": "Vittoria o sconfitta, finisci 1, 3 e 5 partite al giorno e 5, 10 e 20 a settimana: fondi, un biglietto rilancio e oro, subito.",
+        "hero": "/notice-art/rules/2026-12-28-weekly-play-rewards-it.png"
+      },
+      "id": {
+        "title": "Baru: hadiah berdasarkan jumlah laga Liga Mingguan",
+        "body": "Kini kamu bisa mendapatkan hadiah hanya dengan bermain di Liga Mingguan. Setiap laga yang kamu selesaikan dihitung, menang atau kalah.\n\n- Per hari: 1 laga 100 dana, 3 laga 1 tiket reroll, 5 laga 200 dana\n- Per minggu: 5 laga 20 emas, 10 laga 30 emas, 20 laga 50 emas\n- Hadiah masuk begitu laga selesai. Tidak perlu diklaim.\n- Hitungan harian dimulai lagi pukul 00.00 dan hitungan mingguan setiap Senin pukul 01.00 (KST).\n- Laga melawan teman tidak dihitung.\n- Untuk ikut, kamu perlu versi aplikasi terbaru dan minimal 1 pemain yang sudah pensiun.\n\nXP pemilik dan dana dari setiap laga serta emas tier hari Senin tetap sama.",
+        "summary": "Menang atau kalah, selesaikan 1, 3, dan 5 laga sehari serta 5, 10, dan 20 laga seminggu: dana, tiket reroll, dan emas langsung masuk.",
+        "hero": "/notice-art/rules/2026-12-28-weekly-play-rewards-id.png"
+      },
+      "tr": {
+        "title": "Yeni: Haftalık Lig’de maç oynama ödülleri",
+        "body": "Artık Haftalık Lig’de sadece maç oynayarak ödül kazanabilirsin. Kazansan da kaybetsen de bitirdiğin her maç sayılır.\n\n- Günlük: 1 maç 100 bütçe, 3 maç 1 yeniden atma bileti, 5 maç 200 bütçe\n- Haftalık: 5 maç 20 altın, 10 maç 30 altın, 20 maç 50 altın\n- Ödül, maç biter bitmez gelir. Ayrıca alman gerekmez.\n- Günlük sayım 00:00’da, haftalık sayım pazartesi 01:00’de (KST) yeniden başlar.\n- Arkadaşlarınla oynadığın maçlar sayılmaz.\n- Katılmak için uygulamanın en son sürümü ve en az 1 emekli oyuncu gerekir.\n\nHer maçta aldığın kulüp sahibi TP’si ve bütçe ile pazartesi günleri aldığın kademe altını değişmiyor.",
+        "summary": "Kazan ya da kaybet, günde 1, 3 ve 5, haftada 5, 10 ve 20 maç bitir; bütçe, yeniden atma bileti ve altın hemen gelsin.",
+        "hero": "/notice-art/rules/2026-12-28-weekly-play-rewards-tr.png"
+      },
+      "ar": {
+        "title": "جديد: مكافآت على عدد مباريات الدوري الأسبوعي",
+        "body": "أصبح الدوري الأسبوعي يكافئك لمجرد اللعب. تُحتسب كل مباراة تنهيها، سواء فزت أم خسرت.\n\n- يوميًا: 100 من الأموال مقابل مباراة واحدة، وتذكرة إعادة السحب مقابل 3 مباريات، و200 من الأموال مقابل 5 مباريات\n- أسبوعيًا: 20 قطعة ذهب مقابل 5 مباريات، و30 مقابل 10 مباريات، و50 مقابل 20 مباراة\n- تصل المكافأة فور انتهاء المباراة، ولا حاجة إلى استلامها.\n- يبدأ العد اليومي من جديد عند 00:00، والأسبوعي يوم الاثنين عند 01:00 (بتوقيت كوريا).\n- لا تُحتسب المباريات ضد الأصدقاء.\n- تحتاج إلى أحدث إصدار من التطبيق ولاعب معتزل واحد على الأقل للمشاركة.\n\nتبقى خبرة المالك والأموال من كل مباراة وذهب الفئة يوم الاثنين كما هي.",
+        "summary": "سواء فزت أم خسرت، تصلك الأموال وتذكرة إعادة السحب والذهب فورًا عند إكمال مباراة واحدة و3 و5 مباريات يوميًا و5 و10 و20 مباراة أسبوعيًا.",
+        "hero": "/notice-art/rules/2026-12-28-weekly-play-rewards-ar.png"
+      }
+    }
+  },
+  {
     "id": "2026-12-22-character-event",
     "date": "2026-12-22",
     "title": "댓글 하나면 셀카 스타 + 리롤권 5장",

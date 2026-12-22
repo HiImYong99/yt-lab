@@ -75,6 +75,11 @@
       "basketball-career": "skip: football only: the Instagram comment and Discord join rewards exist only in the football app",
       "baseball-career": "skip: football only: the Instagram comment and Discord join rewards exist only in the football app",
       "sack-race": "skip: football only: the Instagram comment and Discord join rewards exist only in the football app"
+    },
+    "2026-12-28-weekly-play-rewards": {
+      "basketball-career": "skip: football weekly league only; the sibling league is not changed",
+      "baseball-career": "skip: football weekly league only; the sibling league is not changed",
+      "sack-race": "skip: football weekly league only; the sibling league is not changed"
     }
   }
 }
