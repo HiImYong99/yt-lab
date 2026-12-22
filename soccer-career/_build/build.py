@@ -36,7 +36,7 @@ TOPICS = ('goalkeeper', 'awards', 'positions', 'offline', 'web')
 RELEASED = '2026-09-21'
 TOPICS_PUBLISHED = '2026-11-02'
 # Bump when the main page's copy changes; feeds JSON-LD and the sitemap.
-LANDING_UPDATED = '2026-12-16'
+LANDING_UPDATED = '2026-12-22'
 # Bump when the guide or topic pages change by more than their numbers.
 PAGES_UPDATED = '2026-12-16'
 ORG_PROFILES = ['https://www.instagram.com/soccer.career.global/']

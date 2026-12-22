@@ -217,12 +217,11 @@ html:lang(ko) .age:not(:has(b)) { font-size: 27px; }
 .f16 { --x: 7%; --y: 54%; } .f5 { --x: 24%; --y: 21%; } .f6 { --x: 22%; --y: 43%; } .f3 { --x: 22%; --y: 65%; }
 .f9 { --x: 24%; --y: 87%; } .f7 { --x: 46%; --y: 31%; } .f11 { --x: 42%; --y: 56%; } .f10 { --x: 46%; --y: 82%; }
 .f4 { --x: 74%; --y: 25%; } .f1 { --x: 79%; --y: 56%; } .f13 { --x: 74%; --y: 86%; }
-.week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; margin-top: 28px; }
-.week li { padding: 14px 16px; border-radius: 4px; background: #2F6138; }
-.week b { display: block; font-family: var(--head); font-weight: 400; font-size: 24px; line-height: 1.2; }
-.week span { font-size: 16px; line-height: 1.45; display: block; }
-.week .lg { grid-column: span 4; background: #397235; }
-.week .cup { background: #F2BA2B; color: var(--ink); }
+.ladder { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; margin-top: 28px; }
+.ladder li { padding: 14px 16px; border-radius: 4px; background: #2F6138; }
+.ladder b { display: block; font-family: var(--head); font-weight: 400; font-size: 24px; line-height: 1.2; }
+.ladder span { font-size: 16px; line-height: 1.45; display: block; }
+.ladder .gold { background: #F2BA2B; color: var(--ink); }
 .modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; margin-top: 56px; }
 .modes li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 20px; align-items: center; }
 .modes p { margin-top: 4px; font-size: 16px; }
@@ -448,9 +447,9 @@ footer a { color: #fff; }
   .l4, .l5 { left: 26%; right: 26%; width: auto; height: 12%; border: 3px solid rgba(255, 255, 255, .75); }
   .l4 { top: auto; bottom: 14px; border-bottom: 0; }
   .l5 { top: 14px; bottom: auto; border-top: 0; }
-  .week { grid-template-columns: minmax(0, 1fr); }
-  .week li, .week .lg { grid-column: auto; display: flex; gap: 14px; align-items: baseline; padding: 12px 16px; }
-  .week b { flex: none; min-width: 3.4em; font-size: 21px; }
+  .ladder { grid-template-columns: minmax(0, 1fr); }
+  .ladder li { padding: 12px 16px; }
+  .ladder b { font-size: 21px; }
   .modes li { gap: 14px; }
   .pair img { height: 62px; }
   .pair .cup { height: 34px; }

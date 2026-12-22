@@ -76,11 +76,11 @@ class Page(HTMLParser):
 
 
 class Headings(HTMLParser):
-    """Text set in the heading face: h1 (not its second line), h2, the stage and weekday labels."""
+    """Text set in the heading face: h1 (not its second line), h2, the stage and league labels."""
     def __init__(self, text):
         super().__init__(convert_charrefs=True)
         self.depth = 0
-        self.week = False
+        self.ladder = False
         self.second = False
         self.age = None
         self.number = False
@@ -89,10 +89,10 @@ class Headings(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         cls = dict(attrs).get('class') or ''
-        if tag == 'ol': self.week = cls == 'week'
+        if tag == 'ol': self.ladder = cls == 'ladder'
         if tag == 'p' and self.age is None and cls == 'age': self.age = []
         if tag == 'b' and self.age is not None: self.number = True  # ages with a number use the body face
-        if tag in ('h1', 'h2') or (tag == 'b' and self.week): self.depth += 1
+        if tag in ('h1', 'h2') or (tag == 'b' and self.ladder): self.depth += 1
         if tag == 'span' and cls == 'second': self.second = True
 
     def handle_endtag(self, tag):
@@ -100,7 +100,7 @@ class Headings(HTMLParser):
             if not self.number: self.out += self.age
             self.age = None
             self.number = False
-        if tag in ('h1', 'h2') or (tag == 'b' and self.week): self.depth -= 1
+        if tag in ('h1', 'h2') or (tag == 'b' and self.ladder): self.depth -= 1
         if tag == 'span': self.second = False
 
     def handle_data(self, data):

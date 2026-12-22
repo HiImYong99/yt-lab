@@ -10,11 +10,11 @@
   },
   {
    "file": "03league",
-   "alt": "دوري اليوم · بيانات تجريبية: كوّن فريقًا من لاعبيك، مواجهات أندية يومية"
+   "alt": "الدوري الأسبوعي · بيانات تجريبية: نافِس بلاعبيك، اصعد في الدوري الأسبوعي"
   },
   {
    "file": "04friendly",
-   "alt": "مباراة ودية · بيانات تجريبية: لاعبوك في بث مباشر، تغلّب على أندية أصدقائك"
+   "alt": "ركلة جزاء · بيانات تجريبية: في اللحظة الحاسمة، أنت من يسدّد"
   },
   {
    "file": "05hall",
@@ -36,11 +36,11 @@
   },
   {
    "file": "03league",
-   "alt": "Heutige Liga · Beispieldaten: Deine Spieler, deine Aufstellung, Tägliche Clubduelle"
+   "alt": "Wochenliga · Beispieldaten: Hol Punkte mit deinen Spielern, Klettere in der Wochenliga"
   },
   {
    "file": "04friendly",
-   "alt": "Freundschaftsspiel · Beispieldaten: Deine Spieler live im Spiel, Schlag deine Freunde"
+   "alt": "Elfmeter · Beispieldaten: Im entscheidenden Moment, Du schießt selbst"
   },
   {
    "file": "05hall",
@@ -62,11 +62,11 @@
   },
   {
    "file": "03league",
-   "alt": "Today’s League · sample data: Build a squad from your stars, Daily club battles"
+   "alt": "Weekly League · sample data: Earn points with your stars, Climb the Weekly League"
   },
   {
    "file": "04friendly",
-   "alt": "Friendly · sample data: Watch your stars play live, Beat your friends’ clubs"
+   "alt": "Penalty · sample data: When the big moment comes, You take the shot"
   },
   {
    "file": "05hall",
@@ -88,11 +88,11 @@
   },
   {
    "file": "03league",
-   "alt": "Liga de hoy · datos de ejemplo: Forma equipo con tus jugadores, Duelos de clubes diarios"
+   "alt": "Liga semanal · datos de ejemplo: Suma puntos con tus jugadores, Sube en la Liga semanal"
   },
   {
    "file": "04friendly",
-   "alt": "Amistoso · datos de ejemplo: Tus jugadores, en directo, Gana a tus amigos"
+   "alt": "Penalti · datos de ejemplo: En el momento decisivo, El penalti lo tiras tú"
   },
   {
    "file": "05hall",
@@ -114,11 +114,11 @@
   },
   {
    "file": "03league",
-   "alt": "Ligue du jour · données d’exemple: Formez une équipe avec vos joueurs, Défis de clubs quotidiens"
+   "alt": "Ligue hebdo · données d’exemple: Gagnez des points avec vos joueurs, Grimpez en Ligue hebdo"
   },
   {
    "file": "04friendly",
-   "alt": "Amical · données d’exemple: Vos joueurs, en direct, Battez vos amis"
+   "alt": "Penalty · données d’exemple: Au moment décisif, C’est vous qui tirez"
   },
   {
    "file": "05hall",
@@ -140,11 +140,11 @@
   },
   {
    "file": "03league",
-   "alt": "Liga Hari Ini · data contoh: Susun tim dari pemain binaanmu, Duel klub setiap hari"
+   "alt": "Liga Mingguan · data contoh: Raih poin bersama pemain binaanmu, Naik peringkat"
   },
   {
    "file": "04friendly",
-   "alt": "Laga persahabatan · data contoh: Pemain binaanmu tampil langsung, Kalahkan klub temanmu"
+   "alt": "Penalti · data contoh: Di saat penentuan, Kamu yang ambil penalti"
   },
   {
    "file": "05hall",
@@ -166,11 +166,11 @@
   },
   {
    "file": "03league",
-   "alt": "Lega di oggi · dati di esempio: Crea una squadra con i tuoi giocatori, Sfide tra club ogni giorno"
+   "alt": "Lega settimanale · dati di esempio: Fai punti con i tuoi giocatori, Scala la classifica"
   },
   {
    "file": "04friendly",
-   "alt": "Amichevole · dati di esempio: I tuoi giocatori in diretta, Batti i tuoi amici"
+   "alt": "Rigore · dati di esempio: Nel momento decisivo, Il rigore lo tiri tu"
   },
   {
    "file": "05hall",
@@ -192,11 +192,11 @@
   },
   {
    "file": "03league",
-   "alt": "今日のリーグ・サンプルデータ: 育てた選手でチームを組み 毎日クラブ対戦"
+   "alt": "週間リーグ・サンプルデータ: 育てた選手でポイントを稼ぎ 週間リーグで上位へ"
   },
   {
    "file": "04friendly",
-   "alt": "親善試合・サンプルデータ: 育てた選手が走る生中継 友達のクラブと対決"
+   "alt": "PK・サンプルデータ: ここ一番のPKは 自分で蹴る"
   },
   {
    "file": "05hall",
@@ -218,11 +218,11 @@
   },
   {
    "file": "03league",
-   "alt": "오늘의 리그 · 예시 데이터: 키운 선수들로 스쿼드를 짜고 매일 열리는 클럽 대전"
+   "alt": "주간리그 · 예시 데이터: 키운 선수들로 겨루는 점수로 오르는 주간리그"
   },
   {
    "file": "04friendly",
-   "alt": "친선전 · 예시 데이터: 키운 선수들이 뛰는 친구 클럽과의 한판"
+   "alt": "페널티킥 · 예시 데이터: 결정적인 순간은 내가 직접 찬다"
   },
   {
    "file": "05hall",
@@ -244,11 +244,11 @@
   },
   {
    "file": "03league",
-   "alt": "Liga de Hoje · dados de exemplo: Monte um time com seus craques, Duelos de clubes diários"
+   "alt": "Liga semanal · dados de exemplo: Ganhe pontos com seus craques, Suba na Liga semanal"
   },
   {
    "file": "04friendly",
-   "alt": "Amistoso · dados de exemplo: Seus craques ao vivo, Vença os times dos amigos"
+   "alt": "Pênalti · dados de exemplo: Na hora decisiva, Quem bate é você"
   },
   {
    "file": "05hall",
@@ -270,11 +270,11 @@
   },
   {
    "file": "03league",
-   "alt": "Günün Ligi · örnek veriler: Yetiştirdiğin oyuncularla kadro kur, Her gün kulüp düellosu"
+   "alt": "Haftalık Lig · örnek veriler: Yetiştirdiğin oyuncularla yarış, Haftalık Lig’de yüksel"
   },
   {
    "file": "04friendly",
-   "alt": "Hazırlık maçı · örnek veriler: Oyuncuların canlı sahada, Arkadaşlarını yen"
+   "alt": "Penaltı · örnek veriler: Kritik anda, Penaltıyı sen at"
   },
   {
    "file": "05hall",
@@ -296,11 +296,11 @@
   },
   {
    "file": "03league",
-   "alt": "今日联赛 · 示例数据: 用亲手培养的球员组队 每天开启俱乐部对战"
+   "alt": "每周联赛 · 示例数据: 派出亲手培养的球员 每周联赛，争分冲榜"
   },
   {
    "file": "04friendly",
-   "alt": "友谊赛 · 示例数据: 亲手培养的球员上场 与好友俱乐部一决高下"
+   "alt": "点球 · 示例数据: 决定胜负的瞬间 由我亲自主罚"
   },
   {
    "file": "05hall",
@@ -322,11 +322,11 @@
   },
   {
    "file": "03league",
-   "alt": "今日聯賽 · 示例數據: 用親手培養的球員組隊 每天開啟俱樂部對戰"
+   "alt": "每週聯賽 · 示例數據: 派出親手培養的球員 每週聯賽，搶分拚排名"
   },
   {
    "file": "04friendly",
-   "alt": "友誼賽 · 示例數據: 親手培養的球員上場 與好友俱樂部一決高下"
+   "alt": "點球 · 示例數據: 決定勝負的瞬間 由我親自主罰"
   },
   {
    "file": "05hall",

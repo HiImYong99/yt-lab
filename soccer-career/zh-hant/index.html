@@ -47,7 +47,7 @@
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
 <link rel="preload" as="font" type="font/woff2" href="../img/fonts/head-zh-hant.woff2" crossorigin>
 <style>@font-face{font-family:"YT Lab Head";font-display:swap;src:url(../img/fonts/head-zh-hant.woff2) format("woff2")}</style>
-<link rel="stylesheet" href="../site.css?v=10">
+<link rel="stylesheet" href="../site.css?v=11">
 <link rel="preload" as="image" href="../img/home/pano.webp" fetchpriority="high">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -135,7 +135,7 @@
         "@id": "https://ytlab.site/#org"
       },
       "datePublished": "2026-09-21",
-      "dateModified": "2026-12-16"
+      "dateModified": "2026-12-22"
     },
     {
       "@type": "BreadcrumbList",
@@ -178,7 +178,7 @@
           "name": "沒有網路也能玩嗎？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "生涯程序和存檔都在裝置上完成，可以離線遊玩。排行榜、每週聯賽、友誼賽、每日挑戰、一路直達、購買、金幣使用和裝置轉移需要聯網。"
+            "text": "生涯進度和存檔都在裝置上完成，可以離線遊玩。排行榜、每週聯賽、好友對戰、每日挑戰、一路直達、購買、金幣使用和裝置轉移需要聯網。"
           }
         },
         {
@@ -337,9 +337,9 @@
         <div class="card"><img src="../img/ui/zh-hant/retired.webp" alt="李浩然的退役記錄卡" width="708" height="884" loading="lazy"></div>
         <div class="pitch" aria-hidden="true"><span class="ln l1"></span><span class="ln l2"></span><span class="ln l3"></span><span class="ln l4"></span><span class="ln l5"></span><figure class="f16"><img src="../img/home/p16.webp" alt="" loading="lazy"></figure><figure class="f5"><img src="../img/home/p5.webp" alt="" loading="lazy"></figure><figure class="f6"><img src="../img/home/p6.webp" alt="" loading="lazy"></figure><figure class="f3"><img src="../img/home/p3.webp" alt="" loading="lazy"></figure><figure class="f9"><img src="../img/home/p9.webp" alt="" loading="lazy"></figure><figure class="f7"><img src="../img/home/p7.webp" alt="" loading="lazy"></figure><figure class="f11"><img src="../img/home/p11.webp" alt="" loading="lazy"></figure><figure class="f10"><img src="../img/home/p10.webp" alt="" loading="lazy"></figure><figure class="f4"><img src="../img/home/p4.webp" alt="" loading="lazy"></figure><figure class="f1 me"><img src="../img/home/p1.webp" alt="" loading="lazy"><figcaption>李浩然</figcaption></figure><figure class="f13"><img src="../img/home/p13.webp" alt="" loading="lazy"></figure></div>
       </div>
-      <ol class="week"><li><b>週一</b><span>整備陣容</span></li><li class="lg"><b>週二至週五</b><span>聯賽，按成績升級或降級</span></li><li class="cup"><b>週六</b><span>盃賽小組賽</span></li><li class="cup"><b>週日</b><span>盃賽淘汰賽</span></li></ol>
+      <ol class="ladder"><li><b>比賽</b><span>不限日期，隨時與積分相近的俱樂部對陣</span></li><li><b>排名</b><span>所有俱樂部同在一張積分榜上排名，積分每週延續</span></li><li><b>段位</b><span>在最近2週有比賽的俱樂部中，按你處於前百分之幾決定</span></li><li class="gold"><b>獎勵</b><span>一週至少踢1場，即可按段位獲得金幣</span></li></ol>
       <ul class="modes">
-        <li><div class="pair"><img src="../img/home/p5.webp" alt="" width="63" height="88" loading="lazy"><img class="cup" src="../img/home/t_cupTitle.webp" alt="" width="46" height="46" loading="lazy"><img src="../img/home/p9.webp" alt="" width="63" height="88" loading="lazy"></div><div><h3>友誼賽</h3><p>透過代碼或邀請連結加好友，向對方發出挑戰書。比賽爭奪德比獎盃，輸了還有免費復仇戰。</p></div></li>
+        <li><div class="pair"><img src="../img/home/p5.webp" alt="" width="63" height="88" loading="lazy"><img class="cup" src="../img/home/t_cupTitle.webp" alt="" width="46" height="46" loading="lazy"><img src="../img/home/p9.webp" alt="" width="63" height="88" loading="lazy"></div><div><h3>好友對戰</h3><p>透過代碼或邀請連結加好友，立即1對1對戰。一週內贏得更多的一方拿走你們之間的獎盃。</p></div></li>
         <li><div class="pair"><img src="../img/home/p12.webp" alt="" width="63" height="88" loading="lazy"><img src="../img/home/p12.webp" alt="" width="63" height="88" loading="lazy"></div><div><h3>每日挑戰</h3><p>所有人拿到同一名球員，培養一段短生涯，比拼當天最高分和一週累計排名。</p></div></li>
       </ul>
     </div>
@@ -354,7 +354,7 @@
   <section class="faq" id="faq" aria-labelledby="faq-h">
     <div class="wrap">
       <h2 id="faq-h">常見問題</h2>
-      <dl><div><dt>這是一款什麼樣的遊戲？</dt><dd>綠茵人生是YT Lab打造的一款手機足球生涯模擬遊戲。從17歲的青訓少年起步，在一線隊替補席上爭取機會，轉會、入選國家隊，連何時退役也由你決定。每兩個賽季選擇的成長卡，都可能改變你的道路。退役後，親手培養的球員還會組成你的俱樂部陣容，征戰每週聯賽。</dd></div><div><dt>遊戲免費嗎？</dt><dd>可以免費下載並玩到退役。成長卡和重抽也免費。去廣告、位置包、青訓起步包、重建模式、支援包、金幣和重擲券均可自願購買。初始屬性無論透過免費、廣告還是重擲券抽取，機率都一樣。</dd></div><div><dt>沒有網路也能玩嗎？</dt><dd>生涯程序和存檔都在裝置上完成，可以離線遊玩。排行榜、每週聯賽、友誼賽、每日挑戰、一路直達、購買、金幣使用和裝置轉移需要聯網。</dd></div><div><dt>能在電腦或網頁上玩嗎？</dt><dd>在iPhone、iPad和Android應用中，可以一直玩到退役。在電腦或手機瀏覽器中，開啟<a href="web/">網頁試玩版</a>，無需安裝，就能免費體驗與應用相同的遊戲，玩完前五個賽季。</dd></div><div><dt>可以選擇哪些位置？</dt><dd>守門員、後衛、中場、邊鋒和前鋒。守門員與前鋒免費開放，其餘三個位置透過位置包解鎖。每個位置都有七種踢法，共35種，全部免費。</dd></div><div><dt>能同時進行幾段生涯？</dt><dd>三個生涯存檔位，讓你同時培養三名球員。國籍決定你的國家隊，起始俱樂部則可從本國和海外的候選球隊中選擇。</dd></div><div><dt>有真實的球員或俱樂部嗎？</dt><dd>沒有。遊戲中的聯賽、俱樂部、球員和主教練均為虛構。</dd></div><div><dt>我的名字會在排行榜公開嗎？</dt><dd>完成的生涯會進入排行榜，但你隨時可以關閉。你自己取的名字會原樣公開顯示在排行榜和每週聯賽中。</dd></div><div><dt>《綠茵人生》是什麼遊戲？</dt><dd>《綠茵人生》是一款足球員養成模擬遊戲。從17歲的青訓球員開始，透過成長卡、比賽、轉會與續約，培養球員直到退役。</dd></div><div><dt>台灣、香港可以下載嗎？</dt><dd>可以。台灣、香港玩家都可以在 App Store 和 Google Play 免費下載，遊戲內含可選購的商品。</dd></div><div><dt>可以離線玩嗎？</dt><dd>可以離線推進球員生涯，包括賽季、成長卡與轉會。排行榜、購買、錢包及更換裝置需要網路連線。</dd></div></dl>
+      <dl><div><dt>這是一款什麼樣的遊戲？</dt><dd>綠茵人生是YT Lab打造的一款手機足球生涯模擬遊戲。從17歲的青訓少年起步，在一線隊替補席上爭取機會，轉會、入選國家隊，連何時退役也由你決定。每兩個賽季選擇的成長卡，都可能改變你的道路。退役後，親手培養的球員還會組成你的俱樂部陣容，征戰每週聯賽。</dd></div><div><dt>遊戲免費嗎？</dt><dd>可以免費下載並玩到退役。成長卡和重抽也免費。去廣告、位置包、青訓起步包、重建模式、支援包、金幣和重擲券均可自願購買。初始屬性無論透過免費、廣告還是重擲券抽取，機率都一樣。</dd></div><div><dt>沒有網路也能玩嗎？</dt><dd>生涯進度和存檔都在裝置上完成，可以離線遊玩。排行榜、每週聯賽、好友對戰、每日挑戰、一路直達、購買、金幣使用和裝置轉移需要聯網。</dd></div><div><dt>能在電腦或網頁上玩嗎？</dt><dd>在iPhone、iPad和Android應用中，可以一直玩到退役。在電腦或手機瀏覽器中，開啟<a href="web/">網頁試玩版</a>，無需安裝，就能免費體驗與應用相同的遊戲，玩完前五個賽季。</dd></div><div><dt>可以選擇哪些位置？</dt><dd>守門員、後衛、中場、邊鋒和前鋒。守門員與前鋒免費開放，其餘三個位置透過位置包解鎖。每個位置都有七種踢法，共35種，全部免費。</dd></div><div><dt>能同時進行幾段生涯？</dt><dd>三個生涯存檔位，讓你同時培養三名球員。國籍決定你的國家隊，起始俱樂部則可從本國和海外的候選球隊中選擇。</dd></div><div><dt>有真實的球員或俱樂部嗎？</dt><dd>沒有。遊戲中的聯賽、俱樂部、球員和主教練均為虛構。</dd></div><div><dt>我的名字會在排行榜公開嗎？</dt><dd>完成的生涯會進入排行榜，但你隨時可以關閉。你自己取的名字會原樣公開顯示在排行榜和每週聯賽中。</dd></div><div><dt>《綠茵人生》是什麼遊戲？</dt><dd>《綠茵人生》是一款足球員養成模擬遊戲。從17歲的青訓球員開始，透過成長卡、比賽、轉會與續約，培養球員直到退役。</dd></div><div><dt>台灣、香港可以下載嗎？</dt><dd>可以。台灣、香港玩家都可以在 App Store 和 Google Play 免費下載，遊戲內含可選購的商品。</dd></div><div><dt>可以離線玩嗎？</dt><dd>可以離線推進球員生涯，包括賽季、成長卡與轉會。排行榜、購買、錢包及更換裝置需要網路連線。</dd></div></dl>
     </div>
   </section>
 

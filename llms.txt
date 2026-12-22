@@ -12,7 +12,7 @@ English: Football Career Sim: Be a Pro / Football Career Sim.
 Develop a youth football player from age seventeen through retirement.
 Choose Growth Cards to shape the player's development and career; the whole card set changes every two weeks.
 Progress through matches, transfers, contract renewals and national-team opportunities.
-Retired players become the squad of your club in the Weekly League, a separate online mode with promotion and relegation.
+Retired players become the squad of your club in the Weekly League, a separate online mode where every club is in one score ranking and tiers go by top percentage among recently active clubs (no groups, promotion or relegation).
 It can be played in a web browser right now, with nothing to install and no sign-up: the first five seasons of the same game are free at https://ytlab.site/soccer-career/en/web/ (한국어: 설치 없이 바로 하는 축구선수 키우기 웹게임 https://ytlab.site/soccer-career/ko/web/).
 Career simulation works offline; rankings, purchases, wallet and device transfers require a network connection.
 
