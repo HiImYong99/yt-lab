@@ -1,5 +1,104 @@
 [
   {
+    "id": "2026-12-23-christmas-gift",
+    "date": "2026-12-23",
+    "title": "12월 25일, 눈꽃 타자를 선물로 드려요",
+    "body": "- 크리스마스 이벤트가 진행 중이에요. 기간: 12월 21일(월) ~ 12월 27일(일), 한국 시간\n- 12월 25일(금)에 접속하면 눈꽃 타자, 크리스마스 카드, 골드 500, 리롤권 10장을 드려요. 그날을 놓쳐도 12월 27일까지 접속하면 받아요.\n- 이벤트 기간에는 매일 그날의 접속 선물도 선물함으로 와요.\n- 이벤트 기간에 선수가 은퇴하면 산타 강타자를 무료로 드려요. 계정당 한 번이에요.\n- 이벤트 상점에는 기간 한정 캐릭터와 카드가 있어요. 이벤트 창이 보이지 않으면 최신 버전으로 업데이트해 주세요.\n- 12월 28일부터는 새해 이벤트가 이어져요.",
+    "important": true,
+    "category": "event",
+    "period": {
+      "start": "2026-12-21T00:00:00+09:00",
+      "end": "2026-12-27T23:59:59+09:00"
+    },
+    "summary": "12월 25일부터 27일 사이에 접속하면 눈꽃 타자, 크리스마스 카드, 골드 500, 리롤권 10장을 드려요.",
+    "banner": "/notice-art/events/baseball-career/2026-12-23-christmas-gift-square.png",
+    "hero": "/notice-art/events/baseball-career/2026-12-23-christmas-gift.png",
+    "translations": {
+      "ko": {
+        "title": "12월 25일, 눈꽃 타자를 선물로 드려요",
+        "body": "- 크리스마스 이벤트가 진행 중이에요. 기간: 12월 21일(월) ~ 12월 27일(일), 한국 시간\n- 12월 25일(금)에 접속하면 눈꽃 타자, 크리스마스 카드, 골드 500, 리롤권 10장을 드려요. 그날을 놓쳐도 12월 27일까지 접속하면 받아요.\n- 이벤트 기간에는 매일 그날의 접속 선물도 선물함으로 와요.\n- 이벤트 기간에 선수가 은퇴하면 산타 강타자를 무료로 드려요. 계정당 한 번이에요.\n- 이벤트 상점에는 기간 한정 캐릭터와 카드가 있어요. 이벤트 창이 보이지 않으면 최신 버전으로 업데이트해 주세요.\n- 12월 28일부터는 새해 이벤트가 이어져요.",
+        "summary": "12월 25일부터 27일 사이에 접속하면 눈꽃 타자, 크리스마스 카드, 골드 500, 리롤권 10장을 드려요."
+      },
+      "en": {
+        "title": "Dec 25 gift: Snowflake Batter",
+        "body": "- The Christmas event is on. Dec 21 (Mon) – Dec 27 (Sun), Korea time.\n- Log in on Fri, Dec 25 to get the Snowflake Batter, the Christmas card, 500 gold and 10 reroll tickets. Missed the day? They are still yours if you log in by Dec 27.\n- Every day of the event, that day's login gift also arrives in your gift box.\n- Retire your player during the event to get the Santa Slugger free. Once per account.\n- The event shop has characters and cards sold only during the event. If you don’t see the event window, please update to the latest version.\n- The New Year event follows from Dec 28.",
+        "summary": "Log in Dec 25–27 for the Snowflake Batter, the Christmas card, 500 gold and 10 reroll tickets."
+      },
+      "ja": {
+        "title": "12月25日、雪の結晶の打者をプレゼント",
+        "body": "- クリスマスイベント開催中です。期間：12月21日（月）〜12月27日（日）、日本時間\n- 12月25日（金）にログインすると、雪の結晶の打者、クリスマスカード、500ゴールド、リロール券10枚をプレゼントします。当日を逃しても、12月27日までにログインすれば受け取れます。\n- イベント期間中は、その日のログインギフトも毎日ギフトボックスに届きます。\n- イベント期間中に選手が引退すると、サンタスラッガーを無料でプレゼントします。1アカウントにつき1回です。\n- イベントショップには期間限定のキャラクターとカードがあります。イベント画面が表示されない場合は、最新バージョンにアップデートしてください。\n- 12月28日からは新年イベントが続きます。",
+        "summary": "12月25日〜27日にログインすると、雪の結晶の打者、クリスマスカード、500ゴールド、リロール券10枚がもらえます。"
+      },
+      "zh": {
+        "title": "12月25日，送你雪花打者",
+        "body": "- 圣诞活动进行中。时间：12月21日（周一）至12月27日（周日），韩国时间\n- 12月25日（周五）登录即可领取雪花打者、圣诞卡片、500金币和10张重掷券。错过当天也没关系，12月27日（含）前登录都能领取。\n- 活动期间，每天的登录礼物也会送到礼物箱。\n- 活动期间完成一段生涯并退役，即可免费获得圣诞强打者。每个账号限一次。\n- 活动商店有期间限定的角色和卡片。如果看不到活动窗口，请更新到最新版本。\n- 12月28日起将接续开启新年活动。",
+        "summary": "12月25日至27日登录，即可领取雪花打者、圣诞卡片、500金币和10张重掷券。"
+      },
+      "es": {
+        "title": "25 de diciembre: Bateadora Copo de Nieve de regalo",
+        "body": "- El evento de Navidad está en marcha. Del 21 de diciembre (lun) al 27 de diciembre (dom), hora de Corea.\n- Entra el viernes 25 de diciembre y consigue a la Bateadora Copo de Nieve, la carta de Navidad, 500 de oro y 10 vales de tirada. Si te pierdes ese día, también los recibes entrando hasta el 27 de diciembre.\n- Cada día del evento llega además a tu buzón de regalos el regalo de conexión de ese día.\n- Termina una carrera retirándote durante el evento para conseguir gratis al Bateador Santa. Una vez por cuenta.\n- La tienda del evento tiene personajes y cartas de tiempo limitado. Si no ves la ventana del evento, actualiza a la última versión.\n- Desde el 28 de diciembre sigue el evento de Año Nuevo.",
+        "summary": "Entra del 25 al 27 de diciembre y consigue a la Bateadora Copo de Nieve, la carta de Navidad, 500 de oro y 10 vales de tirada."
+      },
+      "pt": {
+        "title": "25 de dezembro: Rebatedora Floco de Neve de presente",
+        "body": "- O evento de Natal está no ar. De 21 de dezembro (seg) a 27 de dezembro (dom), horário da Coreia.\n- Entre na sexta, 25 de dezembro, e ganhe a Rebatedora Floco de Neve, a carta de Natal, 500 de ouro e 10 vales de nova tentativa. Se perder o dia, você ainda recebe tudo entrando até 27 de dezembro.\n- Em cada dia do evento, o presente de acesso do dia também chega à sua caixa de presentes.\n- Encerre uma carreira durante o evento para ganhar o Rebatedor Noel grátis. Uma vez por conta.\n- A loja do evento tem personagens e cartas por tempo limitado. Se a janela do evento não aparecer, atualize para a versão mais recente.\n- A partir de 28 de dezembro começa o evento de Ano-Novo.",
+        "summary": "Entre de 25 a 27 de dezembro e ganhe a Rebatedora Floco de Neve, a carta de Natal, 500 de ouro e 10 vales de nova tentativa."
+      },
+      "fr": {
+        "title": "25 décembre : Frappeuse Flocon en cadeau",
+        "body": "- L’événement de Noël est en cours. Du 21 décembre (lun.) au 27 décembre (dim.), heure de Corée.\n- Connectez-vous le vendredi 25 décembre pour recevoir la Frappeuse Flocon, la carte de Noël, 500 d’or et 10 tickets de relance. Jour manqué ? Vous les recevez aussi en vous connectant jusqu’au 27 décembre.\n- Chaque jour de l’événement, le cadeau de connexion du jour arrive aussi dans votre boîte à cadeaux.\n- Prenez votre retraite pendant l’événement pour obtenir le Frappeur Père Noël gratuitement. Une fois par compte.\n- La boutique de l’événement propose des personnages et des cartes à durée limitée. Si la fenêtre de l’événement ne s’affiche pas, installez la dernière version.\n- L’événement du Nouvel An prend le relais dès le 28 décembre.",
+        "summary": "Connectez-vous du 25 au 27 décembre : la Frappeuse Flocon, la carte de Noël, 500 d’or et 10 tickets de relance vous attendent."
+      },
+      "de": {
+        "title": "25. Dezember: Schneeflocken-Schlagfrau als Geschenk",
+        "body": "- Das Weihnachts-Event läuft. 21. Dezember (Mo) bis 27. Dezember (So), koreanische Zeit.\n- Logge dich am Freitag, 25. Dezember, ein und erhalte die Schneeflocken-Schlagfrau, die Weihnachtskarte, 500 Gold und 10 Neuwurf-Tickets. Tag verpasst? Du bekommst alles auch, wenn du dich bis zum 27. Dezember einloggst.\n- An jedem Tag des Events landet außerdem das Login-Geschenk des Tages in deiner Geschenkbox.\n- Gehe während des Events mit einem Spieler in den Ruhestand und erhalte den Santa-Schlagmann gratis. Einmal pro Konto.\n- Im Eventshop gibt es zeitlich begrenzte Figuren und Karten. Wenn du das Eventfenster nicht siehst, aktualisiere bitte auf die neueste Version.\n- Ab 28. Dezember folgt das Neujahrsevent.",
+        "summary": "Logge dich vom 25. bis 27. Dezember ein und erhalte die Schneeflocken-Schlagfrau, die Weihnachtskarte, 500 Gold und 10 Neuwurf-Tickets."
+      },
+      "it": {
+        "title": "25 dicembre: Battitrice Fiocco di neve in regalo",
+        "body": "- L’evento di Natale è in corso. Dal 21 dicembre (lun) al 27 dicembre (dom), ora coreana.\n- Accedi venerdì 25 dicembre e ricevi la Battitrice Fiocco di neve, la carta di Natale, 500 oro e 10 biglietti rilancio. Hai saltato quel giorno? Li ricevi anche accedendo entro il 27 dicembre.\n- Ogni giorno dell’evento arriva nella scatola dei regali anche il regalo di accesso del giorno.\n- Concludi una carriera ritirandoti durante l’evento per ottenere gratis Babbo Natale slugger. Una volta per account.\n- Il negozio dell’evento ha personaggi e carte a tempo limitato. Se non vedi la finestra dell’evento, aggiorna all’ultima versione.\n- Dal 28 dicembre segue l’evento di Capodanno.",
+        "summary": "Accedi dal 25 al 27 dicembre e ricevi la Battitrice Fiocco di neve, la carta di Natale, 500 oro e 10 biglietti rilancio."
+      },
+      "tr": {
+        "title": "25 Aralık hediyesi: Kar Tanesi Vurucusu",
+        "body": "- Noel etkinliği sürüyor. 21 Aralık (Pzt) – 27 Aralık (Paz), Kore saati.\n- 25 Aralık Cuma günü giriş yapınca Kar Tanesi Vurucusu, Noel kartı, 500 altın ve 10 yeniden atış bileti senin. O günü kaçırırsan 27 Aralık’a kadar giriş yaparak yine alabilirsin.\n- Etkinlik boyunca her gün o günün giriş hediyesi de hediye kutuna gelir.\n- Etkinlik sırasında kariyerini emeklilikle bitirene Noel Baba Vurucusu ücretsiz. Hesap başına bir kez.\n- Etkinlik mağazasında sınırlı süreli karakterler ve kartlar var. Etkinlik penceresini görmüyorsan lütfen en son sürüme güncelle.\n- 28 Aralık’tan itibaren Yılbaşı etkinliği başlıyor.",
+        "summary": "25–27 Aralık arasında giriş yap; Kar Tanesi Vurucusu, Noel kartı, 500 altın ve 10 yeniden atış bileti kazan."
+      },
+      "id": {
+        "title": "Hadiah 25 Desember: Pemukul Keping Salju",
+        "body": "- Event Natal sedang berlangsung. 21 Desember (Sen) – 27 Desember (Min), waktu Korea.\n- Masuk pada Jumat, 25 Desember untuk mendapat Pemukul Keping Salju, kartu Natal, 500 emas, dan 10 tiket undian ulang. Terlewat? Kamu tetap mendapatkannya jika masuk paling lambat 27 Desember.\n- Setiap hari selama event, hadiah login hari itu juga dikirim ke kotak hadiahmu.\n- Pensiunkan pemainmu selama event untuk mendapat Pemukul Santa gratis. Sekali per akun.\n- Toko event menjual karakter dan kartu edisi terbatas. Jika jendela event tidak muncul, perbarui ke versi terbaru.\n- Mulai 28 Desember, event Tahun Baru menyusul.",
+        "summary": "Masuk pada 25–27 Desember untuk mendapat Pemukul Keping Salju, kartu Natal, 500 emas, dan 10 tiket undian ulang."
+      },
+      "ar": {
+        "title": "هدية 25 ديسمبر: ملتقط الثلج",
+        "body": "- فعالية الكريسماس جارية الآن. من 21 ديسمبر (الاثنين) إلى 27 ديسمبر (الأحد) بتوقيت كوريا.\n- ادخل يوم الجمعة 25 ديسمبر لتحصل على ملتقط الثلج وبطاقة الكريسماس و500 ذهب و10 تذاكر إعادة سحب. وإن فاتك ذلك اليوم فستحصل عليها أيضًا إذا دخلت في أي وقت حتى 27 ديسمبر.\n- في كل يوم من أيام الفعالية تصل هدية الدخول لذلك اليوم إلى صندوق الهدايا أيضًا.\n- أنهِ مسيرة بالاعتزال خلال الفعالية لتحصل على ضارب سانتا مجانًا. مرة واحدة لكل حساب.\n- في متجر الفعالية شخصيات وبطاقات لفترة محدودة. إذا لم تظهر لك نافذة الفعالية فحدّث التطبيق إلى أحدث إصدار.\n- تبدأ فعالية رأس السنة من 28 ديسمبر.",
+        "summary": "ادخل بين 25 و27 ديسمبر لتحصل على ملتقط الثلج وبطاقة الكريسماس و500 ذهب و10 تذاكر إعادة سحب."
+      },
+      "zh_Hant": {
+        "title": "12月25日，送你雪花打者",
+        "body": "- 聖誕活動進行中。時間：12月21日（週一）至12月27日（週日），韓國時間\n- 12月25日（週五）登入即可領取雪花打者、聖誕卡片、500金幣和10張重擲券。錯過當天也沒關係，12月27日（含）前登入都能領取。\n- 活動期間，每天的登入禮物也會送到禮物箱。\n- 活動期間完成一段生涯並退役，即可免費獲得聖誕強打者。每個帳號限一次。\n- 活動商店有期間限定的角色和卡片。如果看不到活動視窗，請更新到最新版本。\n- 12月28日起將接續開啟新年活動。",
+        "summary": "12月25日至27日登入，即可領取雪花打者、聖誕卡片、500金幣和10張重擲券。"
+      }
+    },
+    "cta": {
+      "route": "event",
+      "label": {
+        "ko": "이벤트 열기",
+        "en": "Open event",
+        "ja": "イベントを開く",
+        "zh": "打开活动",
+        "es": "Abrir evento",
+        "pt": "Abrir evento",
+        "fr": "Ouvrir l’événement",
+        "de": "Event öffnen",
+        "it": "Apri evento",
+        "tr": "Etkinliği aç",
+        "id": "Buka event",
+        "ar": "فتح الفعالية"
+      }
+    }
+  },
+  {
     "id": "result-season-1797206400000",
     "date": "2026-12-21",
     "title": "시즌 8 레거시 1위, 김대환",
