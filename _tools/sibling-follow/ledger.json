@@ -80,6 +80,11 @@
       "basketball-career": "skip: football weekly league only; the sibling league is not changed",
       "baseball-career": "skip: football weekly league only; the sibling league is not changed",
       "sack-race": "skip: football weekly league only; the sibling league is not changed"
+    },
+    "2026-12-update-280": {
+      "basketball-career": "skip: football 2.8.0 update notes; each sibling announces its own version",
+      "baseball-career": "skip: football 2.8.0 update notes; each sibling announces its own version",
+      "sack-race": "skip: football 2.8.0 update notes; each sibling announces its own version"
     }
   }
 }
