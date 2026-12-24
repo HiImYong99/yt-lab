@@ -110,7 +110,7 @@ class Headings(HTMLParser):
 
 def heading_text(code):
     text = []
-    for kind in (False, True, *build.TOPICS):
+    for kind in build.PAGES:
         text += Headings((ROOT / page_path(code, kind).lstrip('/') / 'index.html').read_text()).out
     terms = build.app_terms(code)
     text += [terms[f'ev.e1.c{c}.o{o}.title'] for c in (0, 1) for o in (0, 1, 2)]
@@ -176,7 +176,7 @@ def check_subsets():
             tree = ET.fromstring(build.sitemap(subset))
             actual = {e.find(f'{{{SM}}}loc').text for e in tree}
             assert {url for url in actual if url.startswith(ORIGIN + '/soccer-career/')} == {
-                ORIGIN + page_path(c, g) for c in subset for g in (False, True, *build.TOPICS)}
+                ORIGIN + page_path(c, g) for c in subset for g in build.PAGES}
             if fixture:
                 for code in subset:
                     text = build.render_page(code, subset, fixture, guide)
@@ -287,17 +287,17 @@ def main():
             missing = {c for c in heading_text(code) if not c.isspace() and c.isprintable()} - cmap
             assert not missing, f'Run head_fonts.py; {code} heading font lacks {sorted(missing)[:10]}'
         # Another studio's game title (owner, 2026-12-16): never on our pages.
-        for kind in (False, True, *build.TOPICS):
+        for kind in build.PAGES:
             assert '벤치에서 발롱' not in (ROOT / page_path(code, kind).lstrip('/') / 'index.html').read_text()
     for code in codes:
         titles = set()
-        for kind in (False, True, *build.TOPICS):
+        for kind in build.PAGES:
             path = ROOT / page_path(code, kind).lstrip('/') / 'index.html'
             text = path.read_text()
             title = re.search(r'<title>(.*?)</title>', text, re.S).group(1)
             assert title not in titles, f'Duplicate title: {path}'
             titles.add(title)
-            if kind not in build.TOPICS: continue
+            if kind not in (*build.TOPICS, build.ODDS): continue
             assert '{stat:' not in text and '{0}' not in text
             no_placeholders(text, path)
             page = Page(text)
@@ -307,7 +307,7 @@ def main():
             assert {a['hreflang']: a['href'] for tag, a in page.links if a.get('rel') == 'alternate'} == alternates(codes, kind)
             assert [a['href'] for tag, a in page.links if 'data-lang' in a] == [page_path(c, kind) for c in codes]
             graphs = [json.loads(body) for attrs, body in page.scripts if attrs.get('type') == 'application/ld+json']
-            assert len(graphs) == 1 and any(e.get('@type') == 'FAQPage' and e.get('mainEntity') for e in graphs[0]['@graph'])
+            assert len(graphs) == 1 and (kind == build.ODDS or any(e.get('@type') == 'FAQPage' and e.get('mainEntity') for e in graphs[0]['@graph']))
     assert sum(1 for path in documents if path.parent.name in build.TOPICS) == len(codes) * len(build.TOPICS)
     # Every hreflang target has the same complete set, including self references.
     for path, page in documents.items():
@@ -339,10 +339,10 @@ def main():
     sitemap = ET.parse(ROOT / 'sitemap.xml').getroot()
     entries = {e.find(f'{{{SM}}}loc').text: e for e in sitemap}
     assert ORIGIN + '/' in entries
-    expected = {ORIGIN + page_path(c, g) for c in codes for g in (False, True, *build.TOPICS)}
+    expected = {ORIGIN + page_path(c, g) for c in codes for g in build.PAGES}
     assert {url for url in entries if url.startswith(ORIGIN + '/soccer-career/')} == expected
     for code in codes:
-        for guide in (False, True, *build.TOPICS):
+        for guide in build.PAGES:
             entry = entries[ORIGIN + page_path(code, guide)]
             links = entry.findall(f'{{{XHTML}}}link')
             assert len(links) == len(alternates(codes, guide))
@@ -351,13 +351,13 @@ def main():
         assert store_links('zh-hant')[0] == 'https://apps.apple.com/tw/app/id6807107830'
         assert '&hl=zh-TW&' in store_links('zh-hant')[1]
         assert build.format_date('2026-11-07', 'zh-hant') == '2026年11月7日'
-        for kind in (False, True, *build.TOPICS):
+        for kind in build.PAGES:
             links = alternates(codes, kind)
             assert links['zh-Hant'] == links['zh-TW'] == links['zh-HK'] == ORIGIN + page_path('zh-hant', kind)
             if 'zh' in codes:
                 assert links['zh-Hans'] == ORIGIN + page_path('zh', kind)
     check_subsets()
-    print(f'PASS: {len(codes) * (2 + len(build.TOPICS))} language pages, 2 routers, {count} resource references, JSON-LD, reciprocal hreflang, sitemap, badges, Korean legacy copy and partial-language/{len(LANGUAGES)}-locale configurations')
+    print(f'PASS: {len(codes) * len(build.PAGES)} language pages, 2 routers, {count} resource references, JSON-LD, reciprocal hreflang, sitemap, badges, Korean legacy copy and partial-language/{len(LANGUAGES)}-locale configurations')
 
 
 if __name__ == '__main__':

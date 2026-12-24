@@ -33,6 +33,11 @@ TOKEN = re.compile(r'{{\s*([\w.]+)\s*}}')
 SM = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 XHTML = 'http://www.w3.org/1999/xhtml'
 TOPICS = ('goalkeeper', 'awards', 'positions', 'offline', 'web')
+# The odds table of the Weekly League's enhancement: words and figures come from
+# odds.json, written by the app (tool/site_odds_test.dart in soccer-career).
+ODDS = 'odds'
+PAGES = (False, True, *TOPICS, ODDS)
+ODDS_SINCE = '2026-12-28'
 RELEASED = '2026-09-21'
 TOPICS_PUBLISHED = '2026-11-02'
 # Bump when the main page's copy changes; feeds JSON-LD and the sitemap.
@@ -249,7 +254,7 @@ def play_stage(code, assets, label):
 
 def footer(code, codes, strings, assets, current, lines):
     app, play = store_links(code, current == 'guide')
-    return f'''{topics_nav(strings, current)}
+    return f'''{topics_nav(code, strings, current)}
 <footer>
   <div class="wrap">
 ''' + '\n'.join(f'    <p>{line}</p>' for line in lines) + f'''
@@ -375,7 +380,38 @@ def fill_stats(value, stats, code):
     return result
 
 
-def topics_nav(strings, current):
+def odds_words(code):
+    return json.loads((BUILD / 'odds.json').read_text())[code]
+
+
+def render_odds(code, codes, strings):
+    odds = odds_words(code)
+    text = {k: localize_paths(v, code) for k, v in strings.items() if isinstance(v, str)}
+    game, url = text['topics.home'], ORIGIN + page_path(code, ODDS)
+    pct = lambda n: format_number(n, code) + ('٪' if code == 'ar' else '%')
+    row = lambda *cells: '<tr><th scope="row">' + escape(cells[0]) + '</th>' + ''.join(f'<td>{escape(c)}</td>' for c in cells[1:]) + '</tr>'
+    table = lambda heads, rows: '<div class="table-scroll"><table class="table"><thead><tr>' + ''.join(f'<th scope="col">{escape(h)}</th>' for h in heads) + '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table></div>'
+    arrow = ' ← ' if code == 'ar' else ' → '
+    floor, *rules = odds['rules']
+    sections = ''.join('<section><div class="wrap prose">' + body + '</div></section>' for body in (
+        f'<h2>{escape(odds["chance"])}</h2>' + table((odds['grade'], odds['chance'], 'OVR'), [row(s['from'] + arrow + s['to'], pct(s['pct']), ('\u200e+' if code == 'ar' else '+') + format_number(s['ovr'], code)) for s in odds['steps']]),
+        f'<h2>{escape(odds["fail"])}</h2>' + table((odds['grade'], '%'), [row(d['what'], pct(d['pct'])) for d in odds['drops']]) + f'<p>{escape(floor)}</p>',
+        '<ul>' + ''.join(f'<li>{escape(r)}</li>' for r in rules) + '</ul>'))
+    desc = f'{game} · {odds["league"]}: ' + ', '.join(s['from'] + arrow + s['to'] + ' ' + pct(s['pct']) for s in odds['steps'])
+    graph = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': name, 'item': link} for i, (name, link) in enumerate([('YT Lab', ORIGIN + '/'), (game, ORIGIN + page_path(code)), (odds['title'], url)], 1)]},
+        {'@type': 'WebPage', '@id': url, 'url': url, 'name': odds['title'], 'inLanguage': LANGUAGES[code][0], 'dateModified': ODDS_SINCE, 'publisher': {'@id': ORIGIN + '/#org'}}]}
+    kid_w, kid_h = LIFE_SIZES[4]
+    values = {**text, **dict(lang=LANGUAGES[code][0], dir='rtl' if code == 'ar' else 'ltr', endonym=LANGUAGES[code][3], close=escape(app_terms(code)['account.close'], quote=True), head_face=head_face(code, '../../'), store_row=store_row(code, '../../', strings), kid='life4', kid_w=str(kid_w), kid_h=str(kid_h), footer=footer(code, codes, strings, '../../', ODDS, [text['page.p.051'], text['guide.p.150']]), assets='../../', intro_path=page_path(code), guide_path=page_path(code, True), canonical=url, og_locale=LANGUAGES[code][2], og_image=ORIGIN + '/soccer-career/img/og-podium.jpg', og_width='1280', og_height='720', title=escape(f'{odds["title"]} - {game}'), desc=escape(desc, quote=True), h1=escape(odds['title']), lede=escape(f'{game} · {odds["league"]}'), byline=escape(format_date(ODDS_SINCE, code)), home=escape(game), sections=sections, cta=escape(text['topics.cta']), json_ld=script_json(graph), hreflang='\n'.join(f'<link rel="alternate" hreflang="{lang}" href="{link}">' for lang, link in alternates(codes, ODDS).items()), play='', band_class='')}
+    page = (BUILD / 'topic.html').read_text()
+    faq = '<section><div class="wrap prose"><h2>{{faq_heading}}</h2>{{faq}}</div></section>\n'
+    if faq not in page: raise ValueError('topic.html changed its FAQ section')
+    result = TOKEN.sub(lambda m: values[m[1]], page.replace(faq, ''))
+    if '{{' in result or '{0}' in result: raise ValueError(f'Unresolved odds placeholder: {code}')
+    return result
+
+
+def topics_nav(code, strings, current):
     # Every page but the main one links back to it first ("소개").
     links = [] if current is None else [f'<li><a href="../">{escape(strings["page.a.085"])}</a></li>']
     for slug in ('guide',) + TOPICS:
@@ -383,6 +419,8 @@ def topics_nav(strings, current):
         # All pages are one level below the language directory except the main page.
         prefix = '' if current is None else '../'
         links.append(f'<li><a href="{prefix}{slug}/">{escape(strings["topics.nav." + slug])}</a></li>')
+    if current != ODDS:
+        links.append(f'<li><a href="{"" if current is None else "../"}{ODDS}/">{escape(odds_words(code)["title"])}</a></li>')
     return '<nav class="topics-nav"><h2>' + escape(strings['topics.more']) + '</h2><ul>' + ''.join(links) + '</ul></nav>'
 
 
@@ -579,6 +617,7 @@ def lastmod(code, kind):
     if kind is True:
         strings = json.loads((BUILD / 'i18n' / f'{code}.json').read_text())
         return max(strings['schema.guide']['@graph'][0]['dateModified'], PAGES_UPDATED)
+    if kind == ODDS: return ODDS_SINCE
     return max(json.loads((SITE / 'data' / 'stats.json').read_text())['asOf'], PAGES_UPDATED)
 
 
@@ -592,7 +631,7 @@ def sitemap(codes):
         if loc is not None and (loc.text or '').startswith(ORIGIN + '/soccer-career/'):
             root.remove(entry)
     for code in codes:
-        for guide in (False, True, *TOPICS):
+        for guide in PAGES:
             entry = ET.SubElement(root, f'{{{SM}}}url')
             ET.SubElement(entry, f'{{{SM}}}loc').text = ORIGIN + page_path(code, guide)
             ET.SubElement(entry, f'{{{SM}}}lastmod').text = lastmod(code, guide)
@@ -617,6 +656,7 @@ def main():
         for slug in TOPICS:
             path = ROOT / page_path(code, slug).lstrip('/') / 'index.html'
             outputs[path] = render_topic(code, codes, strings, slug, stats)
+        outputs[ROOT / page_path(code, ODDS).lstrip('/') / 'index.html'] = render_odds(code, codes, strings)
     outputs[SITE / 'index.html'] = router(codes)
     outputs[SITE / 'guide/index.html'] = router(codes, True)
     outputs[ROOT / 'sitemap.xml'] = sitemap(codes)
@@ -624,7 +664,7 @@ def main():
     for path, content in outputs.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding='utf-8')
-    print(f'Built {len(codes) * (2 + len(TOPICS))} language pages ({", ".join(codes) or "none"}), 2 routers and sitemap.xml')
+    print(f'Built {len(codes) * len(PAGES)} language pages ({", ".join(codes) or "none"}), 2 routers and sitemap.xml')
 
 
 if __name__ == '__main__':

@@ -37,6 +37,11 @@ relative to each generated page. `export_shots.py` refreshes the store set that
 JSON-LD lists as screenshots. Non-Korean privacy links use the existing English
 privacy page.
 
+`odds/` in each language is the enhancement odds table. Its words and figures are
+`odds.json`, written by the app (`SITE=<this directory's parent> flutter test
+tool/site_odds_test.dart` in soccer-career); after a change there, export, bump
+`ODDS_SINCE`, rebuild and run `head_fonts.py`.
+
 Never write 벤치에서 발롱까지 anywhere: it is another studio's game title
 (owner, 2026-12-16). `check.py` fails on it.
 

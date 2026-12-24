@@ -1,0 +1,1185 @@
+{
+ "ko": {
+  "title": "강화 확률",
+  "league": "선수 강화",
+  "grade": "등급",
+  "chance": "성공 확률",
+  "fail": "실패하면 등급이 내려가요",
+  "steps": [
+   {
+    "from": "1카",
+    "to": "2카",
+    "pct": 100,
+    "ovr": 1
+   },
+   {
+    "from": "2카",
+    "to": "3카",
+    "pct": 81,
+    "ovr": 2
+   },
+   {
+    "from": "3카",
+    "to": "4카",
+    "pct": 64,
+    "ovr": 3
+   },
+   {
+    "from": "4카",
+    "to": "5카",
+    "pct": 50,
+    "ovr": 4
+   },
+   {
+    "from": "5카",
+    "to": "6카",
+    "pct": 26,
+    "ovr": 6
+   },
+   {
+    "from": "6카",
+    "to": "7카",
+    "pct": 15,
+    "ovr": 8
+   },
+   {
+    "from": "7카",
+    "to": "8카",
+    "pct": 7,
+    "ovr": 10
+   },
+   {
+    "from": "8카",
+    "to": "9카",
+    "pct": 4,
+    "ovr": 12
+   },
+   {
+    "from": "9카",
+    "to": "10카",
+    "pct": 2,
+    "ovr": 15
+   }
+  ],
+  "drops": [
+   {
+    "what": "1단계 아래로",
+    "pct": 21
+   },
+   {
+    "what": "2단계 아래로",
+    "pct": 35
+   },
+   {
+    "what": "3단계 아래로",
+    "pct": 28
+   },
+   {
+    "what": "4단계 아래로",
+    "pct": 10
+   },
+   {
+    "what": "1카로",
+    "pct": 6
+   }
+  ],
+  "rules": [
+   "내려갈 칸이 모자라면 1카에서 멈춰요.",
+   "5카부터는 늙지 않고, 5카 밑으로 내려가면 다시 늙어요.",
+   "10카가 되면 가장 높은 능력치의 전매특허가 늘 발동해요.",
+   "보호권을 걸면 실패해도 등급이 내려가지 않아요. 실패했을 때만 1장을 써요."
+  ]
+ },
+ "en": {
+  "title": "Enhancement odds",
+  "league": "Player enhancement",
+  "grade": "Grade",
+  "chance": "Success chance",
+  "fail": "A fail lowers the grade",
+  "steps": [
+   {
+    "from": "Grade 1",
+    "to": "Grade 2",
+    "pct": 100,
+    "ovr": 1
+   },
+   {
+    "from": "Grade 2",
+    "to": "Grade 3",
+    "pct": 81,
+    "ovr": 2
+   },
+   {
+    "from": "Grade 3",
+    "to": "Grade 4",
+    "pct": 64,
+    "ovr": 3
+   },
+   {
+    "from": "Grade 4",
+    "to": "Grade 5",
+    "pct": 50,
+    "ovr": 4
+   },
+   {
+    "from": "Grade 5",
+    "to": "Grade 6",
+    "pct": 26,
+    "ovr": 6
+   },
+   {
+    "from": "Grade 6",
+    "to": "Grade 7",
+    "pct": 15,
+    "ovr": 8
+   },
+   {
+    "from": "Grade 7",
+    "to": "Grade 8",
+    "pct": 7,
+    "ovr": 10
+   },
+   {
+    "from": "Grade 8",
+    "to": "Grade 9",
+    "pct": 4,
+    "ovr": 12
+   },
+   {
+    "from": "Grade 9",
+    "to": "Grade 10",
+    "pct": 2,
+    "ovr": 15
+   }
+  ],
+  "drops": [
+   {
+    "what": "Down 1 grade",
+    "pct": 21
+   },
+   {
+    "what": "Down 2 grades",
+    "pct": 35
+   },
+   {
+    "what": "Down 3 grades",
+    "pct": 28
+   },
+   {
+    "what": "Down 4 grades",
+    "pct": 10
+   },
+   {
+    "what": "Straight to Grade 1",
+    "pct": 6
+   }
+  ],
+  "rules": [
+   "A drop never goes below Grade 1.",
+   "From Grade 5 a player no longer declines; below Grade 5 the decline returns.",
+   "At Grade 10, the signature move of the player’s best ability always triggers.",
+   "With an enhancement shield on, a fail does not lower the grade. One is spent only on a fail."
+  ]
+ },
+ "ja": {
+  "title": "強化の確率",
+  "league": "選手強化",
+  "grade": "グレード",
+  "chance": "成功確率",
+  "fail": "失敗するとグレードが下がります",
+  "steps": [
+   {
+    "from": "グレード1",
+    "to": "グレード2",
+    "pct": 100,
+    "ovr": 1
+   },
+   {
+    "from": "グレード2",
+    "to": "グレード3",
+    "pct": 81,
+    "ovr": 2
+   },
+   {
+    "from": "グレード3",
+    "to": "グレード4",
+    "pct": 64,
+    "ovr": 3
+   },
+   {
+    "from": "グレード4",
+    "to": "グレード5",
+    "pct": 50,
+    "ovr": 4
+   },
+   {
+    "from": "グレード5",
+    "to": "グレード6",
+    "pct": 26,
+    "ovr": 6
+   },
+   {
+    "from": "グレード6",
+    "to": "グレード7",
+    "pct": 15,
+    "ovr": 8
+   },
+   {
+    "from": "グレード7",
+    "to": "グレード8",
+    "pct": 7,
+    "ovr": 10
+   },
+   {
+    "from": "グレード8",
+    "to": "グレード9",
+    "pct": 4,
+    "ovr": 12
+   },
+   {
+    "from": "グレード9",
+    "to": "グレード10",
+    "pct": 2,
+    "ovr": 15
+   }
+  ],
+  "drops": [
+   {
+    "what": "1段階下へ",
+    "pct": 21
+   },
+   {
+    "what": "2段階下へ",
+    "pct": 35
+   },
+   {
+    "what": "3段階下へ",
+    "pct": 28
+   },
+   {
+    "what": "4段階下へ",
+    "pct": 10
+   },
+   {
+    "what": "グレード1まで",
+    "pct": 6
+   }
+  ],
+  "rules": [
+   "下がりきれない場合はグレード1で止まります。",
+   "グレード5からは衰えず、グレード5より下がるとまた衰えます。",
+   "グレード10になると、最も高い能力の得意技が必ず発動します。",
+   "保護券を使うと、失敗してもグレードは下がりません。失敗したときだけ1枚消費します。"
+  ]
+ },
+ "zh": {
+  "title": "强化概率",
+  "league": "球员强化",
+  "grade": "等阶",
+  "chance": "成功概率",
+  "fail": "失败会降阶",
+  "steps": [
+   {
+    "from": "1阶",
+    "to": "2阶",
+    "pct": 100,
+    "ovr": 1
+   },
+   {
+    "from": "2阶",
+    "to": "3阶",
+    "pct": 81,
+    "ovr": 2
+   },
+   {
+    "from": "3阶",
+    "to": "4阶",
+    "pct": 64,
+    "ovr": 3
+   },
+   {
+    "from": "4阶",
+    "to": "5阶",
+    "pct": 50,
+    "ovr": 4
+   },
+   {
+    "from": "5阶",
+    "to": "6阶",
+    "pct": 26,
+    "ovr": 6
+   },
+   {
+    "from": "6阶",
+    "to": "7阶",
+    "pct": 15,
+    "ovr": 8
+   },
+   {
+    "from": "7阶",
+    "to": "8阶",
+    "pct": 7,
+    "ovr": 10
+   },
+   {
+    "from": "8阶",
+    "to": "9阶",
+    "pct": 4,
+    "ovr": 12
+   },
+   {
+    "from": "9阶",
+    "to": "10阶",
+    "pct": 2,
+    "ovr": 15
+   }
+  ],
+  "drops": [
+   {
+    "what": "下降1阶",
+    "pct": 21
+   },
+   {
+    "what": "下降2阶",
+    "pct": 35
+   },
+   {
+    "what": "下降3阶",
+    "pct": 28
+   },
+   {
+    "what": "下降4阶",
+    "pct": 10
+   },
+   {
+    "what": "直接降到1阶",
+    "pct": 6
+   }
+  ],
+  "rules": [
+   "不够降时会停在1阶。",
+   "从5阶起不再老化，降到5阶以下会重新老化。",
+   "达到10阶后，最高能力的招牌动作必定发动。",
+   "使用保护券后，即使失败等阶也不会下降。仅在失败时消耗1张。"
+  ]
+ },
+ "zh-hant": {
+  "title": "強化機率",
+  "league": "球員強化",
+  "grade": "等階",
+  "chance": "成功機率",
+  "fail": "失敗會降階",
+  "steps": [
+   {
+    "from": "1階",
+    "to": "2階",
+    "pct": 100,
+    "ovr": 1
+   },
+   {
+    "from": "2階",
+    "to": "3階",
+    "pct": 81,
+    "ovr": 2
+   },
+   {
+    "from": "3階",
+    "to": "4階",
+    "pct": 64,
+    "ovr": 3
+   },
+   {
+    "from": "4階",
+    "to": "5階",
+    "pct": 50,
+    "ovr": 4
+   },
+   {
+    "from": "5階",
+    "to": "6階",
+    "pct": 26,
+    "ovr": 6
+   },
+   {
+    "from": "6階",
+    "to": "7階",
+    "pct": 15,
+    "ovr": 8
+   },
+   {
+    "from": "7階",
+    "to": "8階",
+    "pct": 7,
+    "ovr": 10
+   },
+   {
+    "from": "8階",
+    "to": "9階",
+    "pct": 4,
+    "ovr": 12
+   },
+   {
+    "from": "9階",
+    "to": "10階",
+    "pct": 2,
+    "ovr": 15
+   }
+  ],
+  "drops": [
+   {
+    "what": "下降1階",
+    "pct": 21
+   },
+   {
+    "what": "下降2階",
+    "pct": 35
+   },
+   {
+    "what": "下降3階",
+    "pct": 28
+   },
+   {
+    "what": "下降4階",
+    "pct": 10
+   },
+   {
+    "what": "直接降到1階",
+    "pct": 6
+   }
+  ],
+  "rules": [
+   "不夠降時會停在1階。",
+   "從5階起不再老化，降到5階以下會重新老化。",
+   "達到10階後，最高能力的招牌動作必定發動。",
+   "使用保護券後，即使失敗等階也不會下降。僅在失敗時消耗1張。"
+  ]
+ },
+ "es": {
+  "title": "Probabilidades de mejora",
+  "league": "Mejora de jugadores",
+  "grade": "Grado",
+  "chance": "Probabilidad de éxito",
+  "fail": "Un fallo baja el grado",
+  "steps": [
+   {
+    "from": "Grado 1",
+    "to": "Grado 2",
+    "pct": 100,
+    "ovr": 1
+   },
+   {
+    "from": "Grado 2",
+    "to": "Grado 3",
+    "pct": 81,
+    "ovr": 2
+   },
+   {
+    "from": "Grado 3",
+    "to": "Grado 4",
+    "pct": 64,
+    "ovr": 3
+   },
+   {
+    "from": "Grado 4",
+    "to": "Grado 5",
+    "pct": 50,
+    "ovr": 4
+   },
+   {
+    "from": "Grado 5",
+    "to": "Grado 6",
+    "pct": 26,
+    "ovr": 6
+   },
+   {
+    "from": "Grado 6",
+    "to": "Grado 7",
+    "pct": 15,
+    "ovr": 8
+   },
+   {
+    "from": "Grado 7",
+    "to": "Grado 8",
+    "pct": 7,
+    "ovr": 10
+   },
+   {
+    "from": "Grado 8",
+    "to": "Grado 9",
+    "pct": 4,
+    "ovr": 12
+   },
+   {
+    "from": "Grado 9",
+    "to": "Grado 10",
+    "pct": 2,
+    "ovr": 15
+   }
+  ],
+  "drops": [
+   {
+    "what": "Baja 1 grado",
+    "pct": 21
+   },
+   {
+    "what": "Baja 2 grados",
+    "pct": 35
+   },
+   {
+    "what": "Baja 3 grados",
+    "pct": 28
+   },
+   {
+    "what": "Baja 4 grados",
+    "pct": 10
+   },
+   {
+    "what": "Directo a Grado 1",
+    "pct": 6
+   }
+  ],
+  "rules": [
+   "Nunca baja por debajo de Grado 1.",
+   "Desde Grado 5 el jugador ya no declina; por debajo de Grado 5 vuelve el declive.",
+   "En Grado 10, la jugada especial del mejor atributo del jugador siempre se activa.",
+   "Con un escudo de mejora, un fallo no baja el grado. Solo se gasta 1 si falla."
+  ]
+ },
+ "pt": {
+  "title": "Chances de melhoria",
+  "league": "Melhoria de jogadores",
+  "grade": "Grau",
+  "chance": "Chance de sucesso",
+  "fail": "Uma falha baixa o grau",
+  "steps": [
+   {
+    "from": "Grau 1",
+    "to": "Grau 2",
+    "pct": 100,
+    "ovr": 1
+   },
+   {
+    "from": "Grau 2",
+    "to": "Grau 3",
+    "pct": 81,
+    "ovr": 2
+   },
+   {
+    "from": "Grau 3",
+    "to": "Grau 4",
+    "pct": 64,
+    "ovr": 3
+   },
+   {
+    "from": "Grau 4",
+    "to": "Grau 5",
+    "pct": 50,
+    "ovr": 4
+   },
+   {
+    "from": "Grau 5",
+    "to": "Grau 6",
+    "pct": 26,
+    "ovr": 6
+   },
+   {
+    "from": "Grau 6",
+    "to": "Grau 7",
+    "pct": 15,
+    "ovr": 8
+   },
+   {
+    "from": "Grau 7",
+    "to": "Grau 8",
+    "pct": 7,
+    "ovr": 10
+   },
+   {
+    "from": "Grau 8",
+    "to": "Grau 9",
+    "pct": 4,
+    "ovr": 12
+   },
+   {
+    "from": "Grau 9",
+    "to": "Grau 10",
+    "pct": 2,
+    "ovr": 15
+   }
+  ],
+  "drops": [
+   {
+    "what": "Cai 1 grau",
+    "pct": 21
+   },
+   {
+    "what": "Cai 2 graus",
+    "pct": 35
+   },
+   {
+    "what": "Cai 3 graus",
+    "pct": 28
+   },
+   {
+    "what": "Cai 4 graus",
+    "pct": 10
+   },
+   {
+    "what": "Direto para Grau 1",
+    "pct": 6
+   }
+  ],
+  "rules": [
+   "Nunca cai abaixo de Grau 1.",
+   "A partir de Grau 5 o jogador não declina mais; abaixo de Grau 5 o declínio volta.",
+   "No Grau 10, a jogada especial do melhor atributo do jogador sempre é ativada.",
+   "Com um escudo de melhoria, uma falha não baixa o grau. Só se gasta 1 se falhar."
+  ]
+ },
+ "fr": {
+  "title": "Chances d’amélioration",
+  "league": "Amélioration des joueurs",
+  "grade": "Grade",
+  "chance": "Chance de réussite",
+  "fail": "Un échec fait baisser le grade",
+  "steps": [
+   {
+    "from": "Grade 1",
+    "to": "Grade 2",
+    "pct": 100,
+    "ovr": 1
+   },
+   {
+    "from": "Grade 2",
+    "to": "Grade 3",
+    "pct": 81,
+    "ovr": 2
+   },
+   {
+    "from": "Grade 3",
+    "to": "Grade 4",
+    "pct": 64,
+    "ovr": 3
+   },
+   {
+    "from": "Grade 4",
+    "to": "Grade 5",
+    "pct": 50,
+    "ovr": 4
+   },
+   {
+    "from": "Grade 5",
+    "to": "Grade 6",
+    "pct": 26,
+    "ovr": 6
+   },
+   {
+    "from": "Grade 6",
+    "to": "Grade 7",
+    "pct": 15,
+    "ovr": 8
+   },
+   {
+    "from": "Grade 7",
+    "to": "Grade 8",
+    "pct": 7,
+    "ovr": 10
+   },
+   {
+    "from": "Grade 8",
+    "to": "Grade 9",
+    "pct": 4,
+    "ovr": 12
+   },
+   {
+    "from": "Grade 9",
+    "to": "Grade 10",
+    "pct": 2,
+    "ovr": 15
+   }
+  ],
+  "drops": [
+   {
+    "what": "Baisse de 1 grade",
+    "pct": 21
+   },
+   {
+    "what": "Baisse de 2 grades",
+    "pct": 35
+   },
+   {
+    "what": "Baisse de 3 grades",
+    "pct": 28
+   },
+   {
+    "what": "Baisse de 4 grades",
+    "pct": 10
+   },
+   {
+    "what": "Directement à Grade 1",
+    "pct": 6
+   }
+  ],
+  "rules": [
+   "Une baisse ne descend jamais sous Grade 1.",
+   "À partir de Grade 5, le joueur ne décline plus ; sous Grade 5, le déclin reprend.",
+   "Au Grade 10, le geste signature de la meilleure aptitude du joueur s’active toujours.",
+   "Avec un bouclier d’amélioration, un échec ne fait pas baisser le grade. 1 bouclier est dépensé uniquement en cas d’échec."
+  ]
+ },
+ "de": {
+  "title": "Verbesserungschancen",
+  "league": "Spieler verbessern",
+  "grade": "Grad",
+  "chance": "Erfolgschance",
+  "fail": "Ein Fehlschlag senkt den Grad",
+  "steps": [
+   {
+    "from": "Grad 1",
+    "to": "Grad 2",
+    "pct": 100,
+    "ovr": 1
+   },
+   {
+    "from": "Grad 2",
+    "to": "Grad 3",
+    "pct": 81,
+    "ovr": 2
+   },
+   {
+    "from": "Grad 3",
+    "to": "Grad 4",
+    "pct": 64,
+    "ovr": 3
+   },
+   {
+    "from": "Grad 4",
+    "to": "Grad 5",
+    "pct": 50,
+    "ovr": 4
+   },
+   {
+    "from": "Grad 5",
+    "to": "Grad 6",
+    "pct": 26,
+    "ovr": 6
+   },
+   {
+    "from": "Grad 6",
+    "to": "Grad 7",
+    "pct": 15,
+    "ovr": 8
+   },
+   {
+    "from": "Grad 7",
+    "to": "Grad 8",
+    "pct": 7,
+    "ovr": 10
+   },
+   {
+    "from": "Grad 8",
+    "to": "Grad 9",
+    "pct": 4,
+    "ovr": 12
+   },
+   {
+    "from": "Grad 9",
+    "to": "Grad 10",
+    "pct": 2,
+    "ovr": 15
+   }
+  ],
+  "drops": [
+   {
+    "what": "1 Grad runter",
+    "pct": 21
+   },
+   {
+    "what": "2 Grade runter",
+    "pct": 35
+   },
+   {
+    "what": "3 Grade runter",
+    "pct": 28
+   },
+   {
+    "what": "4 Grade runter",
+    "pct": 10
+   },
+   {
+    "what": "Direkt auf Grad 1",
+    "pct": 6
+   }
+  ],
+  "rules": [
+   "Tiefer als Grad 1 geht es nie.",
+   "Ab Grad 5 altert ein Spieler nicht mehr; unter Grad 5 altert er wieder.",
+   "Auf Grad 10 wird die Spezialaktion der besten Fähigkeit des Spielers immer ausgelöst.",
+   "Mit Verbesserungsschutz senkt ein Fehlschlag den Grad nicht. 1 Schutz wird nur bei Fehlschlag verbraucht."
+  ]
+ },
+ "it": {
+  "title": "Probabilità di potenziamento",
+  "league": "Potenziamento giocatori",
+  "grade": "Grado",
+  "chance": "Probabilità di successo",
+  "fail": "Un fallimento abbassa il grado",
+  "steps": [
+   {
+    "from": "Grado 1",
+    "to": "Grado 2",
+    "pct": 100,
+    "ovr": 1
+   },
+   {
+    "from": "Grado 2",
+    "to": "Grado 3",
+    "pct": 81,
+    "ovr": 2
+   },
+   {
+    "from": "Grado 3",
+    "to": "Grado 4",
+    "pct": 64,
+    "ovr": 3
+   },
+   {
+    "from": "Grado 4",
+    "to": "Grado 5",
+    "pct": 50,
+    "ovr": 4
+   },
+   {
+    "from": "Grado 5",
+    "to": "Grado 6",
+    "pct": 26,
+    "ovr": 6
+   },
+   {
+    "from": "Grado 6",
+    "to": "Grado 7",
+    "pct": 15,
+    "ovr": 8
+   },
+   {
+    "from": "Grado 7",
+    "to": "Grado 8",
+    "pct": 7,
+    "ovr": 10
+   },
+   {
+    "from": "Grado 8",
+    "to": "Grado 9",
+    "pct": 4,
+    "ovr": 12
+   },
+   {
+    "from": "Grado 9",
+    "to": "Grado 10",
+    "pct": 2,
+    "ovr": 15
+   }
+  ],
+  "drops": [
+   {
+    "what": "Scende di 1 grado",
+    "pct": 21
+   },
+   {
+    "what": "Scende di 2 gradi",
+    "pct": 35
+   },
+   {
+    "what": "Scende di 3 gradi",
+    "pct": 28
+   },
+   {
+    "what": "Scende di 4 gradi",
+    "pct": 10
+   },
+   {
+    "what": "Direttamente a Grado 1",
+    "pct": 6
+   }
+  ],
+  "rules": [
+   "Una discesa non va mai sotto Grado 1.",
+   "Da Grado 5 il giocatore non cala più; sotto Grado 5 il calo riprende.",
+   "Al Grado 10, la mossa speciale della migliore abilità del giocatore si attiva sempre.",
+   "Con uno scudo di potenziamento, un fallimento non abbassa il grado. Se ne spende 1 solo se fallisce."
+  ]
+ },
+ "id": {
+  "title": "Peluang peningkatan",
+  "league": "Peningkatan pemain",
+  "grade": "Tingkat",
+  "chance": "Peluang berhasil",
+  "fail": "Jika gagal, tingkat turun",
+  "steps": [
+   {
+    "from": "Tingkat 1",
+    "to": "Tingkat 2",
+    "pct": 100,
+    "ovr": 1
+   },
+   {
+    "from": "Tingkat 2",
+    "to": "Tingkat 3",
+    "pct": 81,
+    "ovr": 2
+   },
+   {
+    "from": "Tingkat 3",
+    "to": "Tingkat 4",
+    "pct": 64,
+    "ovr": 3
+   },
+   {
+    "from": "Tingkat 4",
+    "to": "Tingkat 5",
+    "pct": 50,
+    "ovr": 4
+   },
+   {
+    "from": "Tingkat 5",
+    "to": "Tingkat 6",
+    "pct": 26,
+    "ovr": 6
+   },
+   {
+    "from": "Tingkat 6",
+    "to": "Tingkat 7",
+    "pct": 15,
+    "ovr": 8
+   },
+   {
+    "from": "Tingkat 7",
+    "to": "Tingkat 8",
+    "pct": 7,
+    "ovr": 10
+   },
+   {
+    "from": "Tingkat 8",
+    "to": "Tingkat 9",
+    "pct": 4,
+    "ovr": 12
+   },
+   {
+    "from": "Tingkat 9",
+    "to": "Tingkat 10",
+    "pct": 2,
+    "ovr": 15
+   }
+  ],
+  "drops": [
+   {
+    "what": "Turun 1 tingkat",
+    "pct": 21
+   },
+   {
+    "what": "Turun 2 tingkat",
+    "pct": 35
+   },
+   {
+    "what": "Turun 3 tingkat",
+    "pct": 28
+   },
+   {
+    "what": "Turun 4 tingkat",
+    "pct": 10
+   },
+   {
+    "what": "Langsung ke Tingkat 1",
+    "pct": 6
+   }
+  ],
+  "rules": [
+   "Penurunan tidak pernah di bawah Tingkat 1.",
+   "Mulai Tingkat 5, OVR pemain tidak turun lagi; di bawah Tingkat 5 turun kembali.",
+   "Di Tingkat 10, jurus andalan dari kemampuan terbaik pemain selalu aktif.",
+   "Dengan pelindung peningkatan, gagal tidak menurunkan tingkat. Hanya 1 yang terpakai saat gagal."
+  ]
+ },
+ "tr": {
+  "title": "Güçlendirme oranları",
+  "league": "Oyuncu güçlendirme",
+  "grade": "Derece",
+  "chance": "Başarı oranı",
+  "fail": "Başarısızlık dereceyi düşürür",
+  "steps": [
+   {
+    "from": "Derece 1",
+    "to": "Derece 2",
+    "pct": 100,
+    "ovr": 1
+   },
+   {
+    "from": "Derece 2",
+    "to": "Derece 3",
+    "pct": 81,
+    "ovr": 2
+   },
+   {
+    "from": "Derece 3",
+    "to": "Derece 4",
+    "pct": 64,
+    "ovr": 3
+   },
+   {
+    "from": "Derece 4",
+    "to": "Derece 5",
+    "pct": 50,
+    "ovr": 4
+   },
+   {
+    "from": "Derece 5",
+    "to": "Derece 6",
+    "pct": 26,
+    "ovr": 6
+   },
+   {
+    "from": "Derece 6",
+    "to": "Derece 7",
+    "pct": 15,
+    "ovr": 8
+   },
+   {
+    "from": "Derece 7",
+    "to": "Derece 8",
+    "pct": 7,
+    "ovr": 10
+   },
+   {
+    "from": "Derece 8",
+    "to": "Derece 9",
+    "pct": 4,
+    "ovr": 12
+   },
+   {
+    "from": "Derece 9",
+    "to": "Derece 10",
+    "pct": 2,
+    "ovr": 15
+   }
+  ],
+  "drops": [
+   {
+    "what": "1 derece aşağı",
+    "pct": 21
+   },
+   {
+    "what": "2 derece aşağı",
+    "pct": 35
+   },
+   {
+    "what": "3 derece aşağı",
+    "pct": 28
+   },
+   {
+    "what": "4 derece aşağı",
+    "pct": 10
+   },
+   {
+    "what": "Doğrudan Derece 1",
+    "pct": 6
+   }
+  ],
+  "rules": [
+   "Düşüş hiçbir zaman Derece 1 altına inmez.",
+   "Derece 5 ve üstünde oyuncu yaşlanmaz; Derece 5 altına düşerse yeniden yaşlanır.",
+   "Derece 10 olunca oyuncunun en yüksek yeteneğinin imza hareketi her zaman devreye girer.",
+   "Güçlendirme kalkanı takılıyken başarısızlık dereceyi düşürmez. Yalnızca başarısızlıkta 1 tane harcanır."
+  ]
+ },
+ "ar": {
+  "title": "احتمالات التطوير",
+  "league": "تطوير اللاعبين",
+  "grade": "الدرجة",
+  "chance": "احتمال النجاح",
+  "fail": "الفشل يُهبط الدرجة",
+  "steps": [
+   {
+    "from": "الدرجة 1",
+    "to": "الدرجة 2",
+    "pct": 100,
+    "ovr": 1
+   },
+   {
+    "from": "الدرجة 2",
+    "to": "الدرجة 3",
+    "pct": 81,
+    "ovr": 2
+   },
+   {
+    "from": "الدرجة 3",
+    "to": "الدرجة 4",
+    "pct": 64,
+    "ovr": 3
+   },
+   {
+    "from": "الدرجة 4",
+    "to": "الدرجة 5",
+    "pct": 50,
+    "ovr": 4
+   },
+   {
+    "from": "الدرجة 5",
+    "to": "الدرجة 6",
+    "pct": 26,
+    "ovr": 6
+   },
+   {
+    "from": "الدرجة 6",
+    "to": "الدرجة 7",
+    "pct": 15,
+    "ovr": 8
+   },
+   {
+    "from": "الدرجة 7",
+    "to": "الدرجة 8",
+    "pct": 7,
+    "ovr": 10
+   },
+   {
+    "from": "الدرجة 8",
+    "to": "الدرجة 9",
+    "pct": 4,
+    "ovr": 12
+   },
+   {
+    "from": "الدرجة 9",
+    "to": "الدرجة 10",
+    "pct": 2,
+    "ovr": 15
+   }
+  ],
+  "drops": [
+   {
+    "what": "هبوط بمقدار 1",
+    "pct": 21
+   },
+   {
+    "what": "هبوط بمقدار 2",
+    "pct": 35
+   },
+   {
+    "what": "هبوط بمقدار 3",
+    "pct": 28
+   },
+   {
+    "what": "هبوط بمقدار 4",
+    "pct": 10
+   },
+   {
+    "what": "مباشرة إلى الدرجة 1",
+    "pct": 6
+   }
+  ],
+  "rules": [
+   "الهبوط لا ينزل تحت الدرجة 1 أبدًا.",
+   "ابتداءً من الدرجة 5 لا يتراجع اللاعب؛ وتحت الدرجة 5 يعود التراجع.",
+   "عند الدرجة 10 تتفعّل الحركة المميزة لأفضل قدرة لدى اللاعب دائمًا.",
+   "مع درع التطوير لا تنخفض الدرجة عند الفشل. ويُستهلك درع واحد فقط عند الفشل."
+  ]
+ }
+}
