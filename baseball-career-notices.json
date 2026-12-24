@@ -1,5 +1,104 @@
 [
   {
+    "id": "2026-12-25-christmas-gift",
+    "date": "2026-12-25",
+    "title": "크리스마스 선물: 눈꽃 타자 + 골드 500",
+    "body": "- 12월 25일(금)부터 27일(일) 사이에 접속하면 눈꽃 타자, 크리스마스 카드, 골드 500, 리롤권 10장을 드려요. 계정당 한 번이에요.\n- 선물은 선물함으로 와요.\n- 크리스마스 이벤트는 12월 27일(일)까지예요. 한국 시간 기준이에요.\n- 이벤트 창이 보이지 않으면 최신 버전으로 업데이트해 주세요.\n- 12월 28일부터는 새해 이벤트가 이어져요.",
+    "important": true,
+    "category": "event",
+    "period": {
+      "start": "2026-12-21T00:00:00+09:00",
+      "end": "2026-12-27T23:59:59+09:00"
+    },
+    "summary": "27일까지 접속하면 눈꽃 타자, 크리스마스 카드, 골드 500, 리롤권 10장을 드려요.",
+    "banner": "/notice-art/events/baseball-career/2026-12-23-christmas-gift-square.png",
+    "hero": "/notice-art/events/baseball-career/2026-12-23-christmas-gift.png",
+    "translations": {
+      "ko": {
+        "title": "크리스마스 선물: 눈꽃 타자 + 골드 500",
+        "body": "- 12월 25일(금)부터 27일(일) 사이에 접속하면 눈꽃 타자, 크리스마스 카드, 골드 500, 리롤권 10장을 드려요. 계정당 한 번이에요.\n- 선물은 선물함으로 와요.\n- 크리스마스 이벤트는 12월 27일(일)까지예요. 한국 시간 기준이에요.\n- 이벤트 창이 보이지 않으면 최신 버전으로 업데이트해 주세요.\n- 12월 28일부터는 새해 이벤트가 이어져요.",
+        "summary": "27일까지 접속하면 눈꽃 타자, 크리스마스 카드, 골드 500, 리롤권 10장을 드려요."
+      },
+      "en": {
+        "title": "Christmas gift: Snowflake Batter + 500 gold",
+        "body": "- Log in between Fri, Dec 25 and Sun, Dec 27 to get the Snowflake Batter, the Christmas card, 500 gold and 10 reroll tickets. Once per account.\n- The gift arrives in your gift box.\n- The Christmas event runs through Sun, Dec 27, Korea time.\n- If you don’t see the event window, please update to the latest version.\n- The New Year event follows from Dec 28.",
+        "summary": "Log in by Dec 27 for the Snowflake Batter, the Christmas card, 500 gold and 10 reroll tickets."
+      },
+      "ja": {
+        "title": "クリスマスギフト：雪の結晶の打者＋500ゴールド",
+        "body": "- 12月25日（金）〜27日（日）にログインすると、雪の結晶の打者、クリスマスカード、500ゴールド、リロール券10枚をプレゼントします。1アカウントにつき1回です。\n- ギフトはギフトボックスに届きます。\n- クリスマスイベントは12月27日（日）まで、日本時間です。\n- イベント画面が表示されない場合は、最新バージョンにアップデートしてください。\n- 12月28日からは新年イベントが続きます。",
+        "summary": "12月27日までにログインすると、雪の結晶の打者、クリスマスカード、500ゴールド、リロール券10枚がもらえます。"
+      },
+      "zh": {
+        "title": "圣诞礼物：雪花打者 + 500金币",
+        "body": "- 12月25日（周五）至27日（周日）登录，即可领取雪花打者、圣诞卡片、500金币和10张重掷券。每个账号限一次。\n- 礼物会送到礼物箱。\n- 圣诞活动持续到12月27日（周日），以韩国时间为准。\n- 如果看不到活动窗口，请更新到最新版本。\n- 12月28日起将接续开启新年活动。",
+        "summary": "12月27日（含）前登录，即可领取雪花打者、圣诞卡片、500金币和10张重掷券。"
+      },
+      "es": {
+        "title": "Regalo de Navidad: Bateadora Copo de Nieve + 500 de oro",
+        "body": "- Entra entre el viernes 25 y el domingo 27 de diciembre y consigue a la Bateadora Copo de Nieve, la carta de Navidad, 500 de oro y 10 vales de tirada. Una vez por cuenta.\n- El regalo llega a tu buzón de regalos.\n- El evento de Navidad dura hasta el domingo 27 de diciembre, hora de Corea.\n- Si no ves la ventana del evento, actualiza a la última versión.\n- Desde el 28 de diciembre sigue el evento de Año Nuevo.",
+        "summary": "Entra hasta el 27 de diciembre y consigue a la Bateadora Copo de Nieve, la carta de Navidad, 500 de oro y 10 vales de tirada."
+      },
+      "pt": {
+        "title": "Presente de Natal: Rebatedora Floco de Neve + 500 de ouro",
+        "body": "- Entre entre sexta, 25, e domingo, 27 de dezembro, e ganhe a Rebatedora Floco de Neve, a carta de Natal, 500 de ouro e 10 vales de nova tentativa. Uma vez por conta.\n- O presente chega à sua caixa de presentes.\n- O evento de Natal vai até domingo, 27 de dezembro, no horário da Coreia.\n- Se a janela do evento não aparecer, atualize para a versão mais recente.\n- A partir de 28 de dezembro começa o evento de Ano-Novo.",
+        "summary": "Entre até 27 de dezembro e ganhe a Rebatedora Floco de Neve, a carta de Natal, 500 de ouro e 10 vales de nova tentativa."
+      },
+      "fr": {
+        "title": "Cadeau de Noël : Frappeuse Flocon + 500 d’or",
+        "body": "- Connectez-vous entre le vendredi 25 et le dimanche 27 décembre pour recevoir la Frappeuse Flocon, la carte de Noël, 500 d’or et 10 tickets de relance. Une fois par compte.\n- Le cadeau arrive dans votre boîte à cadeaux.\n- L’événement de Noël dure jusqu’au dimanche 27 décembre, heure de Corée.\n- Si la fenêtre de l’événement ne s’affiche pas, installez la dernière version.\n- L’événement du Nouvel An prend le relais dès le 28 décembre.",
+        "summary": "Connectez-vous d’ici le 27 décembre : la Frappeuse Flocon, la carte de Noël, 500 d’or et 10 tickets de relance vous attendent."
+      },
+      "de": {
+        "title": "Weihnachtsgeschenk: Schneeflocken-Schlagfrau + 500 Gold",
+        "body": "- Logge dich zwischen Freitag, 25., und Sonntag, 27. Dezember, ein und erhalte die Schneeflocken-Schlagfrau, die Weihnachtskarte, 500 Gold und 10 Neuwurf-Tickets. Einmal pro Konto.\n- Das Geschenk landet in deiner Geschenkbox.\n- Das Weihnachts-Event läuft bis Sonntag, 27. Dezember, koreanische Zeit.\n- Wenn du das Eventfenster nicht siehst, aktualisiere bitte auf die neueste Version.\n- Ab 28. Dezember folgt das Neujahrsevent.",
+        "summary": "Logge dich bis zum 27. Dezember ein und erhalte die Schneeflocken-Schlagfrau, die Weihnachtskarte, 500 Gold und 10 Neuwurf-Tickets."
+      },
+      "it": {
+        "title": "Regalo di Natale: Battitrice Fiocco di neve + 500 oro",
+        "body": "- Accedi tra venerdì 25 e domenica 27 dicembre e ricevi la Battitrice Fiocco di neve, la carta di Natale, 500 oro e 10 biglietti rilancio. Una volta per account.\n- Il regalo arriva nella scatola dei regali.\n- L’evento di Natale dura fino a domenica 27 dicembre, ora coreana.\n- Se non vedi la finestra dell’evento, aggiorna all’ultima versione.\n- Dal 28 dicembre segue l’evento di Capodanno.",
+        "summary": "Accedi entro il 27 dicembre e ricevi la Battitrice Fiocco di neve, la carta di Natale, 500 oro e 10 biglietti rilancio."
+      },
+      "tr": {
+        "title": "Noel hediyesi: Kar Tanesi Vurucusu + 500 altın",
+        "body": "- 25 Aralık Cuma ile 27 Aralık Pazar arasında giriş yap; Kar Tanesi Vurucusu, Noel kartı, 500 altın ve 10 yeniden atış bileti kazan. Hesap başına bir kez.\n- Hediye, hediye kutuna gelir.\n- Noel etkinliği Kore saatiyle 27 Aralık Pazar gününe kadar sürer.\n- Etkinlik penceresini görmüyorsan lütfen en son sürüme güncelle.\n- 28 Aralık’tan itibaren Yılbaşı etkinliği başlıyor.",
+        "summary": "27 Aralık’a kadar giriş yap; Kar Tanesi Vurucusu, Noel kartı, 500 altın ve 10 yeniden atış bileti kazan."
+      },
+      "id": {
+        "title": "Hadiah Natal: Pemukul Keping Salju + 500 emas",
+        "body": "- Masuk antara Jumat, 25 Desember dan Minggu, 27 Desember untuk mendapat Pemukul Keping Salju, kartu Natal, 500 emas, dan 10 tiket undian ulang. Sekali per akun.\n- Hadiah dikirim ke kotak hadiahmu.\n- Event Natal berlangsung sampai Minggu, 27 Desember, waktu Korea.\n- Jika jendela event tidak muncul, perbarui ke versi terbaru.\n- Mulai 28 Desember, event Tahun Baru menyusul.",
+        "summary": "Masuk paling lambat 27 Desember untuk mendapat Pemukul Keping Salju, kartu Natal, 500 emas, dan 10 tiket undian ulang."
+      },
+      "ar": {
+        "title": "هدية الكريسماس: ملتقط الثلج + 500 ذهب",
+        "body": "- ادخل بين الجمعة 25 ديسمبر والأحد 27 ديسمبر لتحصل على ملتقط الثلج وبطاقة الكريسماس و500 ذهب و10 تذاكر إعادة سحب. مرة واحدة لكل حساب.\n- تصل الهدية إلى صندوق الهدايا.\n- تستمر فعالية الكريسماس حتى الأحد 27 ديسمبر بتوقيت كوريا.\n- إذا لم تظهر لك نافذة الفعالية فحدّث التطبيق إلى أحدث إصدار.\n- تبدأ فعالية رأس السنة من 28 ديسمبر.",
+        "summary": "ادخل حتى 27 ديسمبر لتحصل على ملتقط الثلج وبطاقة الكريسماس و500 ذهب و10 تذاكر إعادة سحب."
+      },
+      "zh_Hant": {
+        "title": "聖誕禮物：雪花打者 + 500金幣",
+        "body": "- 12月25日（週五）至27日（週日）登入，即可領取雪花打者、聖誕卡片、500金幣和10張重擲券。每個帳號限一次。\n- 禮物會送到禮物箱。\n- 聖誕活動持續到12月27日（週日），以韓國時間為準。\n- 如果看不到活動視窗，請更新到最新版本。\n- 12月28日起將接續開啟新年活動。",
+        "summary": "12月27日（含）前登入，即可領取雪花打者、聖誕卡片、500金幣和10張重擲券。"
+      }
+    },
+    "cta": {
+      "route": "event",
+      "label": {
+        "ko": "이벤트 열기",
+        "en": "Open event",
+        "ja": "イベントを開く",
+        "zh": "打开活动",
+        "es": "Abrir evento",
+        "pt": "Abrir evento",
+        "fr": "Ouvrir l’événement",
+        "de": "Event öffnen",
+        "it": "Apri evento",
+        "tr": "Etkinliği aç",
+        "id": "Buka event",
+        "ar": "فتح الفعالية"
+      }
+    }
+  },
+  {
     "id": "2026-12-23-christmas-gift",
     "date": "2026-12-23",
     "title": "12월 25일, 눈꽃 타자를 선물로 드려요",
