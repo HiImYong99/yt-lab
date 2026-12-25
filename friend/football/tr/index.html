@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bir odaya davet edildin · Futbol Kariyer Simülatörü</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bir odaya davet edildin">
+<meta property="og:description" content="Gir ve canlı penaltı at · Futbol Kariyer Simülatörü">
+<meta property="og:image" content="https://ytlab.site/friend/football/room.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root { color-scheme: dark; --bg: #14141a; --tile: #2a2e39; --fg: #f6f7fa; --dim: #b4bac8; --gold: #ffc731; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Hiragino Sans", "PingFang SC", system-ui, sans-serif; padding: 16px 16px 40px; word-break: keep-all; overflow-wrap: anywhere; }
+main { max-width: 460px; margin: 0 auto; display: grid; gap: 12px; }
+.room { background: var(--tile); border-radius: 18px; overflow: hidden; text-align: center; }
+.room img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; }
+h1 { font-size: 23px; line-height: 1.3; margin: 16px 16px 4px; }
+.room p { margin: 0 16px 18px; color: var(--dim); font-size: 15px; }
+.code { background: var(--tile); border-radius: 18px; padding: 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.code[hidden] { display: none; }
+.code span { display: block; font-size: 14px; color: var(--dim); }
+.code b { font: 800 28px/1.2 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .06em; }
+button { border: 0; border-radius: 12px; background: var(--gold); color: #1b1400; font: inherit; font-weight: 700; font-size: 15px; padding: 13px 16px; min-height: 48px; cursor: pointer; flex: none; }
+.stores { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: center; margin: 8px 0; }
+.stores img { height: 46px; width: auto; display: block; }
+ol { margin: 0; padding: 0; padding-inline-start: 22px; color: var(--dim); font-size: 15px; display: grid; gap: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="room"><img src="/friend/football/room.jpg" alt="" width="1200" height="630"><h1>Bir odaya davet edildin</h1><p>Gir ve canlı penaltı at</p></div>
+  <div class="code" id="box" hidden><div><span>Oda kodu</span><b id="code" dir="ltr"></b></div><button id="copy" type="button">Kodu kopyala</button></div>
+  <div class="stores">
+    <a href="https://apps.apple.com/app/id6807107830"><img src="/soccer-career/img/badges/appstore-tr.svg" alt="App Store’dan indirin"></a>
+    <a href="https://play.google.com/store/apps/details?id=site.ytlab.soccer_career"><img src="/soccer-career/img/badges/gp-tr.png" alt="Google Play’den alın"></a>
+  </div>
+  <ol><li>Futbol Kariyer Simülatörü’nü yükle veya son sürüme güncelle.</li><li>Odaya girmek için bu bağlantıyı yeniden aç.</li><li>Açılmazsa Haftalık Lig → Arkadaşlar → Kod gir yolunu izle.</li></ol>
+</main>
+<script>
+(function () {
+  var c = (new URLSearchParams(location.search).get('r') || '').toUpperCase();
+  if (!/^[A-Z0-9]{6}$/.test(c)) return;
+  document.getElementById('code').textContent = c;
+  document.getElementById('box').hidden = false;
+  var b = document.getElementById('copy');
+  b.addEventListener('click', function () {
+    if (navigator.clipboard) navigator.clipboard.writeText(c).then(function () { b.textContent = 'Kopyalandı'; }, function () {});
+  });
+})();
+</script>
+</body>
+</html>
