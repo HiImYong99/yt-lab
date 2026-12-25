@@ -354,6 +354,15 @@ footer a { color: #fff; }
 .table thead th { border-bottom: 3px solid var(--ink); font-weight: 700; font-size: 15px; }
 .table tbody th { font-weight: 700; }
 .table .num { font-size: 1.15em; }
+/* Four columns that must all show on a phone (reroll odds) */
+@media (max-width: 560px) {
+  .table.four { table-layout: fixed; font-size: 14px; }
+  .table.four thead th { font-size: 13px; }
+  .table.four th, .table.four td { padding-inline: 0 6px; }
+  .table.four th { hyphens: auto; overflow-wrap: break-word; }
+  .table.four th:first-child { width: 27%; }
+  .table.four td { white-space: nowrap; }
+}
 .doc .prose .note { margin-top: 20px; padding: 14px 18px; border-radius: 12px; background: var(--pale); font-size: 16px; }
 .doc .get { margin-top: 18px; }
 

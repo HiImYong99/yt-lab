@@ -33,8 +33,8 @@ TOKEN = re.compile(r'{{\s*([\w.]+)\s*}}')
 SM = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 XHTML = 'http://www.w3.org/1999/xhtml'
 TOPICS = ('goalkeeper', 'awards', 'positions', 'offline', 'web')
-# The odds table of the Weekly League's enhancement: words and figures come from
-# odds.json, written by the app (tool/site_odds_test.dart in soccer-career).
+# The odds of the Weekly League's enhancement and of a reroll ticket: words and
+# figures come from odds.json, written by the app (tool/site_odds_test.dart in soccer-career).
 ODDS = 'odds'
 PAGES = (False, True, *TOPICS, ODDS)
 ODDS_SINCE = '2026-12-28'
@@ -381,7 +381,21 @@ def fill_stats(value, stats, code):
 
 
 def odds_words(code):
-    return json.loads((BUILD / 'odds.json').read_text())[code]
+    odds = json.loads((BUILD / 'odds.json').read_text())[code]
+    return {**odds, 'title': f'{odds["title"]} / {odds["reroll"]["title"]}', 'league': f'{odds["league"]} · {odds["reroll"]["title"]}'}
+
+
+def reroll_odds(reroll, table, row, pct, code):
+    ovr, types, outlook = reroll['ovr'], reroll['types'], reroll['outlook']
+    span = lambda lo, hi: format_number(lo, code) + '–' + pct(hi) if lo != hi else pct(lo)
+    body = f'<h2>{escape(reroll["title"])}</h2><p>{escape(reroll["what"])}</p><p>{escape(reroll["same"])}</p>'
+    body += '<h3>OVR</h3>' + table((*ovr['modes'], '%'), [row(b['pro'], b['youth'], pct(b['pct'])) for b in ovr['bands']])
+    body += f'<h3>{escape(types["title"])}</h3>' + table((types['title'], '%'), [row(t['what'], pct(t['pct'])) for t in types['rows']])
+    body += f'<p>{escape(reroll["late"])}: {escape(types["late"])} {pct(100)}</p>'
+    body += f'<h3>{escape(outlook["title"])}</h3>' + ''.join(
+        table((p['what'], *outlook['grades']), [row(s['what'], *map(pct, s['pct'])) for s in p['styles']]) for p in outlook['positions'])
+    # A late start has one growth type, so its outlook odds differ a little: each position's span over its styles.
+    return body + table((reroll['late'], *outlook['grades']), [row(p['what'], *(span(lo, hi) for lo, hi in p['late'])) for p in outlook['positions']])
 
 
 def render_odds(code, codes, strings):
@@ -390,13 +404,14 @@ def render_odds(code, codes, strings):
     game, url = text['topics.home'], ORIGIN + page_path(code, ODDS)
     pct = lambda n: format_number(n, code) + ('٪' if code == 'ar' else '%')
     row = lambda *cells: '<tr><th scope="row">' + escape(cells[0]) + '</th>' + ''.join(f'<td>{escape(c)}</td>' for c in cells[1:]) + '</tr>'
-    table = lambda heads, rows: '<div class="table-scroll"><table class="table"><thead><tr>' + ''.join(f'<th scope="col">{escape(h)}</th>' for h in heads) + '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table></div>'
+    table = lambda heads, rows: f'<div class="table-scroll"><table class="table{" four" if len(heads) == 4 else ""}"><thead><tr>' + ''.join(f'<th scope="col">{escape(h)}</th>' for h in heads) + '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table></div>'
     arrow = ' ← ' if code == 'ar' else ' → '
     floor, *rules = odds['rules']
     sections = ''.join('<section><div class="wrap prose">' + body + '</div></section>' for body in (
         f'<h2>{escape(odds["chance"])}</h2>' + table((odds['grade'], odds['chance'], 'OVR'), [row(s['from'] + arrow + s['to'], pct(s['pct']), ('\u200e+' if code == 'ar' else '+') + format_number(s['ovr'], code)) for s in odds['steps']]),
         f'<h2>{escape(odds["fail"])}</h2>' + table((odds['grade'], '%'), [row(d['what'], pct(d['pct'])) for d in odds['drops']]) + f'<p>{escape(floor)}</p>',
-        '<ul>' + ''.join(f'<li>{escape(r)}</li>' for r in rules) + '</ul>'))
+        '<ul>' + ''.join(f'<li>{escape(r)}</li>' for r in rules) + '</ul>',
+        reroll_odds(odds['reroll'], table, row, pct, code)))
     desc = f'{game} · {odds["league"]}: ' + ', '.join(s['from'] + arrow + s['to'] + ' ' + pct(s['pct']) for s in odds['steps'])
     graph = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': name, 'item': link} for i, (name, link) in enumerate([('YT Lab', ORIGIN + '/'), (game, ORIGIN + page_path(code)), (odds['title'], url)], 1)]},
