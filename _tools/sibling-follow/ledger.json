@@ -95,6 +95,11 @@
       "basketball-career": "mirrored",
       "baseball-career": "mirrored",
       "sack-race": "mirrored"
+    },
+    "2026-12-28-enhance-open": {
+      "basketball-career": "skip: football player enhancement; the siblings have it switched off",
+      "baseball-career": "skip: football player enhancement; the siblings have it switched off",
+      "sack-race": "skip: football player enhancement; the siblings have it switched off"
     }
   }
 }

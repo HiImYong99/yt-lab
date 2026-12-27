@@ -1,5 +1,119 @@
 [
   {
+    "id": "2026-12-28-enhance-open",
+    "date": "2026-12-28",
+    "title": "선수 강화가 열렸어요",
+    "body": "은퇴한 내 선수를 1카부터 10카까지 올릴 수 있어요. 앱을 최신 버전으로 업데이트하고 주간리그의 '강화하기'를 눌러 보세요.\n\n오픈 기념 선물: 강화조각 200개와 자금 2,000을 선물함으로 보내 드렸어요. 1월 3일(한국 시간)까지 게임을 시작한 분은 모두 받을 수 있어요.\n\n- 등급: 2카부터 10카까지 주간리그 오버롤이 +1 / 2 / 3 / 4 / 6 / 8 / 10 / 12 / 15 올라요. 능력치도 같이 올라요. 커리어 기록과 랭킹은 그대로예요.\n- 성공 확률: 1카부터 9카까지 100 / 81 / 64 / 50 / 26 / 15 / 7 / 4 / 2%예요.\n- 실패하면 등급이 내려가요. 1단계 21%, 2단계 35%, 3단계 28%, 4단계 10%, 1카로 6%예요. 여러 번 실패해도 확정 성공은 없어요.\n- 노화: 5카부터는 노화가 없어요. 5카 밑으로 내려가면 다시 적용돼요.\n- 강화조각: 주간리그 경기와 월요일 티어 보상으로 받아요. 골드로 사거나 유료 패키지로도 얻을 수 있어요. 한 번 도전할 때 등급에 따라 10~200개와 그 10배의 자금이 들어요.\n- 강화 보호권: 걸어 두면 실패해도 등급이 그대로예요. 실패했을 때만 사라져요. 1장 300골드, 10장 2,800골드예요.\n- 노화 방지권은 판매가 끝났어요. 이미 산 건 그대로 쓸 수 있어요.\n\n이 게임에는 확률형 아이템이 포함되어 있어요. 등급마다 정확한 확률은 강화 화면의 '단계별 확률'에서 볼 수 있어요.",
+    "important": true,
+    "popup": {
+      "until": "2027-01-03",
+      "art": [
+        "/notice-art/rules/2026-12-28-enhance-open-square.png"
+      ]
+    },
+    "category": "update",
+    "summary": "강화조각 200개와 자금 2,000을 선물함에 넣어 드렸어요. 은퇴한 내 선수를 10카까지 강화해 보세요. 5카부터는 노화가 없어요.",
+    "banner": "/notice-art/rules/2026-12-28-enhance-open-square.png",
+    "hero": "/notice-art/rules/2026-12-28-enhance-open-ko.png",
+    "cta": {
+      "route": "gifts",
+      "label": {
+        "ko": "선물함 열기",
+        "en": "Open gift box",
+        "ja": "プレゼントボックスを開く",
+        "zh": "打开礼物箱",
+        "es": "Abrir buzón de regalos",
+        "pt": "Abrir caixa de presentes",
+        "fr": "Ouvrir la boîte à cadeaux",
+        "de": "Geschenkbox öffnen",
+        "it": "Apri la scatola dei regali",
+        "id": "Buka kotak hadiah",
+        "tr": "Hediye kutusunu aç",
+        "ar": "افتح صندوق الهدايا"
+      }
+    },
+    "translations": {
+      "ko": {
+        "title": "선수 강화가 열렸어요",
+        "body": "은퇴한 내 선수를 1카부터 10카까지 올릴 수 있어요. 앱을 최신 버전으로 업데이트하고 주간리그의 '강화하기'를 눌러 보세요.\n\n오픈 기념 선물: 강화조각 200개와 자금 2,000을 선물함으로 보내 드렸어요. 1월 3일(한국 시간)까지 게임을 시작한 분은 모두 받을 수 있어요.\n\n- 등급: 2카부터 10카까지 주간리그 오버롤이 +1 / 2 / 3 / 4 / 6 / 8 / 10 / 12 / 15 올라요. 능력치도 같이 올라요. 커리어 기록과 랭킹은 그대로예요.\n- 성공 확률: 1카부터 9카까지 100 / 81 / 64 / 50 / 26 / 15 / 7 / 4 / 2%예요.\n- 실패하면 등급이 내려가요. 1단계 21%, 2단계 35%, 3단계 28%, 4단계 10%, 1카로 6%예요. 여러 번 실패해도 확정 성공은 없어요.\n- 노화: 5카부터는 노화가 없어요. 5카 밑으로 내려가면 다시 적용돼요.\n- 강화조각: 주간리그 경기와 월요일 티어 보상으로 받아요. 골드로 사거나 유료 패키지로도 얻을 수 있어요. 한 번 도전할 때 등급에 따라 10~200개와 그 10배의 자금이 들어요.\n- 강화 보호권: 걸어 두면 실패해도 등급이 그대로예요. 실패했을 때만 사라져요. 1장 300골드, 10장 2,800골드예요.\n- 노화 방지권은 판매가 끝났어요. 이미 산 건 그대로 쓸 수 있어요.\n\n이 게임에는 확률형 아이템이 포함되어 있어요. 등급마다 정확한 확률은 강화 화면의 '단계별 확률'에서 볼 수 있어요.",
+        "summary": "강화조각 200개와 자금 2,000을 선물함에 넣어 드렸어요. 은퇴한 내 선수를 10카까지 강화해 보세요. 5카부터는 노화가 없어요.",
+        "hero": "/notice-art/rules/2026-12-28-enhance-open-ko.png"
+      },
+      "en": {
+        "title": "Player enhancement is now available",
+        "body": "You can now take your retired players from Grade 1 up to Grade 10. Update the app to the latest version and tap Enhance in the Weekly League.\n\nLaunch gift: we've sent 200 enhancement shards and 2,000 in funds to your gift box. Everyone who starts playing on or before January 3 (KST) gets it.\n\n- Grades: from Grade 2 to Grade 10, Weekly League OVR goes up by +1 / 2 / 3 / 4 / 6 / 8 / 10 / 12 / 15. Stats go up too. Career records and rankings stay the same.\n- Success chance from Grade 1 to Grade 9: 100 / 81 / 64 / 50 / 26 / 15 / 7 / 4 / 2%.\n- A failed attempt lowers the grade by 1 (21%), 2 (35%), 3 (28%), 4 (10%) or straight to Grade 1 (6%). Success is never guaranteed, even after repeated failures.\n- Players no longer decline with age from Grade 5 onwards. If they drop below Grade 5, age-related decline resumes.\n- Enhancement shards: earn them in Weekly League matches and from Monday tier rewards. They are also sold for gold and in paid packs. Each attempt costs 10 to 200 shards, depending on the grade, plus ten times that amount in funds.\n- Enhancement shield: activate one to keep your grade if the attempt fails. It is consumed only on failure. 300 gold for 1, 2,800 gold for 10.\n- The Ageing guard is no longer sold. You can still use any you already own.\n\nThis game includes random items. See the exact odds for every grade under Odds by grade on the enhancement screen.",
+        "summary": "We've put 200 enhancement shards and 2,000 in funds in your gift box. Take your retired players up to Grade 10. No decline from Grade 5.",
+        "hero": "/notice-art/rules/2026-12-28-enhance-open-en.png"
+      },
+      "ja": {
+        "title": "選手強化がオープンしました",
+        "body": "引退した選手をグレード1から10まで強化できるようになりました。アプリを最新バージョンに更新して、週間リーグの「強化する」をタップしてください。\n\nオープン記念プレゼント：強化のかけら200個と資金2,000をプレゼントボックスにお送りしました。1月3日（韓国時間）までにゲームを始めた方全員が受け取れます。\n\n- グレード：2から10まで、週間リーグの総合値が+1 / 2 / 3 / 4 / 6 / 8 / 10 / 12 / 15上がります。能力値も一緒に上がります。キャリアの記録とランキングは変わりません。\n- 成功確率：グレード1から9まで 100 / 81 / 64 / 50 / 26 / 15 / 7 / 4 / 2%です。\n- 失敗するとグレードが下がります。1段階下がる確率は21%、2段階は35%、3段階は28%、4段階は10%、グレード1に戻る確率は6%です。何度失敗しても成功は保証されません。\n- 衰え：グレード5からは衰えません。グレード5を下回ると再び適用されます。\n- 強化のかけら：週間リーグの試合と月曜のティア報酬で獲得できます。ゴールドで購入できるほか、有料パックにも含まれています。1回の強化に、グレードに応じて10〜200個と、その10倍の資金が必要です。\n- 強化保護券：使うと失敗してもグレードはそのままです。なくなるのは失敗したときだけです。1枚300ゴールド、10枚2,800ゴールドです。\n- 衰え防止券の販売は終了しました。購入済みのものはそのまま使えます。\n\nこのゲームには確率型アイテムが含まれています。グレードごとの正確な確率は、強化画面の「グレード別の確率」で確認できます。",
+        "summary": "強化のかけら200個と資金2,000をプレゼントボックスにお送りしました。引退した選手をグレード10まで強化しましょう。グレード5からは衰えません。",
+        "hero": "/notice-art/rules/2026-12-28-enhance-open-ja.png"
+      },
+      "zh": {
+        "title": "球员强化正式开放",
+        "body": "现在可以把退役球员从1阶强化到10阶。请将应用更新到最新版本，然后在周联赛中点击“强化”。\n\n开放纪念礼物：200个强化碎片和2,000资金已发送到礼物箱。韩国时间1月3日（含）之前开始游戏的玩家均可领取。\n\n- 阶数：从2阶到10阶，周联赛总评依次提升+1 / 2 / 3 / 4 / 6 / 8 / 10 / 12 / 15，各项属性也会一起提升。生涯记录和排行榜不变。\n- 成功概率：从1阶到9阶依次为100 / 81 / 64 / 50 / 26 / 15 / 7 / 4 / 2%。\n- 失败会降阶：降1阶21%，降2阶35%，降3阶28%，降4阶10%，直接降到1阶6%。多次失败也没有保底成功。\n- 老化：5阶起不会老化，降到5阶以下后会重新老化。\n- 强化碎片：通过周联赛比赛和周一段位奖励获得，也可以用金币购买或从付费礼包中获得。每次强化按阶数消耗10至200个碎片，以及相当于碎片数量10倍的资金。\n- 强化保护券：使用后即使失败也不会降阶，只有失败时才会消耗。1张300金币，10张2,800金币。\n- 衰退保护券已停止出售，已购买的仍可正常使用。\n\n本游戏包含概率型道具。各阶的准确概率可在强化界面的“各阶概率”中查看。",
+        "summary": "已向你的礼物箱发送200个强化碎片和2,000资金。快把退役球员强化到10阶吧，5阶起不会老化。",
+        "hero": "/notice-art/rules/2026-12-28-enhance-open-zh.png"
+      },
+      "zh_Hant": {
+        "title": "球員強化正式開放",
+        "body": "現在可以把退休球員從1階強化到10階。請將應用程式更新到最新版本，然後在周聯賽中點選「強化」。\n\n開放紀念禮物：200個強化碎片和2,000資金已送至禮物箱。凡於韓國時間1月3日（含）以前開始遊戲的玩家皆可領取。\n\n- 階數：從2階到10階，周聯賽總評依序提升+1 / 2 / 3 / 4 / 6 / 8 / 10 / 12 / 15，各項能力值也會一起提升。生涯紀錄和排行榜不變。\n- 成功機率：從1階到9階依序為100 / 81 / 64 / 50 / 26 / 15 / 7 / 4 / 2%。\n- 失敗會降階：降1階21%，降2階35%，降3階28%，降4階10%，直接降到1階6%。多次失敗也沒有保底成功。\n- 老化：5階起不會老化，降到5階以下後會重新老化。\n- 強化碎片：可透過周聯賽的比賽和週一的段位獎勵取得，也可以用金幣購買或從付費禮包中取得。每次強化依階數消耗10至200個碎片，以及相當於碎片數量10倍的資金。\n- 強化保護券：使用後即使失敗也不會降階，只有失敗時才會消耗。1張300金幣，10張2,800金幣。\n- 衰退保護券已停止販售，已購買的仍可正常使用。\n\n本遊戲包含機率型道具。各階的準確機率可在強化畫面的「各階機率」中查看。",
+        "summary": "已將200個強化碎片和2,000資金送至你的禮物箱。快把退役球員強化到10階吧，5階起不會老化。",
+        "hero": "/notice-art/rules/2026-12-28-enhance-open-zh_Hant.png"
+      },
+      "es": {
+        "title": "Ya puedes mejorar a tus jugadores",
+        "body": "Ya puedes llevar a tus jugadores retirados del grado 1 al 10. Actualiza la app a la última versión y toca «Mejorar» en la Liga semanal.\n\nRegalo de lanzamiento: hemos enviado 200 fragmentos de mejora y 2.000 en fondos a tu buzón de regalos. Lo recibirán todos los que empiecen a jugar el 3 de enero o antes (hora de Corea).\n\n- Grados: del 2 al 10, la media de liga sube +1 / 2 / 3 / 4 / 6 / 8 / 10 / 12 / 15. Los atributos también suben. Los récords de carrera y las clasificaciones no cambian.\n- Probabilidad de éxito del grado 1 al 9: 100 / 81 / 64 / 50 / 26 / 15 / 7 / 4 / 2%.\n- Si fallas, el grado baja: 1 grado (21%), 2 (35%), 3 (28%), 4 (10%) o directo al grado 1 (6%). No hay éxito garantizado por muchos fallos que acumules.\n- A partir del grado 5, los jugadores dejan de sufrir el declive por edad. Si bajan del grado 5, vuelve a aplicarse.\n- Fragmentos de mejora: se consiguen en los partidos de la Liga semanal y con los premios por nivel del lunes. También se venden por oro y en packs de pago. Cada intento cuesta de 10 a 200 fragmentos, según el grado, y diez veces esa cantidad en fondos.\n- Escudo de mejora: si lo usas y fallas, el grado se mantiene. Solo se gasta si fallas. 1 por 300 de oro, 10 por 2.800.\n- La Protección de edad ya no se vende. Las que ya tienes siguen funcionando.\n\nEste juego incluye objetos aleatorios. Consulta las probabilidades exactas en «Probabilidades por grado», en la pantalla de mejora.",
+        "summary": "Tienes 200 fragmentos de mejora y 2.000 en fondos en tu buzón de regalos. Lleva a tus jugadores retirados al grado 10. Desde el 5 ya no envejecen.",
+        "hero": "/notice-art/rules/2026-12-28-enhance-open-es.png"
+      },
+      "pt": {
+        "title": "A melhoria de jogadores já está disponível",
+        "body": "Agora você pode levar seus jogadores aposentados do grau 1 ao 10. Atualize o app para a versão mais recente e toque em \"Melhorar\" na Liga semanal.\n\nPresente de lançamento: enviamos 200 fragmentos de melhoria e 2.000 em caixa para a sua caixa de presentes. Recebe quem começar a jogar até 3 de janeiro (horário da Coreia).\n\n- Graus: do 2 ao 10, o GER na liga sobe +1 / 2 / 3 / 4 / 6 / 8 / 10 / 12 / 15. Os atributos também sobem. Os recordes da carreira e os rankings não mudam.\n- Chance de sucesso do grau 1 ao 9: 100 / 81 / 64 / 50 / 26 / 15 / 7 / 4 / 2%.\n- Se falhar, o grau cai: 1 grau (21%), 2 (35%), 3 (28%), 4 (10%) ou direto para o grau 1 (6%). Não há sucesso garantido, mesmo depois de várias falhas.\n- A partir do grau 5, os jogadores não sofrem mais declínio por idade. Se caírem abaixo do grau 5, o declínio volta a ocorrer.\n- Fragmentos de melhoria: você pode ganhá-los em jogos da Liga semanal e nas recompensas por nível de segunda-feira. Também são vendidos por ouro e em pacotes pagos. Cada tentativa custa de 10 a 200 fragmentos, conforme o grau, e dez vezes esse valor em caixa.\n- Escudo de melhoria: com ele, o grau se mantém se você falhar. Só é gasto em caso de falha. 1 por 300 de ouro, 10 por 2.800.\n- A Proteção contra idade não é mais vendida. As que você já tem continuam valendo.\n\nEste jogo inclui itens aleatórios. Veja as chances exatas em \"Chances por grau\", na tela de melhoria.",
+        "summary": "200 fragmentos de melhoria e 2.000 em caixa na sua caixa de presentes! Leve seus jogadores aposentados ao grau 10. A partir do grau 5, não envelhecem.",
+        "hero": "/notice-art/rules/2026-12-28-enhance-open-pt.png"
+      },
+      "fr": {
+        "title": "L’amélioration des joueurs est disponible",
+        "body": "Vous pouvez maintenant faire passer vos joueurs retraités du grade 1 au grade 10. Mettez l’application à jour, puis touchez « Améliorer » dans la Ligue hebdo.\n\nCadeau de lancement : nous avons envoyé 200 fragments d’amélioration et 2 000 unités de fonds dans votre boîte à cadeaux. Il est offert à tous ceux qui commencent à jouer au plus tard le 3 janvier (heure de Corée).\n\n- Grades : du 2 au 10, la note en ligue augmente de +1 / 2 / 3 / 4 / 6 / 8 / 10 / 12 / 15. Les attributs augmentent aussi. Les records de carrière et les classements ne changent pas.\n- Chances de réussite du grade 1 au grade 9 : 100 / 81 / 64 / 50 / 26 / 15 / 7 / 4 / 2 %.\n- En cas d’échec, le grade baisse : de 1 (21 %), de 2 (35 %), de 3 (28 %), de 4 (10 %) ou retour direct au grade 1 (6 %). Aucune réussite n’est garantie, même après plusieurs échecs.\n- Déclin : aucun dès le grade 5. Sous le grade 5, il s’applique à nouveau.\n- Fragments d’amélioration : vous pouvez en obtenir lors des matchs de Ligue hebdo et dans les récompenses de palier du lundi. Ils sont aussi vendus contre de l’or et dans des packs payants. Chaque essai coûte de 10 à 200 fragments selon le grade, plus dix fois ce montant en fonds.\n- Bouclier d’amélioration : activez-le pour conserver votre grade en cas d’échec. Il n’est consommé qu’en cas d’échec. 1 pour 300 pièces d’or, 10 pour 2 800 pièces d’or.\n- La Protection du vieillissement n’est plus en vente. Celles que vous avez déjà restent utilisables.\n\nCe jeu contient des objets aléatoires. Les chances exactes sont indiquées dans « Chances par grade », sur l’écran d’amélioration.",
+        "summary": "200 fragments d’amélioration et 2 000 en fonds dans votre boîte à cadeaux ! Montez vos joueurs retraités au grade 10. Dès le grade 5, fini le déclin !",
+        "hero": "/notice-art/rules/2026-12-28-enhance-open-fr.png"
+      },
+      "de": {
+        "title": "„Spieler verbessern“ ist jetzt verfügbar",
+        "body": "Du kannst deine Spieler im Ruhestand jetzt von Grad 1 bis Grad 10 verbessern. Aktualisiere die App auf die neueste Version und tippe in der Wochenliga auf „Verbessern“.\n\nGeschenk zum Start: Wir haben 200 Verbesserungssplitter und 2.000 Budget in deine Geschenkbox geschickt. Alle, die bis zum 3. Januar (koreanische Zeit) mit dem Spiel anfangen, bekommen es.\n\n- Grade: Von Grad 2 bis Grad 10 steigt die Liga-GES um +1 / 2 / 3 / 4 / 6 / 8 / 10 / 12 / 15. Auch die Spielerwerte steigen. Karriererekorde und Ranglisten bleiben gleich.\n- Erfolgschance von Grad 1 bis Grad 9: 100 / 81 / 64 / 50 / 26 / 15 / 7 / 4 / 2 %.\n- Bei einem Fehlschlag sinkt der Grad: um 1 (21 %), um 2 (35 %), um 3 (28 %), um 4 (10 %) oder direkt auf Grad 1 (6 %). Auch nach mehreren Fehlschlägen gibt es keinen garantierten Erfolg.\n- Ab Grad 5 altern deine Spieler nicht mehr. Fallen sie unter Grad 5, setzt die Alterung wieder ein.\n- Verbesserungssplitter: Du bekommst sie in Wochenligaspielen und als Stufenbelohnung am Montag. Es gibt sie auch für Gold und in kostenpflichtigen Paketen. Jeder Versuch kostet je nach Grad 10 bis 200 Splitter und das Zehnfache an Budget.\n- Verbesserungsschutz: Mit ihm bleibt der Grad bei einem Fehlschlag erhalten. Er wird nur bei einem Fehlschlag verbraucht. 1 für 300 Gold, 10 für 2.800 Gold.\n- Der Altersschutz wird nicht mehr verkauft. Du kannst deinen vorhandenen Altersschutz weiterhin nutzen.\n\nDieses Spiel enthält Zufallsobjekte. Die genauen Chancen findest du unter „Chancen je Grad“ auf dem Verbesserungsbildschirm.",
+        "summary": "200 Verbesserungssplitter und 2.000 Budget liegen in deiner Geschenkbox. Bring Spieler im Ruhestand auf Grad 10. Ab Grad 5 altern sie nicht.",
+        "hero": "/notice-art/rules/2026-12-28-enhance-open-de.png"
+      },
+      "it": {
+        "title": "Il potenziamento dei giocatori è ora disponibile",
+        "body": "Ora puoi portare i tuoi giocatori ritirati dal grado 1 al 10. Aggiorna l’app all’ultima versione e tocca «Potenzia» nella Lega settimanale.\n\nRegalo di lancio: abbiamo inviato 200 frammenti di potenziamento e 2.000 fondi nella tua scatola dei regali. Lo riceve chi inizia a giocare entro il 3 gennaio (ora coreana).\n\n- Gradi: dal 2 al 10 la media in lega sale di +1 / 2 / 3 / 4 / 6 / 8 / 10 / 12 / 15. Salgono anche gli attributi. I record della carriera e le classifiche non cambiano.\n- Probabilità di successo dal grado 1 al 9: 100 / 81 / 64 / 50 / 26 / 15 / 7 / 4 / 2%.\n- Se fallisci, il grado scende: di 1 (21%), di 2 (35%), di 3 (28%), di 4 (10%) o direttamente al grado 1 (6%). Non c’è un successo garantito, nemmeno dopo molti fallimenti.\n- Dal grado 5 i giocatori non subiscono più cali dovuti all’età. Se scendono sotto il grado 5, i cali riprendono.\n- Frammenti di potenziamento: li ottieni nelle partite della Lega settimanale e con i premi per livello del lunedì. Puoi anche acquistarli con l’oro o trovarli nei pacchetti a pagamento. Ogni tentativo costa da 10 a 200 frammenti, in base al grado, e dieci volte tanto in fondi.\n- Scudo di potenziamento: se lo usi e fallisci, il grado resta uguale. Si consuma solo in caso di fallimento. 1 per 300 oro, 10 per 2.800 oro.\n- La Protezione età non è più in vendita. Quelle che hai già restano valide.\n\nQuesto gioco include oggetti casuali. Trovi le probabilità esatte in «Probabilità per grado», nella schermata di potenziamento.",
+        "summary": "Hai 200 frammenti di potenziamento e 2.000 fondi nella scatola dei regali. Porta i tuoi giocatori ritirati al grado 10. Dal grado 5 non invecchiano.",
+        "hero": "/notice-art/rules/2026-12-28-enhance-open-it.png"
+      },
+      "id": {
+        "title": "Peningkatan pemain sudah dibuka",
+        "body": "Kini kamu bisa meningkatkan pemainmu yang sudah pensiun dari tingkat 1 hingga 10. Perbarui aplikasi ke versi terbaru, lalu ketuk “Tingkatkan” di Liga Mingguan.\n\nHadiah peluncuran: kami sudah mengirim 200 pecahan peningkatan dan 2.000 dana ke kotak hadiahmu. Semua yang mulai bermain paling lambat 3 Januari (waktu Korea) akan mendapatkannya.\n\n- Tingkat: dari tingkat 2 hingga 10, OVR liga naik +1 / 2 / 3 / 4 / 6 / 8 / 10 / 12 / 15. Atribut juga ikut naik. Rekor karier dan peringkat tidak berubah.\n- Peluang berhasil dari tingkat 1 hingga 9: 100 / 81 / 64 / 50 / 26 / 15 / 7 / 4 / 2%.\n- Kalau gagal, tingkat turun: 1 tingkat (21%), 2 (35%), 3 (28%), 4 (10%), atau langsung ke tingkat 1 (6%). Tidak ada jaminan berhasil meski sudah gagal berkali-kali.\n- Mulai tingkat 5, kemampuan pemain tidak lagi menurun karena usia. Jika tingkatnya turun di bawah 5, efek penuaan kembali berlaku.\n- Pecahan peningkatan: didapat dari laga Liga Mingguan dan hadiah tier hari Senin. Bisa juga dibeli dengan emas atau diperoleh lewat paket berbayar. Setiap percobaan butuh 10 hingga 200 pecahan, tergantung tingkatnya, dan dana sebesar sepuluh kali jumlah itu.\n- Pelindung peningkatan: kalau dipakai, tingkat tetap sama saat gagal. Hanya habis kalau gagal. 1 buah 300 emas, 10 buah 2.800 emas.\n- Pelindung usia tidak dijual lagi. Yang sudah kamu beli tetap bisa dipakai.\n\nGame ini berisi item acak. Peluang pasti setiap tingkat ada di “Peluang per tingkat” pada layar peningkatan.",
+        "summary": "Ada 200 pecahan peningkatan dan 2.000 dana di kotak hadiahmu. Tingkatkan pemain yang pensiun hingga tingkat 10. Mulai tingkat 5, mereka tak menua.",
+        "hero": "/notice-art/rules/2026-12-28-enhance-open-id.png"
+      },
+      "tr": {
+        "title": "Oyuncu güçlendirme açıldı",
+        "body": "Artık emekli oyuncularını 1. dereceden 10. dereceye kadar güçlendirebilirsin. Uygulamayı son sürüme güncelle ve Haftalık Lig’de “Güçlendir”e dokun.\n\nAçılış hediyesi: Hediye kutuna 200 güçlendirme parçası ve 2.000 bütçe gönderdik. Kore saatine göre 3 Ocak dâhil bu tarihe kadar oyuna başlayan herkes hediyeyi alabilir.\n\n- Dereceler: 2. dereceden 10. dereceye kadar lig genel gücü +1 / 2 / 3 / 4 / 6 / 8 / 10 / 12 / 15 artar. Özellikler de artar. Kariyer rekorları ve sıralamalar değişmez.\n- 1. dereceden 9. dereceye kadar başarı şansı: %100 / 81 / 64 / 50 / 26 / 15 / 7 / 4 / 2.\n- Başarısız olursan derece düşer: 1 derece (%21), 2 (%35), 3 (%28), 4 (%10) ya da doğrudan 1. dereceye (%6). Üst üste başarısız olsan da garantili başarı yoktur.\n- Oyuncun 5. dereceden itibaren yaşlanmaz. Derecesi 5’in altına düşerse yaşlanma yeniden başlar.\n- Güçlendirme parçaları: Haftalık Lig maçlarından ve pazartesi günkü kademe ödüllerinden kazanılır. Altınla satın alabilir veya ücretli paketlerden de elde edebilirsin. Her deneme için dereceye göre 10 ila 200 parça ve bu sayının on katı kadar bütçe gerekir.\n- Güçlendirme kalkanı: Kullanırsan başarısız olsan da derece aynı kalır. Yalnızca başarısızlıkta harcanır. 1 tanesi 300, 10 tanesi 2.800 altın.\n- Yaşlanma koruması artık satılmıyor. Elindekileri kullanmaya devam edebilirsin.\n\nBu oyun rastgele öğeler içerir. Her derecenin kesin oranlarını güçlendirme ekranındaki “Derece oranları” bölümünde görebilirsin.",
+        "summary": "Hediye kutunda 200 güçlendirme parçası ve 2.000 bütçe var. Emekli oyuncularını 10. dereceye taşı. 5. dereceden itibaren yaşlanma yok.",
+        "hero": "/notice-art/rules/2026-12-28-enhance-open-tr.png"
+      },
+      "ar": {
+        "title": "تطوير اللاعبين متاح الآن",
+        "body": "يمكنك الآن رفع لاعبيك المعتزلين من الدرجة 1 حتى الدرجة 10. حدّث التطبيق إلى أحدث إصدار ثم اضغط «تطوير» في الدوري الأسبوعي.\n\nهدية الإطلاق: أرسلنا 200 شظية تطوير و2,000 من الأموال إلى صندوق هداياك. يحصل عليها كل من يبدأ اللعب حتى 3 يناير (بتوقيت كوريا).\n\n- الدرجات: من الدرجة 2 إلى الدرجة 10 يرتفع تقييم الدوري بمقدار 1 ثم 2 ثم 3 ثم 4 ثم 6 ثم 8 ثم 10 ثم 12 ثم 15. وترتفع القدرات أيضًا. لا تتغير سجلات المسيرة ولا التصنيفات.\n- فرصة النجاح من الدرجة 1 إلى الدرجة 9: 100% ثم 81% ثم 64% ثم 50% ثم 26% ثم 15% ثم 7% ثم 4% ثم 2%.\n- عند الفشل تنخفض الدرجة: درجة واحدة (21%) أو درجتين (35%) أو 3 درجات (28%) أو 4 درجات (10%) أو مباشرة إلى الدرجة 1 (6%). لا يوجد نجاح مضمون مهما تكرر الفشل.\n- لا تتراجع قدرات اللاعب بسبب التقدم في العمر بدءًا من الدرجة 5. ويعود هذا التراجع إذا انخفضت درجته إلى أقل من 5.\n- شظايا التطوير: تحصل عليها من مباريات الدوري الأسبوعي ومكافآت الفئة يوم الاثنين. وتُباع أيضًا بالذهب وضمن الحزم المدفوعة. تتطلب كل محاولة ما بين 10 و200 شظية حسب الدرجة، إضافة إلى عشرة أضعاف عدد الشظايا من الأموال.\n- درع التطوير: إذا فعّلته وفشلت المحاولة، تبقى الدرجة كما هي. لا يُستهلك إلا عند الفشل. درع واحد مقابل 300 قطعة ذهبية، و10 دروع مقابل 2,800 قطعة ذهبية.\n- لم تعد حماية التقدم في العمر معروضة للبيع. ما اشتريته منها يبقى صالحًا للاستخدام.\n\nتحتوي هذه اللعبة على عناصر عشوائية. تجد الاحتمالات الدقيقة لكل درجة في «الاحتمالات حسب الدرجة» في شاشة التطوير.",
+        "summary": "في صندوق هداياك 200 شظية تطوير و2,000 من الأموال. طوّر لاعبيك المعتزلين حتى الدرجة 10. بدءًا من الدرجة 5، لن يتقدموا في العمر.",
+        "hero": "/notice-art/rules/2026-12-28-enhance-open-ar.png"
+      }
+    }
+  },
+  {
     "id": "2026-12-28-newyear-open",
     "date": "2026-12-28",
     "title": "새해 이벤트 시작! 매일 선물이 와요",
