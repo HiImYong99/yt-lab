@@ -1,5 +1,104 @@
 [
   {
+    "id": "2026-12-28-newyear-open",
+    "date": "2026-12-28",
+    "title": "새해 이벤트 시작! 매일 선물이 와요",
+    "body": "- 새해 이벤트가 시작됐어요. 기간: 12월 28일(월) ~ 1월 3일(일), 한국 시간\n- 매일 접속하면 그날의 선물이 선물함으로 와요. 7일을 모두 받으면 골드 2,500과 리롤권 55장이에요.\n- 1월 1일(금)에 접속하면 댕기 한복 가드, 2027 새해 카드, 골드 1,000, 리롤권 20장을 드려요. 그날을 놓쳐도 1월 3일까지 접속하면 받아요.\n- 이벤트 기간에 선수가 은퇴하면 한복 덩커를 무료로 드려요. 계정당 한 번이에요.\n- 이벤트 상점에는 기간 한정 캐릭터 2종이 있어요. 이벤트 창이 보이지 않으면 최신 버전으로 업데이트해 주세요.",
+    "important": true,
+    "category": "event",
+    "period": {
+      "start": "2026-12-28T00:00:00+09:00",
+      "end": "2027-01-03T23:59:59+09:00"
+    },
+    "summary": "1월 1일엔 댕기 한복 가드, 2027 새해 카드, 골드 1,000, 리롤권 20장. 3일까지 매일 선물을 드려요.",
+    "banner": "/notice-art/events/basketball-career/2026-12-28-newyear-open-square.png",
+    "hero": "/notice-art/events/basketball-career/2026-12-28-newyear-open.png",
+    "translations": {
+      "ko": {
+        "title": "새해 이벤트 시작! 매일 선물이 와요",
+        "body": "- 새해 이벤트가 시작됐어요. 기간: 12월 28일(월) ~ 1월 3일(일), 한국 시간\n- 매일 접속하면 그날의 선물이 선물함으로 와요. 7일을 모두 받으면 골드 2,500과 리롤권 55장이에요.\n- 1월 1일(금)에 접속하면 댕기 한복 가드, 2027 새해 카드, 골드 1,000, 리롤권 20장을 드려요. 그날을 놓쳐도 1월 3일까지 접속하면 받아요.\n- 이벤트 기간에 선수가 은퇴하면 한복 덩커를 무료로 드려요. 계정당 한 번이에요.\n- 이벤트 상점에는 기간 한정 캐릭터 2종이 있어요. 이벤트 창이 보이지 않으면 최신 버전으로 업데이트해 주세요.",
+        "summary": "1월 1일엔 댕기 한복 가드, 2027 새해 카드, 골드 1,000, 리롤권 20장. 3일까지 매일 선물을 드려요."
+      },
+      "en": {
+        "title": "The New Year event is on: a gift every day",
+        "body": "- The New Year event has started. Dec 28 (Mon) – Jan 3 (Sun), Korea time.\n- Log in each day and that day’s gift arrives in your gift box. All seven add up to 2,500 gold and 55 reroll tickets.\n- Log in on Fri, Jan 1 to get the Daenggi Hanbok Guard, the 2027 New Year card, 1,000 gold and 20 reroll tickets. Missed the day? They are still yours if you log in by Jan 3.\n- Retire your player during the event to get the Hanbok Dunker free. Once per account.\n- The event shop has two characters sold only during the event. If you don’t see the event window, please update to the latest version.",
+        "summary": "Jan 1 brings the Daenggi Hanbok Guard, the 2027 card, 1,000 gold and 20 reroll tickets. Daily gifts until Jan 3."
+      },
+      "ja": {
+        "title": "新年イベント開催中：毎日ギフトをプレゼント",
+        "body": "- 新年イベントが始まりました。期間：12月28日（月）〜1月3日（日）、日本時間\n- 毎日ログインすると、その日のギフトがギフトボックスに届きます。7日分すべて受け取ると、2,500ゴールドとリロール券55枚になります。\n- 1月1日（金）にログインすると、テンギ・ハンボクのガード、2027新年カード、1,000ゴールド、リロール券20枚をプレゼントします。当日を逃しても、1月3日までにログインすれば受け取れます。\n- イベント期間中に選手が引退すると、ハンボクダンカーを無料でプレゼントします。1アカウントにつき1回です。\n- イベントショップには期間限定のキャラクターが2種類あります。イベント画面が表示されない場合は、最新バージョンにアップデートしてください。",
+        "summary": "1月1日はテンギ・ハンボクのガード、2027新年カード、1,000ゴールド、リロール券20枚。1月3日まで毎日ギフトが届きます。"
+      },
+      "zh": {
+        "title": "新年活动开启：每天都有礼物",
+        "body": "- 新年活动已经开始。时间：12月28日（周一）至1月3日（周日），韩国时间\n- 每天登录，当天的礼物就会送到礼物箱。7天全部领取，共可获得2,500金币和55张重掷券。\n- 1月1日（周五）登录即可领取发带韩服后卫、2027新年卡片、1,000金币和20张重掷券。错过当天也没关系，1月3日（含）前登录都能领取。\n- 活动期间球员退役，即可免费获得韩服扣篮手。每个账号限一次。\n- 活动商店有两名期间限定的角色。如果看不到活动窗口，请更新到最新版本。",
+        "summary": "1月1日送出发带韩服后卫、2027新年卡片、1,000金币和20张重掷券。截至1月3日，每天都有登录礼物。"
+      },
+      "es": {
+        "title": "Empieza el evento de Año Nuevo: un regalo cada día",
+        "body": "- Ha empezado el evento de Año Nuevo. Del 28 de diciembre (lun) al 3 de enero (dom), hora de Corea.\n- Entra cada día y el regalo de ese día llegará a tu buzón de regalos. Los siete suman 2.500 de oro y 55 vales de tirada.\n- Entra el viernes 1 de enero y consigue al base en hanbok con daenggi, la carta de Año Nuevo 2027, 1.000 de oro y 20 vales de tirada. Si no entras ese día, aún puedes conseguirlos si entras a más tardar el 3 de enero.\n- Retírate como jugador durante el evento para conseguir gratis al machacador en hanbok. Una vez por cuenta.\n- La tienda del evento tiene dos personajes disponibles por tiempo limitado. Si no ves la ventana del evento, actualiza a la última versión.",
+        "summary": "El 1 de enero: base en hanbok con daenggi, la carta 2027, 1.000 de oro y 20 vales de tirada. Regalos diarios hasta el 3 de enero."
+      },
+      "pt": {
+        "title": "Começou o evento de Ano-Novo: um presente por dia",
+        "body": "- O evento de Ano-Novo começou. De 28 de dezembro (seg) a 3 de janeiro (dom), horário da Coreia.\n- Entre todos os dias e o presente do dia chega à sua caixa de presentes. Os sete somam 2.500 de ouro e 55 vales de nova tentativa.\n- Entre na sexta, 1º de janeiro, e ganhe o armador de hanbok com daenggi, a carta de Ano-Novo 2027, 1.000 de ouro e 20 vales de nova tentativa. Se perder o dia, você ainda recebe tudo entrando até 3 de janeiro.\n- Aposente seu jogador durante o evento para ganhar o enterrador de hanbok grátis. Uma vez por conta.\n- A loja do evento tem dois personagens por tempo limitado. Se a janela do evento não aparecer, atualize para a versão mais recente.",
+        "summary": "1º de janeiro: armador de hanbok com daenggi, a carta 2027, 1.000 de ouro e 20 vales de nova tentativa. Presentes diários até 3 de janeiro."
+      },
+      "fr": {
+        "title": "L’événement du Nouvel An commence : un cadeau par jour",
+        "body": "- L’événement du Nouvel An a commencé. Du 28 décembre (lun.) au 3 janvier (dim.), heure de Corée.\n- Connectez-vous chaque jour : le cadeau du jour arrive dans votre boîte à cadeaux. Les sept réunis donnent 2 500 d’or et 55 tickets de relance.\n- Connectez-vous le vendredi 1er janvier pour recevoir le meneur en hanbok et daenggi, la carte du Nouvel An 2027, 1 000 d’or et 20 tickets de relance. Vous avez manqué le 1er janvier ? Connectez-vous au plus tard le 3 janvier pour recevoir ces cadeaux.\n- Prenez votre retraite pendant l’événement pour obtenir le dunkeur en hanbok gratuitement. Une fois par compte.\n- La boutique de l’événement propose deux personnages disponibles pour une durée limitée. Si la fenêtre de l’événement ne s’affiche pas, installez la dernière version.",
+        "summary": "Le 1er janvier : le meneur en hanbok et daenggi, la carte 2027, 1 000 d’or et 20 tickets de relance. Un cadeau chaque jour jusqu’au 3 janvier."
+      },
+      "de": {
+        "title": "Das Neujahrsevent läuft: jeden Tag ein Geschenk",
+        "body": "- Das Neujahrsevent hat begonnen. 28. Dezember (Mo) bis 3. Januar (So), koreanische Zeit.\n- Logge dich täglich ein, und das Geschenk des Tages landet in deiner Geschenkbox. Alle sieben ergeben 2.500 Gold und 55 Neuwurf-Tickets.\n- Logge dich am Freitag, 1. Januar, ein und erhalte den Hanbok-Guard mit Daenggi, die Neujahrskarte 2027, 1.000 Gold und 20 Neuwurf-Tickets. Tag verpasst? Du bekommst alles auch, wenn du dich bis zum 3. Januar einloggst.\n- Beende während des Events die Karriere deines Spielers und erhalte den Hanbok-Dunker gratis. Einmal pro Konto.\n- Im Eventshop gibt es zwei nur für kurze Zeit erhältliche Figuren. Wenn du das Eventfenster nicht siehst, aktualisiere bitte auf die neueste Version.",
+        "summary": "Am 1. Januar: Hanbok-Guard mit Daenggi, die 2027-Karte, 1.000 Gold und 20 Neuwurf-Tickets. Tägliche Geschenke bis zum 3. Januar."
+      },
+      "it": {
+        "title": "È iniziato l’evento di Capodanno: un regalo al giorno",
+        "body": "- L’evento di Capodanno è iniziato. Dal 28 dicembre (lun) al 3 gennaio (dom), ora coreana.\n- Accedi ogni giorno e il regalo del giorno arriva nella scatola dei regali. Tutti e sette insieme fanno 2.500 oro e 55 biglietti rilancio.\n- Accedi venerdì 1° gennaio e ricevi il playmaker in hanbok con daenggi, la carta di Capodanno 2027, 1.000 oro e 20 biglietti rilancio. Hai saltato quel giorno? Li ricevi anche accedendo entro il 3 gennaio.\n- Ritirati come giocatore durante l’evento per ottenere gratis lo schiacciatore in hanbok. Una volta per account.\n- Il negozio dell’evento ha due personaggi a tempo limitato. Se non vedi la finestra dell’evento, aggiorna all’ultima versione.",
+        "summary": "Il 1° gennaio: il playmaker in hanbok con daenggi, la carta 2027, 1.000 oro e 20 biglietti rilancio. Regali ogni giorno fino al 3 gennaio."
+      },
+      "tr": {
+        "title": "Yılbaşı etkinliği başladı: her gün bir hediye",
+        "body": "- Yılbaşı etkinliği başladı. 28 Aralık (Pzt) – 3 Ocak (Paz), Kore saati.\n- Her gün giriş yap; o günün hediyesi hediye kutuna gelsin. Yedisi birlikte 2.500 altın ve 55 yeniden atış bileti eder.\n- 1 Ocak Cuma günü giriş yapınca Daenggili Hanbok Guard, 2027 Yeni Yıl kartı, 1.000 altın ve 20 yeniden atış bileti senin. O günü kaçırırsan 3 Ocak’a kadar giriş yaparak yine alabilirsin.\n- Etkinlik sırasında oyuncun emekli olursa Hanbok Smaççı ücretsiz. Hesap başına bir kez.\n- Etkinlik mağazasında sınırlı süreli iki karakter var. Etkinlik penceresini görmüyorsan lütfen en son sürüme güncelle.",
+        "summary": "1 Ocak’ta Daenggili Hanbok Guard, 2027 kartı, 1.000 altın ve 20 yeniden atış bileti. 3 Ocak’a kadar her gün hediye var."
+      },
+      "id": {
+        "title": "Event Tahun Baru dimulai: hadiah setiap hari",
+        "body": "- Event Tahun Baru sudah dimulai. 28 Desember (Sen) – 3 Januari (Min), waktu Korea.\n- Masuk setiap hari dan hadiah hari itu dikirim ke kotak hadiahmu. Total tujuh hari: 2.500 emas dan 55 tiket undian ulang.\n- Masuk pada Jumat, 1 Januari untuk mendapat Guard Hanbok Daenggi, kartu Tahun Baru 2027, 1.000 emas, dan 20 tiket undian ulang. Terlewat? Kamu tetap mendapatkannya jika masuk paling lambat 3 Januari.\n- Pensiunkan pemainmu selama event untuk mendapat Dunker Hanbok gratis. Sekali per akun.\n- Toko event menjual dua karakter edisi terbatas. Jika jendela event tidak muncul, perbarui ke versi terbaru.",
+        "summary": "1 Januari: Guard Hanbok Daenggi, kartu 2027, 1.000 emas, dan 20 tiket undian ulang. Hadiah harian sampai 3 Januari."
+      },
+      "ar": {
+        "title": "بدأت فعالية رأس السنة: هدية كل يوم",
+        "body": "- بدأت فعالية رأس السنة. من 28 ديسمبر (الاثنين) إلى 3 يناير (الأحد) بتوقيت كوريا.\n- ادخل كل يوم لتصل هدية ذلك اليوم إلى صندوق الهدايا. مجموع الهدايا السبع 2500 ذهب و55 تذكرة إعادة سحب.\n- ادخل يوم الجمعة 1 يناير لتحصل على مدافع الهانبوك بشريط دينغي وبطاقة العام الجديد 2027 و1000 ذهب و20 تذكرة إعادة سحب. وإن فاتك ذلك اليوم فستحصل عليها أيضًا إذا دخلت في أي وقت حتى 3 يناير.\n- اعتزل كلاعب خلال الفعالية لتحصل على ملك التغميس بالهانبوك مجانًا. مرة واحدة لكل حساب.\n- في متجر الفعالية شخصيتان لفترة محدودة. إذا لم تظهر لك نافذة الفعالية فحدّث التطبيق إلى أحدث إصدار.",
+        "summary": "في 1 يناير: مدافع الهانبوك بشريط دينغي وبطاقة 2027 و1000 ذهب و20 تذكرة إعادة سحب. هدايا يومية حتى 3 يناير."
+      },
+      "zh_Hant": {
+        "title": "新年活動開啟：每天都有禮物",
+        "body": "- 新年活動已經開始。時間：12月28日（週一）至1月3日（週日），韓國時間\n- 每天登入，當天的禮物就會送到禮物箱。7天全部領取，共可獲得2,500金幣和55張重擲券。\n- 1月1日（週五）登入即可領取髮帶韓服後衛、2027新年卡片、1,000金幣和20張重擲券。錯過當天也沒關係，1月3日（含）前登入都能領取。\n- 活動期間球員退役，即可免費獲得韓服扣籃手。每個帳號限一次。\n- 活動商店有兩名期間限定的角色。如果看不到活動視窗，請更新到最新版本。",
+        "summary": "1月1日送出髮帶韓服後衛、2027新年卡片、1,000金幣和20張重擲券。截至1月3日，每天都有登入禮物。"
+      }
+    },
+    "cta": {
+      "route": "event",
+      "label": {
+        "ko": "이벤트 열기",
+        "en": "Open event",
+        "ja": "イベントを開く",
+        "zh": "打开活动",
+        "es": "Abrir evento",
+        "pt": "Abrir evento",
+        "fr": "Ouvrir l’événement",
+        "de": "Event öffnen",
+        "it": "Apri evento",
+        "tr": "Etkinliği aç",
+        "id": "Buka event",
+        "ar": "فتح الفعالية"
+      }
+    }
+  },
+  {
     "id": "2026-12-25-christmas-gift",
     "date": "2026-12-25",
     "title": "크리스마스 선물: 눈꽃 가드 + 골드 500",
