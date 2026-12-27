@@ -31,7 +31,7 @@
 <div class="wrap">
   <p class="eyebrow">야구선수 키우기 · Five Tool: Pro Baseball Career</p>
   <h1>개인정보 처리방침</h1>
-  <p class="meta">시행일: 2026년 12월 21일 (이전 시행일 2026년 12월 9일)</p>
+  <p class="meta">시행일: 2026년 12월 27일 (이전 시행일 2026년 12월 21일)</p>
   <p class="meta" style="margin-bottom:36px">한국어 · <a href="en/">English</a></p>
 
   <p>YT Lab(이하 "개발자")은 모바일 게임 <strong>야구선수 키우기</strong>(이하 "앱")를 운영합니다.
@@ -52,10 +52,12 @@
     <tr><td>구단주 닉네임·랭킹에 표시할 꾸미기</td><td>이 앱의 랭킹 서버 (Cloudflare)</td><td>랭킹에 함께 표시 — 랭킹 참여 중에만. 아래 7번 참조</td></tr>
     <tr><td>프로필 방문·좋아요 기록 (방문한 구단주와 방문받은 구단주의 익명 id, 날짜·시각, 들어온 화면, 좋아요)과 프로필 공개 설정</td><td>이 앱의 랭킹 서버 (Cloudflare)</td><td>구단주 둘러보기 — 방문 수와 좋아요 수를 보여주기. 방문한 사람의 닉네임은 '방문한 프로필에 내 이름 남기기'를 켠 경우에만 상대에게 표시되며 <strong>기본은 꺼짐</strong>. 계정을 삭제하면 함께 삭제됩니다</td></tr>
     <tr><td>사용 분석 (앱 실행·커리어 생성·첫 시즌 완료·은퇴 등 이벤트, 본 화면, 시각, 세션 시간, 앱 버전, 플랫폼, 기기 모델·OS 버전, 언어, IP로 추정한 국가·지역, 익명 id·앱 인스턴스 ID)</td><td>이 앱의 서버 (Cloudflare), Google Analytics for Firebase (Google LLC)</td><td>게임 개선 분석 — <strong>이용자가 '허용'을 고른 경우에만</strong> 전송되며 설정에서 언제든 끌 수 있습니다. 아래 8번 참조</td></tr>
+    <tr><td>오류 보고 (앱이 비정상 종료되거나 오류가 났을 때의 오류 내용과 발생 위치, 앱 버전, 기기 모델·OS 버전, 설치마다 만들어지는 무작위 ID)</td><td>Firebase Crashlytics (Google LLC)</td><td>오류 원인 파악과 수정 — 사용 분석을 <strong>'허용'한 경우에만</strong> 전송됩니다. 아래 8번 참조</td></tr>
+    <tr><td>광고 성과 측정 — 1.10.0 버전부터 (앱 설치·실행, 인앱 구매 사실과 금액, SDK가 만드는 익명 ID, 기기 모델·OS 버전·언어 등 기기 정보, IP 주소, 광고 식별자(IDFA/AAID) — iOS의 광고 식별자는 앱 추적을 허용한 경우에만)</td><td>Meta Platforms, Inc.</td><td>Facebook·Instagram에 낸 이 앱 광고의 성과 측정과 게재 최적화 — 사용 분석을 <strong>'허용'한 경우에만</strong> 전송됩니다. 아래 3번·8번 참조</td></tr>
   </table>
   <div class="card">
     커리어 기록·보관함은 <strong>기기 안에</strong> 저장되고, 앱을 다시 설치했을 때 이어서 할 수 있도록 이 앱의 서버에 자동 백업됩니다(계정마다 가장 최근 1개). 커리어를 마치면 7번에 적은 항목이 랭킹 서버로 전송되며, 랭킹 화면 맨 아래의 '랭킹 참여' 스위치를 끄면 그 이후로는 아무것도 전송되지 않습니다. 플레이어가 직접 고쳐 쓴 선수 이름은 별도로 동의를 받은 경우에만 전송됩니다.
-    크래시 리포트는 넣지 않았습니다. 사용 분석은 이용자가 허용한 경우에만 이 앱의 서버와 Google Analytics for Firebase로 보내며, 이름·자유 입력 텍스트·광고 식별자(IDFA/AAID)·IDFV는 포함하지 않습니다. 팀 편집에 쓴 이미지는 기기 밖으로 나가지 않습니다.
+    오류 보고(Firebase Crashlytics)와 Meta 광고 성과 측정은 사용 분석을 허용한 경우에만 전송됩니다. 사용 분석은 이용자가 허용한 경우에만 이 앱의 서버와 Google Analytics for Firebase로 보내며, 이름·자유 입력 텍스트·광고 식별자(IDFA/AAID)·IDFV는 포함하지 않습니다. 팀 편집에 쓴 이미지는 기기 밖으로 나가지 않습니다.
   </div>
 
   <h2>2. 보관</h2>
@@ -69,6 +71,7 @@
     <li>광고는 <strong>하단 배너</strong>, <strong>커리어가 끝날 때 한 번</strong>, <strong>6시즌마다 시즌 결산을 닫을 때 한 번</strong>입니다. 선수를 만들 때 이용자가 원하면 보상형 광고를 보고 능력치를 더 굴릴 수 있습니다. 선택하는 화면 위에는 광고가 올라오지 않습니다.</li>
     <li>Google AdMob이 광고 제공·측정을 위해 광고 식별자 등을 처리할 수 있습니다.
       자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>을 참고하세요.</li>
+    <li>이 앱의 광고를 Facebook·Instagram에 낼 때 성과를 측정하기 위해 Meta의 SDK(Meta App Events, 1.10.0 버전부터)를 사용합니다. 사용 분석을 허용한 경우에만 켜지고, 설정에서 사용 분석을 끄면 함께 꺼집니다. 이 SDK는 앱 안에 광고를 보여주지 않습니다. Meta가 받은 정보를 처리하는 방식은 <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta 개인정보처리방침</a>을 참고하세요.</li>
     <li>iOS에서는 앱 추적 투명성(ATT) 동의 여부에 따라 맞춤/비맞춤 광고가 표시됩니다. 유럽 지역에서는 사전에 동의 양식이 표시됩니다.</li>
     <li>"광고 제거"를 구매하면 배너와 전면 광고가 표시되지 않습니다.</li>
   </ul>
@@ -82,7 +85,7 @@
   </ul>
 
   <h2>5. 제3자 제공</h2>
-  <p>개발자는 이용자 정보를 판매하지 않으며, 위에 적은 처리(AdMob 광고, 앱스토어 결제, 랭킹·사용 분석의 Cloudflare 처리, 사용 분석의 Google Analytics for Firebase 처리, 계정 연결의 Apple·Google 로그인) 외에 제3자에게 제공하지 않습니다. 법령에 따른 요청이 있는 경우는 예외로 합니다.</p>
+  <p>개발자는 이용자 정보를 판매하지 않으며, 위에 적은 처리(AdMob 광고, 앱스토어 결제, 랭킹·사용 분석의 Cloudflare 처리, 사용 분석의 Google Analytics for Firebase 처리, 오류 보고의 Firebase Crashlytics 처리, 광고 성과 측정의 Meta 처리, 계정 연결의 Apple·Google 로그인) 외에 제3자에게 제공하지 않습니다. 법령에 따른 요청이 있는 경우는 예외로 합니다.</p>
 
   <h2>6. 이용자의 권리</h2>
   <ul>
@@ -114,6 +117,8 @@
     <li><strong>수집하지 않는 항목</strong> — 광고 식별자(IDFA/AAID)와 IDFV 수집은 꺼 두었습니다. 이름·연락처·자유 입력 텍스트도 보내지 않습니다.</li>
     <li><strong>목적</strong> — 재방문율, 이탈 지점 같은 집계 통계로 앱을 개선하는 데만 씁니다. 개인을 식별하는 데 쓰지 않으며 판매하지 않습니다.</li>
     <li><strong>보관 기간</strong> — Google Analytics 보관 설정에 따라 이벤트 데이터는 최대 14개월 보관 후 삭제됩니다.</li>
+    <li><strong>오류 보고</strong> — 사용 분석을 허용하면 Firebase Crashlytics(Google LLC)의 오류 보고도 함께 켜지고, 끄면 함께 꺼집니다. 이름·연락처·자유 입력 텍스트는 보내지 않으며, 오류 기록은 90일 보관 후 삭제됩니다.</li>
+    <li><strong>광고 성과 측정</strong> — 같은 선택으로 3번에 적은 Meta의 광고 성과 측정도 켜지고 꺼집니다. 위 '수집하지 않는 항목'은 Google Analytics에 대한 설명이며, Meta에는 1번 표에 적은 항목이 전송됩니다.</li>
     <li>자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a> 및 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google이 파트너 사이트·앱의 정보를 이용하는 방식</a>을 참고하세요.</li>
   </ul>
 
