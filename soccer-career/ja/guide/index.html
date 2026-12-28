@@ -5,7 +5,7 @@
 <meta http-equiv="content-language" content="ja">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>サッカー選手育成攻略：成長カード・移籍・個人賞</title>
-<meta name="description" content="サッカー選手育成の攻略ガイド。成長カード、トップチーム昇格、出場時間、移籍、契約、個人賞の仕組みをゲームのルールで解説。育成のコツを確認しよう。">
+<meta name="description" content="成長カードの選び方、天才型をはじめとする6つの成長タイプ、トップチーム昇格と出場時間、移籍と契約更新、世界年間最優秀選手の狙い方。開発元がまとめた攻略です。">
 <link rel="canonical" href="https://ytlab.site/soccer-career/ja/guide/">
 <link rel="alternate" hreflang="ko" href="https://ytlab.site/soccer-career/ko/guide/">
 <link rel="alternate" hreflang="en" href="https://ytlab.site/soccer-career/en/guide/">
@@ -30,14 +30,14 @@
 <meta property="og:site_name" content="YT Lab">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="サッカー選手育成 攻略ガイド">
-<meta property="og:description" content="成長カード、出場時間、移籍、契約更新、世界年間最優秀選手の仕組みをゲームのルールで解説。">
+<meta property="og:description" content="成長カード、出場時間、移籍と契約更新、世界年間最優秀選手まで。選手を育てる方向をまとめました。">
 <meta property="og:url" content="https://ytlab.site/soccer-career/ja/guide/">
 <meta property="og:image" content="https://ytlab.site/soccer-career/img/og-podium.jpg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="サッカー選手育成 攻略ガイド">
-<meta name="twitter:description" content="成長カード、出場時間、移籍、契約更新、世界年間最優秀選手の仕組みをゲームのルールで解説。">
+<meta name="twitter:description" content="成長カード、出場時間、移籍と契約更新、世界年間最優秀選手まで。選手を育てる方向をまとめました。">
 <meta name="twitter:image" content="https://ytlab.site/soccer-career/img/og-podium.jpg">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'">
@@ -51,10 +51,10 @@
     {
       "@type": "Article",
       "headline": "サッカー選手育成: プロキャリアシミュレーション 攻略ガイド - 成長カード、移籍、世界年間最優秀選手への道",
-      "description": "成長カード、出場時間、移籍と契約更新、世界年間最優秀選手。ゲームで実際に使われるルールをまとめた攻略ガイドです。",
+      "description": "成長カードの選び方、トップチーム昇格、出場時間、移籍と契約更新、月間MVPと世界年間最優秀選手の狙い方。",
       "image": "https://ytlab.site/soccer-career/img/og-podium.jpg",
       "datePublished": "2026-10-25",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-28",
       "inLanguage": "ja",
       "mainEntityOfPage": "https://ytlab.site/soccer-career/ja/guide/",
       "author": {
@@ -110,7 +110,7 @@
       <li>攻略ガイド</li>
     </ol>
     <h1>サッカー選手育成 攻略ガイド</h1>
-    <p class="lede">成長カードからトップチーム昇格、出場時間、移籍と契約、受賞条件、引退評価まで。ゲームで実際に使われているルールをまとめました。</p>
+    <p class="lede">成長カードからトップチーム昇格、出場時間、移籍と契約、個人賞、引退まで。選手をどの方向に育てるとよいのか、ゲームを作った本人がまとめました。</p>
   </div>
   <img class="kid" src="../../img/home/life3.webp" alt="" width="159" height="218">
 </div>
@@ -118,7 +118,7 @@
 <main>
   <article>
     <div class="wrap prose intro">
-      <p class="updated">2026年12月13日、アプリバージョン2.7.7に準拠。開発元のYT Labが執筆しています。</p>
+      <p class="updated">2026年12月28日、アプリバージョン2.8.2時点の内容です。サッカー選手育成を開発したYT Labが執筆しています。</p>
       <nav class="toc" aria-label="目次">
         <ol>
           <li><a href="#start">スタート：能力の抽選と最初のリーグ</a></li>
@@ -149,23 +149,10 @@
             </tbody>
           </table>
         </div>
-        <p class="note">無料・広告・リロール券はすべて同じ確率表を使います。購入で増えるのは抽選回数であり、1回あたり高いOVRが出る確率ではありません。</p>
+        <p class="note">無料・広告・リロール券はすべて同じ確率表を使います。お金を使っても高いOVRが出やすくなるわけではなく、振れる回数が増えるだけです。<a href="../odds/">すべての確率を見る</a></p>
         <h3>国籍で最初のリーグが決まる</h3>
-        <p>国籍で代表チームと最初のリーグが決まります。最初のクラブは、そのリーグのアカデミー数か所から選びますが、ときどき海外のアカデミーが候補に混ざります。トップチームに昇格できる年齢はリーグごとに異なるため、最初のリーグがデビュー時期を左右します。</p>
-        <div class="table-scroll">
-          <table class="table">
-            <thead><tr><th scope="col">リーグ</th><th scope="col">標準のトップチームデビュー年齢</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">南米</th><td><span class="num">17</span>歳</td></tr>
-              <tr><th scope="row">スペイン、フランス、オランダ</th><td><span class="num">18</span>歳</td></tr>
-              <tr><th scope="row">ドイツ、ポルトガル、韓国、日本</th><td><span class="num">19</span>歳</td></tr>
-              <tr><th scope="row">イングランド</th><td><span class="num">20</span>歳</td></tr>
-              <tr><th scope="row">イタリア、湾岸</th><td><span class="num">21</span>歳</td></tr>
-              <tr><th scope="row">北米</th><td><span class="num">22</span>歳</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>同じリーグでも、クラブの格でデビュー年齢と実力の条件が変わります。優勝候補はデビューが1年遅く、トップチームとの実力差は8まで。下位クラブは2年早く、差が13まででも受け入れます。早くトップチームでプレーするなら、小さなクラブが近道です。ただし17歳で始めると最初のシーズンはユースで過ごすため、トップチームは早くても18歳のシーズンからです。</p>
+        <p>国籍で代表チームと最初のリーグが決まります。最初のクラブは、そのリーグのアカデミー数か所から選びますが、ときどき海外のアカデミーが候補に混ざります。トップチームに上がる時期はリーグによって違います。南米は早めにチャンスをくれる傾向があり、イタリアと北米は長く待つ必要があります。</p>
+        <p>同じリーグでも、強いクラブほどトップチームの壁が高く、デビューは遅くなります。早くトップチームでプレーしたいなら、小さなクラブが近道です。17歳で始めると、最初のシーズンはユースで過ごします。</p>
       </div>
     </section>
 
@@ -173,51 +160,21 @@
       <div class="wrap prose">
         <img class="plate" src="../../img/home/training.webp" alt="" width="780" height="360" loading="lazy">
         <h2 id="growth-h">2. ひと月の成長が積み重なる仕組み</h2>
-        <p>1シーズンは8月から5月までの10か月、38試合。毎月の成長ポイントが基準に達するたびに能力が1上がります。ポイントは基礎練習と、その月の試合記録から得られます。</p>
-        <div class="table-scroll">
-          <table class="table">
-            <thead><tr><th scope="col">獲得元</th><th scope="col">ポイント</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">基礎練習</th><td>毎月<span class="num">84</span>。ユースは1.4倍、リザーブは1.18倍</td></tr>
-              <tr><th scope="row">出場</th><td>1試合あたり<span class="num">21</span></td></tr>
-              <tr><th scope="row">ゴールとアシスト</th><td>ゴール・アシスト1回につき<span class="num">35</span>。ウイング・ストライカー・ミッドフィルダーは加算あり</td></tr>
-              <tr><th scope="row">クリーンシート</th><td>1試合あたり<span class="num">28</span>。ディフェンダーとゴールキーパーのみ</td></tr>
-              <tr><th scope="row">MOM</th><td>1回につき<span class="num">70</span></td></tr>
-              <tr><th scope="row">評価</th><td>評価6.5を1.0上回るごとに<span class="num">112</span></td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>MOM 1回は、3試合の出場より多くのポイントになります。同じ出場数でも、ゴール・アシスト・評価で成長は大きく変わります。ユースとリザーブには基礎練習のボーナスがあり、出場が少ない若手も着実に育ちます。</p>
-        <div class="table-scroll">
-          <table class="table">
-            <thead><tr><th scope="col">現在の能力</th><th scope="col">+1に必要なポイント</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">64未満</th><td><span class="num">100</span></td></tr>
-              <tr><th scope="row">64~71</th><td><span class="num">150</span></td></tr>
-              <tr><th scope="row">72~79</th><td><span class="num">300</span></td></tr>
-              <tr><th scope="row">80~89</th><td><span class="num">310</span></td></tr>
-              <tr><th scope="row">90以上</th><td><span class="num">900</span></td></tr>
-            </tbody>
-          </table>
-        </div>
+        <p>1シーズンは10か月で、選手は毎月の練習とその月の活躍で成長します。同じだけ出場しても、ゴールやアシストが多く評価の高い月のほうが大きく伸びます。ディフェンダーとゴールキーパーは無失点が大きくものを言います。</p>
+        <p>MOM 1回は、平凡に出た数試合より価値があります。ユースとリザーブでは練習の比重が大きいため、若いうちは出場が少なくても着実に育ちます。能力値は高くなるほど上げにくくなるので、若いうちにたくさん試合に出ることが大切です。</p>
         <h3>成長タイプと全盛期</h3>
-        <p>選手ごとに成長タイプがあり、全盛期の年齢と成長速度が変わります。天才型は主要能力の限界が2高い代わりに早く衰え、鉄人型は限界が2低い代わりに衰えが遅くなります。</p>
-        <div class="table-scroll">
-          <table class="table">
-            <thead><tr><th scope="col">タイプ</th><th scope="col">確率</th><th scope="col">全盛期</th><th scope="col">成長速度</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">早熟型<small>成長が早く、若いうちに全盛期を迎える</small></th><td>20%</td><td>2年早い</td><td>1.2×</td></tr>
-              <tr><th scope="row">安定型<small>安定した成長を続ける</small></th><td>30%</td><td>標準</td><td>1×</td></tr>
-              <tr><th scope="row">大器晩成型<small>序盤を乗り越え、遅れて全盛期を迎える</small></th><td>20%</td><td>3年遅い</td><td>0.85×</td></tr>
-              <tr><th scope="row">ムラっ気型<small>年によって成長幅が変わる</small></th><td>10%</td><td>標準</td><td>年ごとに0.5〜1.5倍で変動</td></tr>
-              <tr><th scope="row">天才型<small>高い能力に達するが、全盛期は短い</small></th><td>10%</td><td>標準</td><td>1×</td></tr>
-              <tr><th scope="row">鉄人型<small>ピークは少し低いが、長く活躍する</small></th><td>10%</td><td>標準</td><td>1×</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>標準の全盛期はゴールキーパー31歳、ディフェンダー29歳、ミッドフィルダー28歳、ストライカー27歳、ウイング26歳。スピードなどの身体能力は1年早く、読みなどの精神能力は3年遅くピークを迎えます。全盛期まで遠い若手ほど月間成長が大きく、8年以上前なら1.5倍。全盛期を過ぎると急速に小さくなります。</p>
+        <p>選手ごとに成長タイプがあり、全盛期が来る年齢と成長の速さが違います。</p>
+        <ul class="plain">
+          <li><strong>早熟型</strong> 成長が早く、若いうちに全盛期を迎える</li>
+          <li><strong>安定型</strong> 安定した成長を続ける</li>
+          <li><strong>大器晩成型</strong> 序盤を乗り越え、遅れて全盛期を迎える</li>
+          <li><strong>ムラっ気型</strong> 年によって成長幅が変わる</li>
+          <li><strong>天才型</strong> 高い能力に達するが、全盛期は短い</li>
+          <li><strong>鉄人型</strong> ピークは少し低いが、長く活躍する</li>
+        </ul>
+        <p>全盛期はウイングが26歳で最も早く、ストライカー27歳、ミッドフィルダー28歳、ディフェンダー29歳、ゴールキーパー31歳の順です。スピードのような身体能力が先に落ち、試合を読む力のような精神能力はより遅くまで伸びます。全盛期まで間がある若い年齢ほど速く成長し、全盛期を過ぎると成長は急に小さくなります。</p>
         <h3>能力の限界と限界突破</h3>
-        <p>各能力には限界があり、自動成長はそこで止まります。限界は届くまではおおよその範囲で表示され、届くと正確な数字が出ます。限界に阻まれたポイントは他の能力へ回ります。トップチームでプレーして活躍するほど限界突破ゲージが貯まり、満タンになるとプレシーズンに能力を2つ選んで限界を上げられます。ゲージは全盛期が近づくほどゆっくり貯まり、全盛期を過ぎると貯まりません。年齢による上限もあり、17歳では88まで、23歳からは99まで上がります。上限に阻まれた分は、年齢が上がると改めて伸びます。コンディションは自動管理され、50未満では体調管理で成長が0.6倍、30未満では休養で0.3倍になります。</p>
+        <p>能力値にはそれぞれ限界があり、普段の成長はそこで止まります。トップチームで出場して活躍するほど限界突破ゲージが貯まり、満タンになるとプレシーズンに能力を選んで限界を上げます。主要能力は高くなるほど、自分で選ばないと限界がそれ以上上がりにくくなります。ゲージは全盛期が近づくほどゆっくり貯まり、全盛期を過ぎると止まるので、その前にトップチームでたくさん出られるクラブを選びましょう。コンディションが大きく落ちた月は、成長も遅くなります。</p>
       </div>
     </section>
 
@@ -228,10 +185,10 @@
         <p>成長カードはキャリア開始時と、その後2シーズンごとに登場します。同じレアリティで系統の異なる3枚から1枚を選び、各カードを1回ずつ無料で引き直せます。最初はエピック確定で、その後はラウンドごとにレアリティを抽選します。カード構成は2週間ごとにまるごと入れ替わるため、下のヒントはカード名ではなく種類でまとめています。<a href="/soccer-career/ja/#cards">紹介ページでカード選択を体験できます。</a></p>
         <ul class="plain">
           <li><strong>引き直してもレアリティは上がりません。</strong>同じレアリティの中で効果が変わります。</li>
-          <li><strong>長い目で見ると、限界アップが効きます。</strong>自動成長はいずれ限界に届くため、能力だけを上げるカードは主に到達を早めます。同じ選手を数千回育てた開発時のシミュレーションでも、限界を上げる方がキャリアの最高値を押し上げました。カードで上げられる限界は95までで、85を超えると上がる幅は半分になります。</li>
+          <li><strong>長く残るのは、限界を上げるカードです。</strong>能力値だけを上げるカードは今すぐ強くしてくれますが、限界を上げるカードは全盛期の高さを変えます。先を見るなら限界のほうが得です。</li>
           <li><strong>条件付きカードは、出場できるときに。</strong>シーズンの出場数や評価を満たして初めて報酬が出るカードは、ベンチでは達成しにくくなります。</li>
-          <li><strong>カード構成は2週間ごとに変わります。</strong>月曜日0:00（UTC）、韓国時間の月曜日午前9時に、カードの組がまるごと入れ替わります。すでに選んだカードはキャリアにそのまま残ります。</li>
-          <li><strong>同じ系統のカードを集めると、セット効果が付きます。</strong>成長・技術・身体・精神・勝負強さ・記録のうち同じ系統を2枚集めると効果が発動し、3枚、4枚でさらに大きくなります。</li>
+          <li><strong>カード構成は2週間ごとに変わります。</strong>月曜日0:00（UTC）に、カードの組がまるごと入れ替わります。すでに選んだカードはキャリアにそのまま残ります。</li>
+          <li><strong>同じ系統のカードを集めると、セット効果が付きます。</strong>成長・技術・身体・精神・勝負強さ・記録のうち、ひとつの系統を2枚以上集めると効果が生まれ、集めるほど大きくなります。</li>
         </ul>
       </div>
     </section>
@@ -240,31 +197,8 @@
       <div class="wrap prose">
         <img class="plate" src="../../img/home/pitch.webp" alt="" width="780" height="360" loading="lazy">
         <h2 id="minutes-h">4. 出場時間と監督の信頼</h2>
-        <p>出場比率は、自分のパフォーマンスと相手チームの実力差、監督との相性、監督の信頼で決まります。その比率で役割が分かれます。</p>
-        <div class="table-scroll">
-          <table class="table">
-            <thead><tr><th scope="col">役割</th><th scope="col">出場比率</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">エース</th><td>90%以上、かつ相対的な実力が十分</td></tr>
-              <tr><th scope="row">レギュラー</th><td>65%以上</td></tr>
-              <tr><th scope="row">ローテーション</th><td>35%以上</td></tr>
-              <tr><th scope="row">ベンチ</th><td>35%未満</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="table-scroll">
-          <table class="table">
-            <thead><tr><th scope="col">信頼が変わる場面</th><th scope="col">変化</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">月間MVP</th><td>+2（月間ベストイレブンのみなら+1）</td></tr>
-              <tr><th scope="row">レギュラー以外で好成績の月</th><td>出場ごとに+3〜6、シーズン最大+30</td></tr>
-              <tr><th scope="row">シーズン終了時</th><td>50に少し近づいた後、期待値に対する評価で増減</td></tr>
-              <tr><th scope="row">負傷欠場</th><td>3試合ごとに−1、一度に最大−6</td></tr>
-              <tr><th scope="row">移籍</th><td>移籍先で52にリセット</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>監督は2年ごとに交代します。それぞれ好むプレースタイルがあり、相性が出場比率に掛け合わされます。フィールド選手は36歳、ゴールキーパーは38歳を超えると、毎年出場比率が下がります。</p>
+        <p>出場時間は、自分のパフォーマンスとチーム水準の差、監督との相性、監督の信頼で決まります。それに応じて、エース、レギュラー、ローテーション、ベンチに役割が分かれます。</p>
+        <p>信頼は、月間MVPを取るか、レギュラーでなくても出た試合で活躍すると上がります。期待を下回ったシーズンや長いケガの後は下がります。チームを移るか監督が代わると、信頼は積み直しです。監督ごとに好むプレースタイルが違うので、相性の合う監督のもとではより多く出られます。30代後半に入ると年齢の影響で出場が少しずつ減りますが、ゴールキーパーはその時期が遅く訪れます。</p>
       </div>
     </section>
 
@@ -272,39 +206,12 @@
       <div class="wrap prose">
         <img class="plate" src="../../img/home/office.webp" alt="" width="780" height="360" loading="lazy">
         <h2 id="transfer-h">5. 移籍と契約更新</h2>
-        <p>移籍市場はシーズン終了後の夏に開きます。クラブは年齢、評判、外国人枠、加入後の役割を検討し、ベンチが予想される場合はオファーを出しません。評判はOVR、出場数、所属クラブとリーグの格、年齢、キャリア評価で決まります。</p>
-        <h3>移籍の申し出</h3>
-        <p>同じクラブで1シーズン以上過ごし、現在トップチームにいれば、シーズンごとに1回、移籍を申し出られます。承諾の基本確率は42%で、状況により大きく変わります。</p>
-        <div class="table-scroll">
-          <table class="table">
-            <thead><tr><th scope="col">状況</th><th scope="col">承諾確率</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">上位クラブからの関心</th><td class="up">+24ポイント、最低45%</td></tr>
-              <tr><th scope="row">契約残り1年以下</th><td class="up">+18ポイント</td></tr>
-              <tr><th scope="row">監督との相性が悪い</th><td class="up">+20ポイント</td></tr>
-              <tr><th scope="row">信頼40未満</th><td class="up">+20ポイント</td></tr>
-              <tr><th scope="row">信頼70以上</th><td>−18ポイント</td></tr>
-              <tr><th scope="row">契約残り3年以上</th><td>−16ポイント</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>拒否されると信頼が9低下。同じ契約中に再び拒否されると12低下します。承諾されても4低下します。</p>
-        <h3>契約条項</h3>
-        <p>エージェントには強気・実利・義理堅いの3つの方針があります。OVRが高いほど条項を増やせます。72未満は1つ、72〜79は2つ、80以上は3つ。交渉は最大2往復です。</p>
-        <div class="table-scroll">
-          <table class="table">
-            <thead><tr><th scope="col">条項</th><th scope="col">効果</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">レギュラー保証</th><td>負傷で3か月以上離脱したシーズンを除き、トップチームのリーグ戦23試合未満の出場なら、年俸の20%を補償し、移籍申し出を自由化</td></tr>
-              <tr><th scope="row">成果ボーナス</th><td>ゴール・アシスト1回につき年俸の1.5%。ディフェンダーとゴールキーパーはクリーンシートも対象。シーズン上限40%</td></tr>
-              <tr><th scope="row">年俸アップ</th><td>契約中はシーズンごとに+5%</td></tr>
-              <tr><th scope="row">ビッグクラブ移籍容認</th><td>条件を満たす上位クラブへの移籍を自動承諾</td></tr>
-              <tr><th scope="row">契約解除条項</th><td>上位の格のクラブが関心を示すと、夏に発動する可能性</td></tr>
-              <tr><th scope="row">クラブ延長オプション</th><td>契約満了時に33歳以下で、チームの水準との差が4以内なら、クラブが1年延長。代わりに年俸+8%</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>契約更新は保証されません。21歳以上でOVRがチーム水準より12を超えて低い場合や、ベンチが予想される場合は拒否されることがあります。出場可能な試合の30%未満しか出場できないシーズンが2年続くと、放出候補になります。</p>
+        <p>移籍市場はシーズンが終わると開きます。クラブは年齢、評判、外国人枠、そして加入後に任せる役割を見てオファーします。来てもベンチになりそうなクラブはオファーしません。評判は、継続して出場して良い評価を残し、大きなクラブやリーグで長く過ごすほど上がります。</p>
+        <h3>移籍できるタイミング</h3>
+        <p>契約が満了するか、関心を示したクラブの接触を所属クラブが認めれば移籍できます。新しいクラブでは、たいてい2シーズン過ごした後からその機会が来ます。契約の残りが少ない選手や出場の少ない選手はクラブもすんなり送り出し、エースはなかなか手放しません。</p>
+        <h3>オファーの選び方</h3>
+        <p>契約はクラブが提示した条件で結びます。エージェントがどのオファーが良いかを理由つきで勧め、決めるのは自分です。若いうちはすぐに出場できるチーム、全盛期には優勝を争うチームと大きなリーグを優先して見ましょう。</p>
+        <p>契約更新は保証されません。チーム水準を大きく下回るか、ベンチが予想される場合は断られることがあり、ほとんど出場できないシーズンが続くと放出されることもあります。</p>
       </div>
     </section>
 
@@ -313,36 +220,12 @@
         <img class="plate" src="../../img/home/hall.webp" alt="" width="780" height="360" loading="lazy">
         <h2 id="awards-h">6. 月間MVPから世界年間最優秀選手まで</h2>
         <h3>月間賞</h3>
-        <p>その月にトップチームで1試合以上出場し、欠場が1試合以下なら候補になります。月間ポイントはゴール3点、アシスト2点、MOM 3点、ディフェンダーとゴールキーパーのクリーンシート2点で、ストライカー、ウイング、ミッドフィルダーのゴールとアシストは加算されます。</p>
-        <div class="table-scroll">
-          <table class="table">
-            <thead><tr><th scope="col">ポジション</th><th scope="col">月間ベストイレブン</th><th scope="col">月間MVPの基準</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">ストライカー、ウイング</th><td><span class="num">8</span>点</td><td>約<span class="num">18</span>点</td></tr>
-              <tr><th scope="row">ミッドフィルダー</th><td><span class="num">7</span>点</td><td>約<span class="num">11</span>点</td></tr>
-              <tr><th scope="row">ディフェンダー</th><td><span class="num">4</span>点</td><td>約<span class="num">10</span>点</td></tr>
-              <tr><th scope="row">ゴールキーパー</th><td><span class="num">3</span>点</td><td>約<span class="num">7</span>点</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>月間MVPの基準はリーグ水準と月によって少し変わります。ゴールキーパーはその月の最高の試合でクリーンシートとMOMを記録し、その月の評価が7.5以上なら月間ベストセーブを獲得します。</p>
+        <p>その月のトップチームの試合にコンスタントに出場して初めて候補になります。ストライカー、ウイング、ミッドフィルダーはゴールとアシスト、ディフェンダーとゴールキーパーは無失点が力になり、どのポジションでもMOMが大きく効きます。ゴールを多く取るポジションほど基準も高くなります。</p>
+        <p>ゴールキーパーには月間ベストセーブが別にあります。評価の高い月に、無失点に加えてMOMも取った試合があれば狙えます。</p>
         <h3>シーズン個人賞</h3>
-        <p>リーグ戦22試合以上の出場が必要です。得点王、アシスト王、ゴールキーパーの最少失点賞、ディフェンダー対象のシーズン最優秀ディフェンダー、シーズンベストイレブン、年間最優秀選手、21歳以下の年間最優秀若手選手、クラブ年間最優秀選手があります。ファン選出 年間最優秀選手は出場試合数に関係なく、1シーズンで月間MVPを2回取れば受賞できます。得点王は毎年同じリーグのライバルと比較するため、固定の必要得点数はありません。</p>
+        <p>リーグ戦でシーズンの半分を超える出場が必要です。得点王、アシスト王、ゴールキーパーの最少失点賞、ディフェンダーの年間最優秀守備選手、シーズンベストイレブン、年間最優秀選手、21歳以下の年間最優秀若手選手、クラブ年間最優秀選手があります。月間MVPを何度も取ったシーズンには、ファン選出 年間最優秀選手もついてきます。得点王は同じリーグのライバルの記録と競うため、決まったゴール数はありません。</p>
         <h3>世界年間最優秀選手</h3>
-        <p>トップチームで22試合以上出場すると、シーズンスコアによる世界順位が付き、1位が受賞します。スコアには評価、OVRの72超過分、ポジション別のゴール関与やクリーンシート、リーグ水準、そのシーズンの優勝と受賞、月間MVP回数を反映。受賞加点はチャンピオンズカップ優勝と代表チーム優勝が45で最大、リーグ優勝30、年間最優秀選手25の順です。 スコアで1位でも、そのシーズンにメジャータイトル（チャンピオンズカップまたは代表チーム優勝）、リーグ3冠、怪物シーズンのいずれもなければ1位にはなれず、怪物シーズンの基準から遠いほど順位がさらに下がります。ゴールキーパーは、チャンピオンズカップか代表チーム優勝があって初めて1位になれます。 <a href="../awards/">受賞条件を詳しく見る</a></p>
-        <div class="table-scroll">
-          <table class="table">
-            <thead><tr><th scope="col">リーグ</th><th scope="col">リーグ水準</th><th scope="col">世界順位の上限</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">イングランド、スペイン</th><td><span class="num">5</span></td><td>上限なし</td></tr>
-              <tr><th scope="row">ドイツ、イタリア、フランス</th><td><span class="num">4</span></td><td>上限なし</td></tr>
-              <tr><th scope="row">ポルトガル、オランダ、日本、北米、南米</th><td><span class="num">3</span></td><td>31位。チャンピオンズカップか代表チーム優勝なら4位</td></tr>
-              <tr><th scope="row">韓国</th><td><span class="num">2</span></td><td>圏外。チャンピオンズカップか代表チーム優勝なら11位</td></tr>
-              <tr><th scope="row">湾岸</th><td><span class="num">1</span></td><td>圏外。チャンピオンズカップか代表チーム優勝なら11位</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="note">世界年間最優秀選手を狙うには、最終的に水準4以上のリーグが必要です。水準3のリーグでは、チャンピオンズカップか代表チーム優勝を果たしても最高4位です。</p>
+        <p>トップチームでシーズンの半分を超えて出場すると、世界順位に入れます。評価と能力値、ポジションに合った記録、優勝と個人賞を合わせて見ます。1位への道は2つです。チャンピオンズカップや大きな国際大会で優勝しながら個人成績も良いか、大きな優勝がなくても記録が圧倒的であることです。小さなリーグではどれだけ活躍しても順位に限界があるので、この賞を狙うならヨーロッパの大きなリーグへ行きましょう。<a href="../awards/">受賞条件を詳しく見る</a></p>
       </div>
     </section>
 
@@ -350,7 +233,7 @@
       <div class="wrap prose">
         <img class="plate" src="../../img/home/national.webp" alt="" width="780" height="360" loading="lazy">
         <h2 id="national-h">7. 代表チーム</h2>
-        <p>18歳以上のトップチーム選手はA代表招集の候補になります。確率は評判による値と、代表の強さに対する能力による値の低い方を使い、最大93%。31〜33歳で下がり、34歳以降はさらに下がります。大会は偶数年に開催し、4で割り切れる年は世界大会、それ以外は大陸大会です。招集されても本大会出場は保証されず、予選敗退も記録に残ります。</p>
+        <p>18歳以上のトップチーム選手はA代表招集の候補になります。評判と実力の両方がそろって初めて呼ばれ、サッカー強豪国ほど競争は激しくなります。30代に入るとチャンスは減ります。大会は偶数年に開かれ、世界大会と大陸大会が交互に来ます。招集と本大会出場は別なので、予選敗退も記録に残ります。</p>
       </div>
     </section>
 
@@ -358,22 +241,11 @@
       <div class="wrap prose">
         <img class="plate" src="../../img/home/tunnel.webp" alt="" width="780" height="360" loading="lazy">
         <h2 id="retire-h">8. 引退とキャリア評価</h2>
-        <div class="table-scroll">
-          <table class="table">
-            <thead><tr><th scope="col">ポジション</th><th scope="col">標準の最終出場年齢</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">ゴールキーパー</th><td><span class="num">41</span>歳</td></tr>
-              <tr><th scope="row">ディフェンダー</th><td><span class="num">39</span>歳</td></tr>
-              <tr><th scope="row">ミッドフィルダー、ストライカー</th><td><span class="num">38</span>歳</td></tr>
-              <tr><th scope="row">ウイング</th><td><span class="num">36</span>歳</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>イベントやカードで現役を延ばせますが、最後に出場する年齢は45歳を超えません。プレシーズンに自分で引退を選ぶことも可能です。32歳以上で、最高OVRから9以上低下し、直近2シーズンの平均出場が8試合未満なら引退を勧められます。断って現役を続けることもできます。</p>
+        <p>引退はウイングが最も早く、ゴールキーパーが最も遅い傾向があります。最後のシーズンはイベントやカードで先に延ばせて、プレシーズンに自分で引退することもできます。実力が大きく落ち、出場もほとんどないと引退を勧められますが、断ってプレーを続けられます。</p>
         <h3>6軸評価と上位パーセント</h3>
-        <p>引退時のキャリアスコアは、実力（最高OVR）、生産性（100試合あたりのゴール関与やクリーンシート）、積み重ね（総出場数）、受賞、優勝、舞台（リーグと順位）の6軸で評価します。特に受賞と実力の比重が大きく、上位パーセントは他のキャリアのスコアとの比較です。</p>
+        <p>引退すると、実力（最高OVR）、生産性（ゴール関与や無失点）、積み重ね（総出場数）、受賞、優勝、舞台（プレーしたリーグと順位）の6軸でキャリアスコアが出ます。受賞と実力の比重が最も大きくなります。一緒に表示される「上位何パーセント」は、他のキャリアのスコアと比べた値です。</p>
         <h3>ランキング</h3>
-        <p>終えたキャリアはランキングに登録され、引退画面には週間・月間・総合の順位が表示されます。ランキングシーズンは1週間単位で、月曜日00:00 UTC（韓国時間の月曜日午前9時）に新しく始まります。オーナー順位は、その週に終えた上位3キャリアの合計スコアで競い、選手ランキングと殿堂にはシーズン上位30キャリアが残ります。</p>
+        <p>終えたキャリアはランキングに登録され、引退画面には週間・月間・総合の順位がまとめて表示されます。ランキングシーズンは月曜日00:00 UTCに新しく始まります。オーナー順位は、1週間のうちに終えたキャリアからスコアの高い3つを合計して競います。</p>
       </div>
     </section>
   </article>

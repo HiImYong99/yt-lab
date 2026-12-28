@@ -43,7 +43,7 @@ TOPICS_PUBLISHED = '2026-11-02'
 # Bump when the main page's copy changes; feeds JSON-LD and the sitemap.
 LANDING_UPDATED = '2026-12-22'
 # Bump when the guide or topic pages change by more than their numbers.
-PAGES_UPDATED = '2026-12-16'
+PAGES_UPDATED = '2026-12-28'
 ORG_PROFILES = ['https://www.instagram.com/soccer.career.global/']
 APP_PROFILES = ['https://namu.wiki/w/%EC%B6%95%EA%B5%AC%EC%84%A0%EC%88%98%20%ED%82%A4%EC%9A%B0%EA%B8%B0']
 PRETENDARD = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css'
@@ -460,7 +460,7 @@ def render_topic(code, codes, strings, slug, stats):
         if slug == 'positions' and 2 <= n <= 6:
             who = {key: pic for key, _, pic in PEAKS}[POSITION_ORDER[n - 2]]
             body.insert(0, f'<img class="who-img" src="../../img/home/{who}.webp" alt="" width="76" height="106" loading="lazy">')
-        icons = iter(('nationalTitle', 'leagueTitle', 'topScorer') if listed == 'doors' else ())
+        icons = iter(('nationalTitle', 'topScorer') if listed == 'doors' else ())
         in_list = False
         for key, value in text.items():
             if not key.startswith(base): continue

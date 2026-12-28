@@ -329,7 +329,7 @@ footer a { color: #fff; }
 .peaks u { display: block; height: 100%; border-radius: 3px; background: var(--grass); }
 .peaks li:last-child u { background: #C98A00; }
 .doc .prose ul.tiles, .doc .prose ul.doors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 0; list-style: none; }
-.doc .prose ul.doors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.doc .prose ul.doors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .doc .prose .tiles li, .doc .prose .doors li, .doc .prose .steps li, .doc .prose .peaks li { margin: 0; }
 .doc .tiles li, .doc .doors li { padding: 16px 18px; border-radius: 12px; background: var(--pale); font-size: 16px; line-height: 1.55; }
 .tiles b, .doors b { display: block; font-size: 18px; line-height: 1.35; color: var(--ink); }
