@@ -56,11 +56,6 @@
       "baseball-career": "skip: football weekly league only",
       "sack-race": "skip: football weekly league only"
     },
-    "result-season-1797206400000": {
-      "basketball-career": "skip: football season podium from football data; baseball/basketball post their own podium via their tool/results_notice/post.py (since 2026-12-14)",
-      "baseball-career": "skip: football season podium from football data; baseball/basketball post their own podium via their tool/results_notice/post.py (since 2026-12-14)",
-      "sack-race": "skip: football season podium from football data; baseball/basketball post their own podium via their tool/results_notice/post.py (since 2026-12-14)"
-    },
     "2026-12-21-weekly-first-match": {
       "basketball-career": "skip: football weekly league only",
       "baseball-career": "skip: football weekly league only",
@@ -100,6 +95,11 @@
       "basketball-career": "skip: the weekly league is football only (siblings have no league)",
       "baseball-career": "skip: the weekly league is football only (siblings have no league)",
       "sack-race": "skip: the weekly league is football only (siblings have no league)"
+    },
+    "result-season-1797811200000": {
+      "basketball-career": "skip: football season podium from football data; baseball/basketball post their own podium via their tool/results_notice/post.py (since 2026-12-14)",
+      "baseball-career": "skip: football season podium from football data; baseball/basketball post their own podium via their tool/results_notice/post.py (since 2026-12-14)",
+      "sack-race": "skip: football season podium from football data; baseball/basketball post their own podium via their tool/results_notice/post.py (since 2026-12-14)"
     }
   }
 }
