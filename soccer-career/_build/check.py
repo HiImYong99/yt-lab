@@ -322,7 +322,7 @@ def main():
         no_placeholders(text, path)
         page = Page(text)
         documents[path] = page
-        assert page.metas['robots'] == 'noindex, follow'
+        assert 'robots' not in page.metas  # a noindex router hides its redirect from Google
         assert [a['href'] for tag, a in page.links if tag == 'a'] == [page_path(c, guide) for c in codes]
         assert 'location.search + location.hash' in text and 'try {' in text
     count = 0

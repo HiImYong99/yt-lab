@@ -598,8 +598,7 @@ def router(codes, guide=False):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, follow">
-<title>YT Lab</title>
+<title>Football Career Sim - YT Lab</title>
 </head>
 <body>
 <ul>''' + links + '''</ul>
