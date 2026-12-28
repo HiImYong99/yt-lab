@@ -1,5 +1,160 @@
 [
   {
+    "id": "result-season-1797811200000",
+    "date": "2026-12-28",
+    "title": "시즌 9 레거시 1위, 반디",
+    "body": "시즌 9 레거시 랭킹이 확정됐어요. 806명이 참가했어요.\n\n## 포디움\n- 1위 **반디** (선수 케일럽 할로웨이) 3,684점 — 골드 900, 리롤권 10, 시상대 단골 배지, 엘리트 프레임\n- 2위 **김명인** (선수 맥도날드) 3,388점 — 골드 450, 리롤권 6, 포디움 스타 캐릭터, 엘리트 에디션 카드\n- 3위 **ニゴ** (선수 서명서) 3,242점 — 골드 270, 리롤권 5, 포디움 스타 캐릭터\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤권 5\n- 상위 10% (11~81위) — 골드 80, 리롤권 2\n- 상위 30% (82~242위) — 리롤권 1\n\n> 보상은 선물함에서 받을 수 있어요.",
+    "important": false,
+    "category": "result",
+    "summary": "2위 김명인 · 3위 ニゴ",
+    "content": "시즌 9 레거시 랭킹이 확정됐어요. 806명이 참가했어요.\n\n## 포디움\n- 1위 **반디** (선수 케일럽 할로웨이) 3,684점 — 골드 900, 리롤권 10, 시상대 단골 배지, 엘리트 프레임\n- 2위 **김명인** (선수 맥도날드) 3,388점 — 골드 450, 리롤권 6, 포디움 스타 캐릭터, 엘리트 에디션 카드\n- 3위 **ニゴ** (선수 서명서) 3,242점 — 골드 270, 리롤권 5, 포디움 스타 캐릭터\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤권 5\n- 상위 10% (11~81위) — 골드 80, 리롤권 2\n- 상위 30% (82~242위) — 리롤권 1\n\n> 보상은 선물함에서 받을 수 있어요.",
+    "banner": "/notice-art/results/baseball-career/season-1797811200000.png",
+    "hero": "/notice-art/results/baseball-career/season-1797811200000-hero.png",
+    "heroRatio": 1.226,
+    "result": {
+      "kind": "season",
+      "season": 9,
+      "participants": 806,
+      "bands": [
+        {
+          "kind": "ranks",
+          "from": 4,
+          "to": 10,
+          "gold": 200,
+          "tickets": 5
+        },
+        {
+          "kind": "top10",
+          "from": 11,
+          "to": 81,
+          "gold": 80,
+          "tickets": 2
+        },
+        {
+          "kind": "top30",
+          "from": 82,
+          "to": 242,
+          "gold": 0,
+          "tickets": 1
+        }
+      ],
+      "places": [
+        {
+          "rank": 1,
+          "name": "반디",
+          "career": "케일럽 할로웨이",
+          "score": 3684,
+          "avatar": "retroCaptain",
+          "gold": 900,
+          "tickets": 10,
+          "items": [
+            "podiumBadge",
+            "topTenFrame"
+          ]
+        },
+        {
+          "rank": 2,
+          "name": "김명인",
+          "career": "맥도날드",
+          "score": 3388,
+          "avatar": "freestyler",
+          "gold": 450,
+          "tickets": 6,
+          "items": [
+            "podiumStar",
+            "topTenCard"
+          ]
+        },
+        {
+          "rank": 3,
+          "name": "ニゴ",
+          "career": "서명서",
+          "score": 3242,
+          "avatar": "snowflakeWinger",
+          "gold": 270,
+          "tickets": 5,
+          "items": [
+            "podiumStar"
+          ]
+        }
+      ]
+    },
+    "translations": {
+      "ko": {
+        "title": "시즌 9 레거시 1위, 반디",
+        "body": "시즌 9 레거시 랭킹이 확정됐어요. 806명이 참가했어요.\n\n## 포디움\n- 1위 **반디** (선수 케일럽 할로웨이) 3,684점 — 골드 900, 리롤권 10, 시상대 단골 배지, 엘리트 프레임\n- 2위 **김명인** (선수 맥도날드) 3,388점 — 골드 450, 리롤권 6, 포디움 스타 캐릭터, 엘리트 에디션 카드\n- 3위 **ニゴ** (선수 서명서) 3,242점 — 골드 270, 리롤권 5, 포디움 스타 캐릭터\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤권 5\n- 상위 10% (11~81위) — 골드 80, 리롤권 2\n- 상위 30% (82~242위) — 리롤권 1\n\n> 보상은 선물함에서 받을 수 있어요.",
+        "summary": "2위 김명인 · 3위 ニゴ",
+        "content": "시즌 9 레거시 랭킹이 확정됐어요. 806명이 참가했어요.\n\n## 포디움\n- 1위 **반디** (선수 케일럽 할로웨이) 3,684점 — 골드 900, 리롤권 10, 시상대 단골 배지, 엘리트 프레임\n- 2위 **김명인** (선수 맥도날드) 3,388점 — 골드 450, 리롤권 6, 포디움 스타 캐릭터, 엘리트 에디션 카드\n- 3위 **ニゴ** (선수 서명서) 3,242점 — 골드 270, 리롤권 5, 포디움 스타 캐릭터\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤권 5\n- 상위 10% (11~81위) — 골드 80, 리롤권 2\n- 상위 30% (82~242위) — 리롤권 1\n\n> 보상은 선물함에서 받을 수 있어요."
+      },
+      "en": {
+        "title": "Season 9 legacy #1: 반디",
+        "body": "Season 9 legacy ranking is final. 806 players took part.\n\n## Podium\n- #1 **반디** (player 케일럽 할로웨이), 3,684 pts: 900 gold, 10 reroll tickets, Podium Regular badge, Elite Frame\n- #2 **김명인** (player 맥도날드), 3,388 pts: 450 gold, 6 reroll tickets, Podium Star character, Elite Edition card\n- #3 **ニゴ** (player 서명서), 3,242 pts: 270 gold, 5 reroll tickets, Podium Star character\n\n## Rank rewards\n- #4–10: 200 gold, 5 reroll tickets\n- Top 10% (#11–81): 80 gold, 2 reroll tickets\n- Top 30% (#82–242): 1 reroll ticket\n\n> Rewards are waiting in your gift box.",
+        "summary": "#2 김명인 · #3 ニゴ",
+        "content": "Season 9 legacy ranking is final. 806 players took part.\n\n## Podium\n- #1 **반디** (player 케일럽 할로웨이), 3,684 pts: 900 gold, 10 reroll tickets, Podium Regular badge, Elite Frame\n- #2 **김명인** (player 맥도날드), 3,388 pts: 450 gold, 6 reroll tickets, Podium Star character, Elite Edition card\n- #3 **ニゴ** (player 서명서), 3,242 pts: 270 gold, 5 reroll tickets, Podium Star character\n\n## Rank rewards\n- #4–10: 200 gold, 5 reroll tickets\n- Top 10% (#11–81): 80 gold, 2 reroll tickets\n- Top 30% (#82–242): 1 reroll ticket\n\n> Rewards are waiting in your gift box."
+      },
+      "ja": {
+        "title": "シーズン9 レガシー1位は반디",
+        "body": "シーズン9のレガシーランキングが確定しました。806人が参加しました。\n\n## 表彰台\n- 1位 **반디**（選手 케일럽 할로웨이） 3,684点：ゴールド900、リロール券10枚、表彰台の常連、エリートフレーム\n- 2位 **김명인**（選手 맥도날드） 3,388点：ゴールド450、リロール券6枚、表彰台のスター、エリートエディション\n- 3位 **ニゴ**（選手 서명서） 3,242点：ゴールド270、リロール券5枚、表彰台のスター\n\n## 順位報酬\n- 4〜10位：ゴールド200、リロール券5枚\n- 上位10%（11〜81位）：ゴールド80、リロール券2枚\n- 上位30%（82〜242位）：リロール券1枚\n\n> 報酬はプレゼントボックスで受け取れます。",
+        "summary": "2位 김명인 · 3位 ニゴ",
+        "content": "シーズン9のレガシーランキングが確定しました。806人が参加しました。\n\n## 表彰台\n- 1位 **반디**（選手 케일럽 할로웨이） 3,684点：ゴールド900、リロール券10枚、表彰台の常連、エリートフレーム\n- 2位 **김명인**（選手 맥도날드） 3,388点：ゴールド450、リロール券6枚、表彰台のスター、エリートエディション\n- 3位 **ニゴ**（選手 서명서） 3,242点：ゴールド270、リロール券5枚、表彰台のスター\n\n## 順位報酬\n- 4〜10位：ゴールド200、リロール券5枚\n- 上位10%（11〜81位）：ゴールド80、リロール券2枚\n- 上位30%（82〜242位）：リロール券1枚\n\n> 報酬はプレゼントボックスで受け取れます。"
+      },
+      "zh": {
+        "title": "第9赛季传奇分第1名：반디",
+        "body": "第9赛季传奇分排名已确定，共有806人参加。\n\n## 领奖台\n- 第1名 **반디**（球员 케일럽 할로웨이） 3,684分：金币900、10张重掷券、领奖台常客、精英边框\n- 第2名 **김명인**（球员 맥도날드） 3,388分：金币450、6张重掷券、领奖台之星、精英版\n- 第3名 **ニゴ**（球员 서명서） 3,242分：金币270、5张重掷券、领奖台之星\n\n## 排名奖励\n- 第4~10名：金币200、5张重掷券\n- 前10%（第11~81名）：金币80、2张重掷券\n- 前30%（第82~242名）：1张重掷券\n\n> 奖励可在礼物箱领取。",
+        "summary": "第2名 김명인 · 第3名 ニゴ",
+        "content": "第9赛季传奇分排名已确定，共有806人参加。\n\n## 领奖台\n- 第1名 **반디**（球员 케일럽 할로웨이） 3,684分：金币900、10张重掷券、领奖台常客、精英边框\n- 第2名 **김명인**（球员 맥도날드） 3,388分：金币450、6张重掷券、领奖台之星、精英版\n- 第3名 **ニゴ**（球员 서명서） 3,242分：金币270、5张重掷券、领奖台之星\n\n## 排名奖励\n- 第4~10名：金币200、5张重掷券\n- 前10%（第11~81名）：金币80、2张重掷券\n- 前30%（第82~242名）：1张重掷券\n\n> 奖励可在礼物箱领取。"
+      },
+      "es": {
+        "title": "Temporada 9: 반디, n.º 1 en legado",
+        "body": "La clasificación de legado de la temporada 9 ya es definitiva. Participaron 806 jugadores.\n\n## Podio\n- 1.º **반디** (Jugador 케일럽 할로웨이) 3.684 pts: 900 de oro, 10 vales de tirada, Habitual del podio, Marco élite\n- 2.º **김명인** (Jugador 맥도날드) 3.388 pts: 450 de oro, 6 vales de tirada, Estrella del podio, Edición élite\n- 3.º **ニゴ** (Jugador 서명서) 3.242 pts: 270 de oro, 5 vales de tirada, Estrella del podio\n\n## Recompensas por puesto\n- 4.º–10.º: 200 de oro, 5 vales de tirada\n- Top 10% (11.º–81.º): 80 de oro, 2 vales de tirada\n- Top 30% (82.º–242.º): 1 vale de tirada\n\n> Las recompensas te esperan en el buzón de regalos.",
+        "summary": "2.º 김명인 · 3.º ニゴ",
+        "content": "La clasificación de legado de la temporada 9 ya es definitiva. Participaron 806 jugadores.\n\n## Podio\n- 1.º **반디** (Jugador 케일럽 할로웨이) 3.684 pts: 900 de oro, 10 vales de tirada, Habitual del podio, Marco élite\n- 2.º **김명인** (Jugador 맥도날드) 3.388 pts: 450 de oro, 6 vales de tirada, Estrella del podio, Edición élite\n- 3.º **ニゴ** (Jugador 서명서) 3.242 pts: 270 de oro, 5 vales de tirada, Estrella del podio\n\n## Recompensas por puesto\n- 4.º–10.º: 200 de oro, 5 vales de tirada\n- Top 10% (11.º–81.º): 80 de oro, 2 vales de tirada\n- Top 30% (82.º–242.º): 1 vale de tirada\n\n> Las recompensas te esperan en el buzón de regalos."
+      },
+      "pt": {
+        "title": "Temporada 9: 반디 é o 1º em legado",
+        "body": "O ranking de legado da temporada 9 foi definido. 806 jogadores participaram.\n\n## Pódio\n- 1º **반디** (Jogador 케일럽 할로웨이) 3.684 pts: 900 de ouro, 10 vales de nova tentativa, Presença no pódio, Moldura elite\n- 2º **김명인** (Jogador 맥도날드) 3.388 pts: 450 de ouro, 6 vales de nova tentativa, Estrela do pódio, Edição elite\n- 3º **ニゴ** (Jogador 서명서) 3.242 pts: 270 de ouro, 5 vales de nova tentativa, Estrela do pódio\n\n## Recompensas por posição\n- 4º–10º: 200 de ouro, 5 vales de nova tentativa\n- Top 10% (11º–81º): 80 de ouro, 2 vales de nova tentativa\n- Top 30% (82º–242º): 1 vale de nova tentativa\n\n> As recompensas estão na caixa de presentes.",
+        "summary": "2º 김명인 · 3º ニゴ",
+        "content": "O ranking de legado da temporada 9 foi definido. 806 jogadores participaram.\n\n## Pódio\n- 1º **반디** (Jogador 케일럽 할로웨이) 3.684 pts: 900 de ouro, 10 vales de nova tentativa, Presença no pódio, Moldura elite\n- 2º **김명인** (Jogador 맥도날드) 3.388 pts: 450 de ouro, 6 vales de nova tentativa, Estrela do pódio, Edição elite\n- 3º **ニゴ** (Jogador 서명서) 3.242 pts: 270 de ouro, 5 vales de nova tentativa, Estrela do pódio\n\n## Recompensas por posição\n- 4º–10º: 200 de ouro, 5 vales de nova tentativa\n- Top 10% (11º–81º): 80 de ouro, 2 vales de nova tentativa\n- Top 30% (82º–242º): 1 vale de nova tentativa\n\n> As recompensas estão na caixa de presentes."
+      },
+      "fr": {
+        "title": "Saison 9 : 반디, n° 1 en héritage",
+        "body": "Le classement d’héritage de la saison 9 est définitif. 806 joueurs y ont participé.\n\n## Podium\n- 1er **반디** (Joueur 케일럽 할로웨이) 3 684 pts : 900 d’or, 10 tickets de relance, Habitué du podium, Cadre élite\n- 2e **김명인** (Joueur 맥도날드) 3 388 pts : 450 d’or, 6 tickets de relance, Star du podium, Édition élite\n- 3e **ニゴ** (Joueur 서명서) 3 242 pts : 270 d’or, 5 tickets de relance, Star du podium\n\n## Récompenses de classement\n- 4e–10e : 200 d’or, 5 tickets de relance\n- Top 10 % (11e–81e) : 80 d’or, 2 tickets de relance\n- Top 30 % (82e–242e) : 1 ticket de relance\n\n> Les récompenses t’attendent dans la boîte à cadeaux.",
+        "summary": "2e 김명인 · 3e ニゴ",
+        "content": "Le classement d’héritage de la saison 9 est définitif. 806 joueurs y ont participé.\n\n## Podium\n- 1er **반디** (Joueur 케일럽 할로웨이) 3 684 pts : 900 d’or, 10 tickets de relance, Habitué du podium, Cadre élite\n- 2e **김명인** (Joueur 맥도날드) 3 388 pts : 450 d’or, 6 tickets de relance, Star du podium, Édition élite\n- 3e **ニゴ** (Joueur 서명서) 3 242 pts : 270 d’or, 5 tickets de relance, Star du podium\n\n## Récompenses de classement\n- 4e–10e : 200 d’or, 5 tickets de relance\n- Top 10 % (11e–81e) : 80 d’or, 2 tickets de relance\n- Top 30 % (82e–242e) : 1 ticket de relance\n\n> Les récompenses t’attendent dans la boîte à cadeaux."
+      },
+      "de": {
+        "title": "Saison 9: 반디 ist Nummer 1 im Vermächtnis",
+        "body": "Die Vermächtnis-Rangliste der Saison 9 steht fest. 806 Spieler haben teilgenommen.\n\n## Podium\n- 1. **반디** (Spieler 케일럽 할로웨이) 3.684 Pkt.: 900 Gold, 10 Neuwurf-Tickets, Podiumsstammgast, Eliterahmen\n- 2. **김명인** (Spieler 맥도날드) 3.388 Pkt.: 450 Gold, 6 Neuwurf-Tickets, Podiumsstar, Elite-Edition\n- 3. **ニゴ** (Spieler 서명서) 3.242 Pkt.: 270 Gold, 5 Neuwurf-Tickets, Podiumsstar\n\n## Platzierungsbelohnungen\n- Platz 4–10: 200 Gold, 5 Neuwurf-Tickets\n- Top 10 % (Platz 11–81): 80 Gold, 2 Neuwurf-Tickets\n- Top 30 % (Platz 82–242): 1 Neuwurf-Ticket\n\n> Die Belohnungen liegen in deiner Geschenkbox.",
+        "summary": "2. 김명인 · 3. ニゴ",
+        "content": "Die Vermächtnis-Rangliste der Saison 9 steht fest. 806 Spieler haben teilgenommen.\n\n## Podium\n- 1. **반디** (Spieler 케일럽 할로웨이) 3.684 Pkt.: 900 Gold, 10 Neuwurf-Tickets, Podiumsstammgast, Eliterahmen\n- 2. **김명인** (Spieler 맥도날드) 3.388 Pkt.: 450 Gold, 6 Neuwurf-Tickets, Podiumsstar, Elite-Edition\n- 3. **ニゴ** (Spieler 서명서) 3.242 Pkt.: 270 Gold, 5 Neuwurf-Tickets, Podiumsstar\n\n## Platzierungsbelohnungen\n- Platz 4–10: 200 Gold, 5 Neuwurf-Tickets\n- Top 10 % (Platz 11–81): 80 Gold, 2 Neuwurf-Tickets\n- Top 30 % (Platz 82–242): 1 Neuwurf-Ticket\n\n> Die Belohnungen liegen in deiner Geschenkbox."
+      },
+      "it": {
+        "title": "Stagione 9: 반디 primo per eredità",
+        "body": "La classifica eredità della stagione 9 è definitiva. Hanno partecipato 806 giocatori.\n\n## Podio\n- 1° **반디** (Giocatore 케일럽 할로웨이) 3.684 pt: 900 oro, 10 biglietti rilancio, Abitué del podio, Cornice élite\n- 2° **김명인** (Giocatore 맥도날드) 3.388 pt: 450 oro, 6 biglietti rilancio, Stella del podio, Edizione élite\n- 3° **ニゴ** (Giocatore 서명서) 3.242 pt: 270 oro, 5 biglietti rilancio, Stella del podio\n\n## Premi per posizione\n- 4°–10°: 200 oro, 5 biglietti rilancio\n- Top 10% (11°–81°): 80 oro, 2 biglietti rilancio\n- Top 30% (82°–242°): 1 biglietto rilancio\n\n> Le ricompense ti aspettano in Regali.",
+        "summary": "2° 김명인 · 3° ニゴ",
+        "content": "La classifica eredità della stagione 9 è definitiva. Hanno partecipato 806 giocatori.\n\n## Podio\n- 1° **반디** (Giocatore 케일럽 할로웨이) 3.684 pt: 900 oro, 10 biglietti rilancio, Abitué del podio, Cornice élite\n- 2° **김명인** (Giocatore 맥도날드) 3.388 pt: 450 oro, 6 biglietti rilancio, Stella del podio, Edizione élite\n- 3° **ニゴ** (Giocatore 서명서) 3.242 pt: 270 oro, 5 biglietti rilancio, Stella del podio\n\n## Premi per posizione\n- 4°–10°: 200 oro, 5 biglietti rilancio\n- Top 10% (11°–81°): 80 oro, 2 biglietti rilancio\n- Top 30% (82°–242°): 1 biglietto rilancio\n\n> Le ricompense ti aspettano in Regali."
+      },
+      "id": {
+        "title": "Musim 9: 반디 peringkat 1 legasi",
+        "body": "Peringkat legasi musim 9 sudah final. 806 pemain ikut serta.\n\n## Podium\n- #1 **반디** (Pemain 케일럽 할로웨이) 3.684 poin: 900 emas, 10 tiket undian ulang, Langganan Podium, Bingkai Elite\n- #2 **김명인** (Pemain 맥도날드) 3.388 poin: 450 emas, 6 tiket undian ulang, Bintang Podium, Edisi Elite\n- #3 **ニゴ** (Pemain 서명서) 3.242 poin: 270 emas, 5 tiket undian ulang, Bintang Podium\n\n## Hadiah peringkat\n- Peringkat 4–10: 200 emas, 5 tiket undian ulang\n- 10% teratas (peringkat 11–81): 80 emas, 2 tiket undian ulang\n- 30% teratas (peringkat 82–242): 1 tiket undian ulang\n\n> Hadiah menunggu di kotak hadiah.",
+        "summary": "#2 김명인 · #3 ニゴ",
+        "content": "Peringkat legasi musim 9 sudah final. 806 pemain ikut serta.\n\n## Podium\n- #1 **반디** (Pemain 케일럽 할로웨이) 3.684 poin: 900 emas, 10 tiket undian ulang, Langganan Podium, Bingkai Elite\n- #2 **김명인** (Pemain 맥도날드) 3.388 poin: 450 emas, 6 tiket undian ulang, Bintang Podium, Edisi Elite\n- #3 **ニゴ** (Pemain 서명서) 3.242 poin: 270 emas, 5 tiket undian ulang, Bintang Podium\n\n## Hadiah peringkat\n- Peringkat 4–10: 200 emas, 5 tiket undian ulang\n- 10% teratas (peringkat 11–81): 80 emas, 2 tiket undian ulang\n- 30% teratas (peringkat 82–242): 1 tiket undian ulang\n\n> Hadiah menunggu di kotak hadiah."
+      },
+      "tr": {
+        "title": "Sezon 9: miras birincisi 반디",
+        "body": "9. sezonun miras sıralaması kesinleşti. 806 oyuncu katıldı.\n\n## Podyum\n- 1. **반디** (Oyuncu 케일럽 할로웨이) 3.684 puan: 900 altın, 10 yeniden atış bileti, Podyum Müdavimi, Elit Çerçeve\n- 2. **김명인** (Oyuncu 맥도날드) 3.388 puan: 450 altın, 6 yeniden atış bileti, Podyum Yıldızı, Elit Sürüm\n- 3. **ニゴ** (Oyuncu 서명서) 3.242 puan: 270 altın, 5 yeniden atış bileti, Podyum Yıldızı\n\n## Sıralama ödülleri\n- 4.–10.: 200 altın, 5 yeniden atış bileti\n- İlk %10 (11.–81.): 80 altın, 2 yeniden atış bileti\n- İlk %30 (82.–242.): 1 yeniden atış bileti\n\n> Ödüller hediye kutunda seni bekliyor.",
+        "summary": "2. 김명인 · 3. ニゴ",
+        "content": "9. sezonun miras sıralaması kesinleşti. 806 oyuncu katıldı.\n\n## Podyum\n- 1. **반디** (Oyuncu 케일럽 할로웨이) 3.684 puan: 900 altın, 10 yeniden atış bileti, Podyum Müdavimi, Elit Çerçeve\n- 2. **김명인** (Oyuncu 맥도날드) 3.388 puan: 450 altın, 6 yeniden atış bileti, Podyum Yıldızı, Elit Sürüm\n- 3. **ニゴ** (Oyuncu 서명서) 3.242 puan: 270 altın, 5 yeniden atış bileti, Podyum Yıldızı\n\n## Sıralama ödülleri\n- 4.–10.: 200 altın, 5 yeniden atış bileti\n- İlk %10 (11.–81.): 80 altın, 2 yeniden atış bileti\n- İlk %30 (82.–242.): 1 yeniden atış bileti\n\n> Ödüller hediye kutunda seni bekliyor."
+      },
+      "ar": {
+        "title": "الموسم 9: 반디 الأول في الإرث",
+        "body": "حُسم ترتيب الإرث للموسم 9. شارك 806 لاعبًا.\n\n## منصة التتويج\n- 1. **반디** (اللاعب 케일럽 할로웨이) 3,684 نقطة: 900 ذهب، تذاكر إعادة السحب: 10، معتاد المنصة، إطار النخبة\n- 2. **김명인** (اللاعب 맥도날드) 3,388 نقطة: 450 ذهب، تذاكر إعادة السحب: 6، نجم المنصة، إصدار النخبة\n- 3. **ニゴ** (اللاعب 서명서) 3,242 نقطة: 270 ذهب، تذاكر إعادة السحب: 5، نجم المنصة\n\n## مكافآت الترتيب\n- المراكز 4–10: 200 ذهب، تذاكر إعادة السحب: 5\n- أفضل 10% (المراكز 11–81): 80 ذهب، تذاكر إعادة السحب: 2\n- أفضل 30% (المراكز 82–242): تذاكر إعادة السحب: 1\n\n> المكافآت بانتظارك في صندوق الهدايا.",
+        "summary": "2. 김명인 · 3. ニゴ",
+        "content": "حُسم ترتيب الإرث للموسم 9. شارك 806 لاعبًا.\n\n## منصة التتويج\n- 1. **반디** (اللاعب 케일럽 할로웨이) 3,684 نقطة: 900 ذهب، تذاكر إعادة السحب: 10، معتاد المنصة، إطار النخبة\n- 2. **김명인** (اللاعب 맥도날드) 3,388 نقطة: 450 ذهب، تذاكر إعادة السحب: 6، نجم المنصة، إصدار النخبة\n- 3. **ニゴ** (اللاعب 서명서) 3,242 نقطة: 270 ذهب، تذاكر إعادة السحب: 5، نجم المنصة\n\n## مكافآت الترتيب\n- المراكز 4–10: 200 ذهب، تذاكر إعادة السحب: 5\n- أفضل 10% (المراكز 11–81): 80 ذهب، تذاكر إعادة السحب: 2\n- أفضل 30% (المراكز 82–242): تذاكر إعادة السحب: 1\n\n> المكافآت بانتظارك في صندوق الهدايا."
+      }
+    }
+  },
+  {
     "id": "2026-12-28-newyear-open",
     "date": "2026-12-28",
     "title": "새해 이벤트 시작! 매일 선물이 와요",
@@ -293,155 +448,6 @@
         "tr": "Etkinliği aç",
         "id": "Buka event",
         "ar": "فتح الفعالية"
-      }
-    }
-  },
-  {
-    "id": "result-season-1797206400000",
-    "date": "2026-12-21",
-    "title": "시즌 8 레거시 1위, 김대환",
-    "body": "시즌 8 레거시 랭킹이 확정됐어요. 815명이 참가했어요.\n\n## 포디움\n- 1위 **김대환** (선수 케일럽 할로) 3,065점 — 골드 900, 리롤권 10\n- 2위 **밥국** (선수 강준서) 2,743점 — 골드 450, 리롤권 6, 포디움 스타 캐릭터\n- 3위 **반디** (선수 윤민재) 2,736점 — 골드 270, 리롤권 5\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤권 5\n- 상위 10% (11~82위) — 골드 80, 리롤권 2\n- 상위 30% (83~245위) — 리롤권 1\n\n> 보상은 선물함에서 받을 수 있어요.",
-    "important": false,
-    "category": "result",
-    "summary": "2위 밥국 · 3위 반디",
-    "content": "시즌 8 레거시 랭킹이 확정됐어요. 815명이 참가했어요.\n\n## 포디움\n- 1위 **김대환** (선수 케일럽 할로) 3,065점 — 골드 900, 리롤권 10\n- 2위 **밥국** (선수 강준서) 2,743점 — 골드 450, 리롤권 6, 포디움 스타 캐릭터\n- 3위 **반디** (선수 윤민재) 2,736점 — 골드 270, 리롤권 5\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤권 5\n- 상위 10% (11~82위) — 골드 80, 리롤권 2\n- 상위 30% (83~245위) — 리롤권 1\n\n> 보상은 선물함에서 받을 수 있어요.",
-    "banner": "/notice-art/results/baseball-career/season-1797206400000.png",
-    "hero": "/notice-art/results/baseball-career/season-1797206400000-hero.png",
-    "heroRatio": 1.226,
-    "result": {
-      "kind": "season",
-      "season": 8,
-      "participants": 815,
-      "bands": [
-        {
-          "kind": "ranks",
-          "from": 4,
-          "to": 10,
-          "gold": 200,
-          "tickets": 5
-        },
-        {
-          "kind": "top10",
-          "from": 11,
-          "to": 82,
-          "gold": 80,
-          "tickets": 2
-        },
-        {
-          "kind": "top30",
-          "from": 83,
-          "to": 245,
-          "gold": 0,
-          "tickets": 1
-        }
-      ],
-      "places": [
-        {
-          "rank": 1,
-          "name": "김대환",
-          "career": "케일럽 할로",
-          "score": 3065,
-          "avatar": "ponytailAce",
-          "gold": 900,
-          "tickets": 10,
-          "items": []
-        },
-        {
-          "rank": 2,
-          "name": "밥국",
-          "career": "강준서",
-          "score": 2743,
-          "avatar": "academyProdigy",
-          "gold": 450,
-          "tickets": 6,
-          "items": [
-            "podiumStar"
-          ]
-        },
-        {
-          "rank": 3,
-          "name": "반디",
-          "career": "윤민재",
-          "score": 2736,
-          "avatar": "streetBaller",
-          "gold": 270,
-          "tickets": 5,
-          "items": []
-        }
-      ]
-    },
-    "translations": {
-      "ko": {
-        "title": "시즌 8 레거시 1위, 김대환",
-        "body": "시즌 8 레거시 랭킹이 확정됐어요. 815명이 참가했어요.\n\n## 포디움\n- 1위 **김대환** (선수 케일럽 할로) 3,065점 — 골드 900, 리롤권 10\n- 2위 **밥국** (선수 강준서) 2,743점 — 골드 450, 리롤권 6, 포디움 스타 캐릭터\n- 3위 **반디** (선수 윤민재) 2,736점 — 골드 270, 리롤권 5\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤권 5\n- 상위 10% (11~82위) — 골드 80, 리롤권 2\n- 상위 30% (83~245위) — 리롤권 1\n\n> 보상은 선물함에서 받을 수 있어요.",
-        "summary": "2위 밥국 · 3위 반디",
-        "content": "시즌 8 레거시 랭킹이 확정됐어요. 815명이 참가했어요.\n\n## 포디움\n- 1위 **김대환** (선수 케일럽 할로) 3,065점 — 골드 900, 리롤권 10\n- 2위 **밥국** (선수 강준서) 2,743점 — 골드 450, 리롤권 6, 포디움 스타 캐릭터\n- 3위 **반디** (선수 윤민재) 2,736점 — 골드 270, 리롤권 5\n\n## 순위 보상\n- 4~10위 — 골드 200, 리롤권 5\n- 상위 10% (11~82위) — 골드 80, 리롤권 2\n- 상위 30% (83~245위) — 리롤권 1\n\n> 보상은 선물함에서 받을 수 있어요."
-      },
-      "en": {
-        "title": "Season 8 legacy #1: 김대환",
-        "body": "Season 8 legacy ranking is final. 815 players took part.\n\n## Podium\n- #1 **김대환** (player 케일럽 할로), 3,065 pts: 900 gold, 10 reroll tickets\n- #2 **밥국** (player 강준서), 2,743 pts: 450 gold, 6 reroll tickets, Podium Star character\n- #3 **반디** (player 윤민재), 2,736 pts: 270 gold, 5 reroll tickets\n\n## Rank rewards\n- #4–10: 200 gold, 5 reroll tickets\n- Top 10% (#11–82): 80 gold, 2 reroll tickets\n- Top 30% (#83–245): 1 reroll ticket\n\n> Rewards are waiting in your gift box.",
-        "summary": "#2 밥국 · #3 반디",
-        "content": "Season 8 legacy ranking is final. 815 players took part.\n\n## Podium\n- #1 **김대환** (player 케일럽 할로), 3,065 pts: 900 gold, 10 reroll tickets\n- #2 **밥국** (player 강준서), 2,743 pts: 450 gold, 6 reroll tickets, Podium Star character\n- #3 **반디** (player 윤민재), 2,736 pts: 270 gold, 5 reroll tickets\n\n## Rank rewards\n- #4–10: 200 gold, 5 reroll tickets\n- Top 10% (#11–82): 80 gold, 2 reroll tickets\n- Top 30% (#83–245): 1 reroll ticket\n\n> Rewards are waiting in your gift box."
-      },
-      "ja": {
-        "title": "シーズン8 レガシー1位は김대환",
-        "body": "シーズン8のレガシーランキングが確定しました。815人が参加しました。\n\n## 表彰台\n- 1位 **김대환**（選手 케일럽 할로） 3,065点：ゴールド900、リロール券10枚\n- 2位 **밥국**（選手 강준서） 2,743点：ゴールド450、リロール券6枚、表彰台のスター\n- 3位 **반디**（選手 윤민재） 2,736点：ゴールド270、リロール券5枚\n\n## 順位報酬\n- 4〜10位：ゴールド200、リロール券5枚\n- 上位10%（11〜82位）：ゴールド80、リロール券2枚\n- 上位30%（83〜245位）：リロール券1枚\n\n> 報酬はプレゼントボックスで受け取れます。",
-        "summary": "2位 밥국 · 3位 반디",
-        "content": "シーズン8のレガシーランキングが確定しました。815人が参加しました。\n\n## 表彰台\n- 1位 **김대환**（選手 케일럽 할로） 3,065点：ゴールド900、リロール券10枚\n- 2位 **밥국**（選手 강준서） 2,743点：ゴールド450、リロール券6枚、表彰台のスター\n- 3位 **반디**（選手 윤민재） 2,736点：ゴールド270、リロール券5枚\n\n## 順位報酬\n- 4〜10位：ゴールド200、リロール券5枚\n- 上位10%（11〜82位）：ゴールド80、リロール券2枚\n- 上位30%（83〜245位）：リロール券1枚\n\n> 報酬はプレゼントボックスで受け取れます。"
-      },
-      "zh": {
-        "title": "第8赛季传奇分第1名：김대환",
-        "body": "第8赛季传奇分排名已确定，共有815人参加。\n\n## 领奖台\n- 第1名 **김대환**（球员 케일럽 할로） 3,065分：金币900、10张重掷券\n- 第2名 **밥국**（球员 강준서） 2,743分：金币450、6张重掷券、领奖台之星\n- 第3名 **반디**（球员 윤민재） 2,736分：金币270、5张重掷券\n\n## 排名奖励\n- 第4~10名：金币200、5张重掷券\n- 前10%（第11~82名）：金币80、2张重掷券\n- 前30%（第83~245名）：1张重掷券\n\n> 奖励可在礼物箱领取。",
-        "summary": "第2名 밥국 · 第3名 반디",
-        "content": "第8赛季传奇分排名已确定，共有815人参加。\n\n## 领奖台\n- 第1名 **김대환**（球员 케일럽 할로） 3,065分：金币900、10张重掷券\n- 第2名 **밥국**（球员 강준서） 2,743分：金币450、6张重掷券、领奖台之星\n- 第3名 **반디**（球员 윤민재） 2,736分：金币270、5张重掷券\n\n## 排名奖励\n- 第4~10名：金币200、5张重掷券\n- 前10%（第11~82名）：金币80、2张重掷券\n- 前30%（第83~245名）：1张重掷券\n\n> 奖励可在礼物箱领取。"
-      },
-      "es": {
-        "title": "Temporada 8: 김대환, n.º 1 en legado",
-        "body": "La clasificación de legado de la temporada 8 ya es definitiva. Participaron 815 jugadores.\n\n## Podio\n- 1.º **김대환** (Jugador 케일럽 할로) 3.065 pts: 900 de oro, 10 vales de tirada\n- 2.º **밥국** (Jugador 강준서) 2.743 pts: 450 de oro, 6 vales de tirada, Estrella del podio\n- 3.º **반디** (Jugador 윤민재) 2.736 pts: 270 de oro, 5 vales de tirada\n\n## Recompensas por puesto\n- 4.º–10.º: 200 de oro, 5 vales de tirada\n- Top 10% (11.º–82.º): 80 de oro, 2 vales de tirada\n- Top 30% (83.º–245.º): 1 vale de tirada\n\n> Las recompensas te esperan en el buzón de regalos.",
-        "summary": "2.º 밥국 · 3.º 반디",
-        "content": "La clasificación de legado de la temporada 8 ya es definitiva. Participaron 815 jugadores.\n\n## Podio\n- 1.º **김대환** (Jugador 케일럽 할로) 3.065 pts: 900 de oro, 10 vales de tirada\n- 2.º **밥국** (Jugador 강준서) 2.743 pts: 450 de oro, 6 vales de tirada, Estrella del podio\n- 3.º **반디** (Jugador 윤민재) 2.736 pts: 270 de oro, 5 vales de tirada\n\n## Recompensas por puesto\n- 4.º–10.º: 200 de oro, 5 vales de tirada\n- Top 10% (11.º–82.º): 80 de oro, 2 vales de tirada\n- Top 30% (83.º–245.º): 1 vale de tirada\n\n> Las recompensas te esperan en el buzón de regalos."
-      },
-      "pt": {
-        "title": "Temporada 8: 김대환 é o 1º em legado",
-        "body": "O ranking de legado da temporada 8 foi definido. 815 jogadores participaram.\n\n## Pódio\n- 1º **김대환** (Jogador 케일럽 할로) 3.065 pts: 900 de ouro, 10 vales de nova tentativa\n- 2º **밥국** (Jogador 강준서) 2.743 pts: 450 de ouro, 6 vales de nova tentativa, Estrela do pódio\n- 3º **반디** (Jogador 윤민재) 2.736 pts: 270 de ouro, 5 vales de nova tentativa\n\n## Recompensas por posição\n- 4º–10º: 200 de ouro, 5 vales de nova tentativa\n- Top 10% (11º–82º): 80 de ouro, 2 vales de nova tentativa\n- Top 30% (83º–245º): 1 vale de nova tentativa\n\n> As recompensas estão na caixa de presentes.",
-        "summary": "2º 밥국 · 3º 반디",
-        "content": "O ranking de legado da temporada 8 foi definido. 815 jogadores participaram.\n\n## Pódio\n- 1º **김대환** (Jogador 케일럽 할로) 3.065 pts: 900 de ouro, 10 vales de nova tentativa\n- 2º **밥국** (Jogador 강준서) 2.743 pts: 450 de ouro, 6 vales de nova tentativa, Estrela do pódio\n- 3º **반디** (Jogador 윤민재) 2.736 pts: 270 de ouro, 5 vales de nova tentativa\n\n## Recompensas por posição\n- 4º–10º: 200 de ouro, 5 vales de nova tentativa\n- Top 10% (11º–82º): 80 de ouro, 2 vales de nova tentativa\n- Top 30% (83º–245º): 1 vale de nova tentativa\n\n> As recompensas estão na caixa de presentes."
-      },
-      "fr": {
-        "title": "Saison 8 : 김대환, n° 1 en héritage",
-        "body": "Le classement d’héritage de la saison 8 est définitif. 815 joueurs y ont participé.\n\n## Podium\n- 1er **김대환** (Joueur 케일럽 할로) 3 065 pts : 900 d’or, 10 tickets de relance\n- 2e **밥국** (Joueur 강준서) 2 743 pts : 450 d’or, 6 tickets de relance, Star du podium\n- 3e **반디** (Joueur 윤민재) 2 736 pts : 270 d’or, 5 tickets de relance\n\n## Récompenses de classement\n- 4e–10e : 200 d’or, 5 tickets de relance\n- Top 10 % (11e–82e) : 80 d’or, 2 tickets de relance\n- Top 30 % (83e–245e) : 1 ticket de relance\n\n> Les récompenses t’attendent dans la boîte à cadeaux.",
-        "summary": "2e 밥국 · 3e 반디",
-        "content": "Le classement d’héritage de la saison 8 est définitif. 815 joueurs y ont participé.\n\n## Podium\n- 1er **김대환** (Joueur 케일럽 할로) 3 065 pts : 900 d’or, 10 tickets de relance\n- 2e **밥국** (Joueur 강준서) 2 743 pts : 450 d’or, 6 tickets de relance, Star du podium\n- 3e **반디** (Joueur 윤민재) 2 736 pts : 270 d’or, 5 tickets de relance\n\n## Récompenses de classement\n- 4e–10e : 200 d’or, 5 tickets de relance\n- Top 10 % (11e–82e) : 80 d’or, 2 tickets de relance\n- Top 30 % (83e–245e) : 1 ticket de relance\n\n> Les récompenses t’attendent dans la boîte à cadeaux."
-      },
-      "de": {
-        "title": "Saison 8: 김대환 ist Nummer 1 im Vermächtnis",
-        "body": "Die Vermächtnis-Rangliste der Saison 8 steht fest. 815 Spieler haben teilgenommen.\n\n## Podium\n- 1. **김대환** (Spieler 케일럽 할로) 3.065 Pkt.: 900 Gold, 10 Neuwurf-Tickets\n- 2. **밥국** (Spieler 강준서) 2.743 Pkt.: 450 Gold, 6 Neuwurf-Tickets, Podiumsstar\n- 3. **반디** (Spieler 윤민재) 2.736 Pkt.: 270 Gold, 5 Neuwurf-Tickets\n\n## Platzierungsbelohnungen\n- Platz 4–10: 200 Gold, 5 Neuwurf-Tickets\n- Top 10 % (Platz 11–82): 80 Gold, 2 Neuwurf-Tickets\n- Top 30 % (Platz 83–245): 1 Neuwurf-Ticket\n\n> Die Belohnungen liegen in deiner Geschenkbox.",
-        "summary": "2. 밥국 · 3. 반디",
-        "content": "Die Vermächtnis-Rangliste der Saison 8 steht fest. 815 Spieler haben teilgenommen.\n\n## Podium\n- 1. **김대환** (Spieler 케일럽 할로) 3.065 Pkt.: 900 Gold, 10 Neuwurf-Tickets\n- 2. **밥국** (Spieler 강준서) 2.743 Pkt.: 450 Gold, 6 Neuwurf-Tickets, Podiumsstar\n- 3. **반디** (Spieler 윤민재) 2.736 Pkt.: 270 Gold, 5 Neuwurf-Tickets\n\n## Platzierungsbelohnungen\n- Platz 4–10: 200 Gold, 5 Neuwurf-Tickets\n- Top 10 % (Platz 11–82): 80 Gold, 2 Neuwurf-Tickets\n- Top 30 % (Platz 83–245): 1 Neuwurf-Ticket\n\n> Die Belohnungen liegen in deiner Geschenkbox."
-      },
-      "it": {
-        "title": "Stagione 8: 김대환 primo per eredità",
-        "body": "La classifica eredità della stagione 8 è definitiva. Hanno partecipato 815 giocatori.\n\n## Podio\n- 1° **김대환** (Giocatore 케일럽 할로) 3.065 pt: 900 oro, 10 biglietti rilancio\n- 2° **밥국** (Giocatore 강준서) 2.743 pt: 450 oro, 6 biglietti rilancio, Stella del podio\n- 3° **반디** (Giocatore 윤민재) 2.736 pt: 270 oro, 5 biglietti rilancio\n\n## Premi per posizione\n- 4°–10°: 200 oro, 5 biglietti rilancio\n- Top 10% (11°–82°): 80 oro, 2 biglietti rilancio\n- Top 30% (83°–245°): 1 biglietto rilancio\n\n> Le ricompense ti aspettano in Regali.",
-        "summary": "2° 밥국 · 3° 반디",
-        "content": "La classifica eredità della stagione 8 è definitiva. Hanno partecipato 815 giocatori.\n\n## Podio\n- 1° **김대환** (Giocatore 케일럽 할로) 3.065 pt: 900 oro, 10 biglietti rilancio\n- 2° **밥국** (Giocatore 강준서) 2.743 pt: 450 oro, 6 biglietti rilancio, Stella del podio\n- 3° **반디** (Giocatore 윤민재) 2.736 pt: 270 oro, 5 biglietti rilancio\n\n## Premi per posizione\n- 4°–10°: 200 oro, 5 biglietti rilancio\n- Top 10% (11°–82°): 80 oro, 2 biglietti rilancio\n- Top 30% (83°–245°): 1 biglietto rilancio\n\n> Le ricompense ti aspettano in Regali."
-      },
-      "id": {
-        "title": "Musim 8: 김대환 peringkat 1 legasi",
-        "body": "Peringkat legasi musim 8 sudah final. 815 pemain ikut serta.\n\n## Podium\n- #1 **김대환** (Pemain 케일럽 할로) 3.065 poin: 900 emas, 10 tiket undian ulang\n- #2 **밥국** (Pemain 강준서) 2.743 poin: 450 emas, 6 tiket undian ulang, Bintang Podium\n- #3 **반디** (Pemain 윤민재) 2.736 poin: 270 emas, 5 tiket undian ulang\n\n## Hadiah peringkat\n- Peringkat 4–10: 200 emas, 5 tiket undian ulang\n- 10% teratas (peringkat 11–82): 80 emas, 2 tiket undian ulang\n- 30% teratas (peringkat 83–245): 1 tiket undian ulang\n\n> Hadiah menunggu di kotak hadiah.",
-        "summary": "#2 밥국 · #3 반디",
-        "content": "Peringkat legasi musim 8 sudah final. 815 pemain ikut serta.\n\n## Podium\n- #1 **김대환** (Pemain 케일럽 할로) 3.065 poin: 900 emas, 10 tiket undian ulang\n- #2 **밥국** (Pemain 강준서) 2.743 poin: 450 emas, 6 tiket undian ulang, Bintang Podium\n- #3 **반디** (Pemain 윤민재) 2.736 poin: 270 emas, 5 tiket undian ulang\n\n## Hadiah peringkat\n- Peringkat 4–10: 200 emas, 5 tiket undian ulang\n- 10% teratas (peringkat 11–82): 80 emas, 2 tiket undian ulang\n- 30% teratas (peringkat 83–245): 1 tiket undian ulang\n\n> Hadiah menunggu di kotak hadiah."
-      },
-      "tr": {
-        "title": "Sezon 8: miras birincisi 김대환",
-        "body": "8. sezonun miras sıralaması kesinleşti. 815 oyuncu katıldı.\n\n## Podyum\n- 1. **김대환** (Oyuncu 케일럽 할로) 3.065 puan: 900 altın, 10 yeniden atış bileti\n- 2. **밥국** (Oyuncu 강준서) 2.743 puan: 450 altın, 6 yeniden atış bileti, Podyum Yıldızı\n- 3. **반디** (Oyuncu 윤민재) 2.736 puan: 270 altın, 5 yeniden atış bileti\n\n## Sıralama ödülleri\n- 4.–10.: 200 altın, 5 yeniden atış bileti\n- İlk %10 (11.–82.): 80 altın, 2 yeniden atış bileti\n- İlk %30 (83.–245.): 1 yeniden atış bileti\n\n> Ödüller hediye kutunda seni bekliyor.",
-        "summary": "2. 밥국 · 3. 반디",
-        "content": "8. sezonun miras sıralaması kesinleşti. 815 oyuncu katıldı.\n\n## Podyum\n- 1. **김대환** (Oyuncu 케일럽 할로) 3.065 puan: 900 altın, 10 yeniden atış bileti\n- 2. **밥국** (Oyuncu 강준서) 2.743 puan: 450 altın, 6 yeniden atış bileti, Podyum Yıldızı\n- 3. **반디** (Oyuncu 윤민재) 2.736 puan: 270 altın, 5 yeniden atış bileti\n\n## Sıralama ödülleri\n- 4.–10.: 200 altın, 5 yeniden atış bileti\n- İlk %10 (11.–82.): 80 altın, 2 yeniden atış bileti\n- İlk %30 (83.–245.): 1 yeniden atış bileti\n\n> Ödüller hediye kutunda seni bekliyor."
-      },
-      "ar": {
-        "title": "الموسم 8: 김대환 الأول في الإرث",
-        "body": "حُسم ترتيب الإرث للموسم 8. شارك 815 لاعبًا.\n\n## منصة التتويج\n- 1. **김대환** (اللاعب 케일럽 할로) 3,065 نقطة: 900 ذهب، تذاكر إعادة السحب: 10\n- 2. **밥국** (اللاعب 강준서) 2,743 نقطة: 450 ذهب، تذاكر إعادة السحب: 6، نجم المنصة\n- 3. **반디** (اللاعب 윤민재) 2,736 نقطة: 270 ذهب، تذاكر إعادة السحب: 5\n\n## مكافآت الترتيب\n- المراكز 4–10: 200 ذهب، تذاكر إعادة السحب: 5\n- أفضل 10% (المراكز 11–82): 80 ذهب، تذاكر إعادة السحب: 2\n- أفضل 30% (المراكز 83–245): تذاكر إعادة السحب: 1\n\n> المكافآت بانتظارك في صندوق الهدايا.",
-        "summary": "2. 밥국 · 3. 반디",
-        "content": "حُسم ترتيب الإرث للموسم 8. شارك 815 لاعبًا.\n\n## منصة التتويج\n- 1. **김대환** (اللاعب 케일럽 할로) 3,065 نقطة: 900 ذهب، تذاكر إعادة السحب: 10\n- 2. **밥국** (اللاعب 강준서) 2,743 نقطة: 450 ذهب، تذاكر إعادة السحب: 6، نجم المنصة\n- 3. **반디** (اللاعب 윤민재) 2,736 نقطة: 270 ذهب، تذاكر إعادة السحب: 5\n\n## مكافآت الترتيب\n- المراكز 4–10: 200 ذهب، تذاكر إعادة السحب: 5\n- أفضل 10% (المراكز 11–82): 80 ذهب، تذاكر إعادة السحب: 2\n- أفضل 30% (المراكز 83–245): تذاكر إعادة السحب: 1\n\n> المكافآت بانتظارك في صندوق الهدايا."
       }
     }
   },
