@@ -56,11 +56,6 @@
       "baseball-career": "skip: football weekly league only",
       "sack-race": "skip: football weekly league only"
     },
-    "result-cup-2026-12-14": {
-      "basketball-career": "skip: weekend cups are football league only (siblings have no league)",
-      "baseball-career": "skip: weekend cups are football league only (siblings have no league)",
-      "sack-race": "skip: weekend cups are football league only (siblings have no league)"
-    },
     "result-season-1797206400000": {
       "basketball-career": "skip: football season podium from football data; baseball/basketball post their own podium via their tool/results_notice/post.py (since 2026-12-14)",
       "baseball-career": "skip: football season podium from football data; baseball/basketball post their own podium via their tool/results_notice/post.py (since 2026-12-14)",
@@ -100,6 +95,11 @@
       "basketball-career": "skip: football player enhancement; the siblings have it switched off",
       "baseball-career": "skip: football player enhancement; the siblings have it switched off",
       "sack-race": "skip: football player enhancement; the siblings have it switched off"
+    },
+    "result-weekly-2026-12-21": {
+      "basketball-career": "skip: the weekly league is football only (siblings have no league)",
+      "baseball-career": "skip: the weekly league is football only (siblings have no league)",
+      "sack-race": "skip: the weekly league is football only (siblings have no league)"
     }
   }
 }
