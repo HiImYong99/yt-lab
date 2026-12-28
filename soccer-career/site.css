@@ -200,6 +200,7 @@ html:lang(ko) .age:not(:has(b)) { font-size: 27px; }
 /* The club of retired players */
 .club { padding-block: 112px; background: var(--deep); color: #fff; }
 .club p { color: #DCE9DF; }
+.club p a { color: #fff; font-weight: 700; }
 .field { display: grid; grid-template-columns: 330px minmax(0, 1fr); gap: 28px; align-items: stretch; margin-top: 48px; }
 .card { display: flex; align-items: center; border-radius: 18px; background: #0F1A2E; overflow: hidden; }
 .card img { width: 100%; }

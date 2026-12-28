@@ -41,11 +41,10 @@ ODDS_SINCE = '2026-12-28'
 RELEASED = '2026-09-21'
 TOPICS_PUBLISHED = '2026-11-02'
 # Bump when the main page's copy changes; feeds JSON-LD and the sitemap.
-LANDING_UPDATED = '2026-12-22'
+LANDING_UPDATED = '2026-12-28'
 # Bump when the guide or topic pages change by more than their numbers.
 PAGES_UPDATED = '2026-12-28'
 ORG_PROFILES = ['https://www.instagram.com/soccer.career.global/']
-APP_PROFILES = ['https://namu.wiki/w/%EC%B6%95%EA%B5%AC%EC%84%A0%EC%88%98%20%ED%82%A4%EC%9A%B0%EA%B8%B0']
 PRETENDARD = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css'
 
 
@@ -307,7 +306,6 @@ def json_ld(strings, code, guide, image):
                 node['installUrl'] = [app, play]
                 node['sameAs'] = [app, play] + [url for url in node.get('sameAs', [])
                                               if not url.startswith(('https://apps.apple.com/', 'https://play.google.com/'))]
-                node['sameAs'] += APP_PROFILES
                 node['gamePlatform'] = list(dict.fromkeys(node.get('gamePlatform', []) + ['Web browser']))
                 node['datePublished'] = RELEASED
                 node['dateModified'] = LANDING_UPDATED

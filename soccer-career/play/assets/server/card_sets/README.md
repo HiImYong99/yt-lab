@@ -39,3 +39,7 @@ One file per set: `s<N>.json`. Each set replaces the whole growth card pool for 
 | unique | 3 | 10 | 1 | · | 1 | 1 | 1 | 1 | 4 | 22 |
 | legend | · | 5 | · | · | · | · | · | · | 5 | 10 |
 | **Total** | 12 | 40 | 4 | 4 | 6 | 6 | 6 | 6 | 23 | 107 |
+
+## s2 "뜨거운 겨울 / Winter Heat"
+
+Same count by rarity × gate as s1, plus two evolve-only cards (R31, E29) reached from C17. Report: `docs/card-sets/s2.md`.
