@@ -134,7 +134,7 @@ def render(code, data):
         table((enh['grade'], '%'), [(d['what'], pct(d['pct'])) for d in enh['drops']]),
         f'<p>{escape(enh["floor"])}</p>\n<ul>' + ''.join(f'<li>{escape(r)}</li>' for r in enh['rules']) + '</ul>\n',
         f'<h2>{escape(roll["title"])}</h2>\n<p>{escape(roll["what"])}</p>\n<p>{escape(roll["same"])}</p>\n<h3>OVR</h3>\n',
-        table((start, *map(pct, roll['bands'])), [(s['what'], *s['ovr']) for s in roll['starts']], ' wide'),
+        table((start, *(f'{b:.1f}'.replace('.', number(0.5, code)[1]) + pct(0)[1:] for b in roll['bands'])), [(s['what'], *s['ovr']) for s in roll['starts']], ' wide'),
         f'<h3>{escape(types["title"])}</h3>\n',
         table((types['title'], '%'), [(t['what'], pct(t['pct'])) for t in types['rows']]),
         f'<p>{escape(types["lateStarts"])}: {escape(types["late"])} {pct(100)}</p>\n<h3>{escape(look["title"])}</h3>\n',
