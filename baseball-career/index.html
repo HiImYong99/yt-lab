@@ -29,6 +29,7 @@
   a.store { display: block; margin: 10px 0; padding: 15px; border-radius: 14px; font-weight: 800; text-decoration: none; }
   a.ios { background: #FFC530; color: #0A1020; }
   a.android { background: #18223A; color: #EAF0FA; border: 1px solid #27345A; }
+  a.odds { display: inline-block; margin-top: 14px; padding: 8px 12px; color: #9EABC2; font-size: 14px; }
 </style>
 </head>
 <body>
@@ -38,6 +39,7 @@
   <p id="d">17살 고교생에서 빅리그 전설까지, 나만의 야구 커리어</p>
   <a class="store ios" id="ios" href="https://apps.apple.com/app/id6822653314">App Store</a>
   <a class="store android" id="android" href="https://play.google.com/store/apps/details?id=site.ytlab.baseball_career">Google Play</a>
+  <a class="odds" id="odds" href="odds/">확률 정보</a>
 </main>
 <script>
   // One address for the share card's QR: each phone goes to its own store,
@@ -50,6 +52,8 @@
       document.documentElement.lang = 'en';
       document.getElementById('t').textContent = 'Five Tool: Baseball Career';
       document.getElementById('d').textContent = 'High-school prospect to big-league legend - your own baseball career.';
+      document.getElementById('odds').textContent = 'Odds';
+      document.getElementById('odds').href = 'en/odds/';
     }
     // ?s= says which shared picture or line sent them (card, share, award,
     // recap). Play hands it to the app as the install referrer; the app logs
