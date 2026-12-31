@@ -41,9 +41,9 @@ ODDS_SINCE = '2026-12-28'
 RELEASED = '2026-09-21'
 TOPICS_PUBLISHED = '2026-11-02'
 # Bump when the main page's copy changes; feeds JSON-LD and the sitemap.
-LANDING_UPDATED = '2026-12-28'
+LANDING_UPDATED = '2026-12-31'
 # Bump when the guide or topic pages change by more than their numbers.
-PAGES_UPDATED = '2026-12-28'
+PAGES_UPDATED = '2026-12-31'
 ORG_PROFILES = ['https://www.instagram.com/soccer.career.global/']
 PRETENDARD = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css'
 

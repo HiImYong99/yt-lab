@@ -43,3 +43,11 @@ One file per set: `s<N>.json`. Each set replaces the whole growth card pool for 
 ## s2 "뜨거운 겨울 / Winter Heat"
 
 Same count by rarity × gate as s1, plus two evolve-only cards (R31, E29) reached from C17. Report: `docs/card-sets/s2.md`.
+
+## s3 "새해 킥오프 / New Year Kickoff"
+
+New Year: resolutions, calendar, lucky money, fireworks, a fresh start (owner 2026-12-26). Same count by rarity × gate as s1 and s2, plus R31 and E29 (from C17), which only come by evolving. Report: `docs/card-sets/s3.md`.
+
+## s4 "쇼타임 / Showtime"
+
+Football as a stage: rehearsal, audition, bit part, lead role, encore, curtain call. First drafted as s3, moved to 2027-01-18 by the owner on 2026-12-26. Same counts, plus three evolve-only cards: R31 and E29 (from C17) and U23 (from E26). Report: `docs/card-sets/s4.md`.
