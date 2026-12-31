@@ -100,6 +100,11 @@
       "basketball-career": "skip: football season podium from football data; baseball/basketball post their own podium via their tool/results_notice/post.py (since 2026-12-14)",
       "baseball-career": "skip: football season podium from football data; baseball/basketball post their own podium via their tool/results_notice/post.py (since 2026-12-14)",
       "sack-race": "skip: football season podium from football data; baseball/basketball post their own podium via their tool/results_notice/post.py (since 2026-12-14)"
+    },
+    "2026-12-update-283": {
+      "basketball-career": "skip: football 2.8.3 update notes; each sibling announces its own version",
+      "baseball-career": "skip: football 2.8.3 update notes; each sibling announces its own version",
+      "sack-race": "skip: football 2.8.3 update notes; each sibling announces its own version"
     }
   }
 }
