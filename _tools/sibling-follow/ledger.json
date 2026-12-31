@@ -105,6 +105,11 @@
       "basketball-career": "skip: football 2.8.3 update notes; each sibling announces its own version",
       "baseball-career": "skip: football 2.8.3 update notes; each sibling announces its own version",
       "sack-race": "skip: football 2.8.3 update notes; each sibling announces its own version"
+    },
+    "2027-01-01-newyear-gift": {
+      "basketball-career": "mirrored",
+      "baseball-career": "mirrored",
+      "sack-race": "mirrored"
     }
   }
 }

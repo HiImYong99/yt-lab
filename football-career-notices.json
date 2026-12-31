@@ -1,5 +1,104 @@
 [
   {
+    "id": "2027-01-01-newyear-gift",
+    "date": "2027-01-01",
+    "title": "새해 선물: 댕기 한복 에이스 + 골드 1,000",
+    "body": "- 1월 1일(금)부터 3일(일) 사이에 접속하면 댕기 한복 에이스, 2027 새해 카드, 골드 1,000, 리롤권 20장을 드려요. 계정당 한 번이에요.\n- 선물은 선물함으로 와요.\n- 새해 이벤트는 1월 3일(일)까지예요. 한국 시간 기준이에요.\n- 이벤트 창이 보이지 않으면 최신 버전으로 업데이트해 주세요.\n- 새해 복 많이 받으세요!",
+    "important": true,
+    "category": "event",
+    "period": {
+      "start": "2026-12-28T00:00:00+09:00",
+      "end": "2027-01-03T23:59:59+09:00"
+    },
+    "summary": "1월 3일까지 접속하면 댕기 한복 에이스, 2027 새해 카드, 골드 1,000, 리롤권 20장을 드려요.",
+    "banner": "/notice-art/events/football-career/2027-01-01-newyear-gift-square.png",
+    "hero": "/notice-art/events/football-career/2027-01-01-newyear-gift.png",
+    "translations": {
+      "ko": {
+        "title": "새해 선물: 댕기 한복 에이스 + 골드 1,000",
+        "body": "- 1월 1일(금)부터 3일(일) 사이에 접속하면 댕기 한복 에이스, 2027 새해 카드, 골드 1,000, 리롤권 20장을 드려요. 계정당 한 번이에요.\n- 선물은 선물함으로 와요.\n- 새해 이벤트는 1월 3일(일)까지예요. 한국 시간 기준이에요.\n- 이벤트 창이 보이지 않으면 최신 버전으로 업데이트해 주세요.\n- 새해 복 많이 받으세요!",
+        "summary": "1월 3일까지 접속하면 댕기 한복 에이스, 2027 새해 카드, 골드 1,000, 리롤권 20장을 드려요."
+      },
+      "en": {
+        "title": "New Year gift: Daenggi Hanbok Ace + 1,000 gold",
+        "body": "- Log in between Fri, Jan 1 and Sun, Jan 3 to get the Daenggi Hanbok Ace, the 2027 New Year card, 1,000 gold and 20 reroll tickets. Once per account.\n- The gift arrives in your gift box.\n- The New Year event runs through Sun, Jan 3, Korea time.\n- If you don’t see the event window, please update to the latest version.\n- Happy New Year!",
+        "summary": "Log in by Jan 3 for the Daenggi Hanbok Ace, the 2027 New Year card, 1,000 gold and 20 reroll tickets."
+      },
+      "ja": {
+        "title": "新年ギフト：テンギ・ハンボクエース＋1,000ゴールド",
+        "body": "- 1月1日（金）〜3日（日）にログインすると、テンギ・ハンボクエース、2027新年カード、1,000ゴールド、リロール券20枚をプレゼントします。1アカウントにつき1回です。\n- ギフトはギフトボックスに届きます。\n- 新年イベントは1月3日（日）まで、日本時間です。\n- イベント画面が表示されない場合は、最新バージョンにアップデートしてください。\n- 明けましておめでとうございます！",
+        "summary": "1月3日までにログインすると、テンギ・ハンボクエース、2027新年カード、1,000ゴールド、リロール券20枚がもらえます。"
+      },
+      "zh": {
+        "title": "新年礼物：丹吉韩服王牌 + 1,000金币",
+        "body": "- 1月1日（周五）至3日（周日）登录，即可领取丹吉韩服王牌、2027新年卡片、1,000金币和20张重掷券。每个账号限一次。\n- 礼物会送到礼物箱。\n- 新年活动持续到1月3日（周日），以韩国时间为准。\n- 如果看不到活动窗口，请更新到最新版本。\n- 新年快乐！",
+        "summary": "1月3日（含）前登录，即可领取丹吉韩服王牌、2027新年卡片、1,000金币和20张重掷券。"
+      },
+      "es": {
+        "title": "Regalo de Año Nuevo: as hanbok con daenggi + 1.000 de oro",
+        "body": "- Entra entre el viernes 1 y el domingo 3 de enero y consigue al as hanbok con daenggi, la carta de Año Nuevo 2027, 1.000 de oro y 20 vales de tirada. Una vez por cuenta.\n- El regalo llega a tu buzón de regalos.\n- El evento de Año Nuevo dura hasta el domingo 3 de enero, hora de Corea.\n- Si no ves la ventana del evento, actualiza a la última versión.\n- ¡Feliz Año Nuevo!",
+        "summary": "Entra hasta el 3 de enero y consigue al as hanbok con daenggi, la carta 2027, 1.000 de oro y 20 vales de tirada."
+      },
+      "pt": {
+        "title": "Presente de Ano-Novo: craque hanbok com daenggi + 1.000 de ouro",
+        "body": "- Entre no jogo de sexta, 1º, a domingo, 3 de janeiro, e ganhe o craque hanbok com daenggi, a carta de Ano-Novo 2027, 1.000 de ouro e 20 vales de nova tentativa. Uma vez por conta.\n- O presente chega à sua caixa de presentes.\n- O evento de Ano-Novo vai até domingo, 3 de janeiro, no horário da Coreia.\n- Se a janela do evento não aparecer, atualize para a versão mais recente.\n- Feliz Ano-Novo!",
+        "summary": "Entre até 3 de janeiro e ganhe o craque hanbok com daenggi, a carta 2027, 1.000 de ouro e 20 vales de nova tentativa."
+      },
+      "fr": {
+        "title": "Cadeau du Nouvel An : as hanbok à daenggi + 1 000 d’or",
+        "body": "- Connectez-vous entre le vendredi 1er et le dimanche 3 janvier pour recevoir l’as hanbok à daenggi, la carte du Nouvel An 2027, 1 000 d’or et 20 tickets de relance. Une fois par compte.\n- Le cadeau arrive dans votre boîte à cadeaux.\n- L’événement du Nouvel An dure jusqu’au dimanche 3 janvier, heure de Corée.\n- Si la fenêtre de l’événement ne s’affiche pas, installez la dernière version.\n- Bonne année !",
+        "summary": "Connectez-vous d’ici le 3 janvier : l’as hanbok à daenggi, la carte 2027, 1 000 d’or et 20 tickets de relance vous attendent."
+      },
+      "de": {
+        "title": "Neujahrsgeschenk: Daenggi-Hanbok-Ass + 1.000 Gold",
+        "body": "- Logge dich zwischen Freitag, 1., und Sonntag, 3. Januar, ein und erhalte das Daenggi-Hanbok-Ass, die Neujahrskarte 2027, 1.000 Gold und 20 Neuwurf-Tickets. Einmal pro Konto.\n- Das Geschenk landet in deiner Geschenkbox.\n- Das Neujahrsevent läuft bis Sonntag, 3. Januar, koreanische Zeit.\n- Wenn du das Eventfenster nicht siehst, aktualisiere bitte auf die neueste Version.\n- Frohes neues Jahr!",
+        "summary": "Logge dich bis zum 3. Januar ein und erhalte das Daenggi-Hanbok-Ass, die 2027-Karte, 1.000 Gold und 20 Neuwurf-Tickets."
+      },
+      "it": {
+        "title": "Regalo di Capodanno: asso hanbok con daenggi + 1.000 oro",
+        "body": "- Accedi tra venerdì 1° e domenica 3 gennaio e ricevi l’asso hanbok con daenggi, la carta di Capodanno 2027, 1.000 oro e 20 biglietti rilancio. Una volta per account.\n- Il regalo arriva nella scatola dei regali.\n- L’evento di Capodanno dura fino a domenica 3 gennaio, ora coreana.\n- Se non vedi la finestra dell’evento, aggiorna all’ultima versione.\n- Buon anno!",
+        "summary": "Accedi entro il 3 gennaio e ricevi l’asso hanbok con daenggi, la carta 2027, 1.000 oro e 20 biglietti rilancio."
+      },
+      "tr": {
+        "title": "Yılbaşı hediyesi: Daenggili hanboklu as + 1.000 altın",
+        "body": "- 1 Ocak Cuma ile 3 Ocak Pazar arasında giriş yap; Daenggili hanboklu as, 2027 Yeni Yıl kartı, 1.000 altın ve 20 yeniden atış bileti kazan. Hesap başına bir kez.\n- Hediye, hediye kutuna gelir.\n- Yılbaşı etkinliği Kore saatiyle 3 Ocak Pazar gününe kadar sürer.\n- Etkinlik penceresini görmüyorsan lütfen en son sürüme güncelle.\n- Mutlu yıllar!",
+        "summary": "3 Ocak’a kadar giriş yap; Daenggili hanboklu as, 2027 kartı, 1.000 altın ve 20 yeniden atış bileti kazan."
+      },
+      "id": {
+        "title": "Hadiah Tahun Baru: Andalan hanbok daenggi + 1.000 emas",
+        "body": "- Masuk antara Jumat, 1 Januari dan Minggu, 3 Januari untuk mendapat Andalan hanbok daenggi, kartu Tahun Baru 2027, 1.000 emas, dan 20 tiket undian ulang. Sekali per akun.\n- Hadiah dikirim ke kotak hadiahmu.\n- Event Tahun Baru berlangsung sampai Minggu, 3 Januari, waktu Korea.\n- Jika jendela event tidak muncul, perbarui ke versi terbaru.\n- Selamat Tahun Baru!",
+        "summary": "Masuk paling lambat 3 Januari untuk mendapat Andalan hanbok daenggi, kartu 2027, 1.000 emas, dan 20 tiket undian ulang."
+      },
+      "ar": {
+        "title": "هدية رأس السنة: نجمة الدينغي والهانبوك + 1000 ذهب",
+        "body": "- ادخل بين الجمعة 1 يناير والأحد 3 يناير لتحصل على نجمة الدينغي والهانبوك وبطاقة العام الجديد 2027 و1000 ذهب و20 تذكرة إعادة سحب. مرة واحدة لكل حساب.\n- تصل الهدية إلى صندوق الهدايا.\n- تستمر فعالية رأس السنة حتى الأحد 3 يناير بتوقيت كوريا.\n- إذا لم تظهر لك نافذة الفعالية فحدّث التطبيق إلى أحدث إصدار.\n- كل عام وأنتم بخير!",
+        "summary": "ادخل حتى 3 يناير لتحصل على نجمة الدينغي والهانبوك وبطاقة 2027 و1000 ذهب و20 تذكرة إعادة سحب."
+      },
+      "zh_Hant": {
+        "title": "新年禮物：丹吉韓服王牌 + 1,000金幣",
+        "body": "- 1月1日（週五）至3日（週日）登入，即可領取丹吉韓服王牌、2027新年卡片、1,000金幣和20張重擲券。每個帳號限一次。\n- 禮物會送到禮物箱。\n- 新年活動持續到1月3日（週日），以韓國時間為準。\n- 如果看不到活動視窗，請更新到最新版本。\n- 新年快樂！",
+        "summary": "1月3日（含）前登入，即可領取丹吉韓服王牌、2027新年卡片、1,000金幣和20張重擲券。"
+      }
+    },
+    "cta": {
+      "route": "event",
+      "label": {
+        "ko": "이벤트 열기",
+        "en": "Open event",
+        "ja": "イベントを開く",
+        "zh": "打开活动",
+        "es": "Abrir evento",
+        "pt": "Abrir evento",
+        "fr": "Ouvrir l’événement",
+        "de": "Event öffnen",
+        "it": "Apri evento",
+        "tr": "Etkinliği aç",
+        "id": "Buka event",
+        "ar": "فتح الفعالية"
+      }
+    }
+  },
+  {
     "id": "2026-12-update-283",
     "date": "2026-12-31",
     "title": "2.8.3 업데이트: 이적 요청, 친구 방, 새 엠블럼",
