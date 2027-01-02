@@ -110,6 +110,11 @@
       "basketball-career": "mirrored",
       "baseball-career": "mirrored",
       "sack-race": "mirrored"
+    },
+    "2027-01-02-weekly-choice-poll": {
+      "basketball-career": "skip: football weekly league poll; no sibling has the weekly league open yet",
+      "baseball-career": "skip: football weekly league poll; no sibling has the weekly league open yet",
+      "sack-race": "skip: football weekly league poll; no sibling has the weekly league open yet"
     }
   }
 }

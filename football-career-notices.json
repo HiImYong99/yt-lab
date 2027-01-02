@@ -1,5 +1,177 @@
 [
   {
+    "id": "2027-01-02-weekly-choice-poll",
+    "date": "2027-01-02",
+    "title": "주간리그 투표: 선택 장면 있음 vs 없음",
+    "body": "주간리그 경기에서는 중간에 경기가 잠깐 멈추고, 슛 방향이나 패스할 동료를 직접 고르는 선택 장면이 나와요. 이 장면이 있는 게 좋은지, 없이 경기가 끝까지 이어지는 게 좋은지 알려 주세요. 결과는 주간리그를 다듬을 때 참고할게요.\n\n주간리그에 관심이 없다면 첫 번째 답을 골라 주세요. 보상은 똑같아요.\n\n투표에 참여한 계정에는 1시간 안에 홈 선물함으로 100골드를 보내 드려요. 투표는 1월 5일(화) 밤 11시 59분(한국 시간)까지예요. 마감 전에는 선택을 바꿀 수 있어요.",
+    "important": true,
+    "popup": {
+      "until": "2027-01-05",
+      "art": [
+        "/notice-art/polls/2027-01-02-weekly-choice-poll-square.png"
+      ]
+    },
+    "category": "event",
+    "period": {
+      "start": "2027-01-02T00:00:00+09:00",
+      "end": "2027-01-05T23:59:59.999+09:00"
+    },
+    "summary": "경기 중에 나오는 선택 장면이 있는 게 좋은지, 없는 게 좋은지 골라 주세요. 어떤 답을 골라도 100골드를 드려요. 1월 5일(화)까지예요.",
+    "banner": "/notice-art/polls/2027-01-02-weekly-choice-poll-square.png",
+    "hero": "/notice-art/polls/2027-01-02-weekly-choice-poll-ko.png",
+    "poll": {
+      "question": {
+        "ko": "주간리그 경기 중 선택 장면, 있는 게 좋나요, 없는 게 좋나요?",
+        "en": "Do you prefer Weekly League matches with or without these choices?",
+        "ja": "週間リーグの試合中の選択場面、あった方がいいですか、ない方がいいですか？",
+        "zh": "周联赛中，你觉得有抉择时刻好，还是没有好？",
+        "es": "¿Prefieres los partidos de la Liga semanal con o sin estas decisiones?",
+        "pt": "Você prefere as partidas da Liga semanal com ou sem lances de decisão?",
+        "fr": "Préférez-vous les matchs de Ligue hebdo avec ou sans ces choix ?",
+        "de": "Spielst du die Wochenliga lieber mit oder ohne Entscheidungsszenen?",
+        "it": "Preferisci le partite di Lega settimanale con o senza queste scelte?",
+        "id": "Kamu lebih suka laga Liga Mingguan dengan atau tanpa momen pilihan?",
+        "tr": "Haftalık Lig maçlarında karar anları olsun mu, olmasın mı?",
+        "ar": "هل تفضّل مباريات الدوري الأسبوعي بوجود لحظات الاختيار أم بدونها؟"
+      },
+      "options": [
+        {
+          "id": "skip",
+          "label": {
+            "ko": "관심 없어요, 보상만 주세요",
+            "en": "Not interested, just give me the reward",
+            "ja": "興味なし、報酬だけください",
+            "zh": "不感兴趣，只要奖励",
+            "es": "No me interesa, solo quiero la recompensa",
+            "pt": "Não tenho interesse, só quero o prêmio",
+            "fr": "Pas intéressé(e), juste la récompense",
+            "de": "Kein Interesse, nur die Belohnung bitte",
+            "it": "Non mi interessa, voglio solo il premio",
+            "id": "Tidak tertarik, minta hadiahnya saja",
+            "tr": "İlgilenmiyorum, sadece ödülü istiyorum",
+            "ar": "لا يهمني، أريد المكافأة فقط"
+          }
+        },
+        {
+          "id": "keep",
+          "label": {
+            "ko": "선택 장면이 있는 게 좋아요",
+            "en": "I prefer matches with these choices",
+            "ja": "選択場面はあった方がいい",
+            "zh": "有抉择时刻比较好",
+            "es": "Prefiero jugar con estas decisiones",
+            "pt": "Gosto de ter lances de decisão",
+            "fr": "Je préfère les matchs avec ces choix",
+            "de": "Ich mag Entscheidungsszenen",
+            "it": "Preferisco le partite con queste scelte",
+            "id": "Suka ada momen pilihan",
+            "tr": "Karar anları olsun",
+            "ar": "أفضّل وجود لحظات الاختيار"
+          }
+        },
+        {
+          "id": "drop",
+          "label": {
+            "ko": "선택 장면이 없는 게 좋아요",
+            "en": "I prefer matches without these choices",
+            "ja": "選択場面はない方がいい",
+            "zh": "没有抉择时刻比较好",
+            "es": "Prefiero jugar sin estas decisiones",
+            "pt": "Prefiro sem lances de decisão",
+            "fr": "Je préfère les matchs sans ces choix",
+            "de": "Lieber ohne Entscheidungsszenen",
+            "it": "Preferisco le partite senza queste scelte",
+            "id": "Lebih suka tanpa momen pilihan",
+            "tr": "Karar anları olmasın",
+            "ar": "أفضّل عدم وجود لحظات الاختيار"
+          }
+        }
+      ],
+      "until": "2027-01-06T00:00:00+09:00",
+      "rewardGold": 100
+    },
+    "translations": {
+      "ko": {
+        "title": "주간리그 투표: 선택 장면 있음 vs 없음",
+        "summary": "경기 중에 나오는 선택 장면이 있는 게 좋은지, 없는 게 좋은지 골라 주세요. 어떤 답을 골라도 100골드를 드려요. 1월 5일(화)까지예요.",
+        "body": "주간리그 경기에서는 중간에 경기가 잠깐 멈추고, 슛 방향이나 패스할 동료를 직접 고르는 선택 장면이 나와요. 이 장면이 있는 게 좋은지, 없이 경기가 끝까지 이어지는 게 좋은지 알려 주세요. 결과는 주간리그를 다듬을 때 참고할게요.\n\n주간리그에 관심이 없다면 첫 번째 답을 골라 주세요. 보상은 똑같아요.\n\n투표에 참여한 계정에는 1시간 안에 홈 선물함으로 100골드를 보내 드려요. 투표는 1월 5일(화) 밤 11시 59분(한국 시간)까지예요. 마감 전에는 선택을 바꿀 수 있어요.",
+        "hero": "/notice-art/polls/2027-01-02-weekly-choice-poll-ko.png"
+      },
+      "en": {
+        "title": "Weekly League poll: with or without mid-match choices?",
+        "summary": "Do you prefer matches with or without mid-match choices? Any answer gets you 100 gold. Vote by Tuesday, January 5 (KST).",
+        "body": "In Weekly League matches, play sometimes pauses so you can choose where to shoot or which teammate to pass to. Tell us whether you like making these choices or would rather the match play out without them. We’ll keep the results in mind as we fine-tune the Weekly League.\n\nIf the Weekly League isn’t your thing, pick the first answer. The reward is the same.\n\nEach account that votes gets 100 gold in the Home gift box within an hour. Voting closes on Tuesday, January 5 at 11:59 p.m. KST. You can change your vote until then.",
+        "hero": "/notice-art/polls/2027-01-02-weekly-choice-poll-en.png"
+      },
+      "ja": {
+        "title": "週間リーグ投票：試合中の選択場面、あり？なし？",
+        "summary": "試合中に出てくる選択場面は、あった方がいいですか、ない方がいいですか？どの回答でも100ゴールドがもらえます。1月5日（火）まで（韓国時間）。",
+        "body": "週間リーグの試合では、プレーが一時停止し、シュートの方向やパスを出す相手を自分で選ぶ選択場面が時々あります。この選択場面があった方がいいか、選択場面なしで試合が最後まで進む方がいいかを教えてください。結果は週間リーグを調整するときの参考にします。\n\n週間リーグに興味がない方は、1つ目の回答を選んでください。報酬は同じです。\n\n投票したアカウントには、1時間以内にホームのギフトボックスへ100ゴールドをお届けします。締め切りは1月5日（火）23:59（韓国時間）です。締め切りまでは回答を変更できます。",
+        "hero": "/notice-art/polls/2027-01-02-weekly-choice-poll-ja.png"
+      },
+      "zh": {
+        "title": "周联赛投票：比赛中的抉择时刻，有好还是没有好？",
+        "summary": "比赛中的抉择时刻，你觉得有比较好，还是没有比较好？选哪个答案都能领取100金币。投票截至1月5日（周二，韩国时间）。",
+        "body": "周联赛中，比赛有时会暂停，让你自己选择朝哪个方向射门，或把球传给哪位队友，这就是抉择时刻。请告诉我们，你觉得有抉择时刻比较好，还是不设抉择时刻、让比赛直接进行到结束比较好。投票结果会作为我们调整周联赛的参考。\n\n如果你对周联赛不感兴趣，请选择第一个答案，奖励相同。\n\n我们会在1小时内向每个投票账号的主页礼物箱发放100金币。投票于1月5日（周二）23:59（韩国时间）截止，截止前可以更改选择。",
+        "hero": "/notice-art/polls/2027-01-02-weekly-choice-poll-zh.png"
+      },
+      "zh_Hant": {
+        "title": "週聯賽投票：比賽中的抉擇時刻，有比較好還是沒有比較好？",
+        "summary": "比賽中的抉擇時刻，你覺得有比較好，還是沒有比較好？選哪個答案都能領取100金幣。投票到1月5日（週二，韓國時間）為止。",
+        "body": "週聯賽中，比賽有時會暫停，讓你自己決定要往哪個方向射門，或是把球傳給哪位隊友，這就是抉擇時刻。請告訴我們，你覺得有抉擇時刻比較好，還是沒有抉擇時刻、讓比賽一路踢到結束比較好。投票結果會作為我們調整週聯賽的參考。\n\n如果你對週聯賽不感興趣，請選擇第一個答案，獎勵相同。\n\n我們會在1小時內向每個投票帳號的主頁禮物箱發放100金幣。投票於1月5日（週二）23:59（韓國時間）截止，截止前可以更改選擇。",
+        "hero": "/notice-art/polls/2027-01-02-weekly-choice-poll-zh_Hant.png"
+      },
+      "es": {
+        "title": "Encuesta de la Liga semanal: ¿con o sin decisiones?",
+        "summary": "¿Prefieres los partidos con o sin decisiones? Elijas lo que elijas, recibes 100 de oro. Hasta el martes 5 de enero (KST).",
+        "body": "En los partidos de la Liga semanal, el juego a veces se detiene y tú eliges adónde tirar o a qué compañero pasarle el balón. Cuéntanos si te gusta tomar estas decisiones o si prefieres que el partido siga hasta el final sin ellas. Tendremos en cuenta los resultados al ajustar la Liga semanal.\n\nSi la Liga semanal no te interesa, elige la primera respuesta. La recompensa es la misma.\n\nCada cuenta que vote recibirá 100 de oro en el buzón de regalos de Inicio en un plazo máximo de una hora. La votación cierra el martes 5 de enero a las 23:59 (hora de Corea). Puedes cambiar tu voto hasta entonces.",
+        "hero": "/notice-art/polls/2027-01-02-weekly-choice-poll-es.png"
+      },
+      "pt": {
+        "title": "Votação da Liga semanal: lances de decisão, sim ou não?",
+        "summary": "Você gosta dos lances de decisão durante a partida ou prefere sem eles? Qualquer resposta vale 100 de ouro. Até terça, 5 de janeiro (KST).",
+        "body": "Nas partidas da Liga semanal, o jogo às vezes para e você escolhe em que direção chutar ou para qual companheiro passar a bola. Conte se você gosta de ter esses lances de decisão ou se prefere que a partida siga até o fim sem eles. Vamos levar o resultado em conta ao ajustar a Liga semanal.\n\nSe você não tem interesse na Liga semanal, escolha a primeira resposta. O prêmio é o mesmo.\n\nCada conta que votar receberá 100 de ouro na caixa de presentes da tela inicial em até uma hora. A votação termina na terça-feira, 5 de janeiro, às 23h59 (horário da Coreia). Você pode mudar seu voto até lá.",
+        "hero": "/notice-art/polls/2027-01-02-weekly-choice-poll-pt.png"
+      },
+      "fr": {
+        "title": "Sondage Ligue hebdo : avec ou sans choix en match ?",
+        "summary": "Préférez-vous les matchs avec ou sans choix en cours de jeu ? 100 pièces d’or pour toute réponse, jusqu’au mardi 5 janvier (KST).",
+        "body": "Pendant les matchs de Ligue hebdo, le jeu s’arrête parfois et vous choisissez vous-même où tirer ou à quel coéquipier faire la passe. Dites-nous si vous aimez faire ces choix ou si vous préférez que le match se déroule jusqu’au bout sans avoir à les faire. Nous tiendrons compte des résultats pour ajuster la Ligue hebdo.\n\nSi la Ligue hebdo ne vous intéresse pas, choisissez la première réponse. La récompense est la même.\n\nChaque compte qui vote recevra 100 pièces d’or dans la boîte de cadeaux de l’accueil dans l’heure qui suit le vote. Le vote se termine le mardi 5 janvier à 23 h 59 (heure coréenne). Vous pouvez modifier votre choix jusqu’à la clôture.",
+        "hero": "/notice-art/polls/2027-01-02-weekly-choice-poll-fr.png"
+      },
+      "de": {
+        "title": "Wochenliga-Umfrage: mit oder ohne Entscheidungsszenen?",
+        "summary": "Spielst du lieber mit oder ohne Entscheidungsszenen? Egal, wie du abstimmst, du bekommst 100 Gold. Bis Dienstag, 5. Januar (KST).",
+        "body": "In Wochenliga-Spielen wird das Spiel manchmal kurz unterbrochen und du entscheidest selbst, wohin du schießt oder wen du anspielst. Sag uns, ob du diese Entscheidungsszenen magst oder ob du lieber möchtest, dass das Spiel ohne sie bis zum Ende weiterläuft. Wir berücksichtigen die Ergebnisse bei der Weiterentwicklung der Wochenliga.\n\nWenn dich die Wochenliga nicht interessiert, wähle die erste Antwort. Die Belohnung ist dieselbe.\n\nJedes Konto, das abstimmt, erhält innerhalb einer Stunde 100 Gold im Geschenkfach auf der Startseite. Die Abstimmung endet am Dienstag, 5. Januar, um 23:59 Uhr (koreanische Zeit). Bis dahin kannst du deine Stimme ändern.",
+        "hero": "/notice-art/polls/2027-01-02-weekly-choice-poll-de.png"
+      },
+      "it": {
+        "title": "Sondaggio Lega settimanale: con o senza scelte?",
+        "summary": "Preferisci le partite con o senza scelte? Con qualsiasi risposta ricevi 100 monete d’oro. Entro martedì 5 gennaio (KST).",
+        "body": "Nelle partite di Lega settimanale il gioco a volte si ferma e scegli tu dove tirare o a quale compagno passare la palla. Dicci se ti piace fare queste scelte o se preferisci che la partita prosegua fino alla fine senza doverle fare. Terremo conto dei risultati per migliorare la Lega settimanale.\n\nSe la Lega settimanale non ti interessa, scegli la prima risposta. Il premio è lo stesso.\n\nOgni account che vota riceverà 100 monete d’oro nella casella regali della schermata Home entro un’ora. Il sondaggio chiude martedì 5 gennaio alle 23:59 (ora coreana). Fino ad allora puoi cambiare il tuo voto.",
+        "hero": "/notice-art/polls/2027-01-02-weekly-choice-poll-it.png"
+      },
+      "id": {
+        "title": "Polling Liga Mingguan: dengan atau tanpa momen pilihan?",
+        "summary": "Kamu suka ada momen pilihan saat laga, atau lebih suka tanpa itu? Jawaban apa pun dapat 100 emas. Sampai Selasa, 5 Januari (waktu Korea).",
+        "body": "Dalam laga Liga Mingguan, permainan kadang berhenti sejenak dan kamu memilih sendiri arah tembakan atau rekan setim yang akan menerima umpan. Beri tahu kami apakah kamu lebih suka laga dengan momen pilihan ini atau laga yang berjalan sampai selesai tanpa momen pilihan. Hasilnya akan jadi pertimbangan saat kami menyempurnakan Liga Mingguan.\n\nKalau kamu tidak tertarik dengan Liga Mingguan, pilih jawaban pertama. Hadiahnya sama.\n\nSetiap akun yang memilih akan mendapat 100 emas di kotak hadiah pada layar utama dalam satu jam. Jajak pendapat ditutup pada Selasa, 5 Januari pukul 23.59 (waktu Korea). Kamu bisa mengubah pilihan sebelum ditutup.",
+        "hero": "/notice-art/polls/2027-01-02-weekly-choice-poll-id.png"
+      },
+      "tr": {
+        "title": "Haftalık Lig anketi: karar anları olsun mu, olmasın mı?",
+        "summary": "Maç sırasında karar anları olsun mu, olmasın mı? Hangi cevabı seçersen seç 100 altın kazanırsın. Son gün 5 Ocak Salı (Kore saati).",
+        "body": "Haftalık Lig maçlarında oyun bazen kısa süreliğine durur ve şutu nereye çekeceğini ya da hangi takım arkadaşına pas vereceğini kendin seçersin. Bu karar anlarının olmasını mı, yoksa maçın bu anlar olmadan sonuna kadar devam etmesini mi tercih edersin? Bize söyle. Haftalık Lig’i geliştirirken sonuçları dikkate alacağız.\n\nHaftalık Lig ilgini çekmiyorsa ilk cevabı seç. Ödül aynı.\n\nOy veren her hesabın ana ekranındaki hediye kutusuna bir saat içinde 100 altın göndereceğiz. Oylama 5 Ocak Salı 23.59’da (Kore saati) sona erer. O zamana kadar seçimini değiştirebilirsin.",
+        "hero": "/notice-art/polls/2027-01-02-weekly-choice-poll-tr.png"
+      },
+      "ar": {
+        "title": "تصويت الدوري الأسبوعي: مع لحظات الاختيار أم بدونها؟",
+        "summary": "هل تفضّل وجود لحظات الاختيار أثناء المباراة أم عدم وجودها؟ أي إجابة تمنحك 100 ذهب. حتى الثلاثاء 5 يناير بتوقيت كوريا.",
+        "body": "في مباريات الدوري الأسبوعي، يتوقف اللعب أحيانًا للحظات لتختار بنفسك اتجاه التسديدة أو الزميل الذي تمرر إليه الكرة. أخبرنا: هل تفضّل وجود لحظات الاختيار هذه أم أن تستمر المباراة حتى نهايتها بدونها؟ سنأخذ النتائج في الاعتبار عند تحسين الدوري الأسبوعي.\n\nإذا لم يكن الدوري الأسبوعي يهمك، فاختر الإجابة الأولى. المكافأة نفسها.\n\nسنرسل خلال ساعة 100 ذهب إلى صندوق الهدايا على الشاشة الرئيسية لكل حساب يصوّت. ينتهي التصويت يوم الثلاثاء 5 يناير الساعة 23:59 بتوقيت كوريا. يمكنك تغيير اختيارك حتى موعد الإغلاق.",
+        "hero": "/notice-art/polls/2027-01-02-weekly-choice-poll-ar.png"
+      }
+    }
+  },
+  {
     "id": "2027-01-01-newyear-gift",
     "date": "2027-01-01",
     "title": "새해 선물: 댕기 한복 에이스 + 골드 1,000",
